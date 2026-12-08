@@ -1,0 +1,6 @@
+.nogit/
+build/
+build-ppb-reader/
+.vs/
+.screenshots/
+tmp/

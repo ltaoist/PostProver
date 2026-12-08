@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<postprover version="1">
+  <!--
+    Proof projects under E:\math:
+
+      primes-5000-5020   classification of primes in (5000, 5020); root: interval_primes
+      pythagoras         Pythagorean theorem and its converse; roots: pythagoras, pythagoras_converse
+      vp-vnp             VP != VNP / permanent + Hamiltonian lower bounds; roots under Solution.*
+      grh-compact        GRH for Dirichlet L-functions (796 files, compact edition); 5 roots
+
+    prime-window only contains scripts/ and Lake metadata (no Lean sources), so it is not a task.
+    .screenshots is a scratch directory, not a project.
+
+    Temporary workspaces go to the large E: drive because Z: is a small (1 GB) volume.
+  -->
+  <runtime tmp-dir="E:/math/.postprover-tmp"/>
+
+  <plugins>
+    <plugin id="lean" type="parser" library="lean_parser"/>
+    <plugin id="file_overview" type="evaluator" library="file_overview_evaluator"/>
+    <plugin id="namespaces" type="evaluator" library="namespaces_evaluator"/>
+    <plugin id="proof_chain" type="evaluator" library="proof_chain_evaluator"/>
+  </plugins>
+
+  <task id="primes" parser="lean" format="html" output="../build/out/math-primes">
+    <input path="E:/math/primes-5000-5020" exclude=".lake,scripts,Challenge.lean"/>
+    <evaluators strategy="sequence">
+      <evaluator ref="file_overview"/>
+      <parallel policy="all">
+        <evaluator ref="namespaces"/>
+        <evaluator ref="proof_chain">
+          <option name="roots" value="interval_primes"/>
+          <option name="limit" value="8"/>
+          <option name="unresolvedLimit" value="100"/>
+        </evaluator>
+      </parallel>
+    </evaluators>
+  </task>
+
+  <task id="pythagoras" parser="lean" format="html" output="../build/out/math-pythagoras">
+    <input path="E:/math/pythagoras" exclude=".lake,scripts,Challenge.lean"/>
+    <evaluators strategy="sequence">
+      <evaluator ref="file_overview"/>
+      <parallel policy="all">
+        <evaluator ref="namespaces"/>
+        <evaluator ref="proof_chain">
+          <option name="roots" value="pythagoras,pythagoras_converse"/>
+          <option name="limit" value="8"/>
+          <option name="unresolvedLimit" value="100"/>
+        </evaluator>
+      </parallel>
+    </evaluators>
+  </task>
+
+  <task id="vp-vnp" parser="lean" format="html" output="../build/out/math-vp-vnp" langs="en-US,zh-CN">
+    <input path="E:/math/vp-vnp" exclude=".lake,scripts,Challenge.lean"/>
+    <evaluators strategy="sequence">
+      <evaluator ref="file_overview"/>
+      <parallel policy="all">
+        <evaluator ref="namespaces"/>
+        <evaluator ref="proof_chain">
+          <option name="roots" value="Solution.mainTheorem,Solution.mainTheoremApprox,Solution.separation,Solution.separationClosure,Solution.permanent_over_real"/>
+          <option name="limit" value="10"/>
+          <option name="unresolvedLimit" value="100"/>
+        </evaluator>
+      </parallel>
+    </evaluators>
+  </task>
+
+  <task id="grh" parser="lean" format="html" output="../build/out/math-grh" langs="en-US,zh-CN">
+    <input path="E:/math/grh-compact" exclude=".lake,scripts,Challenge.lean"/>
+    <evaluators strategy="sequence">
+      <evaluator ref="file_overview"/>
+      <parallel policy="all">
+        <evaluator ref="namespaces"/>
+        <evaluator ref="proof_chain">
+          <option name="roots" value="riemannHypothesis,riemannZeta_eq_zero_re,LFunction_ne_zero_of_half_lt_re,LFunction_eq_zero_re,LFunction_eq_zero_re_of_isPrimitive"/>
+          <option name="limit" value="10"/>
+          <option name="unresolvedLimit" value="300"/>
+        </evaluator>
+      </parallel>
+    </evaluators>
+  </task>
+</postprover>
