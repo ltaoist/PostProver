@@ -1,0 +1,31 @@
+name: Deploy reports/ to Codeberg Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'reports/**'
+      - '.forgejo/workflows/deploy-reports.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: ${{ forge.ref == 'refs/heads/main' }}
+    runs-on: codeberg-small
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Deploy to Codeberg Pages
+        uses: https://codeberg.org/git-pages/action@v2
+        with:
+          site: https://${{ forge.repository_owner }}.codeberg.page/PostProver/
+          token: ${{ forge.token }}
+          source: reports/
