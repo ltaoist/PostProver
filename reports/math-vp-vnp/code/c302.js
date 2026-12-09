@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c302"] = {"file": "NS1/Interp.lean", "line": 34, "text": "theorem Ev.ite_false_nil {a b c : Fm} {x : Tree} {k : ℕ} (ha : Dt θ a x .nil k)\r\n    (hc : Ev θ c x []) : Ev θ (.ite a b c) x [] := Ev.ite_false (b := b) ha hc"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1071"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 120, "text": "/-- The entire function G = σ·(σ′θ − σθ′ − ½a₁σθ), which equals φθ³ off t + Λ. -/\ndef CMLattice.phiThetaCube := C.σ * (deriv C.σ * C.θ - C.σ * (deriv C.θ + (C.a₁ / 2) • C.θ))"};

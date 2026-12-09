@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2684"] = {"file": "Nc/Tow/Ever2.lean", "line": 160, "text": "/-- The number of units given in relays at a node. -/\r\nnoncomputable def NR (P : Nd T) : ℕ := ∑ x : RM T m AA, ∑ q : Fin 3, if tri T R ch x q = P then nR R ch FL lhat n o x else 0"};

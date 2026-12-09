@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9605"] = {"file": "New/Rows/LineCoordinates.lean", "line": 72, "text": "/-- The index set of the padding I_j⁻ ⊕ I_{3m−j} of W_j: a block of j elements and a block of 2m\n+ (m − j) elements. -/\nabbrev PadIndex := Fin j ⊕ Fin (2 * D.m + (D.m - j))"};

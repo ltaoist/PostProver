@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1568"] = {"file": "Lib/ClassField/LocalDuality/RealPlaceSymbols.lean", "line": 258, "text": "lemma isTotallyPositive_of_isTotallyComplex : IsTotallyPositive x :=\n  (absurd (by ext; simp) <| t.complexEmbedding_not_isReal <| ofRealHom.comp ·)"};

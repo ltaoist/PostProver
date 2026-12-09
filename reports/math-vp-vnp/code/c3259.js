@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3259"] = {"file": "Nc/Tower/Layer.lean", "line": 49, "text": "theorem lay_val (A : Matrix (Fin h) (Fin h) (ZMod 2)) (hA : A.trace = 0) : (lay (n := n) A hA).1 = layMat n A := rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3102"] = {"file": "Nc/Tow/Tree.lean", "line": 91, "text": "theorem onN_nd (f : ∀ j, T.X j → ℕ) (f0 : ℕ) {j : ℕ} (hj : j ≤ J) (c : T.X j) : onN f f0 (nd T j hj c) = f j c := rfl"};

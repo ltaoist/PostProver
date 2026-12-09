@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2944"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 120, "text": "/-- The function e_λ on U(diag ε) given by e_λ(g) = deg_λ times the complex conjugate of ψ_λ(g),\nfor l = 2λ. -/\ndef HCParam.dsKernel (g : USign ε) := l.formalDegree * conj (l.dsCoeff g)"};

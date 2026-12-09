@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1146"] = {"file": "Lib/CM/Sigma/SigmaFunction.lean", "line": 70, "text": "lemma half_mem_lattice_iff_even (m n : ℤ) : (m * L.ω₁ + n * L.ω₂) / 2 ∈ L.lattice ↔ Even m ∧\n  Even n := by\n  simp [even_iff_two_dvd, ← Rat.den_div_intCast_eq_one_iff, ← L.mul_ω₁_add_mul_ω₂_mem_lattice]\n  ring_nf"};

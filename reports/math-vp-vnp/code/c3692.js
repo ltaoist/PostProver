@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3692"] = {"file": "Nc/Uni/Trace.lean", "line": 93, "text": "/-- A step with numbers. -/\r\ndef nst (s : P.Rl × List (Fin 9 → Bool)) : P.Step := (s.1, fun i => bv (cw s.2 i))"};

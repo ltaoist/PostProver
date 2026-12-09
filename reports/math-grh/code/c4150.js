@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4150"] = {"file": "Lib/General/Groups/CentralProjections.lean", "line": 12, "text": "lemma IsClassFunction.commute (h : IsClassFunction e.coeff) x :\n    Commute x e := ext (by grind [coeff_mul_apply_left, coeff_mul_apply_right, mul_inv_cancel_left])"};

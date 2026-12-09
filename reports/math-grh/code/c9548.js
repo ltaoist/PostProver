@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9548"] = {"file": "New/Rows/ComparisonForms.lean", "line": 15, "text": "/-- The hook number (`hookNumber`) of the weight k⁻ of the auxiliary pair `Data.untwistedAuxPair`,\ntaken in the rank of V° at every infinite place. -/\nabbrev smallHookNumber := hookNumber (untwistedAuxPair j).colsMinus (rankAt D.SmallIndex)"};

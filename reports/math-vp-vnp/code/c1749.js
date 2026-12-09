@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1749"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 102, "text": "/-- The base parties of the group. -/\r\ndef baseList : List (Fin (K + K)) := (List.finRange (K + K)).filter fun p => grp (Fin.castAdd A' p) = g"};

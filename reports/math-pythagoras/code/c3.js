@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3"] = {"file": "Statement.lean", "line": 25, "text": "/-- The square of the Euclidean distance between two points. -/\ndef distSq (P Q : Point) : ℝ := (P.x - Q.x) ^ 2 + (P.y - Q.y) ^ 2"};

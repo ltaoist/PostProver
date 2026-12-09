@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8450"] = {"file": "New/Exchange/GridModuli.lean", "line": 45, "text": "/-- The weight Λ = λ + ρ − 2ρ_c (`HCParam.lowestKType`) for the signs of W_j, with λ = −ς at τ,\nminus the row parameter. -/\nnoncomputable abbrev conjHolWeight τ := (toHCParam (D.signsW j) (-D.paramW τ)).lowestKType"};

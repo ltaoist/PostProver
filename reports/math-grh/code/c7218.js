@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7218"] = {"file": "Lib/Weil/DualPair/PairSumNegation.lean", "line": 59, "text": "lemma G.onHom_scalarFin ν ν' : (onHom ((1, scalarFin n ν), 1, scalarFin _ ν') : G E (homSigns s\n  s')) = (1, scalarFin _ (ν' / ν)) := ext_mat (by simp [← map_inv, ↓mat_scalarFin]; aesop)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c289"] = {"file": "NS1/Guess.lean", "line": 256, "text": "/-- A run that guesses a budget and multiplies by the powers of the constants. -/\r\nstructure RelG (κ : List Bool → R) (P : List Bool → Prop) (c : ℕ) (r : Run A) (q : Bt × R)"};

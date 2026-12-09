@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5337"] = {"file": "Lib/PadicHodge/Crystalline/Defs.lean", "line": 39, "text": "/-- For a filter F on Γ, the set of elements of B⊗T (over Z_p) fixed by j(g)⊗ρ(g) for F-almost\nall g. -/\ndef fixedPeriods [MulSemiringAction (Gp p) B] [SMulCommClass (Gp p) ℤ_[p] B] F :=\n  {x | ∀ᶠ g in F, tensorAction B (toGp g) (ρ g) x = x}"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1627"] = {"file": "Lib/ClassField/Places/CyclotomicCharacter.lean", "line": 87, "text": "lemma zmod_eq_natCast_val {g : ZMod N} : g = g.val := by simp"};

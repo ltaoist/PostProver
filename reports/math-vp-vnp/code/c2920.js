@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2920"] = {"file": "Nc/Tow/Ok.lean", "line": 127, "text": "/-- The target of the units of a slot. -/\r\ndef inpZ : ZM R FL (ch := ch) → Tg T m AA\r\n  | ⟨.inl x, _⟩ => inpR T x.1\r\n  | ⟨.inr l, e⟩ => .seg l.1 l.2.1 l.2.2.1 (pr FL l.2.2.2 e)"};

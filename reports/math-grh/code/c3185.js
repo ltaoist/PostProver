@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3185"] = {"file": "Lib/DiscreteSeries/Theta/OscillatorDefs.lean", "line": 27, "text": "/-- The dual pair data with sign σ = 1, integers γ and γ' + |R|, and variables indexed by R × C\nitself. -/\nabbrev FockDualPair.std γ γ' := (⟨1, γ, γ' + card R, .refl _⟩ : FockDualPair ε ε' _)"};

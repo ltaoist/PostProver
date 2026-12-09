@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1331"] = {"file": "Nc/Flag/Block.lean", "line": 78, "text": "theorem wm_r (A : Matrix (Fin b) (Fin b) F2) : wm (hr (a := a) (b := b)) A =\r\n    wr a b * A * (wr a b)ᵀ + wl a b * (wl a b)ᵀ := by\r\n  rw [wm, Matrix.mul_one, ← wi_add (a := a) (b := b)]\r\n  abel"};

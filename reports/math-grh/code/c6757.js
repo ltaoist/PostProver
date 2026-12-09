@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6757"] = {"file": "Lib/Weil/CompactLift/BranchingPeriod.lean", "line": 97, "text": "lemma map_schurJet {R S} [CommRing R] [CommRing S] (i' : WeylIndex n' κ) (i : WeylIndex n κ) (φ :\n  R →+* S) F :\n  φ (schurJet κ F i' i) = schurJet κ (F.map φ) i' i := by simp [schurJet, map_jet, map_schur hκ.1]"};

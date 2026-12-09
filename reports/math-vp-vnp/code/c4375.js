@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4375"] = {"file": "Paper/Means.lean", "line": 183, "text": "/-- \"A_i = Mc + ie\". With −b for b this is Me + ic. -/\r\ndef meansPt (a b : ℤ × ℤ) (M i : ℕ) : ℤ × ℤ := M • (a + b) + i • (a - b)"};

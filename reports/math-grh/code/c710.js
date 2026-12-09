@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c710"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 38, "text": "/-- The reduction homomorphism from GL_n(O_w) to GL_n of the residue field at w. -/\ndef reduceGL := intGL.map (n := n) (O := v.integer) (S := ResField w) (residue (LocInt w))"};

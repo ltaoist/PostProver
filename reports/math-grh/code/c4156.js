@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4156"] = {"file": "Lib/General/Groups/CentralProjections.lean", "line": 41, "text": "lemma piTensorElem_mul_eq_zero {y} i (h : x i * y i = 0) : piTensorElem x * piTensorElem\n  y = 0 := by ext; simp [← map_mul, ↓Finset.prod_eq_zero (Finset.mem_univ i), *]"};

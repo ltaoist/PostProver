@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2365"] = {"file": "Nc/RunWord.lean", "line": 24, "text": "@[simp] theorem emit_nil (z : Ch S J) : emit ([] : List (Letter S J Γ)) z = [] := rfl"};

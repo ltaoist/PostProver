@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5595"] = {"file": "Lib/PadicHodge/PeriodRings/CpIntegers.lean", "line": 82, "text": "@[simp] lemma mem_OC {x} : x ∈ 𝓞_ℂ_[p] ↔ ‖x‖ ≤ 1 := by simp [norm_eq_norm, Valuation.norm_def]; rfl"};

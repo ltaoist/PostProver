@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7030"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 210, "text": "lemma omega_vacElem : V.ω g V.vacElem =\n  finMultiplier g • V.ω g (V.projOn univ (V.ω ↑g⁻¹ V.vacElem)) := by simp"};

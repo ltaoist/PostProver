@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2247"] = {"file": "Nc/Price/Law.lean", "line": 44, "text": "theorem at_of_end {a b p : V} {j : Fin 2} (h : (![a, b] : Fin 2 → V) j = p) : a = p ∨ b = p := by\r\n  fin_cases j\r\n  · exact Or.inl h\r\n  · exact Or.inr h"};

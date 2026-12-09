@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1871"] = {"file": "Nc/Grp/RoleProg.lean", "line": 25, "text": "theorem we_val {a : A} (h : ∃ e : WE, e.val θ = a) : (we θ a).val θ = a := by\r\n  rw [we, dif_pos h]\r\n  exact h.choose_spec"};

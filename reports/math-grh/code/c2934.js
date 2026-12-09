@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2934"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 74, "text": "/-- The integer vector l, regarded as a doubled parameter or weight for the signs ε. -/\nabbrev toHCParam (ε : n → ℤˣ) (l : n → ℤ) : HCParam ε := l"};

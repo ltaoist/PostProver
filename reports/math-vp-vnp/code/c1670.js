@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1670"] = {"file": "Nc/Grp/BaseProg.lean", "line": 49, "text": "/-- Numbers of states. -/\r\nnoncomputable def qn (Q : Type) [Fintype Q] : Q ≃ Fin (Fintype.card Q) := Fintype.equivFin Q"};

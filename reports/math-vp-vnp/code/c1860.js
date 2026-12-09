@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1860"] = {"file": "Nc/Grp/Role.lean", "line": 23, "text": "/-- Step: argument (key, (trie, bits)). -/\r\ndef streamStep : Fm := .ite (getF (.hd .id) (.hd (.tl .id)))\r\n  (.cons (.hd (.tl .id)) (appF (getF (.hd .id) (.hd (.tl .id))) (.tl (.tl .id)))) .fail"};

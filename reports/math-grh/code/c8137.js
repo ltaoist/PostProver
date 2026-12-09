@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8137"] = {"file": "New/Data/Different.lean", "line": 81, "text": "/-- The infinite places of the field E = K(ζ) of exponent s; they carry the group structure of\nGal(E/K) (`Parameters.galOfPlace`). -/\nprotected abbrev Φ := InfinitePlace (P.E s)"};

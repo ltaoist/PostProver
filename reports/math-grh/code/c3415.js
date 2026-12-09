@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3415"] = {"file": "Lib/GaloisRep/BaseChange/BaseChangePlaces.lean", "line": 86, "text": "@[simp] lemma below_comap (u : FinPlace E') :\n    (u.comap σ : FinPlace E').below E = u.below E := congr(u.comap $σ.toAlgHom.comp_algebraMap)"};

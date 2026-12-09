@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c613"] = {"file": "Nc/Acc/Prog.lean", "line": 148, "text": "theorem length_lc (o : Option (Option Bool)) : (lc ((o.map ltr).getD .nil)).length = 2 := by\r\n  rcases o with _ | _ | _ | _ <;> rfl"};

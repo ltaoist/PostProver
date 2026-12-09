@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3856"] = {"file": "Lib/General/Analysis/HolomorphicIntegral.lean", "line": 22, "text": "lemma IsAnalyticFamily.analyticAt_integral : IsAnalyticFamily f p → AnalyticAt ℂ (∫ k,\n  f · k ∂μ) p := fun ⟨_, a, b⟩ ↦ (((strongIntegral μ (evalCLM ℂ)).analyticAt _).comp a).congr\n  (b.mono (by grind [strongIntegral_eval]))"};

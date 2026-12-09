@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2483"] = {"file": "Nc/Tape/Hat.lean", "line": 81, "text": "theorem hat_smul (c : F) (f : Series F (Z × Γ)) (v : Z → List Γ) : hat (c • f) v = c * hat f v := by\r\n  simp [hat, Finset.mul_sum]"};

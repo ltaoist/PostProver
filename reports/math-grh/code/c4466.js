@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4466"] = {"file": "Lib/General/LinearAlgebra/FramedCoefficient.lean", "line": 17, "text": "lemma frobenius_norm_sq_eq_sum : ‖X‖ ^ 2 = ∑ i, ∑ j, ‖X i j‖ ^ 2 := by\n  simp (disch := positivity) [frobenius_norm_def, ↓← Real.sqrt_eq_rpow]"};

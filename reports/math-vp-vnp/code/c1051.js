@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1051"] = {"file": "Nc/Dl/Names.lean", "line": 48, "text": "/-- An option: assignments to names. -/\r\ndef optT (nm : ν → List Bool) (o : List (ν × Tree)) : Tree := listT (o.map fun a => .cons (ofBits (nm a.1)) a.2)"};

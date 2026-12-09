@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c828"] = {"file": "Nc/Cross/Ident.lean", "line": 53, "text": "theorem enW_word (s : ↥(states μ e)) : enW (word s) = e := by\r\n  rw [enW, word, sum_orderEmb, sum_orderEmb]\r\n  exact (states_prop s).2.2"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3384"] = {"file": "Lib/GLn/SchurModule/WeightRepBasic.lean", "line": 95, "text": "lemma weylRep_map (f : R →+* S) (g : T → GL n R) : weylRep κ e (.map f <| g ·) =\n  (weylRep κ e g).map f :=\n  Matrix.ext (by simp [weylRep, schur_map, ← map_zpow, Units.smul_def, f.map_det, -coe_units_zpow])"};

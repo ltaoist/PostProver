@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3114"] = {"file": "Nc/Tower/Chain.lean", "line": 28, "text": "/-- The exponent of the number b of chambers at a vertex: b = 2^e. -/\r\ndef ee (h : ℕ) : ℕ := h * (h - 1) / 2"};

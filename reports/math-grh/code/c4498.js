@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4498"] = {"file": "Lib/General/LinearAlgebra/HaarUnique.lean", "line": 48, "text": "lemma norm_sq_le_re_star_dot : ‖x‖ ^ 2 ≤ (star x ⬝ᵥ x).re := by\n  grw [(antilipschitzWith_toLp 2 _).le_mul_norm] <;> simp [star_dot_self_eq_norm_sq, sq]"};

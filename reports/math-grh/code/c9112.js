@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9112"] = {"file": "New/Forms/AuxiliaryPair.lean", "line": 22, "text": "/-- For A in the product of GL_n(k_w) over Q, a chosen element of K₀ reducing to A⁻¹ at the\nplaces in Q and to 1 at those in M. -/\nnoncomputable def LevelPlaces.twistLift (S : LevelPlaces E) (A : TwistGL S n) :=\n  liftResidue (Sum.rec 1 A⁻¹)"};

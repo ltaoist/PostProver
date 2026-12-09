@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c886"] = {"file": "Lib/Adelic/Witt/FrameAction.lean", "line": 155, "text": "lemma level_besselFrame : ∀ a, level (𝔰.besselFrame a) = a := by simp"};

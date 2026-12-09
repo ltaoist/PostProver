@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4046"] = {"file": "Lib/General/Geometry/ProjectiveSpace.lean", "line": 105, "text": "lemma LineBundle.picClass_eq_iff : L.picClass = M.picClass ↔ L.IsIsomorphic M := eq"};

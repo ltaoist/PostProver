@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9868"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 74, "text": "/-- The family of residue characters ω_w: at a chosen place the M-th power of a fixed character\nof order M², M = `Parameters.Mω`, and trivial elsewhere. -/\ndef ω w := if h : D.IsChosen w then (D.exists_residue_char_of_order h).choose ^ P.Mω D.s else 1"};

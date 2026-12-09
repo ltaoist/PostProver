@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9494"] = {"file": "New/RealPlace/Size.lean", "line": 46, "text": "/-- The vector v has size i: all its entries lie in B_i. -/\ndef vecsOfSize i := {v : n → A | ∀ a, v a ∈ S.ofSize i}"};

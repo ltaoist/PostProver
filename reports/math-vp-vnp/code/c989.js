@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c989"] = {"file": "Nc/Dl/Bd3.lean", "line": 58, "text": "theorem cost_gN (y : NmT S M U0 U1 pS) (σ : List Bool → Tree) : (gN C y).cost σ ≤ 30 * Lc + 50 := by\r\n  have := hnm y\r\n  simp only [gN, Tm.cost]\r\n  omega"};

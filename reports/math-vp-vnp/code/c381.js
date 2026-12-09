@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c381"] = {"file": "NS1/Machine.lean", "line": 98, "text": "@[simp] theorem path_ofBits (w : List Bool) : (ofBits w).path = w := by\r\n  induction w with\r\n  | nil => rfl\r\n  | cons b w ih =>\r\n    simp only [ofBits, path, ih]\r\n    cases b <;> simp [bit, one]"};

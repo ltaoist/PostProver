@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c198"] = {"file": "NS1/DSteps.lean", "line": 334, "text": "/-- Templates. -/\r\ninductive Tm where\r\n  /-- a fixed tree -/\r\n  | c (t : Tree)"};

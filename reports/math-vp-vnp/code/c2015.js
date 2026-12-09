@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2015"] = {"file": "Nc/Grp/SumSeg.lean", "line": 38, "text": "/-- Words of length at most `T`, as a type. -/\r\nabbrev Wt (Γ : Type) [Fintype Γ] [DecidableEq Γ] (T : ℕ) := ↥(wordsLe Γ T)"};

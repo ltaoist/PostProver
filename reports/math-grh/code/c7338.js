@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7338"] = {"file": "Lib/Weil/Fock/FockTensor.lean", "line": 172, "text": "lemma piTensor_polyVector (P : T → _) : piTensor (polyVector ε <| P ·) = ∏ τ,\n  rename (τ, ·) (P τ) := by aesop"};

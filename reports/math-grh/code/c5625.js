@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5625"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 108, "text": "lemma frobEnd_bijective : Bijective (frobEnd : Ainf → _) :=\n  funext frobEnd_eq_frobenius ▸ frobenius_bijective .."};

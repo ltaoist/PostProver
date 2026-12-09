@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9925"] = {"file": "New/Seesaw/IntegralAway.lean", "line": 21, "text": "lemma div_mem_integralAway (h : c ∣ d * q ^ k) : (d / c : ℂ) ∈ integralAway q := fun l _ c ↦ by\n  simp [by simpa [c.norm_natCast_eq_one] using congr(‖($h.choose_spec : ℂ_[l])‖)]; bound\n    [natCast_mem (valRingCp l)]"};

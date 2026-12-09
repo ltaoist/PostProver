@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4573"] = {"file": "Lib/General/LinearAlgebra/PartnerAlgebra.lean", "line": 60, "text": "lemma exists_invLastRows_iff_transpose {x} : (∃ k ∈ intGL n O, x = invLastRows e k) ↔\n  ∃ k ∈ intGL n O, xᵀ = firstCols (.trans (.sumComm ..) e) k :=\n  invTransposeGL.exists_congr' (invTransposeGL_mem_intGL · |>.and transpose_inj)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c526"] = {"file": "Lib/Adelic/Hecke/ClassMean.lean", "line": 158, "text": "lemma classIntegral_eq_of_le (hl : ∀ γ ∈ Γ, ∀ g, f (γ * g) = f g) (h : K' ≤ rightStab f) (h' : K' ≤\n  K) : classIntegral Γ K f =\n  (K'.relIndex K : ℚ)⁻¹ • classSum Γ K' f := by simp_all [↓classIntegral_eq_classSum_mul _ 1 _ h']"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c799"] = {"file": "Nc/Cat/Window.lean", "line": 95, "text": "theorem sum_id (N : ℕ) : ∑ i ∈ range N, (i : ℝ) = N * (N - 1) / 2 := by\r\n  induction N with\r\n  | zero => simp\r\n  | succ N ih => rw [Finset.sum_range_succ, ih]; push_cast; ring"};

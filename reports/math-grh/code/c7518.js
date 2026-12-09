@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7518"] = {"file": "Lib/Weil/MixedModel/AdelicSum.lean", "line": 267, "text": "lemma mat_mulVec_adelicSum (g : G E s) y : g.mat *ᵥ (adelicSum E s).equiv y =\n  (adelicSum E s).equiv ((blockU g.1).1.1 *ᵥ\n  y.1, g.2.1.1 *ᵥ y.2) := by ext <;> simp [adelicSum, mulVec, mul_left_comm, blockDiagonal]"};

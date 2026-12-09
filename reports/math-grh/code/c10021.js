@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10021"] = {"file": "New/Seesaw/PairTensorData.lean", "line": 81, "text": "/-- The character μ⁰_{l+1} ϑ^{l+1} υ^⌊|n|/2⌋ if c is true, and the untwisted μ⁰_{l+1} υ^⌈|n|/2⌉\nif c is false. -/\ndef gridChar := D.liftChar (bif c then ϑ.pow (l + 1) else .one) (l + 1) *\n  WeilData.upsilonU1 ^ ((Fintype.card n + (!c).toNat) / 2)"};

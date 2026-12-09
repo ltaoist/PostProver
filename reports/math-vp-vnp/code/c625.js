@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c625"] = {"file": "Nc/Acc/Trie.lean", "line": 22, "text": "/-- All names of length `n`. -/\r\ndef full : ℕ → (List Bool → R) → KT R\r\n  | 0, f => leaf (f [])\r\n  | n + 1, f => node (full n fun w => f (false :: w)) (full n fun w => f (true :: w))"};

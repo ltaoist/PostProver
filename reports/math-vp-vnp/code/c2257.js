@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2257"] = {"file": "Nc/Price/Network.lean", "line": 26, "text": "theorem F_wires (a b : E → I) {n : E → ℕ} (hn : ∀ e, 1 ≤ n e) :\r\n    F.F (wires K a b n) = ∏ e, (n e : ℝ) ^ F.e (a e) (b e) := by\r\n  rw [wires, F.prod]\r\n  exact Finset.prod_congr rfl fun e _ => F.wire_eq _ _ (hn e)"};

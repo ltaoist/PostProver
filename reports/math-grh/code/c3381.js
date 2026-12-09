@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3381"] = {"file": "Lib/GLn/SchurModule/WeightRepBasic.lean", "line": 74, "text": "/-- The representation of the finite adelic unitary group on the space of algebraic forms of\nweight (κ,e), by right translation. -/\nabbrev algFormRep := smoothFormRep (stdSpace E n).embFin (weightRep κ e _)"};

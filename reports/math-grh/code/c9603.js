@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9603"] = {"file": "New/Rows/LineCoordinates.lean", "line": 65, "text": "/-- The character χ^j·ϑ of [U(1)], for the fixed weight-zero character χ of tame part ω and a\ntame character ϑ. -/\ndef twistedChi := D.χ ^ j.1 * ϑ.toAutChar"};

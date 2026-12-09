@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2632"] = {"file": "Nc/Tow/EndB.lean", "line": 21, "text": "/-- The parent of a chamber, as a node. -/\r\nnoncomputable def parN (hh : 0 < h) (Lf : ∀ j, T.Ed j → ℕ) (j : ℕ) (c : T.X j) : Nd T :=\r\n  if hj : j + 1 ≤ J then nd T (j + 1) hj (hostj hh Lf c) else none"};

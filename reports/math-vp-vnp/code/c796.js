@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c796"] = {"file": "Nc/Cat/Window.lean", "line": 83, "text": "theorem place_nonneg (n : ℕ) (b : Bool) (i k : ℤ) : 0 ≤ place n b i k := by\r\n  unfold place\r\n  positivity"};

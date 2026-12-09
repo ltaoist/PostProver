@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c221"] = {"file": "Lib/Adelic/Adeles/IdeleHilbert90.lean", "line": 85, "text": "lemma FinPlace.comap_surjective : (comap f).Surjective := fun ⟨p, _, _⟩ ↦ let := f.toAlgebra\n        p.nonempty_primesOver (S := 𝓞 L).elim fun ⟨P, i, ⟨_⟩⟩ ↦ ⟨⟨P, i, by bound⟩, by aesop⟩"};

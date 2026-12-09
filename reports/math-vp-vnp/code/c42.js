@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c42"] = {"file": "NS1/ApproxExtract.lean", "line": 89, "text": "/-- An exponent as `W` digits modulo 2 ^ W. -/\r\nnoncomputable def expBits (W : ℕ) (e : ℤ) : List Bool := (exists_word (ZMod.val_lt (e : ZMod (2 ^ W)))).choose"};

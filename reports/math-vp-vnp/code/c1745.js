@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1745"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 74, "text": "/-- What a role chooses in a block. -/\r\nabbrev Bk (L : Law F) (p : L.Ro) := Σ i : L.I, ∀ ν : L.CnAt p, Fin (L.len i ν) → Bool"};

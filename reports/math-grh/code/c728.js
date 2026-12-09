@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c728"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 121, "text": "lemma levelOf_le_Kf : levelOf w H ≤ Kf .. := map_subtype_le _"};

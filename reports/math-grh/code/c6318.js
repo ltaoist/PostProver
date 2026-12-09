@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6318"] = {"file": "Lib/Shimura/ThetaModuli/ThetaTorus.lean", "line": 63, "text": "/-- The ring homomorphism from O_E to the complex endomorphisms of V given by multiplication,\ntransported through the period map. -/\ndef PeriodMap.intAction := x.isPeriodMap.complexMul.comp (cmEmbedding.comp (algebraMap (𝓞 E) E))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c931"] = {"file": "Lib/Analytic/DirichletTheta/MellinTheta.lean", "line": 15, "text": "/-- The function g(x) = x^j e^{−πx²} of a real variable x. -/\nnoncomputable def gaussianMonomial (j : Fin 2) x := x ^ j.1 * rexp (-π * x ^ 2)"};

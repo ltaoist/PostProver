@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3905"] = {"file": "Ov/Duality/Abstract.lean", "line": 144, "text": "theorem rad_bdd (p : M → ℝ) (t : M) : BddBelow (rad p t) := ⟨0, fun _ ha => ha.1.le⟩"};

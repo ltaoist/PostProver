@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8029"] = {"file": "New/Curve/IntegralVacuum.lean", "line": 97, "text": "lemma Parameters.exists_intVacuum_ne_zero : ∃ x, intVacuum V (finVec x) ≠ 0 := by\n  simpa [intVacuum] using norm_dataInner_le (f := V.vacElem) (M := 0).mt"};

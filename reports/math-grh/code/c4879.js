@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4879"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 235, "text": "/-- The class function C_η = (β_η·μ) ∗ 𝟙: the pointwise product of the eigenvalue sum β_η with\nthe inverse μ of 𝟙, multiplied in the induction product by the constant function 𝟙. -/\ndef Hall.greenCuspidal := (brauerLift k η).mulMu * constOne"};

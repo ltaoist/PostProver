@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6977"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 236, "text": "/-- For sign vectors s on n and s′ on n′, the sign vector on n′ × n given by the products\ns′(i)s(j). -/\nabbrev homSigns s s' := (pairSign 1 s' s : n' × n → _)"};

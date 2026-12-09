@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3426"] = {"file": "Lib/GaloisRep/BaseChange/BaseChangePlaces.lean", "line": 135, "text": "lemma locMap_mem_Kw {f} (h : u.comap f = w) {g} : .map (locMap f h) g ∈ intGL n v.integer\n    ↔ g ∈ intGL n v.integer := by simp [mem_intGL, ← map_inv, v.mem_integer_iff]"};

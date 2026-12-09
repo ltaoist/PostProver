@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1833"] = {"file": "Nc/Grp/Put.lean", "line": 21, "text": "/-- Results without weights. -/\r\nabbrev encT (l : List Tree) : List (A × Tree) := l.map fun t => ((1 : A), t)"};

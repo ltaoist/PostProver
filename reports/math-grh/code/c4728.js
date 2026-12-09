@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4728"] = {"file": "Lib/General/NumberTheory/UpsilonValues.lean", "line": 58, "text": "@[grind .] lemma j_ne_zero : (j : E) ≠ 0 := by cases ‹_›; aesop"};

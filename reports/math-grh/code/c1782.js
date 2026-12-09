@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1782"] = {"file": "Lib/ClassField/Places/SelmerDefs.lean", "line": 25, "text": "/-- The valuation −log_ℓ|x| in [0, ∞], normalised by v(ℓ) = 1; it is ∞ at 0, and 0 for |x| ≥ 1. -/\ndef ellVal (x : PadicAlgCl ℓ) := ite (‖x‖ = 0) ⊤ (ENNReal.ofReal (-.logb ℓ ‖x‖))"};

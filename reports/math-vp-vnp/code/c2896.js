@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2896"] = {"file": "Nc/Tow/Net.lean", "line": 247, "text": "theorem atv_co {j : ℕ} (hj : j ≤ J) (i : Fin h) (ω : T.V j i) (f : T.Fl) : T.co i (atv hj i ω f) = f := by\r\n  have := (Equiv.ofBijective _ (T.vx_co hj i)).apply_symm_apply (ω, f)\r\n  exact congrArg Prod.snd this"};

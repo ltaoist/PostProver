@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4394"] = {"file": "Lib/General/LinearAlgebra/ExpSurjective.lean", "line": 96, "text": "lemma IsBorelMatrix.diag_ne_zero i :\n  b i i ≠ 0 := by grind [det_eq_prod_diag_of_blockTriangular, prod_eq_zero_iff, IsBorelMatrix]"};

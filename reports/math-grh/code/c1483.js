@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1483"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 55, "text": "lemma isOpen_idelesUnitOff : (idelesUnitOff S).IsOpen := Subgroup.isOpen_mono\n  (coe_idelesUnitOff_empty.ge.trans (biInf_mono nofun)) ((Ô K).isOpen_units isOpen_Ô)"};

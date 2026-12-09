@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4727"] = {"file": "Lib/General/NumberTheory/UpsilonValues.lean", "line": 54, "text": "/-- The element c₀ = (1 − ȷ⁻¹)/2 of E, ȷ from the Weil data; it is an algebraic integer with c₀\n+ c̄₀ = 1. -/\ndef traceOne : E := (1 - j⁻¹) / 2"};

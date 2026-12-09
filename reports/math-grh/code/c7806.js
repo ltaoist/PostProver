@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7806"] = {"file": "Lib/Weil/Unramified/HeckeGL.lean", "line": 150, "text": "lemma le_card_of_mem_basicDoubleCoset : j ≤\n  Fintype.card n := by simp [← finrank_residueKer hg, ← card_sub_rank]"};

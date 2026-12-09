@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3410"] = {"file": "Nc/Uni/Det.lean", "line": 112, "text": "theorem src_ne (r : Ru supp) : (rule θ supp r).src ≠ .Z := by\r\n  rcases r with r | u | p | p | x\r\n  · cases r with\r\n    | d7 b => cases b <;> simp [rule, ruleA, rl]"};

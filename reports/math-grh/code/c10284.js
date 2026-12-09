@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10284"] = {"file": "New/Trace/GoodIdempotent.lean", "line": 48, "text": "lemma nonempty_modulus_places {D ϑ c b} [NeZero c] : Nonempty (@𝔪 P D ϑ c b).places :=\n    ⟨_, mul_le_left.trans\n  ((pow_le_self NeZero.out).trans (prod_places_le_iff.2 ⟨⟨0, chosenEquiv _ 1⟩, rfl⟩))⟩"};

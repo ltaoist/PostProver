@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1639"] = {"file": "Lib/ClassField/Places/CyclotomicCharacter.lean", "line": 142, "text": "lemma isPrimitiveRoot_rootPowHom_one : IsPrimitiveRoot ((rootPowHom Ω N).1 1).toMul N :=\n  .iff_orderOf.2 ((addOrderOf_injective _ (rootPowHom ..).2.1 1).trans (by simp))"};

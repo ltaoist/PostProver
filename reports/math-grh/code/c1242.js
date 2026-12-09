@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1242"] = {"file": "Lib/ClassField/GaloisCohomology/SylowReduction.lean", "line": 42, "text": "/-- The norm from the open subgroup U to Γ: for a U-invariant y in M, the sum of g·y over chosen\nrepresentatives g of the cosets Γ/U. -/\nnoncomputable abbrev corestrictH0 (y : (M.restrictTo U).H0) := M.sum U (M.ρ ·.out y)"};

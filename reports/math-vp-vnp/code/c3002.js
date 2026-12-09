@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3002"] = {"file": "Nc/Tow/Slp0.lean", "line": 89, "text": "theorem base {f : Inp → ℕ} (hf : f ∈ H) (_hY : 0 < Y) : CY D H Y 0 f :=\r\n  Cost.mono (Cost.base hf) (Nat.zero_le _)"};

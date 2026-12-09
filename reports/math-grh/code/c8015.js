@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8015"] = {"file": "New/Curve/FrameSections.lean", "line": 72, "text": "lemma Parameters.latticeModule_cmCurve : P.cmCurve.latticeModule =\n  QuadField.scaledIdeal _ (P.Ω₀, 1) := by grind [Ω₀, cmCurve]"};

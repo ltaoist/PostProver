@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3688"] = {"file": "Lib/General/Algebra/FittingDuality.lean", "line": 27, "text": "/-- The quotient ring O/aO. -/\nabbrev QuotSpan (a : O) := O ⧸ span {a}"};

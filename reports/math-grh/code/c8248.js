@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8248"] = {"file": "New/Data/WeilDataOfE.lean", "line": 154, "text": "lemma smul_eq_self_iff_eq_one : v • w = w ↔ v = 1 := by\n  simpa [↓frobElem_eq_one, *] using! smul_eq_iff_exists_frobElem_pow (.inl ⟨rfl, rfl⟩) hw"};

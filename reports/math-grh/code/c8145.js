@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8145"] = {"file": "New/Data/Different.lean", "line": 137, "text": "/-- For a divisor m of N₁, the homomorphism from the group of infinite places of E, identified\nwith (ℤ/N₁)^×, to (ℤ/m)^× given by reduction modulo m. -/\ndef placeClass {s m} (d : m ∣ P.N₁ s) := (ZMod.unitsMap d).comp (P.placeMulEquiv s).toMonoidHom"};

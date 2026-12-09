@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1058"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 64, "text": "/-- The Taylor series ∑ f⁽ⁿ⁾(0) zⁿ/n! at 0 of a function f : ℂ → ℂ, as a formal power series. -/\ndef taylorAtZero (f : ℂ → ℂ) := PowerSeries.mk fun n ↦ iteratedDeriv n f 0 / n.factorial"};

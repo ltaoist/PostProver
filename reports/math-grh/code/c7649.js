@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7649"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 262, "text": "lemma gram_frameAt : (D.frameAt g t)ᴴ * stdForm E s * D.frameAt g t =\n  fromBlocks (fromBlocks 0 1 1 0) 0 0 (stdForm E s₀) := (U.gram_invariant ..).trans (by aesop)"};

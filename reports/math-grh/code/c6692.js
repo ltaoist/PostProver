@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6692"] = {"file": "Lib/SiegelWeil/SingularForms/AdaptedHom.lean", "line": 93, "text": "lemma isContPeriodic_radicalCentre g : IsContPeriodic (ratMatrices ..) (D <|\n  H.radicalCentre · * g) := ⟨hD.rec (by fun_prop), by simp_all [hD.2]⟩"};

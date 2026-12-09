@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4014"] = {"file": "Lib/General/Geometry/PointFunctions.lean", "line": 57, "text": "lemma ofSection_eq h s : @ofSection X U s A t = evalSection t h s := dite_eq_left h"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4166"] = {"file": "Lib/General/Groups/CompactMean.lean", "line": 52, "text": "lemma map_compactMean_of_const {c} (h : ∀ h ∈ H, φ (ρ h x) = c) : φ (compactMean ρ H x) = c := by\n  erw [← map_classIntegral φ.toAddMonoidHom 1 (o := fun _ ↦ (h _ (by aesop)).symm)]\n  simp [classIntegral_eq_classSum, classSum, eq_top_iff']"};

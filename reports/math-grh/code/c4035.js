@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4035"] = {"file": "Lib/General/Geometry/ProjectiveSpace.lean", "line": 53, "text": "lemma LineBundle.IsIsomorphic.refl : K.IsIsomorphic K :=\n  ⟨K.transition.uncurry, by simp; grind [isUnit_transition, IsRegularOn]⟩"};

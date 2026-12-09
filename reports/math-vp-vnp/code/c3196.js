@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3196"] = {"file": "Nc/Tower/Inst.lean", "line": 60, "text": "/-- The covering. -/\r\nnoncomputable def pr {j : ℕ} : XX h n j → XX h n (j + 1) := Subgroup.quotientMapOfLE (Gam_le h n j)"};

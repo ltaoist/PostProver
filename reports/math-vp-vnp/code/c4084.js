@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4084"] = {"file": "Paper/Extension.lean", "line": 22, "text": "/-- The product on the right in Proposition prop:extend: \"Call the product on the right f(t)\". -/\r\nnoncomputable def extendProduct (π : L → I' → I) (θ : L → ℝ) (φ : Spec K I) (t : Ten K I') : ℝ :=\r\n  ∏ l, φ.F (Ten.push (π l) t) ^ θ l"};

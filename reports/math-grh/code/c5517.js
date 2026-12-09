@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5517"] = {"file": "Lib/PadicHodge/PeriodRings/AmaxStructure.lean", "line": 177, "text": "@[simp] lemma BPlus.isUnit_p : IsUnit (p : BPlus) := mod_cast algebraMap_isUnit (p : Amax)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3528"] = {"file": "Nc/Uni/Prog.lean", "line": 61, "text": "/-- Emissions of a round of the counter. -/\r\ndef emCt (r : List Bool × List Unit) : Zc K → List (Sy M K) := fun z =>\r\n  on {tp .cp true, tp .fr false} (bw (cn r)) z ++ on {tp .cp false} (bw (cn1 r)) z"};

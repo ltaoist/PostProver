@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c797"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 40, "text": "lemma GL_ext_evalAt {a b : GL n (𝔸f E)} (h : ∀ u, a.map (evalAt u) = b.map (evalAt u)) : a = b :=\n  Units.ext (matrix_ext_evalAt (congr($(h ·))))"};

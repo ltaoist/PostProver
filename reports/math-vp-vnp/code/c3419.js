@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3419"] = {"file": "Nc/Uni/Det.lean", "line": 180, "text": "theorem inp_nx (σ : St supp) (r : Ru supp) (p q s : ℕ) :\r\n    (nx θ σ r p q s).inp = σ.inp.drop (rule θ supp r).rd.toList.length := rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7217"] = {"file": "Lib/Weil/DualPair/PairSumNegation.lean", "line": 56, "text": "lemma G.mat_scalarFin ν : mat (s := s) (1, scalarFin n ν) =\n  ((1, ν.1) : 𝔸 E) • 1 := by simp [scalarFin]; aesop"};

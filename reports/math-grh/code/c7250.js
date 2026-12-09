@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7250"] = {"file": "Lib/Weil/DualPair/ThetaIntegralLaws.lean", "line": 71, "text": "lemma thetaIntegral_pairWeil p g : thetaIntegral S T α β (pairWeil S T α β p f) g =\n  thetaIntegral S T α β f (g * p.1) :=\n  by simpa [lift] using! ((pairThetaKer ..).swap.lift_equivariant (isAutomorphic_const _ 1) ..).symm"};

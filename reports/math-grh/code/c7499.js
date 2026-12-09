@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7499"] = {"file": "Lib/Weil/MixedModel/AdelicSum.lean", "line": 104, "text": "lemma integralBox_compl_inter : SetLike.coe (integralBox n Sᶜ) ∩ integralBox n S =\n  stdLattice E n := by grind [mem_integralBox, mem_stdLattice, mem_Ô, SetLike.mem_coe]"};

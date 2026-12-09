@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2568"] = {"file": "Lib/Cyclotomic/Stickelberger/GaussSums.lean", "line": 25, "text": "/-- For c in ℕ and x in ℚ/ℤ, the integer ⌊c⟨x⟩⌋ − ⌊c⟨−x⟩⌋, where ⟨·⟩ is the representative in\n[0,1). -/\nnoncomputable def floorDiff x := ⌊c * QZ.fracRep x⌋ - ⌊c * (-x).fracRep⌋"};

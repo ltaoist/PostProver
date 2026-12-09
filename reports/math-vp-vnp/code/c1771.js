@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1771"] = {"file": "Nc/Grp/GrpTime.lean", "line": 76, "text": "/-- The number of copies of units that the parties of the group ever hold. -/\r\ndef evG : ℕ := ∑ p ∈ univ.filter (fun p => grp p = g),\r\n  ((Plan.seenAt n o E : Finset (G.Uid (K + K) U0 M.N U1)).filter (Holds (G.hold0 M.np) (G.hold1 M.np) p)).card"};

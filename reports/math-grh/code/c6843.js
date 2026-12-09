@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6843"] = {"file": "Lib/Weil/Construction/FiniteMultiplier.lean", "line": 178, "text": "lemma finMultiplier_ne_zero : finMultiplier g ≠ 0 := (chiFin.toHomUnits _).ne_zero"};

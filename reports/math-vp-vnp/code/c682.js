@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c682"] = {"file": "Nc/CaseI/Lower.lean", "line": 24, "text": "/-- The parties: the ends, and two hubs for every set. -/\r\nabbrev RPt (k : ℕ) := End k ⊕ (Finset (Fin k) × Bool)"};

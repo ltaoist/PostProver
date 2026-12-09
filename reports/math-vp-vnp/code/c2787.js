@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2787"] = {"file": "Nc/Tow/Load.lean", "line": 34, "text": "/-- The norm of the loads at stage `j`. -/\r\nnoncomputable def kap {j : ℕ} (n : T.Ed j → ℕ) : ℝ :=\r\n  √((r : ℝ) * Fintype.card (T.X j) / 2 * ∑ e, (n e : ℝ) ^ 2)"};

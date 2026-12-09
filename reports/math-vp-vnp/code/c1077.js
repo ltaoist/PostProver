@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1077"] = {"file": "Nc/Dl/Phases.lean", "line": 42, "text": "/-- A step that chooses an option from a fixed list. -/\r\nnoncomputable def pickS (opts : List α) (o : α → List (NmT S M U0 U1 pS × Tree)) : DStep :=\r\n  .pick (C.nm .zero) (.cons (listT (opts.map fun a => optT C.nm (o a))) .nil)"};

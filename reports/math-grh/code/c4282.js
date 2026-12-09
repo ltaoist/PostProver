@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4282"] = {"file": "Lib/General/LinearAlgebra/AdelicRingDefs.lean", "line": 52, "text": "/-- All entries of the matrix M lie in R. -/\ndef IsIntMatrix (R : Subring A) {m n} (M : Matrix m n A) := ∀ i j, M i j ∈ R"};

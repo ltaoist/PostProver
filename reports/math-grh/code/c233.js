@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c233"] = {"file": "Lib/Adelic/Adeles/IdeleHilbert90.lean", "line": 143, "text": "/-- A finite basis of L over K, viewed as a basis of the finite adeles of L over the finite\nadeles of K. -/\nnoncomputable def adeleBasis :=\n  Basis.ofEquivFun (.symm (.ofBijective _ (isHomeomorph_adeleCombination b).3))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4497"] = {"file": "Paper/Tensors.lean", "line": 49, "text": "/-- \"Push-forward commutes with … compositions\". -/\r\ntheorem tensor_push_comp (π : J → I) (ρ : L → J) (t : Ten K L) :\r\n    Equi (Ten.push π (Ten.push ρ t)) (Ten.push (π ∘ ρ) t) :=\r\n  Equi.push_push π ρ t"};

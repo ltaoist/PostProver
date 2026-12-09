@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7815"] = {"file": "Lib/Weil/Unramified/HeckeTransfer.lean", "line": 28, "text": "lemma CharUnramifiedAt.apply_locFullIdele {χ} (h : CharUnramifiedAt (finPart χ) w) x :\n  χ.1 (locFullIdele w x) =\n  χ.atUnif w ^ (-(v x.1).log) := by simpa using! congr($(h.apply_locIdele_eq_zpow x).1)"};

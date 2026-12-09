@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4509"] = {"file": "Lib/General/LinearAlgebra/HuaIntegral.lean", "line": 32, "text": "/-- The diagonal complex matrix P₊ with entry 1 where ε_i = 1 and 0 elsewhere; for −ε it is the\nprojection P₋ on the negative coordinates. -/\ndef posProj := diagonal fun i ↦ ite (ε i = 1) (1 : ℂ) 0"};

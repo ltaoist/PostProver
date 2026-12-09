@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c691"] = {"file": "Nc/CaseI/Multi.lean", "line": 50, "text": "theorem mono_add {S A : Finset (Fin k)} (h : A ⊆ S) (x : Fin k → T) :\r\n    mono A x + mono (S \\ A) x = mono S x := by\r\n  rw [mono, mono, mono, add_comm, Finset.sum_sdiff h]"};

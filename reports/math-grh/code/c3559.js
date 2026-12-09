@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3559"] = {"file": "Lib/GaloisRep/Main/LocalEmbedding.lean", "line": 77, "text": "lemma PadicPlaceEmbedding.cyclotomicGp_eq_cycChar g : cyclotomicGp (h.toGp g) = cycChar Ω ℓ g.1 :=\n  (cycChar_eq_of_equivariant ℓ (symm ∘' h.inducesPlace.1.2 g)).symm"};

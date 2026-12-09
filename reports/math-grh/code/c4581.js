@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4581"] = {"file": "Lib/General/LinearAlgebra/PartnerAlgebra.lean", "line": 121, "text": "lemma right_mul g (m : g ∈ intGL b O) y : Ψ (y * g.1) * χ g.1.det = Ψ y := by grind +splitImp\n  [χ.apply_ne_zero_iff, inv_mem m, exists_firstCols_eq_mul e (f := 1), Matrix.one_mul,\n    mul_nonsing_inv_cancel_right]"};

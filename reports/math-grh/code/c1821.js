@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1821"] = {"file": "Lib/ClassField/Places/UnramifiedCharacters.lean", "line": 98, "text": "lemma placeOfEmb_comp_star : placeOfEmb (σ.comp conj) = star (placeOfEmb σ) := by aesop"};

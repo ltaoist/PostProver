@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10138"] = {"file": "New/Selmer/FitTwists.lean", "line": 59, "text": "lemma AuxPair.isOfFinOrder_prod_psi_det (g : O.ChosenGL r) :\n  IsOfFinOrder (∏ i, O.ψ _ (g i).1.det) :=\n  (CommMonoid.torsion _).prod_mem fun _ _ ↦ isOfFinOrder _ (by simp [IsUnit.isOfFinOrder])"};

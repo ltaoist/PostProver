@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9707"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 83, "text": "/-- The weight datum (τ, i) ↦ k⁺(τ, i) + k⁻(τ, n − i) of forms on V = I_n, with n the rank of V. -/\nabbrev κ := mixedWeight n O.colsPlus O.colsMinus"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3590"] = {"file": "Nc/Uni/SortU.lean", "line": 115, "text": "theorem emDr_ne (d : Dr K) : ∃ z, (emDr d : Zc K → List (Sy M K)) z ≠ [] := ⟨lsT, by simp [emDr, on, rw']⟩"};

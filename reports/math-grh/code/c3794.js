@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3794"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 64, "text": "/-- For x in ℂ^N and l : ℕ → ℕ, the alternant det(x_i^{l(N−1−j)+j}), 0 ≤ i, j < N, if l(N) = 0,\nand zero otherwise. -/\ndef PolyRep.alternant (x : Fin N → ℂ) (l : ℕ → ℕ) :=\n  ite (l N = 0) (det (of fun i j ↦ x i ^ (l j.rev + j))) 0"};

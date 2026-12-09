@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1876"] = {"file": "Nc/Grp/RoleProg.lean", "line": 46, "text": "/-- The yardstick: argument (yardstick `num ub`, (trie, (num t, …))). -/\r\ndef yardF : Fm := .tl (foldF (.cons (.hd (.tl .id)) (appF (.hd (.tl .id)) (.tl (.tl .id)))) (.cons (.hd .id) (.quote .nil))\r\n  (.hd (.tl (.tl .id))))"};

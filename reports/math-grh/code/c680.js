@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c680"] = {"file": "Lib/Adelic/Reduction/MinkowskiSecond.lean", "line": 103, "text": "lemma G.continuous_iff {X} [TopologicalSpace X] {f : X → G E s} :\n    Continuous f ↔ Continuous (f · |>.mat) := isClosedEmbedding_mat.continuous_iff"};

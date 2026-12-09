@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c531"] = {"file": "Nc/Acc/CompK.lean", "line": 27, "text": "theorem wt_mul (κ : List Bool → R) {r s u : Run A} (h1 : u.th = r.th * s.th) (h2 : u.bill = r.bill ++ s.bill) :\r\n    wt κ u = wt κ r * wt κ s := by\r\n  rw [wt, wt, wt, h1, h2, map_mul, List.map_append, List.prod_append]\r\n  ring"};

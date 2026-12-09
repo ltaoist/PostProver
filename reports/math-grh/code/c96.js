@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c96"] = {"file": "Lib/Adelic/Adeles/AdelicModulus.lean", "line": 32, "text": "/-- The module |x| of a finite idele x: the adelic absolute value of the idele with finite part\nx and component 1 at infinity. -/\nnoncomputable def finIdeleAbs := (@ideleAbs E).comp finIdeleIncl"};

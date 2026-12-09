@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8330"] = {"file": "New/Exchange/AlgebraicPartDefs.lean", "line": 49, "text": "lemma Data.paramW_lt_iff τ {a b} : D.paramW τ a < D.paramW τ b ↔\n  D.basisNumber b < D.basisNumber a := by simp [paramW, (varsigma_strictAnti ..).lt_iff_gt]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1713"] = {"file": "Lib/ClassField/Places/LocalDefs.lean", "line": 76, "text": "/-- A chosen additive map ℚ/ℤ → H²(Γ, Ω^×) with the property `IsClassOfInv`; for a local field it\nsends r to the class of invariant r. -/\ndef classOfInv := epsilon (IsClassOfInv Γ K A)"};

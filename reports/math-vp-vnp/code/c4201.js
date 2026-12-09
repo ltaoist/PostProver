@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4201"] = {"file": "Paper/Flat.lean", "line": 377, "text": "theorem card_bal_le (k : ℕ) : Fintype.card (bal (univ : Finset (Fin k))) ≤ 2 ^ k := by\r\n  have h1 := Fintype.card_subtype_le (fun S => S ∈ bal (univ : Finset (Fin k)))\r\n  simpa using h1"};

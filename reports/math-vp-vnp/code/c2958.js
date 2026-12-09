@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2958"] = {"file": "Nc/Tow/Path.lean", "line": 132, "text": "theorem pl_pos {c c' : T.X 0} (hne : c ≠ c') (γ : T.X 0) : 0 < R.pl c c' γ := by\r\n  rw [Nat.pos_iff_ne_zero]\r\n  intro h0\r\n  have := R.pn_pl c c' γ\r\n  rw [h0] at this\r\n  exact hne this"};

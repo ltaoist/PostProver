@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10082"] = {"file": "New/Selmer/AptTuples.lean", "line": 79, "text": "lemma _root_.frequently_isSplit_notMem_places (O : AuxPair D.E r n) : ∃ᶠ w in .cofinite, w.IsSplit ∧\n  w ∉ O.places.conjClosure := frequently_prime_q.mp\n  ((eventually_notMem_star_notMem 1 O.places.toFinset).mono (by grind [isSplit_of_q_prime]))"};

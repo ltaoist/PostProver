@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2925"] = {"file": "Nc/Tow/Ok.lean", "line": 164, "text": "theorem inpZ_time (z : ZM R FL (ch := ch)) : tgTime (inpZ z) ≤ timeM R ch FL z.1 := by\r\n  rcases z with ⟨x | l, e⟩\r\n  · exact inp_time x.1\r\n  · exact le_rfl"};

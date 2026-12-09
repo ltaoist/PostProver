@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3815"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 162, "text": "lemma jet_monomial : jet R (monomial α a) F = a * (α.prod fun _ : σ ↦ (↑·!)) * F.coeff α := by aesop"};

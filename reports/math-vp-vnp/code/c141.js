@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c141"] = {"file": "NS1/Comp.lean", "line": 80, "text": "theorem mono (h : Does θ F x Q c) (hc : c ≤ d) : Does θ F x Q d := by\r\n  obtain ⟨l, h1, h2, h3⟩ := h\r\n  exact ⟨l, h1, fun r hr => ⟨(h2 r hr).1, (h2 r hr).2.1.trans hc, (h2 r hr).2.2⟩, h3⟩"};

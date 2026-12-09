@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8382"] = {"file": "New/Exchange/CharacterLiftNorm.lean", "line": 145, "text": "/-- For 1 ≤ j ≤ m, the lift θ_j^* from W_j to V_j is injective on forms of parameter ς and\nprincipal level g. -/\nlemma Data.auxLift_injective : Injective (D.auxLift ϑ j) :=\n  (D.auxLift_injective_and_hasSum_inner.choose_spec.2 ϑ).1"};

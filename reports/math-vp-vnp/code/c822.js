@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c822"] = {"file": "Nc/Cross/Ident.lean", "line": 20, "text": "/-- The states of size `μ` and energy `e`. -/\r\ndef states (μ e : ℕ) : Finset (Finset ℕ × Finset ℕ) :=\r\n  (pairs e).filter fun s => s.1.card = μ ∧ s.2.card = μ ∧ en s.1 + en s.2 = e"};

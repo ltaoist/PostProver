@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c780"] = {"file": "Nc/Cat/Space.lean", "line": 27, "text": "/-- The depth of a term. -/\r\ndef depth : Term V → ℕ\r\n  | of _ => 0\r\n  | mid s t => max s.depth t.depth + 1"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c732"] = {"file": "Nc/Cat/Length.lean", "line": 45, "text": "theorem bd (u v : ℤ × ℤ) : Bd (df W u v) := by\r\n  refine ⟨Λ * (|((v - u).1 : ℝ)| + |((v - u).2 : ℝ)|), fun n b i k => ?_⟩\r\n  rw [df, abs_of_nonneg (H.nonneg _ _ _ _)]\r\n  have := H.lip n b ((i, k) + u) (v - u)\r\n  rwa [add_assoc, add_sub_cancel] at this"};

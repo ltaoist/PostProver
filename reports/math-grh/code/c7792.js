@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7792"] = {"file": "Lib/Weil/Unramified/HeckeGL.lean", "line": 64, "text": "/-- The kernel, in column vectors over the residue field at w, of the entrywise reduction\n`residueOrZero` of the matrix z. -/\nabbrev residueKer (z : Matrix m n (LocField w)) := (z.map residueOrZero).mulVecLin.ker"};

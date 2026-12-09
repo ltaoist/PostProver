@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2974"] = {"file": "Nc/Tow/Plan.lean", "line": 75, "text": "theorem ix_inj : Function.Injective (ix R FL Pl : Un R FL Pl U0 U1 → ℕ) := fun u v huv =>\r\n  (Fintype.equivFin (Un R FL Pl U0 U1)).injective (Fin.ext huv)"};

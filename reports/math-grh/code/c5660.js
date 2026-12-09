@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5660"] = {"file": "Lib/PadicHodge/TateSen/DeRhamFiltration.lean", "line": 39, "text": "lemma hodgeFil_anti : Antitone hodgeFil := antitone_int_of_succ_le (by simp [← mul_self_zpow])"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3344"] = {"file": "Nc/Tower/Words.lean", "line": 138, "text": "theorem WL.upper' (i j : Fin h) (hij : i < j) : WL h2 (El i j hij.ne 1 : G h n) (4 ^ h) := by\r\n  have hlt := Fin.lt_def.1 hij\r\n  refine (WL.upper (j.1 - i.1 - 1) i j hij.ne (by omega)).mono (Nat.pow_le_pow_right (by omega) ?_)\r\n  have := j.2\r\n  omega"};

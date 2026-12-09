@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6912"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 198, "text": "lemma integrated_vacElem : he.heisRep.integrated v vacElem = v :=\n  ext (by simp [integrated_apply_eq_integral, v.2.2])"};

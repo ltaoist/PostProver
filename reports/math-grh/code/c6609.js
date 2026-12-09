@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6609"] = {"file": "Lib/SiegelWeil/Formula/ZeroTermHeight.lean", "line": 29, "text": "lemma sourceTerm_zero : D₁.sourceTerm T 0 = (D₁.homSource T).zeroTerm := by ext; simp [sourceTerm]"};

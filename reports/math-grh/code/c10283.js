@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10283"] = {"file": "New/Trace/GoodIdempotent.lean", "line": 44, "text": "/-- The modulus M^c Q, or M^c if b is false; M is the product of the chosen places, Q the\nproduct of the places of the tame character ϑ. -/\nabbrev 𝔪 c (b := true) := (D.levelPlaces ϑ).levelModulus c b"};

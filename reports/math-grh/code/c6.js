@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6"] = {"file": "Lib/Adelic/Adeles/AdditiveCharBasic.lean", "line": 43, "text": "lemma ψf_star [IsCMField E] : ∀ x, ψf E x = ψf E (star x) :=\n  denseRange_algebraMap_finAdele.eq (by simp [← trace_eq_of_algEquiv starRingAut.toRatAlgEquiv ·])"};

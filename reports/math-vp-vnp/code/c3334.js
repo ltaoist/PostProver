@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3334"] = {"file": "Nc/Tower/Words.lean", "line": 36, "text": "theorem WL.gen (k : Fin h) : WL h2 (gen h2 k : G h n) 1 := ⟨[k], le_rfl, by simp⟩"};

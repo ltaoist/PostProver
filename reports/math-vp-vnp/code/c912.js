@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c912"] = {"file": "Nc/Cut/Groups.lean", "line": 39, "text": "theorem mem_contents_iff {h0 h1 : U → A} {e : W} {Seen : Finset U} {y : A → U → W} :\r\n    y ∈ Contents h0 h1 e Seen ↔ ∀ a id, ¬ (id ∈ Seen ∧ Holds h0 h1 a id) → y a id = e := by\r\n  simp [Contents]"};

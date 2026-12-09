@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4700"] = {"file": "Lib/General/NumberTheory/QuadFieldSplitting.lean", "line": 21, "text": "lemma FinPlace.charP_quotient (h : ↑p ∈ w.1) : CharP (_ ⧸ w.1) p :=\n  .of_eq_zero hp.1 (eq_zero_iff_mem.2 h)"};

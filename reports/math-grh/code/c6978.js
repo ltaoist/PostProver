@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6978"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 240, "text": "/-- A matrix x read as the function (i, j) ↦ x_{ij} on pairs (row, column). -/\ndef matToVec (x : Matrix m' m R) p := x (Prod.fst p) p.2"};

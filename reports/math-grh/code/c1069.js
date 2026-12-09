@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1069"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 114, "text": "/-- The function z ↦ ℘(z+t)−℘(t) for the lattice Λ and its 2-torsion point t. -/\ndef CMLattice.translatedWp := ℘[C.1] (z + C.t) - ℘[C.1] C.t"};

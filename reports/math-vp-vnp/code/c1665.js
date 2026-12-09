@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1665"] = {"file": "Nc/Grp/BaseProg.lean", "line": 28, "text": "/-- The number of tapes. -/\r\nnoncomputable abbrev nT (S : Type) [Fintype S] [DecidableEq S] : ℕ := (tapes S).length"};

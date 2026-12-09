@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3019"] = {"file": "Nc/Tow/Slp0.lean", "line": 181, "text": "theorem not {a : ℕ} {P : Inp → Prop} (hP : PY D H Y a P) : PY D H Y (a + 1) fun x => ¬ P x :=\r\n  CostP.mono (CostP.not hA.one_lt hP) (by\r\n    have := hA.step a\r\n    have := hA.pow_pos a\r\n    omega)"};

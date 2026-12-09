@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c913"] = {"file": "Lib/Adelic/Witt/SpaceOperations.lean", "line": 139, "text": "/-- The block diagonal embedding U(1_m) × U(1_l) → U(1_n) of unitary groups of identity\nmatrices, along a bijection of the disjoint union of m and l with n. -/\ndef U.block := (reindex (J' := 1) e).toMonoidHom.comp (blockSumOne (R := R))"};

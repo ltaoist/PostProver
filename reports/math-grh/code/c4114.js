@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4114"] = {"file": "Lib/General/Geometry/SeparatingPoints.lean", "line": 53, "text": "lemma IsDenseFamily.surjective (h : IsDenseFamily ξ) f [@UniversallyClosed Y X f] (y : Z → _) (H :\n  ∀ z, y z ≫ f = ξ z) :\n  Surjective f := ⟨isClosed_property h f.isClosedMap.isClosed_range (⟨_, congr($(H ·) _)⟩)⟩"};

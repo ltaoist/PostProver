@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3110"] = {"file": "Lib/DiscreteSeries/Rigidity/CasimirBound.lean", "line": 110, "text": "lemma abs_twoRho_le l : |twoRho l r i| ≤ card n := by grind"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c685"] = {"file": "Lib/Adelic/Reduction/MinkowskiSecond.lean", "line": 138, "text": "/-- The set of Y in GL_n(E) with y⁻¹ Y D⁻¹ in M, where D is diagonal with entries 2^{x_i} at\ninfinity and 1 at finite places. -/\ndef profileBases (M : Set _) x y := {Y : GL n E | y⁻¹ * Y.map toAdele * (dyadicDiag x)⁻¹ ∈ M}"};

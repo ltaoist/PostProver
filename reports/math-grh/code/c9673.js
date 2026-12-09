@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9673"] = {"file": "New/Rows/RowVolume.lean", "line": 21, "text": "/-- For an m-fold twist ϑ, the volume det(u*u) of u = θ_j^* for the twist ϑ^j, restricted to the\ngood forms on U(W_j). -/\nnoncomputable def Data.liftVolume (ϑ : D.MFoldTwist) j := ((D.goodLift (ϑ.pow j) j).normDet : ℂ) ^ 2"};

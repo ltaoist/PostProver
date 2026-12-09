@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7699"] = {"file": "Lib/Weil/Periods/BesselIntegral.lean", "line": 41, "text": "/-- The Heisenberg operator ϱ on 𝒮(Hom(V, V′)) at the frame coordinates `Space.homAtPoint` of an\nadelic matrix x : V → V′ given in rational coordinates. -/\nnoncomputable abbrev Space.homHeisOp := (V.hom V').ϱ (V.homAtPoint V' x)"};

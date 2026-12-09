@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c476"] = {"file": "NS1/Postpone.lean", "line": 302, "text": "/-- The weight of a run, if the named constants are `κ`. -/\r\ndef wt (κ : List Bool → R) (r : Run A) : R := algebraMap A R r.th * (r.bill.map κ).prod"};

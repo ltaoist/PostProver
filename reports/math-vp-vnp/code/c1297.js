@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1297"] = {"file": "Nc/Final/CClasses.lean", "line": 150, "text": "theorem const (a : F) : CSize (MvPolynomial.C a : MvPolynomial X F) 1 0 := by\r\n  refine ⟨⟨fun _ => MvPolynomial.C a, fun _ _ => Or.inr (Or.inl ⟨a, rfl⟩), 0, by omega, rfl⟩, ?_⟩\r\n  rw [MvPolynomial.totalDegree_C]"};

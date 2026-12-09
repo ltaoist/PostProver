@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6847"] = {"file": "Lib/Weil/Construction/FinitePart.lean", "line": 16, "text": "/-- The finite part 𝒲_f: the subspace of 𝒮(V) spanned by the translates of the vacuum under the\nfinite Heisenberg operators `Space.finHeisOp`. -/\nnoncomputable def finitePart (V : Space E n s) := span ℂ (.range (V.finHeisOp · V.vacElem))"};

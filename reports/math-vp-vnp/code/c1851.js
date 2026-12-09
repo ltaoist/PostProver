@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1851"] = {"file": "Nc/Grp/PutDef.lean", "line": 16, "text": "/-- The first `ub` bits, filled with zeros. -/\r\ndef padTake (ub : ℕ) (r : List Bool) : List Bool := r.take ub ++ List.replicate (ub - r.length) false"};

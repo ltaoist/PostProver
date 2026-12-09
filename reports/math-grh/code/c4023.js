@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4023"] = {"file": "Lib/General/Geometry/PointFunctions.lean", "line": 89, "text": "lemma ofSection_appTop c A t : ofSection (p.appTop c) A t = ofSection c A (t ≫ p) := rfl"};

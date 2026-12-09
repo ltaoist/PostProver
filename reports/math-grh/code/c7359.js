@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7359"] = {"file": "Lib/Weil/Fock/MixedFockModel.lean", "line": 34, "text": "lemma weightedNorm_realHeisOp_le y : weightedNorm N (realHeisOp y v) ≤\n  (1 + ‖y‖ₑ) ^ N * weightedNorm N v := by\n  grw [weightedNorm, weightedNorm, ← lintegral_add_right_eq_self _ y, enorm_add_le]\n  simp; gcongr; ring; simp"};

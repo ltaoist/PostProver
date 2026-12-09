@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10187"] = {"file": "New/Selmer/LevelPlacesChosen.lean", "line": 30, "text": "/-- The finite set of places of E that divide ℓgN, where g = g₀g₁ and N is the level of the\ndata. -/\nnoncomputable def badPlaces := (finite_natCast_mem (K := D.E) (ℓ * (D.gProd * D.N))).toFinset"};

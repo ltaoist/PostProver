@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4191"] = {"file": "Paper/Flat.lean", "line": 280, "text": "/-! ### The tensor of f_{k,ℓ} -/\r\n\r\n/-- The numbers below 2^ℓ are the strings of ℓ bits. -/\r\nnoncomputable def strEquiv (ℓ : ℕ) : Fin (2 ^ ℓ) ≃ (Fin ℓ → Bool) :=\r\n  (Fintype.equivFinOfCardEq (by simp)).symm"};

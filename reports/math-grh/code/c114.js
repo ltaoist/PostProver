@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c114"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 66, "text": "/-- The absolute norm of the prime ideal w, that is, the order of its residue field. -/\nabbrev FinPlace.q := w.1.absNorm"};

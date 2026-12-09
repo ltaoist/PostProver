@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7501"] = {"file": "Lib/Weil/MixedModel/AdelicSum.lean", "line": 111, "text": "instance isSchwartzBruhat_boxIndicator : IsSchwartzBruhat S (boxIndicator n S) :=\n  ⟨by simp [integralBox], (LocallyConstant.charFn _\n  (isClopen ⟨_, isOpen_integralBox⟩)).2, _, isCompact_stdLattice, by simp [integralBox]⟩"};

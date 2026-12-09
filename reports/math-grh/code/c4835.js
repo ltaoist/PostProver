@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4835"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 19, "text": "/-- Similarity classes of square matrices over k of all sizes: pairs (n, endomorphism of kⁿ)\nmodulo intertwining by linear isomorphisms. -/\ndef SimClass := Quot fun a b : Σ n, End k (Fin n → k) ↦ ∃ e : _ ≃ₗ[k] _, e.conj a.2 = b.2"};

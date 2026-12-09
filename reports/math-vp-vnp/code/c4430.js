@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4430"] = {"file": "Paper/Prices.lean", "line": 76, "text": "/-- \"Nonnegative multiples … of prices are prices\". -/\r\ntheorem def_price_multiple (h : IsPrice K w) {c : ℝ} (hc : 0 ≤ c) : IsPrice K fun a b => c * w a b :=\r\n  fun n f => prices_smul (h n f) hc"};

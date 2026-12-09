@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2825"] = {"file": "Lib/DiscreteSeries/Character/LaurentAlternants.lean", "line": 67, "text": "lemma alternant_apply γ : (alternant ε ν).1 γ = ∑ w : Perm n,\n  ite (ε ∘ w = ε ∧ ν ∘ w = γ) ↑w.sign 0 := by simp [alternant, ite_and, Finsupp.single_apply]"};

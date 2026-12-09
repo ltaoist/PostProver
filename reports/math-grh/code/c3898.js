@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3898"] = {"file": "Lib/General/Combinatorics/Average.lean", "line": 84, "text": "/-- The property of a function f : G → ℂ of being the character of some representation of G on\nℂ^n for some n. -/\ndef IsChar := ∃ V : FDRep ℂ G, V.character = f"};

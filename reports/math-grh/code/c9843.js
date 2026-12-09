@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9843"] = {"file": "New/Seesaw/GradingsOfY.lean", "line": 147, "text": "/-- For s in 𝖦, a chosen element of K₀ on Y_m reducing to diag(s, 1) at the places above g and\nto 1 at Q. -/\ndef Data.groupLift :=\n  liftResidue (firstBlockHom (D.levelPlaces ϑ) (@BlockIndex.firstBlock _ (Fin D.t) D.m) s)"};

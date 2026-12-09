@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3728"] = {"file": "Lib/General/Algebra/GeneralisedIndex.lean", "line": 10, "text": "lemma IsIntMatrix.det_mem (h : IsIntMatrix R M) : M.det ∈ R :=\n  R.subtype.map_det (⟨_, h · ·⟩) ▸ by simp"};

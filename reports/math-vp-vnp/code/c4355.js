@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4355"] = {"file": "Paper/Means.lean", "line": 23, "text": "/-- The paper's ν(g) = (E W(P,P+g)²)^(1/2). -/\r\nnoncomputable def meanLength (W : ℕ → (Bool × ℤ × ℤ) → (Bool × ℤ × ℤ) → ℝ) (g : ℤ × ℤ) : ℝ :=\r\n  Cat.len (fun n b P P' => W n (b, P) (b, P')) g"};

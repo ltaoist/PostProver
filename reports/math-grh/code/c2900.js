@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2900"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/FlenstedJensenInvariance.lean", "line": 15, "text": "lemma twoRho_lt_twoRho {l} {a b : n} (o : l a < l b) : twoRho l ⊤ a < twoRho l ⊤ b := by\n  simpa [← sum_boole, ← sum_sub_distrib] using sum_lt_sum (by lia) (by grind)"};

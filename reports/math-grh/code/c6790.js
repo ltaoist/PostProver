@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6790"] = {"file": "Lib/Weil/Construction/DataProduct.lean", "line": 71, "text": "lemma realSigns_comp_split (hs : s ∘ e = s₁ ⊕ᵥ s₂) [WeilData E] :\n  realSigns E s ∘ (Equiv.prodSumDistrib ..).symm.trans\n  (.prodCongr (.refl _) e) = realSigns E s₁ ⊕ᵥ realSigns E s₂ := by simp_all [_root_.funext_iff]"};

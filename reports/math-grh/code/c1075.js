@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1075"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 133, "text": "lemma conj_mem_quadInt [PrimeSevenModEight d] {x} : x ∈ quadInt d → starRingEnd ℂ x ∈ quadInt d :=\n  .imp' star (by aesop)"};

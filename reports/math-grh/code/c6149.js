@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6149"] = {"file": "Lib/Shimura/HeckeTower/WildType.lean", "line": 41, "text": "@[simp] lemma evalAt_conjAtSplit : .map (evalAt _) (conjAtSplit w g) =\n  invTransposeGL g := congr(invTransposeGL $(atPlace_atSplit w.2 _))"};

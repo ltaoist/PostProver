@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6150"] = {"file": "Lib/Shimura/HeckeTower/WildType.lean", "line": 44, "text": "lemma evalAt_conjAtSplit_of_ne {u} : u ≠ w.1 → star u ≠ w → (conjAtSplit w g).map (evalAt u) = 1 :=\n  (invTransposeGL.map_eq_one_iff.2 <| atPlace_atSplit_of_ne w.2 _ · ·)"};

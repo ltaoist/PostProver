@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3644"] = {"file": "Nc/Uni/SpecU2.lean", "line": 39, "text": "theorem rot_last (x : Fin n → Bl K) : rot n x = none :: (List.ofFn x).map some := by\r\n  rw [rot, List.drop_of_length_le (by simp), List.take_of_length_le (by simp)]\r\n  rfl"};

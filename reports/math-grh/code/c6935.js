@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6935"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 39, "text": "/-- The adelic vector with finite part αx and zero real part, for a finite adelic vector x. -/\ndef finVec (x : n → _) i := ((0, α.1 * x i) : 𝔸 E)"};

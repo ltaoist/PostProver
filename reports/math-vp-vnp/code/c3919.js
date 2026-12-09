@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3919"] = {"file": "Ov/Duality/Minimal.lean", "line": 46, "text": "theorem rep_cls (t : Ten K I) : Ten.Equi (rep (cls t)) t := cls_eq.1 (cls_rep _)"};

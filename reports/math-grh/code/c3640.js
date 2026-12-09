@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3640"] = {"file": "Lib/General/Algebra/AdicRingHomExt.lean", "line": 125, "text": "/-- For π in R and an R-module N, the map on sequences in N sending (x_j) to (x_j − π x_{j+1}). -/\ndef shiftDiff (π : R) (x : ℕ → N) j := x j - π • x (j + 1)"};

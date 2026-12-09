@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7515"] = {"file": "Lib/Weil/MixedModel/AdelicSum.lean", "line": 239, "text": "lemma WeilData.conj_scaleIdele_mul w :\n  starRingEnd ℂ ((scaleIdele E).1.1 w) * (scaleIdele E).1.1 w * (2 * π * (Φ w j).im) =\n  1 := by simp [val_scaleIdele_fst, field, ← ofReal_pow, pi_pos, im_pos, le_of_lt, (im_pos ..).ne']"};

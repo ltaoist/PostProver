@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3318"] = {"file": "Nc/Tower/UT.lean", "line": 16, "text": "/-- The group SL_h(F₂) = GL_h(F₂). -/\r\nabbrev SL2 (h : ℕ) : Type := Matrix.SpecialLinearGroup (Fin h) (ZMod 2)"};

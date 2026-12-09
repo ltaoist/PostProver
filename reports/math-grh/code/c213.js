@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c213"] = {"file": "Lib/Adelic/Adeles/IdeleHilbert90.lean", "line": 27, "text": "/-- For natural numbers q, m and a complex number X, the product of 1 − q^l·X over 0 ≤ l < m. -/\n@[simp] noncomputable abbrev trivialHecke (q m : ℕ) (X : ℂ) := ∏ l ∈ range m, (1 - q ^ l * X)"};

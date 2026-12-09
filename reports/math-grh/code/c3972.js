@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3972"] = {"file": "Lib/General/Geometry/OpenSubfunctors.lean", "line": 23, "text": "/-- Affine d-space: the functor A ↦ A^d on k-algebras. -/\ndef affineSpace : CommAlg k ⥤ Type 1 := .mk (ULift <| Fin d → ·) fun f ↦ ↾(⟨f ∘ ·.1⟩)"};

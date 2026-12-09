@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5358"] = {"file": "Lib/PadicHodge/Crystalline/HodgeTateFrame.lean", "line": 18, "text": "/-- The base change to A of a ℤ_p-bilinear map b : T × T' → T'': the A-bilinear map (A ⊗ T) × (A\n⊗ T') → A ⊗ T'' extending b. -/\nnoncomputable def Lift.baseChangePairing := (baseChangeHom _ A .. ∘ₗ b).liftBaseChange A"};

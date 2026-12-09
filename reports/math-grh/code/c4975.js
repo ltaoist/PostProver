@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4975"] = {"file": "Lib/LocalGL/Shintani/LabelCharacters.lean", "line": 482, "text": "lemma skew_detChar_labelChar_eq_zero {χ} : c.eval (charName T χ).1 ≠ 0 →\n  skew 1 ((detChar χ).rankPart 1) (labelChar T c) = 0 :=\n  by simp_all [← labelChar_X_sub_C T, dvd_iff_isRoot, skew_greenTau_labelChar_eq_zero]"};

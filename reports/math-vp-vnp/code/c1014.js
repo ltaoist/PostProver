@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1014"] = {"file": "Nc/Dl/Cut.lean", "line": 51, "text": "theorem allSteps_eq : allSteps C tab qn hU0 hU1 i e = steps18 C tab qn i e hU0 hU1 ++ steps9 C := by\r\n  simp only [allSteps, steps18, List.append_assoc]"};

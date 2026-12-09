@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1686"] = {"file": "Nc/Grp/Facts.lean", "line": 23, "text": "theorem snd_bindL (l : List (A × α)) (f : α → List (A × β)) :\r\n    (bindL l f).map Prod.snd = (l.map Prod.snd).flatMap fun a => (f a).map Prod.snd := by\r\n  simp only [bindL, List.map_flatMap, List.flatMap_map, List.map_map, Function.comp_def]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4242"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 273, "text": "lemma U_one_mem_unitaryGroup (h : U 1) :\n  h.1.1 ∈ unitaryGroup n ℂ := by simp [unitary, star, ← U.inv_val_eq_conjTranspose]"};

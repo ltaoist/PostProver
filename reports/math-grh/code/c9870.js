@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9870"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 82, "text": "@[simp] lemma omega_eq_one_of_not_isChosen : ¬D.IsChosen w → D.ω w = 1 := (dite_eq_right ·)"};

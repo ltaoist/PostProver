@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4796"] = {"file": "Lib/LocalGL/Green/FrobeniusOrbits.lean", "line": 32, "text": "/-- The character θ_x = T^a of K, where a is a chosen natural number with T(x) =\nexp(2πi/(Q−1))^a. -/\ndef thetaChar x := T ^ epsilon (T x = .exp (2 * π * .I / (Q - 1 :)) ^ ·)"};

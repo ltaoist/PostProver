@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5338"] = {"file": "Lib/PadicHodge/Crystalline/Defs.lean", "line": 44, "text": "/-- For a representation T and a filter F on Γ, the property that elements of B⊗T fixed by\nF-almost all g span B⊗T over B. -/\ndef IsAdmissible F := Submodule.span Bcris (fixedPeriods ρ Bcris F) = ⊤"};

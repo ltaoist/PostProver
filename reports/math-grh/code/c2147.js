@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2147"] = {"file": "Lib/Cohomology/Hodge/CupProduct.lean", "line": 58, "text": "/-- The sum x+y of two classes x, y in Ext^a(N,F). -/\n@[reducible] def H.add (x y : H N F a) := x + y"};

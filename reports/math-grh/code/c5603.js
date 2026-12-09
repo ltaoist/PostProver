@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5603"] = {"file": "Lib/PadicHodge/PeriodRings/CpIntegers.lean", "line": 123, "text": "/-- The p-adic cyclotomic character of the absolute Galois group of Q_p, obtained from its\naction on the algebraic closure of Q_p. -/\nnoncomputable abbrev cyclotomicGp := cycChar (Γ := Gp p) (PadicAlgCl p) p"};

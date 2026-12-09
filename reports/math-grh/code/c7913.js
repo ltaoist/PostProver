@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7913"] = {"file": "New/Columns/ColumnDefs.lean", "line": 66, "text": "lemma classAut_columnLevel_eq_bot : ∀ g, classAut stdRatPoints (D.columnLevel 0) g = ⊥ :=\n  D.classAut_eq_bot_of_le_chosenLevel inf_le_left (by grind [card_X])"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c756"] = {"file": "Nc/Cat/Mean.lean", "line": 108, "text": "theorem mean_smul {f : Fn} (hf : Bd f) (c : ℝ) : mean (c • f) = c * mean f := by\r\n  refine tendsto_nhds_unique (tendsto_mean (hf.smul c)) ?_\r\n  have := (tendsto_mean hf).const_mul c\r\n  simpa only [Pi.smul_apply, avg_smul] using this"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4221"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 175, "text": "lemma map_conjTranspose_mul_mul (hf : ∀ x, f (star x) = star (f x)) (z B : Matrix n n R) :\n    (zᴴ * B * z).map f = (z.map f)ᴴ * B.map f * z.map f := by simp [conjTranspose_map _ hf]"};

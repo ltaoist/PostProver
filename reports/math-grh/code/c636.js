@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c636"] = {"file": "Lib/Adelic/Reduction/Defs.lean", "line": 164, "text": "lemma isAutomorphic_const c : V.IsAutomorphic fun _ ↦ c := by use ?_ <;> continuity"};

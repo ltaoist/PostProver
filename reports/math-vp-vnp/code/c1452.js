@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1452"] = {"file": "Nc/Flag/Uni.lean", "line": 28, "text": "theorem mat_x {h : ℕ} (j : Fin (h - 1)) : mat (x h j) = 1 + Matrix.single (lo j) (hi j) 1 := rfl"};

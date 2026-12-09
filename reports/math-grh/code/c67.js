@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c67"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 78, "text": "@[simp] lemma algebraMap_mem_Ô {x : E} : ↑x ∈ Ô E ↔ IsIntegral ℤ x := by simpa [mem_Ô] using\n  ⟨isIntegral_iff.2 ∘ mem_integers_of_valuation_le_one E x, fun h w ↦ w.valuation_le_one ⟨x, h⟩⟩"};

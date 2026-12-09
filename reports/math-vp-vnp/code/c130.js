@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c130"] = {"file": "NS1/Comp.lean", "line": 24, "text": "/-- Weighted sums over a list of pairs (weight, value). -/\r\ndef wsum (Q : List (A × Tree)) (φ : Tree → A) : A := (Q.map fun q => q.1 * φ q.2).sum"};

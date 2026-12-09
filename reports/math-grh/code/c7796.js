@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7796"] = {"file": "Lib/Weil/Unramified/HeckeGL.lean", "line": 79, "text": "lemma card_sub_rank {k} [Field k] (x : Matrix m n k) : Fintype.card n - x.rank = finrank k\n  x.mulVecLin.ker := by grind [finrank_pi, rank, x.mulVecLin.finrank_range_add_finrank_ker]"};

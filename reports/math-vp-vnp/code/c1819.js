@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1819"] = {"file": "Nc/Grp/Lang.lean", "line": 230, "text": "/-- The weighted list of a fold. -/\r\ndef foldL (f : ε → β → List (A × β)) : List ε → β → List (A × β)\r\n  | [], s => [(1, s)]\r\n  | x :: xs, s => bindL (f x s) (foldL f xs)"};

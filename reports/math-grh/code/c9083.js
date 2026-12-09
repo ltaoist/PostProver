@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9083"] = {"file": "New/Filling/TopFloor.lean", "line": 111, "text": "lemma Level.IntermediateGroup.isOpen (Z : F.IntermediateGroup) : Z.1.IsOpen :=\n  isOpen_mono Z.2.1 unitaryLevel_open_compact.1"};

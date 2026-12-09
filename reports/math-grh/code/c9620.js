@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9620"] = {"file": "New/Rows/LineCoordinates.lean", "line": 140, "text": "/-- The index set of the definite space L⁺ = I_{3m−j} ⊕ I_{6m+1} ⊕ I_{3m}. -/\nabbrev LPlusIndex := Fin (2 * D.m + (D.m - j)) ⊕ D.FlatIndex ⊕ D.CarrierIndex"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3598"] = {"file": "Nc/Uni/SpecU.lean", "line": 46, "text": "theorem blocks_append (a : Γ) (ws ws' : List (List Γ)) : blocks a (ws ++ ws') = blocks a ws ++ blocks a ws' := by\r\n  simp [blocks]"};

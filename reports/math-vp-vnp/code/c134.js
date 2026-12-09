@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c134"] = {"file": "NS1/Comp.lean", "line": 35, "text": "theorem wsum_congr {Q : List (A × Tree)} {φ φ' : Tree → A} (h : ∀ q ∈ Q, φ q.2 = φ' q.2) : wsum Q φ = wsum Q φ' := by\r\n  unfold wsum\r\n  congr 1\r\n  exact List.map_congr_left fun q hq => by rw [h q hq]"};

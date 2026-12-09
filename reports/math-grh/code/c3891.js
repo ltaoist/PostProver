@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3891"] = {"file": "Lib/General/Analysis/ZpowSum.lean", "line": 90, "text": "lemma zpow_sum_of_ne_zero {ι K} [Field K] {s : K} (hs : s ≠ 0) t (f : ι → ℤ) :\n    s ^ ∑ i ∈ t, f i = t.prod (s ^ f ·) := t.induction (by simp) (by simp_all [zpow_add₀])"};

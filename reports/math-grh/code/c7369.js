@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7369"] = {"file": "Lib/Weil/Fock/MixedFockModel.lean", "line": 117, "text": "lemma one_add_enorm_mulVec_le {p} [Fintype p] (A : Matrix ι p ℂ) y : 1 + ‖A *ᵥ y‖ₑ ≤ (1 + ‖A‖ₑ) *\n    (1 + ‖y‖ₑ) := by grw [enorm_eq_nnnorm, linfty_opNNNorm_mulVec, mul_one_add, coe_mul]; bound"};

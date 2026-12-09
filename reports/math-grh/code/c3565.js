@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3565"] = {"file": "Lib/GaloisRep/Pseudocharacter/FibreSum.lean", "line": 22, "text": "/-- For a character μ of G and a matrix representation R over k, the representation g ↦\nμ(g)R(g). -/\nnoncomputable abbrev twistByChar := MonoidHom.mk' (fun g ↦ μ g • R g) (by aesop (add simp\n        smul_mul_smul))"};

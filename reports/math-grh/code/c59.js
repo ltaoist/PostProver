@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c59"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 37, "text": "lemma card_ResField : .card (ResField w) = w.q := card_congr\n    (RingHom.quotientKerEquivOfSurjective (algebraMap_ResField_surjective w)).1 ▸ by rcongr; simp"};

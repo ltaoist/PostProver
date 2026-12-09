@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3005"] = {"file": "Nc/Tow/Slp0.lean", "line": 100, "text": "theorem congr {a : ℕ} {f g : Inp → ℕ} (hf : CY D H Y a f) (e : ∀ x, f x = g x) : CY D H Y a g := Cost.congr hf e"};

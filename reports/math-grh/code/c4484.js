@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4484"] = {"file": "Lib/General/LinearAlgebra/FramedCoefficient.lean", "line": 121, "text": "/-- The isomorphism of topological groups U(J) → U(diag ε), g ↦ p⁻¹gp, for an invertible p with\np*Jp = diag(ε). -/\ndef frameEquiv : U J ≃ₜ* USign ε := .mk (U.conj _ p.2).symm"};

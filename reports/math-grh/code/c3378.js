@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3378"] = {"file": "Lib/GLn/SchurModule/WeightRepBasic.lean", "line": 57, "text": "lemma schur_eq_one : schur κ z = 1 := PolyRep.schur_eq_of_expansion (by simp [nablaBasis_eq_one hκ])"};

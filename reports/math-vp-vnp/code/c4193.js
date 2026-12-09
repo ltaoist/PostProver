@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4193"] = {"file": "Paper/Flat.lean", "line": 290, "text": "/-- The strings at the tables for an entry of the tensor. -/\r\nnoncomputable def tables {k ℓ : ℕ} (z : End k → Fin (2 ^ ℓ)) : Fin k → Ix k ℓ :=\r\n  asm fun e i => strEquiv ℓ (z ⟨e, i⟩)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c829"] = {"file": "Nc/Cross/Ident.lean", "line": 57, "text": "theorem enW_swap (w : Wd μ) : enW w.swap = enW w := by\r\n  rw [enW, enW, add_comm]\r\n  rfl"};

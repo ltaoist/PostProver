@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c779"] = {"file": "Nc/Cat/Space.lean", "line": 18, "text": "/-- Formal midpoints. -/\r\ninductive Term (V : Type) : Type\r\n  | of : V → Term V\r\n  | mid : Term V → Term V → Term V"};

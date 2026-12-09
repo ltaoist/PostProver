@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6960"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 165, "text": "lemma smul_apply : (c • f) x = c * f x := map_smul (_ ∘L _) .."};

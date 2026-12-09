@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5896"] = {"file": "Lib/PadicHodge/WachKisin/KummerChartExists.lean", "line": 49, "text": "lemma coe_wittToQpBar : wittToQpBar c = (theta (algebraMap _ _ c)).1 :=\n  ((exists_algHom_lift _).choose_spec c).symm"};

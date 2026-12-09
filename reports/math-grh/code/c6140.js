@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6140"] = {"file": "Lib/Shimura/HeckeTower/GroupRingOperators.lean", "line": 26, "text": "/-- For a = ∑ a_g [g] in k[G], the finitely supported function on G ⧸ K whose value at a coset\nis the sum of the a_g over g in it. -/\n@[local simp] def cosetFn a := ((ofMulAction k G (G ⧸ K)).asAlgebraHom a (.single ⟦1⟧ 1)).coeff"};

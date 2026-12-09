@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6196"] = {"file": "Lib/Shimura/IntegralModel/NeatLevel.lean", "line": 73, "text": "/-- For y in GL_n(E) and x in GL_n of the finite adeles of E, the element x⁻¹y⁻¹x of that adelic\ngroup, with y embedded diagonally. -/\nabbrev γ x := x⁻¹ * toFinGL y⁻¹ * x"};

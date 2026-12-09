@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2704"] = {"file": "Nc/Tow/Ever4.lean", "line": 43, "text": "/-- The number of initial units of a party. -/\r\ndef initN (n : Fin A → Fin A → Fin (U0 + 1)) (p : Fin (A + A')) : ℕ :=\r\n  ∑ a, ∑ c, ((if Fin.castAdd A' a = p then (n a c).1 else 0) + if Fin.castAdd A' c = p then (n a c).1 else 0)"};

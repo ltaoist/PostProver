@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c740"] = {"file": "Nc/Cat/Mean.lean", "line": 23, "text": "/-- The mean over the `n`-th window. -/\r\nnoncomputable def avg (n : ℕ) (f : Bool → ℤ → ℤ → ℝ) : ℝ :=\r\n  (∑ b, ∑ i ∈ range (n ^ 2), ∑ k ∈ range n, f b i k) / (2 * n ^ 3)"};

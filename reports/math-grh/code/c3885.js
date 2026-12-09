@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3885"] = {"file": "Lib/General/Analysis/ZpowSum.lean", "line": 39, "text": "lemma rootDiscr_pos : 0 < rootDiscr K := Real.rpow_pos_of_pos (by simp [discr_ne_zero]) _"};

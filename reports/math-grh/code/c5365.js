@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5365"] = {"file": "Lib/PadicHodge/Crystalline/HodgeTateFrame.lean", "line": 62, "text": "lemma tensorAction_tensorAction x : tensorAction B m g (tensorAction _ n k x) =\n  tensorAction _ (m * n) (g * k) x := by induction x <;> simp_all"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4812"] = {"file": "Lib/LocalGL/Green/GreenTau.lean", "line": 29, "text": "lemma greenTau_eq_zero_of_dim_ne c : c.dim ≠ P.natDegree → greenTau T P c = 0 := by aesop"};

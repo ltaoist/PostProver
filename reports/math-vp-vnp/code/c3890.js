@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3890"] = {"file": "Ov/Core/Wire.lean", "line": 53, "text": "/-- The distance from a party to itself is 0. -/\r\ntheorem e_self (p : I) : F.e p p = 0 := Paper.lem_exponents_self F p"};

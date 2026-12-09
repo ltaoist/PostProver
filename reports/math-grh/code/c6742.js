@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6742"] = {"file": "Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean", "line": 39, "text": "lemma rankTwist_eq_mul_of_splitting (A : W'.Splitting W b) : rankTwist ν n' = rankTwist ν n *\n  upsilonU1 ^ card b := by simp [rankTwist, mul_assoc, pow_add, A.card_eq, Nat.add_mul_div_left]"};

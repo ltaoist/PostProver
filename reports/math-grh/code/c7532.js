@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7532"] = {"file": "Lib/Weil/MixedModel/HyperbolicSpace.lean", "line": 13, "text": "/-- The sign function on two copies of p that is +1 on the first copy and −1 on the second. -/\nabbrev hypSigns p : p ⊕ p → ℤˣ := 1 ⊕ᵥ -1"};

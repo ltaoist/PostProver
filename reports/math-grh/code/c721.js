@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c721"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 84, "text": "lemma principalLevel_le_of_dvd : a ∣ b → principalLevel n b ≤ principalLevel n a := fun ⟨c, e⟩ _ ↦\n  .imp_right (forall₂_imp\n  fun _ _ ⟨_, h, r⟩ ↦ ⟨_, mul_mem (coe_mem_Ô c) h, by simpa [e, mul_assoc] using! r⟩)"};

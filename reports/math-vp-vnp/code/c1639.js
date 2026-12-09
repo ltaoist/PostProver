@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1639"] = {"file": "Nc/G/RouteFacts.lean", "line": 39, "text": "theorem init_mem_seen0R {a b : Fin A} {k : Fin U0} :\r\n    (Uid.init a b k : Uid A U0 M.N U1) ∈ seen0 n ↔ k.1 < (n a b).1 := by\r\n  simp [seen0]"};

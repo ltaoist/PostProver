@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4274"] = {"file": "Paper/Heavy.lean", "line": 55, "text": "/-- Heavy nodes. -/\r\ndef Heavy (p : Fin P) : Prop :=\r\n  p = T.root ∨ 8 * M * Y < k * (T.below giv p * (2 * Y) + T.below u p * (4 * M))"};

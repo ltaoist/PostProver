@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4410"] = {"file": "Paper/Pieces.lean", "line": 261, "text": "theorem yhat_pos : 0 < yhat N M C := by\r\n  have hlg : 0 < lg M := Nat.succ_pos _\r\n  have hM0 : 0 < M := by omega\r\n  exact Nat.mul_pos (Nat.mul_pos (Nat.pow_pos hlg) hM0) (Nat.add_pos_right _ (Nat.pow_pos hM0))"};

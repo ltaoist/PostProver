@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1487"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 68, "text": "lemma idelesUnitOff_mono {T} : S ⊆ T → idelesUnitOff S ≤ idelesUnitOff T := biInf_mono ∘ by tauto"};

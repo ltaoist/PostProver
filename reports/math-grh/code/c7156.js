@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7156"] = {"file": "Lib/Weil/DualPair/PairSplitting.lean", "line": 69, "text": "lemma Space.hom_point_inv_mul_kronecker {m m'} (A : Matrix n' m' E) (B : Matrix m n₁ E) :\n  (V'.hom T).x⁻¹.1 * (A ⊗ₖ Bᵀ).map toAdele =\n  (T.x⁻¹.1 * A.map toAdele) ⊗ₖ (B.map toAdele * V'.x.1)ᵀ := by simp [hom, map_kronecker]"};

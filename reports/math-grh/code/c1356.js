@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1356"] = {"file": "Lib/ClassField/Grunwald/Grunwald.lean", "line": 62, "text": "lemma QZChar.abelianLift_symmetrise a : abelianLift (symmetrise χ) (artinMap _ a) =\n  abelianLift χ (artinMap _ a) * abelianLift χ (artinMap _ (star a)) := by\n  rcases h : artinMap _ a; exact artinMap_star _ h ▸ rfl"};

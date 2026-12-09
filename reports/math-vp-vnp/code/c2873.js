@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2873"] = {"file": "Nc/Tow/Net.lean", "line": 30, "text": "theorem nd_inj {T : Tower h b D J r} {j : ℕ} {hj hj' : j ≤ J} {c c' : T.X j} :\r\n    nd T j hj c = nd T j hj' c' ↔ c = c' := by\r\n  unfold nd\r\n  rw [Option.some_inj, Sigma.mk.injEq]\r\n  simp"};

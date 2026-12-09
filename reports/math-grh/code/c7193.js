@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7193"] = {"file": "Lib/Weil/DualPair/PairSplitting.lean", "line": 237, "text": "lemma zeroTerm_homSource_comp f : ((D.comp D').homSource T).zeroTerm f = (D'.homSource T).zeroTerm\n  ((D.homSource T).zeroTerm f) := by have := (D.comp D').gram_kk; convert zeroTerm_comp ..; apply\n  zeroTerm_congr"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7229"] = {"file": "Lib/Weil/DualPair/PairSumNegation.lean", "line": 172, "text": "lemma Space.mem_ratVectors_hom {x} : x ∈ (S.hom T).ratVectors ↔\n  T.x.1 * vecToMat x * S.x⁻¹.1 ∈ ratMatrices .. := by simp [mem_ratVectors_iff, hom,\n  kronecker_mulVec_eq_matToVec, mem_ratVectors, mem_ratMatrices, matToVec]"};

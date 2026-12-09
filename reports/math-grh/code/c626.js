@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c626"] = {"file": "Lib/Adelic/Reduction/Defs.lean", "line": 38, "text": "/-- The measure on G that computes integrals over the quotient Γ\\G for the space V: Haar measure\nweighted by a chosen cutoff for counting measure on Γ. -/\nabbrev Space.quotMeasure (V : Space E n s) := V.Γ.qms"};

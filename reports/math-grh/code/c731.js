@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c731"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 130, "text": "lemma inf_trivialOn_le_levelOf : Kf .. ⊓ trivialOn n (.range w) ≤ levelOf w H :=\n  fun _ k ↦ ⟨⟨_, k.1⟩, H.ker_le_comap _ (funext fun _ ↦ reduceAt_eq_one_of_atPlace (by aesop)), rfl⟩"};

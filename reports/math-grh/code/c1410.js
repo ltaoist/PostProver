@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1410"] = {"file": "Lib/ClassField/HeckeCharacter/LevelModulus.lean", "line": 104, "text": "/-- The element ∏_τ ∏_k det(η_{τk} Y_τ) of the ℂ-algebra S, for n×a matrices Y_τ over S and\ncomplex a×n matrices η_{τk}. -/\nnoncomputable def pairedDetProd := ∏ τ, ∏ k, ((η τ k).map (algebraMap ℂ S) * of (Y τ)).det"};

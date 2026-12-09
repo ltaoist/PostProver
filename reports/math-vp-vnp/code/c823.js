@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c823"] = {"file": "Nc/Cross/Ident.lean", "line": 28, "text": "theorem states_prop (s : ↥(states μ e)) :\r\n    s.1.1.card = μ ∧ s.1.2.card = μ ∧ en s.1.1 + en s.1.2 = e := (mem_filter.1 s.2).2"};

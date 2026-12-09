@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6820"] = {"file": "Lib/Weil/Construction/FiniteMultiplier.lean", "line": 37, "text": "@[local simp] lemma mem_subring_matrix_iff {x} : x ∈ S.matrix ↔ ∀ i j : ι, x i j ∈ S := .rfl"};

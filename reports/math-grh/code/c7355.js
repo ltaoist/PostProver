@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7355"] = {"file": "Lib/Weil/Fock/MixedFockModel.lean", "line": 21, "text": "/-- The weighted norm mom_N(v) = ∫ (1 + ‖y‖)^N |v(y)| dy in [0, ∞], with ‖y‖ the sup norm and dy\nLebesgue measure divided by π^|ι|. -/\nnoncomputable def weightedNorm := ∫⁻ y, (1 + ‖y‖ₑ) ^ N * ‖v y‖ₑ ∂realMeasure ι"};

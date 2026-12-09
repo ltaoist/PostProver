@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1713"] = {"file": "Nc/Grp/GroupProg.lean", "line": 22, "text": "/-- Unary from binary (most significant bit first). -/\r\ndef unF (b : Fm) : Fm := foldF (.ite (.hd .id) (.cons (.quote .nil) (appF (.tl .id) (.tl .id))) (appF (.tl .id) (.tl .id)))\r\n  (.quote .nil) b"};

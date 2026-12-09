@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c516"] = {"file": "NS1/Util.lean", "line": 39, "text": "/-- The brackets of a tree. -/\r\ndef wordF (t0 t1 : Tree) (z : Fm) : Fm :=\r\n  app (wordB t0 t1).code (.cons (.quote (wordB t0 t1).code) (.cons z (.quote .nil)))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2415"] = {"file": "Nc/Sort/Radix.lean", "line": 23, "text": "/-- A record: a flag and a key. -/\r\nabbrev Rc (n : ℕ) (B : Type*) := Bool × (Fin n → B)"};

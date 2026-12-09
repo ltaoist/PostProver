@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5466"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 22, "text": "/-- The monoid ℕ × G_p, with G_p the absolute Galois group of Q_p; on the period rings with a\nFrobenius φ, the pair (n, g) acts as φ^n g. -/\nabbrev FrobGal := Multiplicative ℕ × Gp p"};

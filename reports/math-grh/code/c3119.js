@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3119"] = {"file": "Lib/DiscreteSeries/Rigidity/CasimirBound.lean", "line": 141, "text": "@[simp] lemma lowestKType_neg : (-l).lowestKType = -l.lowestKType := by grind [hg.neg, twoRho_neg]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8226"] = {"file": "New/Data/Weights.lean", "line": 39, "text": "/-- For j ≤ 2m and every infinite place σ of E, the weight w_j(σ) is at most 2b. -/\nlemma w_le_two_mul_b :\n  D.w j σ ≤ 2 * D.b := by grw [w_le_nominalWeight_add _ hj, nominalWeight_add_le]"};

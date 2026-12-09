@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c65"] = {"file": "NS1/ApproxOrd.lean", "line": 22, "text": "/-- All coefficients of exponents below `r` are 0: the polynomial lies in ε^r E[ε]. -/\r\ndef OrdGE (r : ℤ) (P : E[T;T⁻¹]) : Prop := ∀ i < r, P.coeff i = 0"};

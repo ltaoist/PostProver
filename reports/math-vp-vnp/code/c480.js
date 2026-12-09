@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c480"] = {"file": "NS1/Postpone.lean", "line": 316, "text": "theorem simS_cons (t : Bt) (r : Run A) (l : List (Run A)) :\r\n    simS t (r :: l) = ((Bt.decAll r.bill t).map fun t' => (r, t')).toList ++ simS t l := by\r\n  simp only [simS, List.filterMap_cons]\r\n  cases Bt.decAll r.bill t <;> rfl"};

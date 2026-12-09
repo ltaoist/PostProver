@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1976"] = {"file": "Nc/Grp/Steps.lean", "line": 49, "text": "/-- The cells written by a list of steps. -/\r\ndef wrs : List (WStep F Ce W) → Finset Ce\r\n  | [] => ∅\r\n  | s :: l => s.wr ∪ wrs l"};

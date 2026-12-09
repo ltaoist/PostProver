@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4468"] = {"file": "Lib/General/LinearAlgebra/FramedCoefficient.lean", "line": 24, "text": "lemma trace_star_mul_self_eq_norm_sq : (Xᴴ * X).trace = ↑(‖X‖ ^ 2) :=\n  sum_comm.trans (by simp [frobenius_norm_sq_eq_sum, conj_mul'])"};

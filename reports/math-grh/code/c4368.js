@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4368"] = {"file": "Lib/General/LinearAlgebra/CommonEigenvectors.lean", "line": 60, "text": "/-- Non-degeneracy of the trace form on the span of r(G): any x in that span with tr(x r(g)) = 0\nfor all g is zero. -/\ndef IsTraceNondeg := ∀ x ∈ span k (.range (r · |>.1)), (∀ g, (x * r g).trace = 0) → x = 0"};

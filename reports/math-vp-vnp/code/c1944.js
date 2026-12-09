@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1944"] = {"file": "Nc/Grp/StepBase.lean", "line": 72, "text": "theorem dkey_injective : Function.Injective dkey := fun a b h => by\r\n  have := hkey (a₁ := Sum.inr a) (a₂ := Sum.inr b) h\r\n  simpa using this"};

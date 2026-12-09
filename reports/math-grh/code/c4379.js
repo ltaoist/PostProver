@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4379"] = {"file": "Lib/General/LinearAlgebra/ExpSurjective.lean", "line": 20, "text": "lemma neg_sum_abs_le_and_le_sum_abs (w : n → ℤ) i : -∑ j, |w j| ≤ w i ∧ w i ≤ ∑ j, |w j| := by\n  grw [← abs_le, ← single_le_sum] <;> simp"};

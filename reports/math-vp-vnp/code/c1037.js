@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1037"] = {"file": "Nc/Dl/GrpCost.lean", "line": 78, "text": "theorem card_row (A0 : ℕ) : Fintype.card (RowData A0) = 2 * (A0 * A0) := by\r\n  simp [RowData, Fintype.card_prod]"};

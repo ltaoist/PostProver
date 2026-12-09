@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6864"] = {"file": "Lib/Weil/Construction/FiniteVacuum.lean", "line": 46, "text": "lemma dot_mem : y ∈ stdLattice .. → z ∈ stdLattice .. → star z ⬝ᵥ y ∈ Ô E :=\n  (sum_mem <| by simp [· _, · _])"};

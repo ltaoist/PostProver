@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3023"] = {"file": "Lib/DiscreteSeries/Haar/LogDerivative.lean", "line": 21, "text": "/-- For Φ: V → U(J), the real linear map v ↦ Φ(p)*J dΦ_p(v), that is the form Jg⁻¹dg pulled back\nby Φ at p. -/\nnoncomputable def logDerivU := mulLeft ℝ ((Φ p).1.1ᴴ * J) ∘ₗ (fderiv ℝ (Φ · |>.1.1) p).1"};

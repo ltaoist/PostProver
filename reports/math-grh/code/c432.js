@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c432"] = {"file": "Lib/Adelic/CuspForms/LevelForms.lean", "line": 61, "text": "/-- All places of P: those of `chosenPlace` and of `twistPlace`, indexed by the disjoint union. -/\nabbrev placeAt := P.chosenPlace ⊕ᵥ P.twistPlace"};

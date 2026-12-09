@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1317"] = {"file": "Nc/Flag/Act.lean", "line": 61, "text": "theorem exists_proj (z : Z) : ∃ b, IsBary (fun _ : G => (1 : ℝ)) (fun g => A.act g z) b := by\r\n  have : Nonempty Z := ⟨z⟩\r\n  exact Paper.lem_toolkit_c_exists _ (fun _ => zero_le_one) _"};

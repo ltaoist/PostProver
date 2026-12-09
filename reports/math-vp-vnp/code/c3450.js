@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3450"] = {"file": "Nc/Uni/EvThm2.lean", "line": 49, "text": "theorem cost_tick (r : Run A) (o : Tree) : ((r.tick o).cost : ℤ) = r.cost + 1 := by\r\n  simp [Run.tick]"};

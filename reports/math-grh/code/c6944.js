@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6944"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 94, "text": "/-- For an adelic vector y, the Heisenberg operator ϱ(y) on 𝒮(V): the bounded operator sending c\nto x ↦ β(y,x)c(x−y). -/\nabbrev ϱ := V.heisRep.ρ y"};

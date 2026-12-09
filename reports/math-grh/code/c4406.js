@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4406"] = {"file": "Lib/General/LinearAlgebra/ExpSurjective.lean", "line": 147, "text": "lemma U.inv_mat : g.1.1⁻¹ =\n  signMatrix ε * gᴴ * signMatrix ε := by simp [← coe_inv IsHermInvolution.mul_self]"};

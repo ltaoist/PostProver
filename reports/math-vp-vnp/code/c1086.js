@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1086"] = {"file": "Nc/Dl/Run.lean", "line": 40, "text": "/-- Keys of units read. -/\r\ndef kCT (a b : Fin (K + K)) (n : Fin (U0 + 1)) : Tree :=\r\n  listT (((List.finRange U0).filter fun k => k.1 < n.1).map fun k =>\r\n    ofBits (if a = b then C.dkey (b, k) else C.key (Fin.castAdd A' b, .init a b k)))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4460"] = {"file": "Paper/Rate.lean", "line": 267, "text": "/-- A finite numbering of the balanced sets, for Lemma lem:few. -/\r\nnoncomputable def balEnum (k : ℕ) : Fin (Fintype.card (bal (univ : Finset (Fin k)))) ≃ bal (univ : Finset (Fin k)) :=\r\n  (Fintype.equivFin _).symm"};

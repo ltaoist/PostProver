@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1217"] = {"file": "Lib/ClassField/GaloisCohomology/DiscreteUnits.lean", "line": 124, "text": "/-- The Γ-equivariant linear map from A to the A-valued functions on Γ/U sending an element to\nthe constant function with that value. -/\ndef const : A.Hom (A.funModule U) := ⟨.const, by tauto⟩"};

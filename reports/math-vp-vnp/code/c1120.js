@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1120"] = {"file": "Nc/Dl/Run2.lean", "line": 29, "text": "/-- Names of phase 7. -/\r\ndef nm7 : Ix7 M U0 U1 → NmT S M U0 U1 pS\r\n  | .inl x => .num x\r\n  | .inr (.inl c) => .cond c\r\n  | .inr (.inr id) => .cut id"};

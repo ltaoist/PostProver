@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4550"] = {"file": "Lib/General/LinearAlgebra/PartialDerivComm.lean", "line": 108, "text": "/-- The set Γ\\G/K of double cosets of a group G with respect to subgroups Γ and K. -/\nabbrev DoubleCosets := @Quotient G _ Γ K'"};

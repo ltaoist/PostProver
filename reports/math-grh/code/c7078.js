@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7078"] = {"file": "Lib/Weil/Construction/WeilOperators.lean", "line": 66, "text": "/-- The Weil representation: for an action A with trivial cocycle, the homomorphism from G to\nbounded operators sending g to v ↦ Δ(g) ∫ v(y) ρ(gy)vac dμ(y). -/\ndef weilRep := MonoidHom.mk ⟨_, weilOp_one A⟩ (by simp [weilOp_mul])"};

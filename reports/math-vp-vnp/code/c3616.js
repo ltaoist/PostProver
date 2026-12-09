@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3616"] = {"file": "Nc/Uni/SpecU.lean", "line": 147, "text": "theorem mem_barSet_bk (b : Bl K) : (.tp (.bk b) false : Zc K) ∈ barSet := by simp [barSet]"};

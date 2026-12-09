@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6998"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 43, "text": "lemma rho_integrated {y} (hy : ∀ i, (y i).1 = 0) : V.ϱ y (V.integrated v f) = V.integrated v\n  (V.ϱ y f) := by apply map_integrated; simp_all [left, adelicHeis, dotProduct, add_comm]"};

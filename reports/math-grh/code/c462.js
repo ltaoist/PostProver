@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c462"] = {"file": "Lib/Adelic/CuspForms/Petersson.lean", "line": 146, "text": "lemma inner_eq_petersson (y y' : V.Form e) : ⟪y, y'⟫_ℂ = V.petersson y y' := rfl"};

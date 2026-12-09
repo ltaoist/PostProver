@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c729"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 123, "text": "lemma mem_levelOf {g} : g ∈ levelOf w H ↔ ∃ h, reduceFamily w ⟨g, h⟩ ∈ H := by simp [levelOf]"};

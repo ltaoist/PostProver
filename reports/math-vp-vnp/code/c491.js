@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c491"] = {"file": "NS1/Scale.lean", "line": 39, "text": "theorem size_stepF (D G p : Tree) (g : Fm) :\r\n    (stepF D G p g).code.size ≤ 2 * D.size + G.size + p.size + g.code.size + WF.code.size + 1500 := by\r\n  have := size_LP D\r\n  simp only [stepF, app, ZE, Fm.code, Tree.size, size_num]\r\n  omega"};

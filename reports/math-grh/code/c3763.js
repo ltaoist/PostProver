@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3763"] = {"file": "Lib/General/Algebra/RingActions.lean", "line": 54, "text": "@[simp] lemma smul_algebraMap_eq_algebraMap_smul [SMulDistribClass M A R] (a : A) : m • (a : R) =\n  ↑(m • a) := (smul' ..).symm"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1103"] = {"file": "Nc/Dl/Run.lean", "line": 188, "text": "/-- Phase 3: numbers of units. -/\r\nnoncomputable def steps3 : List DStep := (univ : Finset (Fin (K + K) × Fin (K + K))).toList.map fun a =>\r\n  pickS C (univ : Finset (Fin (U0 + 1))).toList (o3 C hU0 a)"};

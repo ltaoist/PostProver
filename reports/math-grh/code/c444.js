@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c444"] = {"file": "Lib/Adelic/CuspForms/LevelForms.lean", "line": 138, "text": "lemma isOfFinOrder_level_char k : IsOfFinOrder (χ.comp (levelOf.reduction ..) k) :=\n  χ.isOfFinOrder (isMulTorsion_of_finite _)"};

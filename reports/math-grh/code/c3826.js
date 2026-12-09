@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3826"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 205, "text": "/-- For an m×σ matrix z over R, the R-algebra map from polynomials in variables indexed by σ to\nthose indexed by m sending X_b to ∑_t z_{tb} X_t. -/\ndef linSubst : MvPolynomial σ R →ₐ[R] MvPolynomial m R := aeval (∑ t, z t · • X t)"};

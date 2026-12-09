@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4016"] = {"file": "Lib/General/Geometry/PointFunctions.lean", "line": 62, "text": "lemma isRegularOn_ofSection : (ofSection s).IsRegularOn U := by (repeat intro); erw\n  [← ofSection_appLE, ofSection_eq, evalSection, ΓSpecIso_naturality, ofSection_eq] <;> tauto"};

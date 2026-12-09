@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3572"] = {"file": "Lib/GaloisRep/Pseudocharacter/FibreSum.lean", "line": 90, "text": "lemma mem_uniformClosure : f ∈ uniformClosure S ↔ ∀ ε > 0, ∃ g ∈ span K S, ∀ x, ‖f x - g x‖ ≤\n  ε := by simpa [dist_eq_norm] using!\n  mem_closure_iff_nhds_basis (UniformFun.hasBasis_nhds_of_basis _ _ f uniformity_basis_dist_le)"};

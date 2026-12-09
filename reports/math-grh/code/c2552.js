@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2552"] = {"file": "Lib/Cyclotomic/Kolyvagin/ComponentBound.lean", "line": 200, "text": "/-- For a locally constant cocycle z on Gal(ℚ̄/ℚ) for a character χ, the open subgroup of the g\nwith z(g) = 0. -/\nnoncomputable def zeroSubgroup := OpenSubgroup.mk (cocycleKer χ hz.2.1) (hz.1 _)"};

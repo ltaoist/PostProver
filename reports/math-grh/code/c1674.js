@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1674"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 23, "text": "/-- The element c of Γ is a complex conjugation: for some embedding j : Ω → ℂ, j(cx) is the\ncomplex conjugate of j(x) for all x. -/\ndef IsComplexConj {Γ} [SMul Γ Ω] (c : Γ) := ∃ j : Ω →+* ℂ, ∀ x, j (c • x) = star (j x)"};

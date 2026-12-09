@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c873"] = {"file": "Lib/Adelic/Witt/FrameAction.lean", "line": 50, "text": "lemma isValuationPair_top [IsDomain A] [ValuationRing A] : @IsValuationPair A _ ⊤ := by\n  simp [IsValuationPair, mul_left_eq_self₀, ← dvd_def, dvd_total]"};

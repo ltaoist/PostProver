@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c93"] = {"file": "NS1/ApproxOrd.lean", "line": 191, "text": "/-- All constants satisfy `P`. -/\r\ndef All (P : R → Prop) : KT R → Prop\r\n  | none => True\r\n  | leaf c => P c\r\n  | node l r => l.All P ∧ r.All P"};

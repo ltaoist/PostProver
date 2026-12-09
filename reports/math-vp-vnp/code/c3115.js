@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3115"] = {"file": "Nc/Tower/Chain.lean", "line": 31, "text": "/-- The number of steps of the tower. -/\r\ndef JJ (h n : ℕ) : ℕ := (h ^ 2 - 1) * n / ee h"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2187"] = {"file": "Nc/Price/Basic.lean", "line": 35, "text": "theorem specCone_comp (f : U → V) {d : V → V → ℝ} (h : d ∈ specCone K V) :\r\n    (fun a b => d (f a) (f b)) ∈ specCone K U := by\r\n  obtain ⟨F, c, hc, rfl⟩ := h\r\n  exact ⟨F.pull f, c, hc, by funext a b; rw [F.pull_e]⟩"};

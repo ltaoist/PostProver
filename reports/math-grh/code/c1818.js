@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1818"] = {"file": "Lib/ClassField/Places/UnramifiedCharacters.lean", "line": 84, "text": "@[fun_prop] lemma continuous_adeleExtension :\n  Continuous (adeleExtension σ) := (exists_placeOfEmb_extension σ).choose_spec.1.comp (by fun_prop)"};

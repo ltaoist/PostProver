@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2196"] = {"file": "Nc/Price/Basic.lean", "line": 87, "text": "/-- The metric of a spectral point is a price. -/\r\ntheorem isPrice_spec {V : Type} [Fintype V] [DecidableEq V] (F : Spec K V) :\r\n    IsPrice K F.e :=\r\n  isPrice_of_mem (subset_closure ⟨F, 1, zero_le_one, by simp⟩)"};

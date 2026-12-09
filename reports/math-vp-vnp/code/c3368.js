@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3368"] = {"file": "Nc/Uni/Bin.lean", "line": 48, "text": "theorem length_bin (L n : ℕ) : (bin L n).length = L := by\r\n  induction L generalizing n with\r\n  | zero => rfl\r\n  | succ L ih => rw [bin, List.length_cons, ih]"};

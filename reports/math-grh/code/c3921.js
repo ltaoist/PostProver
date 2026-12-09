@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3921"] = {"file": "Lib/General/Geometry/EtaleCharts.lean", "line": 39, "text": "/-- The ring homomorphism k[X_i] → R sending X_i to x_i. -/\nabbrev polyEval := (aeval (R := k) x).1"};

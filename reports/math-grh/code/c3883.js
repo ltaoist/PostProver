@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3883"] = {"file": "Lib/General/Analysis/ZpowSum.lean", "line": 31, "text": "/-- The number of infinite places of the number field K. -/\nnoncomputable abbrev numInfPlaces := card (InfinitePlace K)"};

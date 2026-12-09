@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8540"] = {"file": "New/Exchange/LValueRatio.lean", "line": 25, "text": "/-- An m-fold twist: a twist ϑ whose tame part has ψ_wⁿ non-trivial for all w in Q and 1 ≤ n ≤\nm. -/\nstructure Data.MFoldTwist (D :\n  Data P) extends D.Twist where pow_ne_one : ∀ n ∈ D.LiftIndex, ∀ w ∈ Q, ψ w ^ n ≠ 1"};

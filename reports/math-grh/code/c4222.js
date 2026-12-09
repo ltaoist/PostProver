@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4222"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 178, "text": "lemma gram_mul {c} [Fintype m] (X : Matrix n m R) (J : Matrix n n R) (Y : Matrix m c R) :\n    (X * Y)ᴴ * J * (X * Y) = Yᴴ * (Xᴴ * J * X) * Y := by simp [Matrix.mul_assoc]"};

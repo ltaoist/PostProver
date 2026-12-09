@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4276"] = {"file": "Lib/General/Groups/VirtualCharacters.lean", "line": 77, "text": "lemma isClassFunction_of_mem_virtualChars : IsClassFunction f := by induction v using\n  span_induction <;> simp_all [IsChar.isClassFunction]"};

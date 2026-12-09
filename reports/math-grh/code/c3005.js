@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3005"] = {"file": "Lib/DiscreteSeries/Haar/CompactDualMeasure.lean", "line": 83, "text": "/-- For g in U(J), the real n×n matrix of coordinates of the complex matrix 2J(1−2(g+1)⁻¹). -/\ndef cayleyChartInv := skewCoords ((2 : ℂ) • (J * (1 - (2 : ℂ) • (g.1.1 + 1)⁻¹)))"};

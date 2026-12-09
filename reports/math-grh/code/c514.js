@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c514"] = {"file": "Lib/Adelic/Hecke/ClassMean.lean", "line": 78, "text": "lemma card_classAut_out g : Nat.card (classAut Γ K g) = .card (classAut Γ K (mk Γ K g).out) := by\n  choose γ _ _ _ using mk_out_eq_mul Γ K g; apply card_congr ((conj γ).subtypeEquiv _)\n  simp_all; simp_all [← mul_assoc]"};

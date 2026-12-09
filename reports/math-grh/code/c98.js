@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c98"] = {"file": "Lib/Adelic/Adeles/AdelicModulus.lean", "line": 42, "text": "@[simp] lemma finIdeleAbs_locIdele x : finIdeleAbs (locIdele w x) = ‖x.1‖ := by\n    simp_all [finIdeleAbs, ideleAbs, finprod_eq_single _ w]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c494"] = {"file": "NS1/Step.lean", "line": 25, "text": "theorem wt_seq (r s : Run A) : wt κ (r.seq s) = wt κ r * wt κ s := by\r\n  simp only [wt, Run.seq, map_mul, List.map_append, List.prod_append]\r\n  ring"};

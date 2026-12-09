@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1874"] = {"file": "Nc/Grp/RoleProg.lean", "line": 35, "text": "/-- The number of a slot. -/\r\nnoncomputable def slIdx (L : G.Law A) (p : L.Ro) (e : L.SlAt p) : Fin (slList L p).length :=\r\n  ⟨(slList L p).idxOf e, List.idxOf_lt_length_of_mem (Finset.mem_toList.2 (mem_univ e))⟩"};

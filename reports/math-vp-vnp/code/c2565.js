@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2565"] = {"file": "Nc/Tow/Cap.lean", "line": 22, "text": "/-- The bound for the number of units of a move. -/\r\nnoncomputable def capN (FL : FlagLaws F T) (U0 Uu AA lhat : ℕ) : ℕ := U0 + 2 + ⌈3 * (b : ℝ) * kbar FL Uu AA lhat⌉₊"};

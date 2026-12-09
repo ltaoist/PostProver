@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c247"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 51, "text": "lemma Gf.atPlace_star {u} {w : FinPlace E} (h : star u = w) : g.atPlace w = ((g.atPlace u)⁻¹.1.map\n  (conjLoc h))ᵀ := congr($(U.inv_val_eq_conjTranspose g⁻¹).map _).trans (evalAt_star_GL ..)"};

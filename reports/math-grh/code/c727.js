@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c727"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 115, "text": "/-- The subgroup of G_f of elements of K₀ whose reductions modulo the places w_i form an element\nof the subgroup H of ∏_i GL_n(k_{w_i}). -/\ndef levelOf := (H.comap (reduceFamily w)).map (Kf ..).subtype"};

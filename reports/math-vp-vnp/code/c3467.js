@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3467"] = {"file": "Nc/Uni/EvalU.lean", "line": 54, "text": "theorem wtA (r : Ra) : (ruleA r : RD A (Nm supp)).wt = 1 := by\r\n  cases r with\r\n  | d7 b => cases b <;> rfl"};

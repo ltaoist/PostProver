@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2375"] = {"file": "Nc/RunWord.lean", "line": 108, "text": "/-- The place of the first letter of word `k`. -/\r\ndef base (u : Fin n → List Γ) (k : ℕ) : ℕ := (wordOf ((List.ofFn u).take k)).length"};

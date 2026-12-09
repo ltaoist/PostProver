@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6956"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 151, "text": "/-- For a matrix i over E and spaces V, V' with adelic frames x, x', the adelic matrix x⁻¹ i x'. -/\ndef ratMap (V' : Space E _ s') (i : Matrix n n' _) := V.x⁻¹.1 * i.map (toAdele (E := E)) * V'.x.1"};

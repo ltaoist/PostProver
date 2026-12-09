@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4134"] = {"file": "Paper/Fan.lean", "line": 545, "text": "theorem fanWs_lip (hd : ∀ n, IsFan K w x m z D T (max n 1) (d n)) (hT : 0 < T) :\r\n    Lip (fanWs d T) (2 * D + w z m) :=\r\n  lem_means_lip (fanW_price hd) (thm_cn_lipschitz hd hT)"};

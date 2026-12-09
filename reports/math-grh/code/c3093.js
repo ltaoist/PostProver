@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3093"] = {"file": "Lib/DiscreteSeries/Rigidity/CasimirBound.lean", "line": 23, "text": "/-- The integer Σ_a ν_a(ν_a + 2ρ_{c,a}) = |ν + ρ_c|² − |ρ_c|², with ρ_c the half sum of the\ncompact roots that are positive for l. -/\ndef HCParam.casimirKValue := ∑ a, ν a * (ν a + twoRho l (ε · = ε ·) a)"};

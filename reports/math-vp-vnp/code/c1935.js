@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1935"] = {"file": "Nc/Grp/SegSum.lean", "line": 146, "text": "theorem ofFn_rev {α : Type} {m : ℕ} (f : Fin (m + 1) → α) :\r\n    (List.ofFn f).reverse = f (Fin.last m) :: (List.ofFn fun b => f b.castSucc).reverse := by\r\n  rw [List.ofFn_succ', List.concat_eq_append, List.reverse_append]\r\n  rfl"};

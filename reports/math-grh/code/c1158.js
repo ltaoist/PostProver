@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1158"] = {"file": "Lib/CM/Sigma/SigmaFunction.lean", "line": 166, "text": "/-- The sigma function is not identically zero. -/\nlemma PeriodPair.σ_ne_zero : L.σ ≠ 0 := (by simpa [·] using @deriv_sigma_zero L)"};

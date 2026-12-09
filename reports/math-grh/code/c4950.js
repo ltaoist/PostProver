@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4950"] = {"file": "Lib/LocalGL/Shintani/LabelCharacters.lean", "line": 251, "text": "lemma evalGL_conj : IsClassFunction (F.evalGL (n := n)) := fun _ x ↦\n  congrArg F (simClassOf_eq_of_equiv x.toLin.toLinearEquiv).symm"};

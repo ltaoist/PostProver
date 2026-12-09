@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3254"] = {"file": "Lib/GLn/SchurModule/Bordering.lean", "line": 19, "text": "/-- The lexicographic monomial order on variables indexed by ℕ that compares exponents at the\nhighest index first, so that x₀ ≺ x₁ ≺ …. -/\ndef columnOrder : MonomialOrder ℕ := @lex ℕᵒᵈ _ _"};

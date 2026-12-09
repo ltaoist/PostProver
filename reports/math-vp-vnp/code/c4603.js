@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4603"] = {"file": "Solution.lean", "line": 46, "text": "/-- Over every field VNP is not contained in the closure of VP (Theorem thm:approx). -/\r\ntheorem separationClosure : SeparationClosure.{u} := fun F _ h =>\r\n  Paper.thm_approx.{u}.2 F fun g hg => (h (a := ofNc g) hg : ofNc g ∈ VPBar F)"};

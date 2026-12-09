@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c464"] = {"file": "NS1/Postpone.lean", "line": 85, "text": "theorem all_not_iff (w : List Bool) : (w.all (! ·)) = true ↔ KT.val w = 0 := by\r\n  induction w with\r\n  | nil => simp [KT.val]\r\n  | cons b w ih =>\r\n    cases b with\r\n    | true => simp [KT.val]\r\n    | false => simp [KT.val, ← ih]"};

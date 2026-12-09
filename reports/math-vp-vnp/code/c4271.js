@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4271"] = {"file": "Paper/Heavy.lean", "line": 43, "text": "/-- The node q is below p. -/\r\ndef Below (q p : Fin P) : Prop := T.stage q ≤ T.stage p ∧ T.nxt^[T.stage p - T.stage q] q = p"};

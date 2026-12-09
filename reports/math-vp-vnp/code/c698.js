@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c698"] = {"file": "Nc/CaseI/Multi.lean", "line": 134, "text": "/-- The balanced subsets of S. -/\r\ndef bal (S : Finset (Fin k)) : Finset (Finset (Fin k)) :=\r\n  S.powerset.filter fun A => k ≤ 3 * A.card ∧ 3 * A.card ≤ 2 * k"};

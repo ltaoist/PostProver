@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c688"] = {"file": "Nc/CaseI/Multi.lean", "line": 25, "text": "/-- The exponent of the product of the variables (a, x a), a ∈ S. -/\r\nnoncomputable def mono (S : Finset (Fin k)) (x : Fin k → T) : (Fin k × T) →₀ ℕ :=\r\n  ∑ a ∈ S, Finsupp.single (a, x a) 1"};

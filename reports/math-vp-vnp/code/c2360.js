@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2360"] = {"file": "Nc/RunSum.lean", "line": 210, "text": "/-- The literals of all rules. -/\r\ndef rLits (i e : Q) : RS Γ S Q n t ⊕ RH Γ S n t M → List (RV Γ S Q n t M N × Bool) := Sum.elim sLits (hLits i e)"};

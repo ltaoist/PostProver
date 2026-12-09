@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2397"] = {"file": "Nc/SlpCalc.lean", "line": 206, "text": "/-- The indicator of a property. -/\r\nnoncomputable def ind (P : Inp → Prop) : Inp → ℕ := by\r\n  classical exact fun x => if P x then 1 else 0"};

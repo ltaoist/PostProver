@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3931"] = {"file": "Lib/General/Geometry/EtaleCharts.lean", "line": 112, "text": "lemma existsUnique_tensor_desc (φ : A ⟶ R) (ψ : B ⟶ R) : ∃! χ, tensorInl ≫ χ = φ ∧ tensorInr ≫ χ =\n  ψ := ⟨ofHom (productMap φ.1 ψ.1), by aesop⟩"};

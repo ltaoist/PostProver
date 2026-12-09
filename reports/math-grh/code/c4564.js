@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4564"] = {"file": "Lib/General/LinearAlgebra/PartnerAlgebra.lean", "line": 19, "text": "/-- For k in GL_n(R) and the indices split as b ⊔ a, the rows of k⁻¹ indexed by a. -/\nabbrev invLastRows := k⁻¹.1.submatrix (e ∘ .inr) id"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10122"] = {"file": "New/Selmer/DeterminantBound.lean", "line": 54, "text": "/-- Function of a complex embedding σ of E returning 1 if σ is the embedding the CM type chooses\nat its place, and −1 otherwise. -/\ndef cmSign {E} [Field E] [c : PlaceEmbedding E] σ := ite (σ = c.1 (.mk σ)) 1 (-1 : ℤˣ)"};

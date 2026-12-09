@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4553"] = {"file": "Lib/General/LinearAlgebra/PartialDerivComm.lean", "line": 118, "text": "@[simp] lemma mem_classAut {g γ} : γ ∈ classAut H K g ↔ γ ∈ H ∧\n  g⁻¹ * γ * g ∈ K := by simp [classAut]"};

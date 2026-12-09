@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9684"] = {"file": "New/Rows/Separation.lean", "line": 43, "text": "/-- For a sign s, the number e_s: e₊ = m and e₋ = ⌊m/2⌋. -/\ndef Data.eSign {P} (D : Data P) (s : ℤˣ) := ite (s = 1) D.m (D.m / 2)"};

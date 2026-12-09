@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2698"] = {"file": "Nc/Tow/Ever3.lean", "line": 322, "text": "theorem NL_zero (x : T.X 0) : NL R ch FL lhat n o (nd T 0 (Nat.zero_le _) x) = 0 := by\r\n  unfold NL\r\n  exact Finset.sum_eq_zero fun l _ => Finset.sum_eq_zero fun f _ => if_neg (nd_ne (Nat.succ_ne_zero _))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6911"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 195, "text": "lemma integrated_apply_eq_integral (R : H.Rep (Model H)) : R.integrated v w x = ∫ y,\n  v y * R.ρ y w x ∂μ := R.map_integrated_eq_integral (modelEval x) .."};

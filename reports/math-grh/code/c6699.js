@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6699"] = {"file": "Lib/SiegelWeil/SingularForms/AdaptedHom.lean", "line": 157, "text": "/-- The invertible adelic matrix (x⁻¹)ᴴ ⊗ 1, a Kronecker product of the adjoint of the inverse\nadelic frame x of T with the p×p identity. -/\ndef adaptedHomBasis := kroneckerGL (n := p) (star T.x⁻¹) 1"};

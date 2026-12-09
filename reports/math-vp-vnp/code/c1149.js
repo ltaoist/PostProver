@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1149"] = {"file": "Nc/Dl/Scr.lean", "line": 44, "text": "theorem expand_ifTm (σ : List Bool → Tree) (p : List Bool) (t : Tree) (a : Tm) :\r\n    ((ifTm p t a).expand σ).toList = if σ p = t then (a.expand σ).toList else [] := by\r\n  rw [ifTm, Tm.expand]\r\n  split_ifs <;> rfl"};

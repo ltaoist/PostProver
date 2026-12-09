@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7019"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 136, "text": "@[simp] lemma projOn_vacElem : V.projOn S V.vacElem = V.vacElem :=\n  V.map_projOn_eq_const 1 (by aesop)"};

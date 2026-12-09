@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c140"] = {"file": "NS1/Comp.lean", "line": 73, "text": "/-- The formula has the value `o` at `x`, with weight 1. -/\r\ndef Gives (θ : List Bool → A) (F : Fm) (x o : Tree) (c : ℕ) : Prop := Does θ F x [(1, o)] c"};

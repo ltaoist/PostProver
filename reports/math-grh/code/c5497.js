@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5497"] = {"file": "Lib/PadicHodge/PeriodRings/AmaxStructure.lean", "line": 34, "text": "lemma isAdicComplete_of_free [IsAdicComplete I S] [Free S M] [Module.Finite S M] : IsAdicComplete I\n  M := {isHausdorff_of_injective_pi I _ (Free.chooseBasis ..).equivFun.injective with}"};

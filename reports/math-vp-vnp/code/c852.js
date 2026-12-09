@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c852"] = {"file": "Nc/Cross/Near.lean", "line": 56, "text": "/-- The parts of the lower rows with the entry 1. -/\r\ndef unitRows : ρ ⊕ ρ → (p ⊕ q) ⊕ (ρ ⊕ ρ) → R :=\r\n  fun r => Sum.elim 0 ((1 : Matrix (ρ ⊕ ρ) (ρ ⊕ ρ) R) r)"};

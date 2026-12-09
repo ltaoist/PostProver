@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3230"] = {"file": "Nc/Tower/Inst.lean", "line": 239, "text": "/-- The near pair {u, x_l u}. -/\r\nnoncomputable def npair (l : Fin (h - 1)) (u : U h) : NN h :=\r\n  open Classical in if hu : FU l u then ⟨(l, u), hu⟩ else ⟨(l, x h l * u), (FU_iff l u).2 hu⟩"};

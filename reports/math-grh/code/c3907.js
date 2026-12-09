@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3907"] = {"file": "Lib/General/Combinatorics/Average.lean", "line": 115, "text": "lemma finMean_prod f : @finMean (α × β) f = finMean fun x ↦ finMean (f ⟨x, ·⟩) := by simp; grind"};

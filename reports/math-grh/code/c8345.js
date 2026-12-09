@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8345"] = {"file": "New/Exchange/AlgebraicPartDefs.lean", "line": 148, "text": "/-- The lift Ξ of the trivial character: the class sum of `LValueData.kernelForm` over U(1) at the\nprincipal level at the chosen places indexed by M. -/\nnoncomputable def LValueData.trivialLift := stdClassSum X.chosenLevel X.kernelForm"};

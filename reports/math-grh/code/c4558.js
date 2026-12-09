@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4558"] = {"file": "Lib/General/LinearAlgebra/PartialDerivComm.lean", "line": 148, "text": "lemma finite_quotient_image_of_isCompact {C} (h : @IsCompact G _ C) :\n  ((↑) '' C : Set (G ⧸ H)).Finite :=\n  (@isCompact_iff_finite _ _ _ (QuotientGroup.discreteTopology hH)).1 (h.image (by tauto))"};

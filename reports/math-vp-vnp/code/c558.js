@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c558"] = {"file": "Nc/Acc/Loop.lean", "line": 98, "text": "/-- The code of a letter. -/\r\ndef lc (t : Tree) : List Bool := if t = .nil then [false, false] else t.path"};

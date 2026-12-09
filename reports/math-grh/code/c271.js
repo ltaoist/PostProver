@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c271"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 137, "text": "@[fun_prop] lemma continuous_atSplit : Continuous (atSplit (n := n) hw) := .subtype_mk (by\n  simp [Units.continuous_iff, locGL, Function.comp_def, -coe_units_inv]\n  use ?_ <;> fun_prop) _"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7548"] = {"file": "Lib/Weil/MixedModel/NameModulus.lean", "line": 53, "text": "/-- A chosen ring homomorphism Ô → O_E/𝔪 extending reduction on O_E, with kernel tÔ for an\nintegral idele t equal to 1 off 𝔪. -/\ndef reduction : Ô E →+* 𝔪.ResRing := (exists_reduction_and_idele_generator 𝔪.ne_bot).choose"};

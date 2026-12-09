@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1046"] = {"file": "Lib/CM/MainTheorem/ConjugateCurve.lean", "line": 70, "text": "/-- The conjugate curve: a chosen CM datum for d whose invariant a₁ is σ(a₁(C)). -/\nnoncomputable def galConjugate := (C.exists_galConjugate σ).choose"};

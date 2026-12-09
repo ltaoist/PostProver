@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4229"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 205, "text": "lemma coe_inv (hJ : J * J = 1) (g : U J) : g⁻¹ = J * g.1.1ᴴ * J := by grind [form_mul_inv_eq]"};

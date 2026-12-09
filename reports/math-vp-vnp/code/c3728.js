@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3728"] = {"file": "Nc/Uni/Vals.lean", "line": 42, "text": "/-- The contents of the records, with the mark. -/\r\ndef oc (c : List (Bl K)) : List (Option (Bl K)) := c.map some ++ [none]"};

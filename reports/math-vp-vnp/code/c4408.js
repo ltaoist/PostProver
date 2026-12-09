@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4408"] = {"file": "Paper/Pieces.lean", "line": 249, "text": "theorem sum_given (A' : ℕ) : ∑ p, given K A' p = K + K := by\r\n  rw [Fin.sum_univ_add]\r\n  simp [given]"};

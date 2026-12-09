@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8146"] = {"file": "New/Data/Different.lean", "line": 141, "text": "/-- A chosen primitive N₁-th root of unity ζ in E. -/\ndef ζ := zeta (P.N₁ s) P.K (P.E s)"};

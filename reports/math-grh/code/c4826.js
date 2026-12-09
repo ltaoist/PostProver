@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4826"] = {"file": "Lib/LocalGL/Green/LabelIdempotents.lean", "line": 20, "text": "lemma IsLabel.scaleRoots (a : kˣ) (hc : IsLabel r c) :\n    IsLabel r (c.scaleRoots a) := by simp_all [IsLabel, Monic]; use (reindex_equiv _).1.2 fun x h ↦\n    (hc.2.1 x ((map_dvd_iff (scaleRootsEquiv a)).1 (by simpa))).map _"};

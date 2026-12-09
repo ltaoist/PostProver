@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1010"] = {"file": "Nc/Dl/Cut.lean", "line": 29, "text": "theorem wordT_eq {Γ : Type} (b0 b1 : Γ) (f : Γ → Tree) (z : Tree) : wordT (f b0) (f b1) z = (wordG b0 b1 z).map f := by\r\n  induction z with\r\n  | nil => rfl\r\n  | cons a b iha ihb => simp only [wordT, wordG, iha, ihb, List.map_cons, List.map_append]"};

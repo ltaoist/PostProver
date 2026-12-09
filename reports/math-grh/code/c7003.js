@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7003"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 61, "text": "@[simp] lemma omega_finHeisOp : V.ω g (V.finHeisOp x f) =\n  V.finHeisOp (g.2 *ᵥ x) (V.ω g f) := by simp [semichar, mulVec_finVec]; rfl"};

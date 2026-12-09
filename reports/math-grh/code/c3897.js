@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3897"] = {"file": "Lib/General/Combinatorics/Average.lean", "line": 80, "text": "/-- For a complex function f on a finite group G, the element Σ f(g)·g of the group algebra\nℂ[G]. -/\n@[simps] noncomputable def groupAlgElem : MonoidAlgebra ℂ G := ⟨Finsupp.equivFunOnFinite.symm f⟩"};

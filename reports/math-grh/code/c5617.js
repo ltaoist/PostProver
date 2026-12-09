@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5617"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 65, "text": "@[simp] lemma frobEnd_teichmuller : frobEnd (teichmuller p t) = teichmuller p t ^ p := by\n  erw [map_teichmuller, frobEnd_apply, map_pow]"};

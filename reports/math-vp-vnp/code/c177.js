@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c177"] = {"file": "NS1/Compose.lean", "line": 52, "text": "/-- First `G`, then `G'` on every piece. -/\r\ndef compC (G G' : Tree) : Fm := lett (app G .id) (foldF (stepC G') (.quote .nil) .id)"};

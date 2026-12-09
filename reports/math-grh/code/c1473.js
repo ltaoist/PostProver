@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1473"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 25, "text": "/-- The homomorphism sending x ∈ K_v^× to the finite idele with component x at v and 1\nelsewhere. -/\ndef locIdele : (LocField v)ˣ →* (𝔸f K)ˣ := unitsMapNonUnital (singleAdele v)"};

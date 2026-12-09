@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3"] = {"file": "NS1/Accel.lean", "line": 33, "text": "/-- A program `G` that cuts plain sums of `τ` steps on instances of size `s` into pieces of `v ^ H` steps. Its values\r\nare lists of instances. -/\r\nstructure CutProg (θ : List Bool → A) (H v τ s : ℕ) (G : Tree)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5364"] = {"file": "Lib/PadicHodge/Crystalline/HodgeTateFrame.lean", "line": 58, "text": "lemma tensorAction_periodTensorMap {g' : End R' _} (hf : ∀ x, f (g x) = g' (f x)) (m : M) x :\n    tensorAction _ m g' (periodTensorMap B B' f x) =\n  periodTensorMap B _ f (tensorAction B m g x) := by induction x <;> simp_all"};

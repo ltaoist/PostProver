@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4709"] = {"file": "Lib/General/NumberTheory/QuadFieldSplitting.lean", "line": 69, "text": "lemma chiK_cases (d p : ℕ) [hp : Fact p.Prime] [Fact d.Prime] :\n    p = d ∧ chiK d p = 0 ∨ p ≠ d ∧ (chiK d p = 1 ∨ chiK d p = -1) := by\n  simp [chiK, quadraticCharFun]; grind [prime_ne_zero, natCast_self d]"};

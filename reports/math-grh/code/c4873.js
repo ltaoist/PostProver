@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4873"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 208, "text": "/-- The inverse μ of the constant function 1 for the induction product; μ(g) is the Möbius\nfunction μ(0, V) of the lattice of g-stable subspaces of V. -/\nabbrev Hall.moebius : Hall k := constOne"};

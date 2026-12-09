@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7804"] = {"file": "Lib/Weil/Unramified/HeckeGL.lean", "line": 139, "text": "lemma finrank_residueKer : finrank (ResField w) (residueKer g.1) = j :=\n  (basicCosetRep_spec _).elim fun h ↦ by\n  erw [← mul_inv_mem_Kw_iff h hg, mem_intGL_iff_det]; simp_all [basicDoubleCoset, inv_mul_eq_one₀]"};

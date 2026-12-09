@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c805"] = {"file": "Nc/Cross/Count.lean", "line": 38, "text": "theorem glueSet_injective {k : ℕ} : Function.Injective (glueSet k) := by\r\n  intro I I' h\r\n  funext r\r\n  ext i\r\n  rw [← mem_glueSet I r i, h, mem_glueSet]"};

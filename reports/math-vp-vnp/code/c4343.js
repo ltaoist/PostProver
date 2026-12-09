@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4343"] = {"file": "Paper/Lengths.lean", "line": 26, "text": "theorem rankMean_nonneg {k : ℕ} (f : Mt k → ℝ) (r : ℕ) : 0 ≤ rankMean f r :=\r\n  div_nonneg (sum_nonneg fun _ _ => sq_nonneg _) (Nat.cast_nonneg _)"};

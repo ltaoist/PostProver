@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7817"] = {"file": "Lib/Weil/Unramified/HeckeTransfer.lean", "line": 39, "text": "@[simp] lemma HeckeChar.norm_atUnif (χ : HeckeChar E) w : ‖χ.atUnif w‖ = 1 := Circle.norm_coe _"};

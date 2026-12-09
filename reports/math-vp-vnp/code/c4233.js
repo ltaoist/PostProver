@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4233"] = {"file": "Paper/Groups.lean", "line": 19, "text": "/-- The constant κ_n of the first estimate. -/\r\nnoncomputable def kappa (μ : ℕ) (s : ℝ) (n : ℕ) : ℝ := 18 * Nat.clog 2 n * grow μ s (2 ^ Nat.clog 2 n)"};

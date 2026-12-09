@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c105"] = {"file": "NS1/ApproxRound.lean", "line": 129, "text": "/-- A round: guess budgets with `g`, form the plain instance of `p`, cut it with `G`, apply `F` to (`c`, pieces). -/\r\ndef stepA (F : Fm) (c G p : Tree) (g : Fm) : Fm := app F.code (.cons (.quote c) (app G (ZE (.quote p) g)))"};

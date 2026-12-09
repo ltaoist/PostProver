@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5897"] = {"file": "Lib/PadicHodge/WachKisin/KummerChartExists.lean", "line": 52, "text": "lemma wittToQpBar_injective : Function.Injective (@wittToQpBar p _ 𝔣) := .of_ker _\n  (Ideal.eq_bot_of_liesOver_bot ℤ_[p] (.comap _ ⊥)).le"};

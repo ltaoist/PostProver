@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4374"] = {"file": "Paper/Means.lean", "line": 180, "text": "/-- \"∂p = 2N(p) − N(p−a) − N(p−b)\". The paper's ∂′q = 2N(q) − N(q−a) − N(q+b) is the same with −b for b. -/\r\ndef meansDiff (N : ℤ × ℤ → ℝ) (a b p : ℤ × ℤ) : ℝ := 2 * N p - N (p - a) - N (p - b)"};

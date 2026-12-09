@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8156"] = {"file": "New/Data/Different.lean", "line": 192, "text": "/-- For every natural number s, the power 2^(s+1) divides N₁ = 3^c 2^s N₀. -/\nlemma Parameters.two_pow_dvd_N₁ : 2 ^ (s + 1) ∣ P.N₁ s := by grind [Parameters, towerDeg,\n  mul_dvd_mul, dvd_mul_left]"};

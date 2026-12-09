@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1207"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 294, "text": "theorem size_dt (d : Fin D) : (C.dt d).size ≤ 4 * Lc + 1 := size_bits (H.dc d)"};

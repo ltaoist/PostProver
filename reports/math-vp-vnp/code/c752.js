@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c752"] = {"file": "Nc/Cat/Mean.lean", "line": 86, "text": "/-- The mean of a bounded function over large windows. -/\r\nnoncomputable def mean (f : Fn) : ℝ := limUnder (hyperfilter ℕ : Filter ℕ) fun n => avg n (f n)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1714"] = {"file": "Nc/Grp/GroupProg.lean", "line": 26, "text": "theorem le_foldl_bval (w : List Bool) (a : ℕ) : a ≤ w.foldl (fun a b => 2 * a + b.toNat) a := by\r\n  induction w generalizing a with\r\n  | nil => exact le_rfl\r\n  | cons b w ih => exact le_trans (by omega) (ih (2 * a + b.toNat))"};

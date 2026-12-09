@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7125"] = {"file": "Lib/Weil/DualPair/Lift.lean", "line": 64, "text": "lemma isModerate φ h : S.IsModerate (K.θ <| K.ω ⟨·, h⟩ φ) :=\n  ⟨_, _, (by simpa using K.swap.moderate_growth.choose_spec.choose_spec h · φ)⟩"};

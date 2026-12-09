@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1768"] = {"file": "Lib/ClassField/Places/ProfiniteGalois.lean", "line": 46, "text": "/-- For x in Ω and any property P, the set of g in Γ such that gx has P is closed. -/\nlemma isClosed_setOf_smul x (P : Ω → _) : IsClosed {g : Γ | P (g • x)} :=\n  ⟨isLocallyConstant_smul x Pᶜ⟩"};

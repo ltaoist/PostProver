@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c604"] = {"file": "Nc/Acc/Prog.lean", "line": 93, "text": "/-- The tree of pairs. -/\r\ndef pairTree (m : ℕ) (z : Tree) : Tree := (listT (pairL^[m] (wordT lt0 lt1 z ++ [lt2]))).hd"};

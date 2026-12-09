@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1127"] = {"file": "Lib/CM/Sigma/PadicSeriesDefs.lean", "line": 100, "text": "lemma eq_of_taylorAtZero_eq : Differentiable ℂ f → Differentiable ℂ g → taylorAtZero f =\n  taylorAtZero g → f = g := by\n  simp_all [funext_iff, ← taylorSeries_eq_of_entire' 0, inv_mul_eq_div, ← coeff_taylorAtZero]"};

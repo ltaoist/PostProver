@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6988"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 289, "text": "/-- For characters a, b of [U(1)], the complex character (g, h) ↦ a(det h) b(det g)⁻¹ of G(s) ×\nG(s′). -/\ndef pairChar : G E s × G E s' →* ℂ :=\n  Circle.coeHom.comp ((b⁻¹.1.1.comp G.det).coprod (a.1.1.comp G.det))"};

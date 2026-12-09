@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1840"] = {"file": "Nc/Grp/Put.lean", "line": 84, "text": "/-- One key. -/\r\ndef putOne (ub : ℕ) (k : List Bool) (s : List Bool × Tree) : List (A × (List Bool × Tree)) :=\r\n  if s.1 = [] then [] else [(1, (s.1.drop ub, tset k (ofBits (padTake ub s.1)) s.2))]"};

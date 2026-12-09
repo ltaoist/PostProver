@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2029"] = {"file": "Nc/Grp/SumSim.lean", "line": 113, "text": "theorem chOf_injective : Function.Injective (chOf (S := S)) := by\r\n  rintro (⟨s, b⟩ | ⟨u⟩) (⟨s', b'⟩ | ⟨u'⟩) h\r\n  · simp only [chOf, Prod.mk.injEq, Option.some.injEq] at h\r\n    rw [h.1, h.2]\r\n  · simp [chOf] at h\r\n  · simp [chOf] at h\r\n  · rfl"};

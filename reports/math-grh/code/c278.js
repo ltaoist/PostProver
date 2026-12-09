@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c278"] = {"file": "Lib/Adelic/Adeles/MatrixApprox.lean", "line": 35, "text": "lemma denseRange_Φ : DenseRange (.pi Φ : E →+* _) :=\n  (MapsTo.closure (by aesop) continuous_fst <| strong_approximation univ_nonempty ⟨·, 0⟩)"};

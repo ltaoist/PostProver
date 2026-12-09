@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4151"] = {"file": "Lib/General/Groups/CentralProjections.lean", "line": 15, "text": "lemma asAlgebraHom_eq_sum (σ : Representation ℂ H V) {e : ℂ[H]} [Fintype H] :\n    σ.asAlgebraHom e = ∑ s, e.coeff s • σ s := Finsupp.sum_fintype _ _ (by simp)"};

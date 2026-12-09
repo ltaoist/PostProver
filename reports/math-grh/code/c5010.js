@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5010"] = {"file": "Lib/LocalGL/TraceFormula/ChangingSigns.lean", "line": 62, "text": "lemma eval_interpolate_univ_node (r : n ↪ ℂ) f i :\n    (interpolate univ r f).eval (r i) = f i := eval_interpolate_at_node _ r.2.injOn (by simp)"};

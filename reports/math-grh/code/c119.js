@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c119"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 79, "text": "/-- The ring homomorphism sending a finite adele to its component in E_w. -/\ndef evalAt : 𝔸f E →+* LocField w := evalRingHom (fun v ↦ LocField v) w"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c880"] = {"file": "Nc/Cut/Blocks.lean", "line": 86, "text": "theorem emit_append (o₁ o₂ : List (Letter S J Γ)) (z : Ch S J) : emit (o₁ ++ o₂) z = emit o₁ z ++ emit o₂ z := by\r\n  simp [emit, List.reduceOption_append, proj_append]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8574"] = {"file": "New/Exchange/SquareLawFourier.lean", "line": 84, "text": "/-- The bijection a⊕(n⊕b) → n⊕(a⊕b) that exchanges the first two summands. -/\ndef swapFirstTwo : a ⊕ n ⊕ b ≃ n ⊕ a ⊕ b := (sumAssoc ..).symm.trans\n    (((sumComm ..).sumCongr (.refl _)).trans (sumAssoc ..))"};

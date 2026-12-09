@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4730"] = {"file": "Lib/General/NumberTheory/UpsilonValues.lean", "line": 89, "text": "lemma _root_.upsilon_toAdele : υ.1 (x.map (toAdele (E := E)) : (𝔸 E)ˣ) = 1 := υ.2 _ ⟨x, rfl⟩"};

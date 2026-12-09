@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7826"] = {"file": "Lib/Weil/Unramified/SphericalHecke.lean", "line": 28, "text": "/-- For a representation π of G_f, the vectors spherical at w: those fixed by all elements of K₀\nwhose components away from w and w̄ are 1. -/\nnoncomputable abbrev sphericalAt w := levelSpace π (maxCompactAt n w)"};

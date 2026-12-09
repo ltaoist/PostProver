@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9596"] = {"file": "New/Rows/LineCoordinates.lean", "line": 31, "text": "/-- The index set with 2m + m elements, in two blocks, of the space of signature (2m, m) on which\n`carrierForm` lives. -/\nabbrev CarrierIndex {P : Parameters} (D : Data P) := Fin (2 * D.m) ⊕ Fin D.m"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8192"] = {"file": "New/Data/Magnitudes.lean", "line": 29, "text": "/-- The number m of the data is even. -/\nlemma m_even : Even D.m := by grind [D.m_pow]"};

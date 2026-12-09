@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7794"] = {"file": "Lib/Weil/Unramified/HeckeGL.lean", "line": 70, "text": "@[simp] lemma residueOrZero_eq_zero {x : LocField w} : residueOrZero x = 0 ↔ v x ≠ 1 := by\n  fun_cases residueOrZero x; erw [residue_eq_iff_valuation_sub_lt_one]; simp; all_goals grind"};

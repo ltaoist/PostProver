@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3404"] = {"file": "Nc/Uni/CmpU.lean", "line": 205, "text": "/-- Dimension of the comparison. -/\r\ndef dimCm (k : ℕ) : ℕ := (3 + (k * 3 + 1) + 3) +\r\n  ((((9 + (k * 3 + 1) + (3 + (k * 3 + 1) + 3)) + (6 + 3 + (k * 5 + 1) + 5)) + 1) + (6 + (k * 3 + 1) + 3))"};

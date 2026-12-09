@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3769"] = {"file": "Lib/General/Algebra/RingActions.lean", "line": 74, "text": "lemma isAdicComplete : IsAdicComplete (span {(π : type_of% x)}) (type_of% x) := by\n  simpa using isAdicComplete_self (span {π}) ⟨{π}, by simp⟩"};

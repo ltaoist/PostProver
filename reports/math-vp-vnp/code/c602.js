@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c602"] = {"file": "Nc/Acc/Prog.lean", "line": 84, "text": "/-- The tree of pairs of the letters of the word of the argument. -/\r\ndef treeF (m : ℕ) : Fm := .hd (pairsF m (app (wordB lt0 lt1).code\r\n  (.cons (.quote (wordB lt0 lt1).code) (.cons .id (.quote (listT [lt2]))))))"};

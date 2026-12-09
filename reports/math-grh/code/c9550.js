@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9550"] = {"file": "New/Rows/ComparisonForms.lean", "line": 30, "text": "/-- The space of tables: families of coordinate vectors of weight k⁻ on V°, indexed by a choice\nin `Data.MemberIndex` and a class of the principal level ϖ². -/\nabbrev Data.Tables := PiLp 2 fun _ : MemberIndex j × D.SmallClasses ↦ SmallFormValues j"};

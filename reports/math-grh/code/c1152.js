@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1152"] = {"file": "Lib/CM/Sigma/SigmaFunction.lean", "line": 148, "text": "/-- The sigma function of L: a chosen odd theta function for the lattice, the form H and the\nmultiplier `sigmaSign`, with derivative 1 at 0. -/\nnoncomputable def PeriodPair.σ L := (@exists_sigma L).choose"};

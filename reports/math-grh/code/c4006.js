@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4006"] = {"file": "Lib/General/Geometry/PointFunctions.lean", "line": 20, "text": "lemma LineBundle.exists_landsIn t : ∃ i,\n  @LandsIn Y (Spec B) t (M.opens i) := by simp [landsIn_iff_mem, ← mem_iSup, M.3]"};

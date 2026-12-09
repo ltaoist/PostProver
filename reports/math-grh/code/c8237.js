@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8237"] = {"file": "New/Data/WeilDataOfE.lean", "line": 94, "text": "lemma natCast_notMem_sq : ↑p ∉ w.1 ^ 2 := hc ∘ (w.natCast_mem_iff_dvd hw).1 ∘\n  (le_of_dvd · cycloConductor_mem_different) ∘ dvd_differentIdeal_of_mem_sq"};

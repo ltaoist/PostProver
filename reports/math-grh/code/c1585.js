@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1585"] = {"file": "Lib/ClassField/Places/AdeleNorm.lean", "line": 118, "text": "/-- For an extension L/K of number fields, the algebra norm from the finite adeles of L to the\nfinite adeles of K, as a multiplicative map. -/\nnoncomputable abbrev adeleNorm := norm (S := 𝔸f L) (𝔸f K')"};

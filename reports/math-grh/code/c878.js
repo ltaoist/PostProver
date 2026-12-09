@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c878"] = {"file": "Lib/Adelic/Witt/FrameAction.lean", "line": 97, "text": "lemma HasLeftInv.of_ker_le_bot : X.mulVecLin.ker ≤ ⊥ → HasLeftInv X := by\n  simpa using exists_mul_add_mul_eq (y := diagonal 0) (x := X)"};

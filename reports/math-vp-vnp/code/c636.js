@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c636"] = {"file": "Nc/Acc/Trie.lean", "line": 164, "text": "/-- Reading along a path. -/\r\ndef look : List Bool → Tree → Tree\r\n  | [], t => t\r\n  | true :: p, t => look p t.tl\r\n  | false :: p, t => look p t.hd"};

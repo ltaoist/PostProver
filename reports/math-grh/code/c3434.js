@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3434"] = {"file": "Lib/GaloisRep/BaseChange/BaseChangePlaces.lean", "line": 161, "text": "lemma adeleMap_pow_finrank_eq_one [IsGalois E E'] : adeleMap (σ : E' →+* E') ^ finrank E\n  E' = 1 := by ext; simp [adeleMap_gal_pow, ← card_aut_eq_finrank]; erw [adeleMap_id]"};

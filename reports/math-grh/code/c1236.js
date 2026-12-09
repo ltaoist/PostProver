@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1236"] = {"file": "Lib/ClassField/GaloisCohomology/DiscreteUnits.lean", "line": 238, "text": "lemma _root_.DiscreteUnits.exists_nsmul [IsAlgClosed Ω] {n} (hn : n ≠ 0) : ∃ y, n • y = x :=\n  (IsAlgClosed.exists_pow_nat_eq _ hn.pos).rec (⟨.ofPow _ · hn ·, DiscreteUnits.ext ‹_›⟩)"};

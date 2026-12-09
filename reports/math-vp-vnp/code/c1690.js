@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1690"] = {"file": "Nc/Grp/Facts.lean", "line": 47, "text": "/-- All weights are 1. -/\r\ndef Ones (l : List (A × α)) : Prop := ∀ p ∈ l, p.1 = 1"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1728"] = {"file": "Lib/ClassField/Places/LocalFrobenius.lean", "line": 72, "text": "lemma exists_isUniformiser (L : IsLocalGalois Γ k A) : ∃ π : kˣ, IsUniformiser A π.1 := have := L.5\n  this.exists_irreducible.rec (⟨.mk0 · (by aesop), isUniformiser_iff_irreducible.2 ⟨_, ·⟩⟩)"};

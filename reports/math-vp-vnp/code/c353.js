@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c353"] = {"file": "NS1/Lists.lean", "line": 435, "text": "/-- Write a value: `p` gives the path, `v` the value, `t` the trie. -/\r\ndef setF (p v t : Fm) : Fm := app setB.code (.cons (.quote setB.code) (.cons p (.cons v t)))"};

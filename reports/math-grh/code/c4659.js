@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4659"] = {"file": "Lib/General/Measure/SubgroupIntegral.lean", "line": 53, "text": "lemma setIntegral_add_mem (F : V → X) {m} : m ∈ M → ∫ x in M, F (m + x) ∂ν = ∫ x in M, F x ∂ν := by\n    simp_all [← (measurePreserving_add_left ..).setIntegral_image_emb\n  (measurableEmbedding_addLeft m), preimage, add_mem_cancel_left]"};

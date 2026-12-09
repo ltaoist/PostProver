@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c803"] = {"file": "Nc/Cross/Count.lean", "line": 19, "text": "/-- Glue `k` sets along the residues modulo `k`. -/\r\ndef glueSet (k : ℕ) (I : Fin k → Finset ℕ) : Finset ℕ :=\r\n  univ.biUnion fun r => (I r).image fun i => k * i + r"};

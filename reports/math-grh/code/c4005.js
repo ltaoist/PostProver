@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4005"] = {"file": "Lib/General/Geometry/PointFunctions.lean", "line": 17, "text": "lemma landsIn_iff_mem : LandsIn z U ↔ z (closedPoint B) ∈ U :=\n  top_le_iff.trans closed_point_mem_iff.symm"};

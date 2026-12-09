@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8152"] = {"file": "New/Data/Different.lean", "line": 178, "text": "/-- The chosen element ζ of E is a primitive root of unity of order N₁ = 3^c 2^s N₀, where 3^c\n2^s = `towerDeg` s. -/\nlemma Parameters.isPrimitiveRoot_zeta : IsPrimitiveRoot (P.ζ s) (P.N₁ s) :=\n  IsCyclotomicExtension.zeta_spec .."};

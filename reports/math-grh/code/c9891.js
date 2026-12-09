@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9891"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 197, "text": "/-- A twist: a tame character (`Data.TameChar`) whose tame part is non-trivial at every place of\nits set Q. -/\nstructure Twist extends D.TameChar where psi_ne_one : ∀ w ∈ Q, ψ w ≠ 1"};

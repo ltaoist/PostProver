@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6949"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 115, "text": "/-- The theta functional of V: the bounded functional `Space.rawTheta` composed with the\nHeisenberg operator ϱ(0), which is the identity. -/\ndef θ := V.rawTheta ∘L V.ϱ 0"};

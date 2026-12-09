@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4213"] = {"file": "Paper/Gauges.lean", "line": 192, "text": "/-- Proof of Proposition prop:gauge: r ≤ p. -/\r\ntheorem prop_gauge_radius_le (h : IsPre D p) (t : M) : sInf (rad p t) ≤ p t :=\r\n  le_of_forall_pos_le_add fun _ hδ => csInf_le (rad_bdd p t) (h.mem_rad t hδ)"};

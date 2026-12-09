@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c830"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 192, "text": "lemma isOpen_Kf : (Kf E n).IsOpen := (isOpen_intGL isOpen_Ô).preimage_val"};

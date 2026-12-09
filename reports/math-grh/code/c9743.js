@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9743"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 275, "text": "/-- The determinant of the columns j of the complex matrix η stacked over the n′×n variable\nmatrix at τ. -/\ndef stackedDet := (((η.map C).fromRows (of fun a b ↦ X (τ, a, b))).submatrix id j).det"};

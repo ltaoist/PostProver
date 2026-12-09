@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5495"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 177, "text": "@[simp] lemma frobEnd_algebraMap [Algebra S A] [SMulDistribClass FrobGal S A] (x : S) :\n    frobEnd (x : A) = frobEnd x := smul_algebraMap_eq_algebraMap_smul .."};

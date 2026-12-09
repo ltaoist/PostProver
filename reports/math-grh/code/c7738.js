@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7738"] = {"file": "Lib/Weil/Periods/FiniteBesselGroup.lean", "line": 31, "text": "/-- For weights d on the target basis and an index pair (b,a), the integer d(b) minus the grade\nof a in Y. -/\nabbrev Grading.mapDegree (r : _ × _) := d r.1 - Y.gradeOf r.2"};

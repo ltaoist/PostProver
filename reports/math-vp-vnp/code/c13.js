@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c13"] = {"file": "NS1/Accel.lean", "line": 133, "text": "theorem val_plain {κ : List Bool → R} {l : List (Run A)} (h : ∀ r ∈ l, r.bill = []) :\r\n    val κ l = algebraMap A R (pval l) := by\r\n  rw [val, pval, map_list_sum, List.map_map]\r\n  congr 1\r\n  refine List.map_congr_left fun r hr => ?_\r\n  simp [wt, h r hr]"};

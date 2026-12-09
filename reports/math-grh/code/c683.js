@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c683"] = {"file": "Lib/Adelic/Reduction/MinkowskiSecond.lean", "line": 130, "text": "lemma ideleAbs_det_mkAdelicGL a (b : GL n (𝔸f E)) : ideleAbs (mkAdelicGL (a, b)).det =\n  (∏ w, ‖(a w).1.det‖ ^ 2) * finIdeleAbs b.det := by simp [finIdeleAbs, ideleAbs, det_apply]"};

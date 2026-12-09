@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3517"] = {"file": "Nc/Uni/Prog.lean", "line": 22, "text": "/-- A word of bits, ended. -/\r\ndef bw (w : List Bool) : List (Sy M K) := w.map .bit ++ [.semi]"};

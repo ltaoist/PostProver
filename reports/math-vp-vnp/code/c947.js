@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c947"] = {"file": "Nc/Cut/StartA.lean", "line": 55, "text": "theorem length_parts_le {K : ℕ} (ℓ : ℕ) (u : List Γ) (κ : Fin K) : (parts ℓ u κ).length ≤ ℓ := by\r\n  simp [parts]"};

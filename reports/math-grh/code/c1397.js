@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1397"] = {"file": "Lib/ClassField/HeckeCharacter/LevelModulus.lean", "line": 34, "text": "/-- A chosen lift of g ∈ GL_n(O_E/𝔪) to K₀, with component 1 outside the places dividing 𝔪 and their\nconjugates. -/\nnoncomputable def liftMod (g : GL n 𝔪.ResRing) := (exists_reductionK₀_eq g).choose"};

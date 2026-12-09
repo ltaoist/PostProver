@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8257"] = {"file": "New/Data/WeilDataOfE.lean", "line": 219, "text": "lemma Parameters.N₁_mul_α_mem : P.N₁ s * (P.α s).1 ∈ Ô _ := by simp_all [field, apply_ite,\n  ite_apply, by simpa using congr(($((@relDifferentGen_dvd_N₁ P s).choose_spec).val : 𝔸f (P.E s)))]"};

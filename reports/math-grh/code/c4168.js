@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4168"] = {"file": "Lib/General/Groups/CompactMean.lean", "line": 64, "text": "lemma compactMean_mem_levelSpace x : compactMean ρ H x ∈ levelSpace ρ H := by simp"};

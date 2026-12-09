@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8105"] = {"file": "New/Data/ChosenPlaceLevels.lean", "line": 17, "text": "/-- A chosen bijection from the infinite places of E to the chosen places above g_i. -/\ndef chosenEquiv : D.Φ ≃ D.ChosenPlace i :=\n  (Parameters.nonempty_infinitePlace_equiv_finPlace (g_modEq_one ..) D.exists_cofactor).some"};

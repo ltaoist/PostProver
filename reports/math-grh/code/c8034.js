@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8034"] = {"file": "New/Curve/LiveSum.lean", "line": 22, "text": "/-- The forced divisibility F(p) = ∑_σ ask_p(w(σ), σ), the sum over infinite places σ, with w =\n`Data.nominalWeight`. -/\ndef forcedPart := ∑ σ, D.localAsk p (D.nominalWeight σ) σ"};

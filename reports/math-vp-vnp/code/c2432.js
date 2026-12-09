@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2432"] = {"file": "Nc/Sort/RunVal.lean", "line": 22, "text": "/-- The run puts the same word on both sides of every tape, and the inputs are u. -/\r\ndef Mt (em : X → Ch S J → List Γ) (u : J → List Γ) (x : X) : Prop :=\r\n  (∀ s, em x (.tp s false) = em x (.tp s true)) ∧ ∀ j, em x (.inp j) = u j"};

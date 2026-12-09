@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6735"] = {"file": "Lib/SiegelWeil/Tower/ConstantTerm.lean", "line": 47, "text": "lemma constTermAt_zero f : constTermAt A 0 f = θ _ (A.sourceTerm V 0 f) := by simp [constTermAt]"};

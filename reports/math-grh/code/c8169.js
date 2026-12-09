@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8169"] = {"file": "New/Data/Different.lean", "line": 267, "text": "/-- The image of c₀ = (1+√−d)/2 under the inclusion of the ring of integers of K into that of E. -/\nabbrev c₀InE P s : 𝓞 (E P s) := c₀ P.d"};

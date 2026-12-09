@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7793"] = {"file": "Lib/Weil/Unramified/HeckeGL.lean", "line": 68, "text": "lemma residueOrZero_coe y : residueOrZero y.1 = residue (LocInt w) y := dite_eq_left y.2"};

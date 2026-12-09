@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3653"] = {"file": "Nc/Uni/SpecU2.lean", "line": 81, "text": "theorem toNB_val (w : List (Sy M K)) (h : Sy.bar ∉ w) : (toNB w h).map Subtype.val = w := by\r\n  rw [toNB, List.attachWith_map_subtype_val]"};

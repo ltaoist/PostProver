@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3187"] = {"file": "Lib/DiscreteSeries/Theta/OscillatorDefs.lean", "line": 40, "text": "lemma swap_swap : T.swap.swap = T := by simp [swap]; rfl"};

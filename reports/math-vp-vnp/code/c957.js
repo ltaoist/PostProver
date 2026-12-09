@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c957"] = {"file": "Nc/Cut/StartB.lean", "line": 23, "text": "theorem ite_sum {ι M : Type*} [AddCommMonoid M] (c : Prop) [Decidable c] (s : Finset ι) (f : ι → M) :\r\n    (if c then ∑ i ∈ s, f i else 0) = ∑ i ∈ s, if c then f i else 0 := by\r\n  split_ifs <;> simp"};

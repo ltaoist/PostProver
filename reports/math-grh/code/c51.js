@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c51"] = {"file": "Lib/Adelic/Adeles/AdeleSelfDual.lean", "line": 20, "text": "lemma stdAddChar_half {E : Type _} [Field E] [CMType E]\n    x : stdAddChar E (toAdele 2⁻¹ * (x + star x)) =\n  stdAddChar E x := by simp [stdAddChar, ψf_half, -mul_add, ← two_mul, map_ofNat]"};

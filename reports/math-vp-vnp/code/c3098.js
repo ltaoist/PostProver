@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3098"] = {"file": "Nc/Tow/Tree.lean", "line": 64, "text": "/-- Units between a chamber and its parent. -/\r\ndef fb (j : ℕ) (c : T.X j) : ℕ := T.bet (Lf j) c"};

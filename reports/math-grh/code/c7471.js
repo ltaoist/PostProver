@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7471"] = {"file": "Lib/Weil/Lift/Staircase.lean", "line": 140, "text": "lemma isSchwartzBruhat_residueDatum (hw : ∀ i j, star (w i) ≠ w j) :\n  IsSchwartzBruhat (Set.range w) (residueDatum w f) := (exists_modulus_places_eq hw).rec fun _ ⟨h,\n  _⟩ ↦ h ▸ liftFn_eq_residueDatum h f ▸ isSchwartzBruhat_liftFn .."};

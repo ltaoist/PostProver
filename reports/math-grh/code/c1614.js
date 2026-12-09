@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1614"] = {"file": "Lib/ClassField/Places/CyclotomicCharacter.lean", "line": 29, "text": "instance isClosed_inertiaGroup : IsClosed (inertiaGroup Γ A : Set Γ) := isClosed_decompGroup.and\n    (Set.ofPred_forall _ ▸ isClosed_iInter (isClosed_setOf_smul · (_ → · - _ ∈ A.nonunits)))"};

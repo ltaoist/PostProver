@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7068"] = {"file": "Lib/Weil/Construction/WeilOperators.lean", "line": 21, "text": "/-- For an action B with any cocycle c and multiplier Δ, and g in G, the bounded operator v ↦\nΔ(g) ∫ v(y) ρ(gy)vac dμ(y) on the reproducing space. -/\ndef weilOp := B.Δ g • (heisRep.moveBy B g).integrated.flip vacElem"};

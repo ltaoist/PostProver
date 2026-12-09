@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c410"] = {"file": "NS1/Machine.lean", "line": 358, "text": "/-- `let`: apply `body` to the value of `e`. -/\r\ndef lett (e body : Fm) : Fm := .run (.quote body.code) e"};

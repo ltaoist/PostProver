@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3289"] = {"file": "Nc/Tower/Ring.lean", "line": 81, "text": "/-- Reduction modulo s^m. -/\r\nnoncomputable def red (m : ℕ) : R (m + 1) →+* R m :=\r\n  liftR (mkR m) (by rw [mkR_eq_zero]; exact pow_dvd_pow X (Nat.le_succ m))"};

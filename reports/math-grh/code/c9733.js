@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9733"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 212, "text": "/-- The reduction homomorphism from the ring R₁ modulo M²Q to the ring R₀ modulo M². -/\nabbrev reduceToR₀ : (S.levelModulus 2).ResRing →+* S.chosenModulusSq.ResRing :=\n  factor levelModulus_ideal_le"};

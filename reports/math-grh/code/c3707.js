@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3707"] = {"file": "Lib/General/Algebra/FittingDuality.lean", "line": 97, "text": "lemma mem_obeying_cocycleRels [Mul Γ] {ρ : Γ → Matrix n n O} : c ∈ obeying (cocycleRels ρ) B ↔ ∀ g\n  h, c (g * h) = c g + ρ g • c h := by aesop (add simp [obeying, cocycleRels, sub_eq_iff_eq_add'])"};

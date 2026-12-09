@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3061"] = {"file": "Lib/DiscreteSeries/Holomorphic/HolomorphicExtension.lean", "line": 30, "text": "lemma lowerLiePart_mem_unitaryLie c Z : lowerLiePart ε ε' o c Z ∈ unitaryLie (signMatrix ε) :=\n  ext (by simp [lowerLiePart, signMatrix]; ring; norm_cast; simp)"};

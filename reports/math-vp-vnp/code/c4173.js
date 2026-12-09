@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4173"] = {"file": "Paper/Flat.lean", "line": 52, "text": "/-- The weight x_{a,ρ} of the clause σ_a = ρ. -/\r\nnoncomputable def fklWt (F : Type) [Field F] {k ℓ : ℕ} (κ : Val k ℓ) : MvPolynomial (Fin k × Ix k ℓ) F := X κ.1"};

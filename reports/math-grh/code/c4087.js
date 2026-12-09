@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4087"] = {"file": "Lib/General/Geometry/ReducedClosure.lean", "line": 12, "text": "/-- For a ring homomorphism φ from ι to κ, the induced morphism of schemes from Spec κ to Spec ι. -/\nnoncomputable abbrev specMap [CommRing ι] [CommRing κ] (φ : ι →+* κ) :=\n  Spec.map (CommRingCat.ofHom φ)"};

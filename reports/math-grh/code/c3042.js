@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3042"] = {"file": "Lib/DiscreteSeries/Haar/SkewCoordinates.lean", "line": 20, "text": "lemma exists_U_coe_eq : xᴴ * J * x = J → ∃ g : U J, g = x := (⟨U.of isUnit x ·, rfl⟩)"};

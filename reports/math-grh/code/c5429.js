@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5429"] = {"file": "Lib/PadicHodge/Crystalline/RegularityFrobenius.lean", "line": 158, "text": "lemma commute_coefEnd_linearFrob a : Commute (coefEnd R T a) (linearFrob ρ s m) :=\n  ext (baseChange_linearFrob h hs h _ (by simp))"};

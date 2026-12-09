@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2971"] = {"file": "Nc/Tow/Plan.lean", "line": 53, "text": "/-- The number of a slot among those of its pair. -/\r\nnoncomputable def su (d : FL.Di) (e : (FL.L d).Sl) : ℕ :=\r\n  rk (fun e => (Fintype.equivFin (FL.L d).Sl e).1) (pr FL d) univ e"};

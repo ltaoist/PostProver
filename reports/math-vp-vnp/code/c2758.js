@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2758"] = {"file": "Nc/Tow/Flow.lean", "line": 210, "text": "theorem edgeO_time (e : Option (T.Ed 0)) : 2 * m ≤ tgTime (edgeO T e : Tg T m AA) := by\r\n  cases e\r\n  · simp only [edgeO, tgTime, tend]; omega\r\n  · simp [edgeO, tgTime]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4699"] = {"file": "Lib/General/NumberTheory/QuadFieldSplitting.lean", "line": 15, "text": "lemma FinPlace.exists_natCast_mem : ∃ w : FinPlace F, ↑p ∈ w.1 :=\n  (span {(p : ℤ)}).nonempty_primesOver (S := 𝓞 F).elim\n  fun ⟨P, i, ⟨e⟩⟩ ↦ ⟨⟨P, i, (by simp [·, NeZero.ne] at e)⟩, by simpa using e.le⟩"};

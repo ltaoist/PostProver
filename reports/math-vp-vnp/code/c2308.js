@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2308"] = {"file": "Nc/RunMn.lean", "line": 26, "text": "/-- At most one letter at each place; at each place a letter, or the end mark before. -/\r\nstructure VOk (x : Fin N × Option Γ → Bool)"};

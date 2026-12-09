@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1590"] = {"file": "Nc/G/Move.lean", "line": 152, "text": "theorem length_chString {I : Type} {lam B : ℕ} (lb : I → Fin lam → Bool) (len : I → ℕ) (i : Fin B → I)\r\n    (g : ∀ k, Fin (len (i k)) → Bool) : (chString lb len i g).length = ∑ k, (lam + len (i k)) :=\r\n  length_sideString lb len i g"};

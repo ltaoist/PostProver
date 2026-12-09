@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8193"] = {"file": "New/Data/Magnitudes.lean", "line": 34, "text": "lemma placeClass_of_thick : ∀ σ ∈ D.thick, P.placeClass ⟨_, rfl⟩ σ = -1 :=\n  D.thick_eq_neg_one_mod _ ⟨_, rfl⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4485"] = {"file": "Lib/General/LinearAlgebra/FramedCoefficient.lean", "line": 125, "text": "/-- The function g ↦ ψ_λ(p⁻¹gp) on U(J), for l = 2λ and a frame p with p*Jp = diag(ε). -/\ndef HCParam.psiInFrame (l : HCParam ε) (g : U J) := l.dsCoeff (frameEquiv g)"};

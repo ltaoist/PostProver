@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8056"] = {"file": "New/Curve/PeriodDefs.lean", "line": 36, "text": "/-- A chosen nonzero complex number with the lattice of 𝓔 equal to Ω₀𝓞_K. -/\nnoncomputable def Parameters.Ω₀ (P : Parameters) :=\n  (@QuadField.exists_latticeModule_eq_scaledIdeal P.d _ 1).choose_spec.choose"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3103"] = {"file": "Lib/DiscreteSeries/Rigidity/CasimirBound.lean", "line": 73, "text": "lemma filtration_mono : Monotone (ρ.filtration ε x) := monotone_nat_of_le_succ (by simp!)"};

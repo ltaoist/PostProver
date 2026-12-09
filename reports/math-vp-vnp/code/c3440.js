@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3440"] = {"file": "Nc/Uni/EvThm.lean", "line": 174, "text": "theorem Cc_ge : 40 ≤ Cc supp := by\r\n  unfold Cc\r\n  have : (0 : ℤ) ≤ (Lm supp : ℤ) := Int.natCast_nonneg _\r\n  linarith"};

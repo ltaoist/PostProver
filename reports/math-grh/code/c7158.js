@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7158"] = {"file": "Lib/Weil/DualPair/PairSplitting.lean", "line": 75, "text": "@[simp] lemma vecToMat_matToVec x : @vecToMat m m' R (matToVec x) = x := rfl"};

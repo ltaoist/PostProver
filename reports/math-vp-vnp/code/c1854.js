@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1854"] = {"file": "Nc/Grp/PutDef.lean", "line": 29, "text": "/-- Write several strings. -/\r\ndef putsL (ub : ℕ) : List (List (List Bool)) → List (List Bool) → Tree → List Tree\r\n  | [], _, t => [t]\r\n  | ks :: kss, strs, t => (putL ub ks (strs.headD []) t).flatMap (putsL ub kss strs.tail)"};

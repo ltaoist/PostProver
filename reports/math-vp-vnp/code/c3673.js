@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3673"] = {"file": "Nc/Uni/TopU.lean", "line": 143, "text": "/-- The first state. -/\r\ndef σ0 (z : Tree) : St supp := ⟨.S0, fun _ => 0, [(.N, ![0, 0, 0, 0])], 0, word z⟩"};

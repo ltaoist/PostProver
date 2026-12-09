@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1157"] = {"file": "Lib/CM/Sigma/SigmaFunction.lean", "line": 163, "text": "/-- The sigma function of a period pair L has derivative 1 at 0. -/\n@[simp] lemma deriv_sigma_zero : deriv L.σ 0 = 1 := by grind [σ]"};

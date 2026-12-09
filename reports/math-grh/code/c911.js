@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c911"] = {"file": "Lib/Adelic/Witt/SpaceOperations.lean", "line": 130, "text": "/-- The block diagonal homomorphism U_m(R) × U_n(R) → U_{m+n}(R), (g, h) ↦ diag(g, h), between\nthe unitary groups of identity matrices. -/\nabbrev U.blockSumOne := sum (@fromBlocks_one' m n R _ _)"};

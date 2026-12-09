@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1138"] = {"file": "Lib/CM/Sigma/SigmaFunction.lean", "line": 38, "text": "/-- The area |Im(ω̄₁ω₂)| of the fundamental parallelogram spanned by the periods ω₁, ω₂ of the\nperiod pair L. -/\ndef PeriodPair.area := |(conj L.ω₁ * L.ω₂).im|"};

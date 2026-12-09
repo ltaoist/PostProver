@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c826"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 177, "text": "/-- The subgroup of G_f of elements with component 1 at every place in S (hence, being unitary,\nalso at the conjugate places). -/\ndef Gf.trivialOn := ⨅ w ∈ S, (atPlace (n := n) w).ker"};

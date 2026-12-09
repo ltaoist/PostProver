@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c652"] = {"file": "Lib/Adelic/Reduction/FirstMinimum.lean", "line": 27, "text": "lemma exists_smul_mem_baseLattice ξ : ∃ N ≠ 0, N • ξ ∈ V.baseLattice := by\n  simpa [← nsmul_eq_mul] using exists_forall_mul_mem_Ô _"};

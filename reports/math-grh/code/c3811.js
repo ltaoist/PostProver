@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3811"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 147, "text": "/-- The R-linear map sending a coordinate vector ξ to the polynomial Σ_i ξ_i b_i, where the b_i\nare the basis products of minors `nablaBasis`. -/\nabbrev PolyRep.nablaCombination := Fintype.linearCombination R (nablaBasis R n κ)"};

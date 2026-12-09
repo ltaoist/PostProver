@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PostProver</title>
+<style>
+  :root {
+    --bg: #f5f7fa;
+    --panel: #ffffff;
+    --line: #e5e7eb;
+    --ink: #1f2937;
+    --muted: #6b7280;
+    --accent: #2563eb;
+    --accent-soft: #eef2ff;
+    --warn-bg: #fff7ed;
+    --warn-line: #fed7aa;
+    --warn-ink: #9a3412;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+      "Noto Sans SC", sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+  .hero {
+    background: linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
+    border-bottom: 1px solid var(--line);
+    padding: 40px 0 34px;
+  }
+  .topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+  }
+  .brand {
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .lang {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--panel);
+    padding: 3px 10px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .lang select {
+    font: inherit;
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    padding: 2px 2px;
+    cursor: pointer;
+    outline: none;
+  }
+  .lang select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+  h1 { font-size: 38px; line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.02em; }
+  .lede { margin: 0 0 22px; max-width: 740px; color: var(--muted); font-size: 16px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--panel);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .button:hover { text-decoration: none; border-color: #cbd5e1; }
+  .button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .button.primary:hover { background: #1d4ed8; border-color: #1d4ed8; }
+  main { padding: 34px 0 64px; }
+  section + section { margin-top: 34px; }
+  h2 { font-size: 20px; margin: 0 0 10px; letter-spacing: -0.01em; }
+  .section-note { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
+  .notice {
+    background: var(--warn-bg);
+    border: 1px solid var(--warn-line);
+    border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .notice h2 { color: var(--warn-ink); font-size: 15px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .notice p { margin: 0; color: #7c2d12; font-size: 14px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+  }
+  .grid.main { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px;
+    color: var(--ink);
+    transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+  }
+  .card:hover {
+    text-decoration: none;
+    border-color: #bfdbfe;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, .08);
+    transform: translateY(-2px);
+  }
+  .card.main { padding: 24px; border-color: #bfdbfe; background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%); }
+  .card.main h3 { font-size: 21px; }
+  .card .badge {
+    align-self: flex-start;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #1d4ed8;
+    background: var(--accent-soft);
+    border-radius: 999px;
+    padding: 2px 9px;
+    margin-bottom: 4px;
+  }
+  .card h3 { margin: 0; font-size: 17px; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+  .card p { margin: 0; font-size: 14px; color: var(--ink); }
+  .card .meta { margin-top: 4px; font-size: 12px; color: var(--muted); }
+  .card .open { margin-top: 10px; font-size: 13px; font-weight: 500; color: var(--accent); }
+  .about {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px;
+  }
+  .about p { margin: 0; color: var(--muted); font-size: 14px; }
+  footer { border-top: 1px solid var(--line); padding: 20px 0 40px; color: var(--muted); font-size: 13px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: space-between; }
+  code { background: var(--accent-soft); border-radius: 4px; padding: 1px 4px; font-size: 13px; }
+  @media (max-width: 640px) {
+    h1 { font-size: 30px; }
+    .hero { padding: 28px 0 26px; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="topline">
+      <span class="brand">PostProver</span>
+      <label class="lang">
+        <span data-i18n="language.label">Language</span>
+        <select id="lang-select" aria-label="Language">
+          <option value="en-US">English</option>
+          <option value="zh-CN">中文</option>
+        </select>
+      </label>
+    </div>
+    <h1>PostProver</h1>
+    <p class="lede" data-i18n="hero.lede">An extensible parsing and evaluation pipeline for Lean 4: parse sources, build proof dependency graphs, and render JSON, Markdown and multi-page HTML reports. The main targets are VP ≠ VNP and the Generalized Riemann Hypothesis (GRH).</p>
+    <div class="actions">
+      <a class="button primary" href="https://codeberg.org/ltaoist/PostProver" target="_blank" rel="noopener">
+        <span data-i18n="hero.repo">View source on Codeberg</span>
+      </a>
+      <a class="button" href="./math-vp-vnp/index.html" data-report-link="math-vp-vnp">
+        <span data-i18n="hero.start">Open the VP ≠ VNP report</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="notice" role="note">
+    <h2 data-i18n="notice.title">Project status</h2>
+    <p data-i18n="notice.body">This project is unfinished: the core evaluators are still being refined, and the current output is experimental. Results may be incomplete or inaccurate.</p>
+  </section>
+
+  <section>
+    <h2 data-i18n="main.title">Main reports</h2>
+    <p class="section-note" data-i18n="main.note">VP ≠ VNP and GRH are the main targets of this project.</p>
+    <div class="grid main">
+      <a class="card main" href="./math-vp-vnp/index.html" data-report-link="math-vp-vnp">
+        <span class="badge" data-i18n="badge.main">Main target</span>
+        <h3>vp-vnp</h3>
+        <p data-i18n="report.vp-vnp.desc">VP ≠ VNP: permanent and Hamiltonian lower bounds.</p>
+        <span class="meta" data-i18n="report.vp-vnp.meta">5 theorems · 322 analysis files</span>
+        <span class="open" data-i18n="report.open">Open report →</span>
+      </a>
+      <a class="card main" href="./math-grh/index.html" data-report-link="math-grh">
+        <span class="badge" data-i18n="badge.main">Main target</span>
+        <h3>grh</h3>
+        <p data-i18n="report.grh.desc">The Generalized Riemann Hypothesis for Dirichlet L-functions.</p>
+        <span class="meta" data-i18n="report.grh.meta">5 theorems · 794 analysis files</span>
+        <span class="open" data-i18n="report.open">Open report →</span>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-i18n="other.title">Other reports</h2>
+    <p class="section-note" data-i18n="other.note">Smaller cases used to validate the parsing and report pipeline.</p>
+    <div class="grid">
+      <a class="card" href="./math-primes/index.html" data-report-link="math-primes">
+        <h3>primes</h3>
+        <p data-i18n="report.primes.desc">Classification of primes in (5000, 5020).</p>
+        <span class="meta" data-i18n="report.primes.meta">2 analysis files</span>
+        <span class="open" data-i18n="report.open">Open report →</span>
+      </a>
+      <a class="card" href="./math-pythagoras/index.html" data-report-link="math-pythagoras">
+        <h3>pythagoras</h3>
+        <p data-i18n="report.pythagoras.desc">Pythagorean theorem and its converse.</p>
+        <span class="meta" data-i18n="report.pythagoras.meta">2 analysis files</span>
+        <span class="open" data-i18n="report.open">Open report →</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2 data-i18n="about.title">About the evaluators</h2>
+    <p data-i18n="about.body">The built-in evaluators file_overview, namespaces and proof_chain are under active development: dependencies are a syntax-level approximation, imports are not expanded, no type inference is performed, and external symbols appear as unresolved.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-i18n="footer.note">Reports generated by PostProver · Source hosted on Codeberg</span>
+    <a href="https://codeberg.org/ltaoist/PostProver" target="_blank" rel="noopener">codeberg.org/ltaoist/PostProver</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var messages = {
+    "en-US": {
+      "language.label": "Language",
+      "hero.lede": "An extensible parsing and evaluation pipeline for Lean 4: parse sources, build proof dependency graphs, and render JSON, Markdown and multi-page HTML reports. The main targets are VP ≠ VNP and the Generalized Riemann Hypothesis (GRH).",
+      "hero.repo": "View source on Codeberg",
+      "hero.start": "Open the VP ≠ VNP report",
+      "notice.title": "Project status",
+      "notice.body": "This project is unfinished: the core evaluators are still being refined, and the current output is experimental. Results may be incomplete or inaccurate.",
+      "main.title": "Main reports",
+      "main.note": "VP ≠ VNP and GRH are the main targets of this project.",
+      "badge.main": "Main target",
+      "report.vp-vnp.desc": "VP ≠ VNP: permanent and Hamiltonian lower bounds.",
+      "report.vp-vnp.meta": "5 theorems · 322 analysis files",
+      "report.grh.desc": "The Generalized Riemann Hypothesis for Dirichlet L-functions.",
+      "report.grh.meta": "5 theorems · 794 analysis files",
+      "other.title": "Other reports",
+      "other.note": "Smaller cases used to validate the parsing and report pipeline.",
+      "report.primes.desc": "Classification of primes in (5000, 5020).",
+      "report.primes.meta": "2 analysis files",
+      "report.pythagoras.desc": "Pythagorean theorem and its converse.",
+      "report.pythagoras.meta": "2 analysis files",
+      "report.open": "Open report →",
+      "about.title": "About the evaluators",
+      "about.body": "The built-in evaluators file_overview, namespaces and proof_chain are under active development: dependencies are a syntax-level approximation, imports are not expanded, no type inference is performed, and external symbols appear as unresolved.",
+      "footer.note": "Reports generated by PostProver · Source hosted on Codeberg"
+    },
+    "zh-CN": {
+      "language.label": "语言",
+      "hero.lede": "面向 Lean 4 的可扩展解析与评估流水线：解析源码、构建证明依赖图，并生成 JSON、Markdown 与多页 HTML 报告。本项目的主要目标是 VP ≠ VNP 与广义黎曼假设（GRH）。",
+      "hero.repo": "在 Codeberg 查看源码",
+      "hero.start": "打开 VP ≠ VNP 报告",
+      "notice.title": "项目状态",
+      "notice.body": "这是一个尚未完成的项目：核心评估器仍在完善中，当前输出仅用于实验与预览，结论可能不完整或不准确。",
+      "main.title": "主要报告",
+      "main.note": "VP ≠ VNP 与 GRH 是本项目的主要目标。",
+      "badge.main": "主要目标",
+      "report.vp-vnp.desc": "VP ≠ VNP：永久值与哈密顿量的下界。",
+      "report.vp-vnp.meta": "5 个定理 · 322 个分析文件",
+      "report.grh.desc": "Dirichlet L 函数的广义黎曼假设（GRH）。",
+      "report.grh.meta": "5 个定理 · 794 个分析文件",
+      "other.title": "其他报告",
+      "other.note": "用于校验解析与报告流水线的小型案例。",
+      "report.primes.desc": "区间 (5000, 5020) 内的素数分类。",
+      "report.primes.meta": "2 个分析文件",
+      "report.pythagoras.desc": "勾股定理及其逆定理。",
+      "report.pythagoras.meta": "2 个分析文件",
+      "report.open": "打开报告 →",
+      "about.title": "关于评估器",
+      "about.body": "内置评估器 file_overview、namespaces 与 proof_chain 仍在持续修改：依赖关系是语法级近似，不展开 import、不做类型推导，外部符号会显示为未解析。",
+      "footer.note": "报告由 PostProver 生成 · 源码托管于 Codeberg"
+    }
+  };
+
+  var selector = document.getElementById("lang-select");
+
+  function resolveLanguage() {
+    var match = /[?&]lang=([^&]+)/.exec(location.search);
+    if (match) {
+      try {
+        var requested = decodeURIComponent(match[1]);
+        if (messages[requested]) return requested;
+      } catch (error) {}
+    }
+    try {
+      var stored = localStorage.getItem("postprover.lang");
+      if (messages[stored]) return stored;
+    } catch (error) {}
+    return "en-US";
+  }
+
+  function updateLinks(language) {
+    document.querySelectorAll("[data-report-link]").forEach(function (link) {
+      var base = link.getAttribute("href").split("?")[0];
+      link.setAttribute("href", base + "?lang=" + encodeURIComponent(language));
+    });
+  }
+
+  function apply(language) {
+    if (!messages[language]) language = "en-US";
+    document.documentElement.lang = language;
+    document.title = "PostProver";
+    document.querySelectorAll("[data-i18n]").forEach(function (element) {
+      var text = messages[language][element.getAttribute("data-i18n")];
+      if (text !== undefined) element.textContent = text;
+    });
+    updateLinks(language);
+    if (selector) selector.value = language;
+  }
+
+  selector.addEventListener("change", function () {
+    apply(selector.value);
+    try {
+      localStorage.setItem("postprover.lang", selector.value);
+    } catch (error) {}
+  });
+
+  apply(resolveLanguage());
+})();
+</script>
+</body>
+</html>

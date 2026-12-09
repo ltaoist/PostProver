@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6992"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 26, "text": "lemma heisRep_right_rho : (V.heisRep.right (adelicSum E s)).ρ y =\n  V.ϱ (finVec y) := congr(V.ϱ ($(mul_zero _), _ * y ·))"};

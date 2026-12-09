@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3560"] = {"file": "Nc/Uni/Rules.lean", "line": 27, "text": "/-- The prefixes of the names. -/\r\ndef pre (supp : Finset (List Bool)) : Finset (List Bool) := supp.biUnion fun q => q.inits.toFinset"};

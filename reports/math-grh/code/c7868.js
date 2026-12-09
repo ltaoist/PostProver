@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7868"] = {"file": "Main.lean", "line": 12, "text": "theorem LFunction_eq_zero_re_of_isPrimitive : PrimitiveDirichletLZerosOnLine :=\n  fun N _ χ _ ↦ LFunction_eq_zero_re N χ"};

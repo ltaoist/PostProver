@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9504"] = {"file": "New/RealPlace/Size.lean", "line": 79, "text": "lemma HasMatSize.mulVec : S.HasMatSize i X → v ∈ S.vecsOfSize j →\n  X *ᵥ v ∈ S.vecsOfSize (i + j + 1) := fun h k _ ↦ dotProduct_mem_ofSize (by tauto) k"};

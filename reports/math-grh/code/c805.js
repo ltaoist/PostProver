@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c805"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 92, "text": "@[simp] lemma Gf.coe_mul (g k : Gf E n) : (g * k).1 = g.1 * k.1 := rfl"};

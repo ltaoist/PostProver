@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c43"] = {"file": "NS1/ApproxExtract.lean", "line": 92, "text": "theorem length_expBits (W : ℕ) (e : ℤ) : (expBits W e).length = W :=\r\n  (exists_word (ZMod.val_lt (e : ZMod (2 ^ W)))).choose_spec.1"};

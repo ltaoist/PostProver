@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4767"] = {"file": "Lib/LocalGL/Green/CuspidalFunction.lean", "line": 25, "text": "lemma Hall.simClassOf_eq_of_dim_zero (h : o.dim = 0) : o = simClassOf (0 :\n  Module.End k (Fin 0 → k)) := simClassOf_out o ▸ simClassOf_eq_of_equiv (h ▸ 1) (by subsingleton)"};

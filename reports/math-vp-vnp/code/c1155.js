@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1155"] = {"file": "Nc/Dl/Scr.lean", "line": 83, "text": "/-- The units given in a slot. -/\r\nnoncomputable def slotTm (z : M.Z) (a : Fin (K + K + A')) : Tm :=\r\n  catTm ((G.allIds (K + K) U0 M.N U1).reverse.map fun id =>\r\n    ifTm (C.nm (.slp (tab.kcons z id))) d1 (.c (listT [ofBits (C.key (a, id))])))"};

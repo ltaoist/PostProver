@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3842"] = {"file": "Ov/Core/Spec.lean", "line": 117, "text": "/-- F is at most the number of entries. -/\r\ntheorem le_card [Nonempty I] (t : Ten K I) : F.F t ≤ Fintype.card (∀ p, t.ι p) :=\r\n  F.le_rank (rankLE_card t)"};

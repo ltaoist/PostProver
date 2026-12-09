@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9857"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 35, "text": "/-- The complex conjugate of the element piG ∈ 𝓞_K of norm g₀g₁, as an integer of E; the chosen\nplaces are its prime divisors. -/\nabbrev piGBar := star (algebraMap _ (𝓞 D.E) D.piG)"};

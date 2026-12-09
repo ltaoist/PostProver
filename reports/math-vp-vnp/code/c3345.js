@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3345"] = {"file": "Nc/Tower/Words.lean", "line": 144, "text": "theorem zero_sub_one (h2 : 2 ≤ h) : (0 : Fin h) - 1 = last h := by\r\n  refine Fin.ext ?_\r\n  rw [zero_sub, Fin.val_neg', Fin.val_one', Nat.mod_eq_of_lt (show 1 < h by omega), Nat.mod_eq_of_lt (by omega)]\r\n  rfl"};

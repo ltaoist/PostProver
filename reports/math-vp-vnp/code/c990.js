@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c990"] = {"file": "Nc/Dl/Bd3.lean", "line": 63, "text": "theorem size_slp (k : Fin pS) : (byPath C.nm st (C.nm (.slp k))).size ≤ 4 * Lc + 1 := by\r\n  rw [byPath_nm C.nm_inj, hst.slp, dt]\r\n  have h1 := size_ofBits (C.dc (tab.fn k (n, o)))\r\n  have h2 := hdc (tab.fn k (n, o))\r\n  omega"};

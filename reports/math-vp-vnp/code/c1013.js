@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1013"] = {"file": "Nc/Dl/Cut.lean", "line": 46, "text": "/-- Steps 1 to 8. -/\r\nnoncomputable def steps18 : List DStep :=\r\n  steps1 C qn i e ++ (steps2 C ++ (steps3 C hU0 ++ (steps4 C hU1 ++ ((steps5 C ++ (steps6 C tab ++ steps7 C tab)) ++\r\n    steps8 C))))"};

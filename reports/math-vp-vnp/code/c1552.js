@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1552"] = {"file": "Nc/G/Defs.lean", "line": 155, "text": "/-- The number of a unit in its string. -/\r\ndef unum : Uid A U0 N U1 → ℕ\r\n  | .init _ _ k => k\r\n  | .new _ k => k"};

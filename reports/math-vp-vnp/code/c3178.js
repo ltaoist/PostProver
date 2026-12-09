@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3178"] = {"file": "Nc/Tower/Grp.lean", "line": 154, "text": "/-- The type i + 1 + l. -/\r\ndef sh (i : Fin h) (l : Fin (h - 1)) : Fin h := hi l + i"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1"] = {"file": "Solution.lean", "line": 27, "text": "/-- The converse of the Pythagorean theorem (Theorem `PythagorasConverse`). -/\ntheorem pythagoras_converse : PythagorasConverse := by\n  intro A B C h\n  unfold distSq at h\n  unfold RightAngle\n  nlinarith [h]"};

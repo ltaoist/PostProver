@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1919"] = {"file": "Nc/Grp/Seg.lean", "line": 116, "text": "theorem listB_tl (l : List (List Bool)) : (listT (l.map ofBits)).tl = listT (l.tail.map ofBits) := by cases l <;> rfl"};

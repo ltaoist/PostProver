@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c731"] = {"file": "Nc/Cat/Length.lean", "line": 37, "text": "/-- The root mean square of the distances of `P` and `P+h`. -/\r\nnoncomputable def len (W : ℕ → Bool → ℤ × ℤ → ℤ × ℤ → ℝ) (h : ℤ × ℤ) : ℝ := nm (df W 0 h)"};

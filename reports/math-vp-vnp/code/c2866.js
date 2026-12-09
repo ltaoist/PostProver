@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2866"] = {"file": "Nc/Tow/Load4.lean", "line": 208, "text": "theorem card_X_pow : ∀ j ≤ J, (Fintype.card (T.X 0) : ℝ) = (D : ℝ) ^ j * Fintype.card (T.X j) := by\r\n  intro j\r\n  induction j with\r\n  | zero => intro _; simp"};

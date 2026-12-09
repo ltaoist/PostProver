@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3499"] = {"file": "Nc/Uni/PM.lean", "line": 81, "text": "/-- States. -/\r\nstructure State where\r\n  /-- mode -/\r\n  mode : M\r\n  /-- registers -/\r\n  regs : Fin 5 → ℕ\r\n  /-- records -/\r\n  heap : List (Rec K)\r\n  /-- last address -/\r\n  n : ℕ\r\n  /-- the rest of the input -/\r\n  inp : List Bool"};

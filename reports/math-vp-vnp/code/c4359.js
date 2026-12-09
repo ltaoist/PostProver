@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4359"] = {"file": "Paper/Means.lean", "line": 44, "text": "theorem meanNorm_isGLB : IsGLB {r : ℝ | ∃ S : ℕ, 0 < S ∧ r = meanLength W (S • g) / S} (meanNorm W g) :=\r\n  isGLB_csInf ⟨_, 1, one_pos, rfl⟩\r\n    ⟨0, by rintro _ ⟨S, -, rfl⟩; exact div_nonneg (meanLength_nonneg _ _) (Nat.cast_nonneg _)⟩"};

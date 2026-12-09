@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3004"] = {"file": "Nc/Tow/Slp0.lean", "line": 97, "text": "theorem mono {a b : ℕ} {f : Inp → ℕ} (hY : 0 < Y) (hf : CY D H Y a f) (hab : a ≤ b) : CY D H Y b f :=\r\n  Cost.mono hf (Nat.pow_le_pow_right hY hab)"};

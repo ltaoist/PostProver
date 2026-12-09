@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10164"] = {"file": "New/Selmer/FitTwists.lean", "line": 249, "text": "/-- The budget for congruences B₀ = f·a·(log b)³/(mk), a = `Data.a`. -/\nnoncomputable abbrev Data.B₀ := D.budget / (D.m * D.k)"};

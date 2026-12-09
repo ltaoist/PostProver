@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2594"] = {"file": "Nc/Tow/Cards.lean", "line": 125, "text": "theorem sum_moves (f : Mv T R ch FL → ℕ) : ∑ x, f (eE R FL x) = ∑ mv, f mv := Equiv.sum_comp (eE R FL) f"};

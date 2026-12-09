@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c855"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 322, "text": "/-- The image of U_n(E), the matrices γ over E with γᴴγ = 1, in the finite adelic unitary group\nG_f. -/\nabbrev stdRatPoints := (stdSpace E n).Γf"};

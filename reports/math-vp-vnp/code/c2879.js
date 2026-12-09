@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2879"] = {"file": "Nc/Tow/Net.lean", "line": 92, "text": "/-- The host of an end of an edge. -/\r\nabbrev hst {j : ℕ} (i : Fin h) (c : T.X j) : T.X (j + 1) := T.host i (T.vx i c)"};

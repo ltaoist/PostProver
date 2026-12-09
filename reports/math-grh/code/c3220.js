@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3220"] = {"file": "Lib/GLn/Branching/BranchingVector.lean", "line": 57, "text": "lemma star_weylEval y : star (weylEval n κ y) =\n  weylEval n κ (star y : _ → ℂ) := by ext; simp [weylEval, map_eval]; rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3655"] = {"file": "Nc/Uni/SpecU2.lean", "line": 87, "text": "/-- The pass j. -/\r\ndef cps (j : ℕ) (hj : j < n) (l : List (Rc n (Bl K))) : Ps M K :=\r\n  (dl j hj l, fun b => toNB (encW (dOut b (dl j hj l))) (bar_encW _))"};

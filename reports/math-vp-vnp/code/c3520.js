@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3520"] = {"file": "Nc/Uni/Prog.lean", "line": 31, "text": "theorem rec'_eq (f : Bool) (κ : K) (cs : List (Fin 4 → Bool)) :\r\n    (rec' f κ cs : List (Sy M K)) = .flag f :: .kd κ :: (cs.map .col ++ [.mark, .dot]) := by\r\n  simp [rec', rw', cont, ol, be, List.map_map, Function.comp_def]"};

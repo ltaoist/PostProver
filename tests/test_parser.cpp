@@ -314,9 +314,13 @@ TEST(parser_extended_mathlib_syntax) {
 TEST(parser_samples) {
 #ifdef POSTPROVER_SOURCE_DIR
   const std::string root = POSTPROVER_SOURCE_DIR;
-  const std::vector<std::string> samples = {"basic.lean", "advanced.lean", "features.lean", "coverage.lean"};
+  const std::vector<std::string> samples = {
+      "/math/primes-5000-5020/Statement.lean",
+      "/math/primes-5000-5020/Solution.lean",
+      "/math/pythagoras/Statement.lean",
+      "/math/pythagoras/Solution.lean"};
   for (const auto& sample : samples) {
-    const std::string path = root + "/samples/" + sample;
+    const std::string path = root + sample;
     const std::string source = Read_File(path);
     CHECK(!source.empty());
     if (source.empty()) continue;

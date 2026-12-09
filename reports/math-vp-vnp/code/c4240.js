@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4240"] = {"file": "Paper/Groups.lean", "line": 252, "text": "/-- C(n) = κ_n² n. -/\r\nnoncomputable def windowConst (μ : ℕ) (s : ℝ) (n : ℕ) : ℝ := kappa μ s n ^ 2 * n"};

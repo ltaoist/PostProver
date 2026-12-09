@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5907"] = {"file": "Lib/PadicHodge/WachKisin/KummerChartExists.lean", "line": 101, "text": "lemma isUnit_teichmuller_sub {a b : flatFq f} (h : a ≠ b) : IsUnit\n  (teichmuller p a - teichmuller p b) := by simpa [Ainf.isUnit_iff_isUnit_constantCoeff, map_sub]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3103"] = {"file": "Nc/Tower/Base.lean", "line": 20, "text": "/-- A transvection as an element of the group. -/\r\ndef tSL (τ : TransvectionStruct (Fin h) (ZMod 2)) : SL2 h := ⟨τ.toMatrix, τ.det⟩"};

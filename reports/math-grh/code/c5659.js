@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5659"] = {"file": "Lib/PadicHodge/TateSen/DeRhamFiltration.lean", "line": 37, "text": "@[simp] lemma algebraMap_mem_hodgeFil_zero : algebraMap _ _ y ∈ hodgeFil 0 := by simp"};

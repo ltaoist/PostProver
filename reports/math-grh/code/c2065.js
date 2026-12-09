@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2065"] = {"file": "Lib/Cohomology/Etale/Partitions.lean", "line": 25, "text": "lemma isCohomEquiv_iff_range [hg : Mono g] : range g = U → (IsCohomEquiv F (freeAb.map g) ↔\n  IsCohomEquiv F (freeAb.map U.ι)) := by grind [toRange_ι, comp_iff, of_isIso]"};

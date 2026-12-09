@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6853"] = {"file": "Lib/Weil/Construction/FinitePart.lean", "line": 47, "text": "lemma projOn_mem_finitePart {S} : f ∈ V.finitePart →\n  V.projOn S f ∈ V.finitePart := by apply span_induction <;> aesop"};

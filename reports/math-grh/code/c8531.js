@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8531"] = {"file": "New/Exchange/GridParameters.lean", "line": 116, "text": "lemma gridSigns_eq_one (h : D.m ≤ j) : D.gridSigns z 0 i j = 1 :=\n  funext (by simp [reindex_equiv D.gridBlockEquiv.symm, typevec]; grind)"};

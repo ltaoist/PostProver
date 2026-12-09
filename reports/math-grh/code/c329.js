@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c329"] = {"file": "Lib/Adelic/CuspForms/AlgebraicForms.lean", "line": 17, "text": "lemma isStd_signedSpace [StablyUnram E] (hs : s = 1) : (signedSpace E s).IsStd := ⟨hs, by aesop⟩"};

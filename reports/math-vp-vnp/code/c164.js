@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c164"] = {"file": "NS1/Comp.lean", "line": 440, "text": "theorem cons (h : Gives θ F x o c) (h' : Gives θ G x o' d) : Gives θ (.cons F G) x (.cons o o') (c + d + 1) := by\r\n  have := Does.cons h h'\r\n  simpa [Gives] using this"};

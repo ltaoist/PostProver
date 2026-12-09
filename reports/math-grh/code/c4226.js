@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4226"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 192, "text": "/-- For a vector of signs ε, the unitary group U(J) of the diagonal matrix J=diag(ε). -/\nabbrev USign := U (signMatrix ε)"};

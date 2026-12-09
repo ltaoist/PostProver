@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c523"] = {"file": "Nc/Acc/ApproxMain.lean", "line": 25, "text": "/-- All coefficients are without terms below ε ^ r. -/\r\ndef PolyOrdGE (r : ℤ) (P : Polynomial E[T;T⁻¹]) : Prop := ∀ i, OrdGE r (P.coeff i)"};

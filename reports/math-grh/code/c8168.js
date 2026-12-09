@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8168"] = {"file": "New/Data/Different.lean", "line": 264, "text": "lemma isPrimitiveRoot_zetaInt : IsPrimitiveRoot (P.zetaInt s) (P.N₁ s) :=\n  isPrimitiveRoot_zeta.toInteger_isPrimitiveRoot"};

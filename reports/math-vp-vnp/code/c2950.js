@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2950"] = {"file": "Nc/Tow/Path.lean", "line": 106, "text": "theorem path_walk (c c' γ : T.X 0) : T.Walk c (R.path c c' γ) c' :=\r\n  Tower.walk_append (R.walk c γ) (Tower.walk_reverse (R.walk c' γ))"};

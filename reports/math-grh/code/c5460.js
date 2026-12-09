@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5460"] = {"file": "Lib/PadicHodge/Limit/LimitDefs.lean", "line": 14, "text": "lemma periodTensorMap_injective [Flat ℤ_[p] T] : (periodTensorMap _ _ .id : Amax ⊗[_] T →\n  Bcris ⊗ T).Injective := Flat.rTensor_preserves_injective_linearMap (Algebra.algHom ..).toLinearMap\n  (injective_BPlus_Bcris.comp injective_Amax_BPlus)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c860"] = {"file": "Lib/Adelic/Unitary/SpaceGram.lean", "line": 30, "text": "@[simp] lemma conjTranspose_map_toAdele {m k} (a : Matrix m k E) : (a.map toAdele)ᴴ =\n  aᴴ.map toAdele := by aesop"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1338"] = {"file": "Nc/Flag/Blow.lean", "line": 19, "text": "/-- The inclusion matrix of an embedding. -/\r\ndef inc (e : μ × κ ↪ ι) : Matrix ι (μ × κ) F2 := fun i x => if i = e x then 1 else 0"};

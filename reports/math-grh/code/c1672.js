@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1672"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 14, "text": "/-- A fixed algebraic closure of ℚ. -/\ndef Ω := AlgebraicClosure ℚ deriving Field, IsAlgClosed, CharZero"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2738"] = {"file": "Nc/Tow/Flow.lean", "line": 89, "text": "/-- The number of units of a move, from the loads. -/\r\nnoncomputable def numF (L : Tg T m AA → ℕ) : Mv T R ch FL → ℕ\r\n  | .inl x => if ActR L x.1 then L (inpR T x.1) else 0\r\n  | .inr l => if Pick FL L l then tmin FL L l else 0"};

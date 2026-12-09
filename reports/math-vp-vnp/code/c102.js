@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c102"] = {"file": "NS1/ApproxRound.lean", "line": 44, "text": "/-- Guess budgets with `g`; run the interpreted program `P` on the argument with these budgets. -/\r\ndef rebF (g : Fm) (P : Tree) : Fm := app UF.code (ZE (.quote P) g)"};

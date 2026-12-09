@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7070"] = {"file": "Lib/Weil/Construction/WeilOperators.lean", "line": 29, "text": "lemma map_integrated_moveBy (T : _ →L[ℂ] ℂ) : T ((heisRep.moveBy B g).integrated w v) = ∫ y,\n  w (g⁻¹ • y) * T (heisOp y v) ∂μ\n  := .trans (by simp [map_integrated_eq_integral]) ((B.2 g).integral_comp' (f := .smul g) _)"};

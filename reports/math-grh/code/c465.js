@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c465"] = {"file": "Lib/Adelic/CuspForms/Petersson.lean", "line": 156, "text": "@[simp] lemma conj_petersson : conj (V.petersson F F') = V.petersson F' F := by simp [petersson,\n  mul_comm]"};

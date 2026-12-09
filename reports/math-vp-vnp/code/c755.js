@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c755"] = {"file": "Nc/Cat/Mean.lean", "line": 103, "text": "theorem mean_add {f g : Fn} (hf : Bd f) (hg : Bd g) : mean (f + g) = mean f + mean g := by\r\n  refine tendsto_nhds_unique (tendsto_mean (hf.add hg)) ?_\r\n  have := (tendsto_mean hf).add (tendsto_mean hg)\r\n  simpa only [Pi.add_apply, avg_add] using this"};

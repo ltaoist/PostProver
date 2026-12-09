@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3439"] = {"file": "Nc/Uni/EvThm.lean", "line": 171, "text": "/-- Steps of the machine for one step of the evaluation. -/\r\ndef Cc : ℤ := 40 + 2 * (Lm supp : ℤ)"};

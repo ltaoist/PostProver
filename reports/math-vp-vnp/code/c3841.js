@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3841"] = {"file": "Ov/Core/Spec.lean", "line": 113, "text": "/-- F is at most the rank. -/\r\ntheorem le_rank [Nonempty I] {t : Ten K I} {r : ℕ} (h : RankLE t r) : F.F t ≤ r := by\r\n  simpa [F.one] using F.le_sum t _ h.sumRestr"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4780"] = {"file": "Lib/LocalGL/Green/CuspidalFunction.lean", "line": 104, "text": "lemma greenCuspidal_eq_zero_of_dim_lt_one c : c.dim < 1 →\n  greenCuspidal k η c = 0 := by simp_all [simClassOf_eq_of_dim_zero]"};

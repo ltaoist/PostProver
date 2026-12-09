@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5531"] = {"file": "Lib/PadicHodge/PeriodRings/AmaxStructure.lean", "line": 263, "text": "/-- The ring homomorphism θ: B^+ = A[1/p] → C_p extending `thetaAmax`. -/\ndef thetaBPlus : BPlus →ₐ[ℚ_[p]] ℂ_[p] :=\n  (liftAlgHom ↑p (f := OC.toPadicIntAlgHom thetaAmax) (by simp)).extendScalarsOfIsLocalization _ _"};

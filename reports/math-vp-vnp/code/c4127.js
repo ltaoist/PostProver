@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4127"] = {"file": "Paper/Fan.lean", "line": 519, "text": "/-- The sequence W = (W_n) of the fans d n. (The window for n = 0 is empty; there the fan for n = 1 is used.) -/\r\ndef fanW (d : ℕ → FanPts Y → FanPts Y → ℝ) (T n : ℕ) : Bool × ℤ × ℤ → Bool × ℤ × ℤ → ℝ :=\r\n  fanDist (d n) T (max n 1)"};

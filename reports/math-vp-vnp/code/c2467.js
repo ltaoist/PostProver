@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2467"] = {"file": "Nc/Sort/Words.lean", "line": 65, "text": "theorem on_append (zs : Finset Z) (w w' : List Γ) (z : Z) : on zs w z ++ on zs w' z = on zs (w ++ w') z := by\r\n  unfold on; split_ifs <;> simp"};

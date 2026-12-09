@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c571"] = {"file": "Nc/Acc/LowDeg.lean", "line": 27, "text": "theorem ser_zero (u : σ → F) : ser u (0 : MvPolynomial σ F) = 0 := by\r\n  ext m\r\n  simp [ser]"};

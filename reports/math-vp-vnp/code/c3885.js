@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3885"] = {"file": "Ov/Core/Wire.lean", "line": 33, "text": "/-- φ(⟨n⟩_pq) = n^(d_φ(p,q)). -/\r\ntheorem wire_eq (p q : I) {n : ℕ} (hn : 1 ≤ n) : F.F (wire K n p q) = (n : ℝ) ^ F.e p q :=\r\n  Paper.lem_exponents_wire F p q hn"};

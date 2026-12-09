@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3232"] = {"file": "Nc/Tower/Inst.lean", "line": 247, "text": "theorem npair_sym (l : Fin (h - 1)) (u : U h) :\r\n    s(u, x h l * u) = s((npair l u).1.2, x h (npair l u).1.1 * (npair l u).1.2) := by\r\n  unfold npair\r\n  split_ifs\r\n  · rfl\r\n  · simp only\r\n    rw [← mul_assoc, x_mul_self, one_mul, Sym2.eq_swap]"};

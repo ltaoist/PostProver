@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3029"] = {"file": "Nc/Tow/Slp1.lean", "line": 42, "text": "/-- A bound for all loads. -/\r\nnoncomputable def Wb (U0 U1 : ℕ) : ℕ := AA * AA * U0 + Fintype.card (NM R FL (ch := ch)) * U1"};

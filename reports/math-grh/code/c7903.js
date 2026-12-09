@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7903"] = {"file": "New/Columns/ColumnDefs.lean", "line": 24, "text": "/-- The finite set of primes w of E dividing π = `Data.π`, where ππ̄ = N (`Data.π_mul_star`). -/\ndef piPlaces : Finset (FinPlace D.E) :=\n  (finite_factors (span_singleton_eq_bot.ne.2 D.π_ne_zero)).toFinset"};

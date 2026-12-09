@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7570"] = {"file": "Lib/Weil/MixedModel/NameModulus.lean", "line": 175, "text": "/-- The additive character `Modulus.primAddChar` of O_E/𝔪 is primitive: for every nonzero a in\nO_E/𝔪, the character x ↦ ψ(ax) is nontrivial. -/\nlemma isPrimitive_primAddChar : 𝔪.primAddChar.IsPrimitive := by grind [primAddChar]"};

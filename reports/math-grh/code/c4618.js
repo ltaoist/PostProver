@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4618"] = {"file": "Lib/General/Measure/HaarModulus.lean", "line": 92, "text": "lemma genIndex_det_eq_one {V} : V ∈ intGL n O → genIndex V.1.det = 1 := (·.choose_spec ▸ by\n  erw [← RingHom.map_det, genIndex_eq_card ho hc _ (.map ..)] <;> simp [Nat.card_unique])"};

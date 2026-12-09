@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4494"] = {"file": "Paper/Tensors.lean", "line": 37, "text": "/-- \"Every nonzero t has 1 as a restriction\". -/\r\ntheorem tensor_one_restr [Nonempty I] {t : Ten K I} (ht : ∃ x, t.val x ≠ 0) : Restr 1 t :=\r\n  Restr.one_le ht.choose_spec"};

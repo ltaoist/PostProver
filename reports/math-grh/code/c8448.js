@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8448"] = {"file": "New/Exchange/GridModuli.lean", "line": 35, "text": "lemma nStar_bounds : 2 * D.r ≤ D.b ∧ 300 * nStar D + D.t ≤ D.h₂ ∧ 0 < nStar D :=\n  ⟨D.le_of_hasLogBound, D.nat_le_of_hasLogBound, D.nat_le_of_hasLogBound⟩"};

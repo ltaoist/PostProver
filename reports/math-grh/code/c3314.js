@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3314"] = {"file": "Lib/GLn/SchurModule/Nabla.lean", "line": 38, "text": "lemma rowSubst_mem_nabla {f} (h : f ∈ nabla R fst l) : rowSubst z f ∈ nabla R fst l := by\n  simp [mem_nabla, ← mem_nabla.1 h, borelMul.eq_unfold, sum_mul, univ.sum_comm]"};

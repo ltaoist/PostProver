@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4551"] = {"file": "Lib/General/LinearAlgebra/PartialDerivComm.lean", "line": 113, "text": "@[simp] lemma mem_levelSpace {χ v} : v ∈ levelSpace π K χ ↔ ∀ k, π k.1 v = χ k • v := .rfl"};

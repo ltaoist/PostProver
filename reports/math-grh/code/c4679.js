@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4679"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 51, "text": "/-- The subfield K = ℚ(i√d) of ℂ. -/\ndef QuadField := ℚ⟮I * √d⟯"};

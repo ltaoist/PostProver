@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7360"] = {"file": "Lib/Weil/Fock/MixedFockModel.lean", "line": 39, "text": "/-- The Fock vector v has all weighted norms mom_N(v) finite. -/\ndef IsRapidDatum := ∀ N, weightedNorm N v ≠ ⊤"};

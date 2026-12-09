@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3899"] = {"file": "Lib/General/Combinatorics/Average.lean", "line": 88, "text": "/-- The function f : G → ℂ is a class function: f(xgx⁻¹) = f(g) for all g, x in G. -/\n@[simp] abbrev IsClassFunction := ∀ g x, f (x * g * x⁻¹) = f g"};

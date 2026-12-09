@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7423"] = {"file": "Lib/Weil/GaussSum/ShearInvariance.lean", "line": 65, "text": "lemma schwartzBruhat.of_support_primitive (h : IsLocallyConstant Ψ) (hs : ∀ y, Ψ y ≠ 0 →\n  IsPrimitiveMatrix O y) : Ψ ∈ schwartzBruhat HasLeftInv :=\n  ⟨h, isCompact_O.matrix.closure_of_subset (hs · · |>.1), (hs · · |>.2.imp (by simp))⟩"};

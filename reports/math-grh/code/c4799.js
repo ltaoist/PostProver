@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4799"] = {"file": "Lib/LocalGL/Green/FrobeniusOrbits.lean", "line": 46, "text": "/-- c is a label of degree r: a monic squarefree polynomial over k of degree r with nonzero\nconstant term. -/\ndef IsLabel := c.Monic ∧ Squarefree c ∧ c.natDegree = r ∧ c.coeff 0 ≠ 0"};

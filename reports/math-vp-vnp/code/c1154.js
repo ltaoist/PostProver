@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1154"] = {"file": "Nc/Dl/Scr.lean", "line": 80, "text": "/-- Instructions of a base party, with the diagonal. -/\r\nnoncomputable def basesTm (p : Fin (K + K)) : Tm := .cons (baseTm C p) (gN C (.dg p))"};

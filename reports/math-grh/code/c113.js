@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c113"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 63, "text": "/-- The residue field of the completion E_w of E at the finite place w. -/\n@[instance_reducible] def ResField := ResidueField (LocInt w) deriving Field, Algebra"};

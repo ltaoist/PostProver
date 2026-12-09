@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1692"] = {"file": "Nc/Grp/Facts.lean", "line": 57, "text": "theorem ones_map (l : List α) (g : α → β) : Ones (l.map fun t => ((1 : A), g t)) := by\r\n  intro p hp\r\n  obtain ⟨t, -, rfl⟩ := List.mem_map.1 hp\r\n  rfl"};

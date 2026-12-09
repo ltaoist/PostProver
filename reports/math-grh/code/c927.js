@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c927"] = {"file": "Lib/Adelic/Witt/SpaceOperations.lean", "line": 210, "text": "/-- For spaces V, W with signs s, t, the space with concatenated signs whose matrix and point\nare the block diagonal sums of those of V and W. -/\ndef sum : Space E _ (s ⊕ᵥ t) := ⟨V.J.fromBlocks 0 0 W.J, blockGL (V.x, W.x), by simp⟩"};

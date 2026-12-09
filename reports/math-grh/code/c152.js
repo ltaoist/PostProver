@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c152"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 211, "text": "@[simp] lemma map_star_complex (φ : E →+* ℂ) x :\n    φ (star x) = star (φ x) := IsCMField.complexEmbedding_complexConj .."};

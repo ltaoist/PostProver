@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c919"] = {"file": "Nc/Cut/Play.lean", "line": 32, "text": "/-- The contents in which only seen units, at their holders, are not empty. -/\r\ndef Contents (h0 h1 : U → A) (e : W) (Seen : Finset U) : Finset (A → U → W) :=\r\n  univ.filter fun y => ∀ a id, ¬ (id ∈ Seen ∧ Holds h0 h1 a id) → y a id = e"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4878"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 231, "text": "/-- The class function β_η sending an endomorphism to the sum of η over the roots in K of its\ncharacteristic polynomial, counted with multiplicity. -/\n@[simp] def Hall.brauerLift : Hall k := (·.charpoly.aroots K |>.map η |>.sum)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7600"] = {"file": "Lib/Weil/MixedModel/Names.lean", "line": 81, "text": "lemma name_schrodingerComb c f : V.name S (schrodingerComb S c) f = V.heisenbergComb S c f :=\n  sub_eq_zero.1 (V.eq_zero_of_dataInner_self\n  (by grind [name, dataInner_heisenbergComb, LinearMap.comp_apply]))"};

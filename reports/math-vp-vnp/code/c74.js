@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c74"] = {"file": "NS1/ApproxOrd.lean", "line": 70, "text": "theorem OrdGE.of_algebraMap (a : A) : OrdGE 0 (algebraMap A E[T;T⁻¹] a) := fun i hi => by\r\n  rw [coeff_algebraMap, if_neg hi.ne]"};

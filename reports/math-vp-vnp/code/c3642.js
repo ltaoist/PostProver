@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3642"] = {"file": "Nc/Uni/SpecU2.lean", "line": 33, "text": "theorem rot_succ {j : ℕ} (hj : j < n) (x : Fin n → Bl K) : rot (j + 1) x = rst j x ++ [some (x ⟨j, hj⟩)] := by\r\n  rw [rot, rst, List.take_succ_eq_append_getElem (by simpa using hj)]\r\n  simp"};

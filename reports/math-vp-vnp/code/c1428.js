@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1428"] = {"file": "Nc/Flag/Rank.lean", "line": 22, "text": "theorem grow_nonneg (m : ℕ) {s : ℝ} (hs : 1 ≤ s) (r : ℕ) : 0 ≤ grow m s r := by\r\n  unfold grow\r\n  positivity"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3276"] = {"file": "Nc/Tower/Ring.lean", "line": 34, "text": "theorem mkR_surjective (m : ℕ) : Function.Surjective (mkR m) := Ideal.Quotient.mk_surjective"};

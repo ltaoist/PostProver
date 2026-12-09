@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2750"] = {"file": "Nc/Tow/Flow.lean", "line": 136, "text": "theorem inpR_mid (j : Fin J) (e : T.Ed j) (s : Fin 4) : inpR T (.mid j e s : RM T m AA) =\r\n    if s = 0 then .edge j.castSucc e else .nxt (.mid j e s) := rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4191"] = {"file": "Lib/General/Groups/RatModInt.lean", "line": 48, "text": "lemma QZ.exists_ofZMod {a} : n • a = 0 → ∃ b, ofZMod n b = a := .imp' (↑) (by\n  simp_all [ofZMod_apply, mod_eq_of_lt]; tauto) ∘ (AddCircle.nsmul_eq_zero_iff (pos n)).1"};

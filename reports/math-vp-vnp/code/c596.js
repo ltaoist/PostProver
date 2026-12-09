@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c596"] = {"file": "Nc/Acc/Prog.lean", "line": 47, "text": "/-- Pair the neighbours several times. -/\r\ndef pairsF : ℕ → Fm → Fm\r\n  | 0, l => l\r\n  | m + 1, l => pairsF m (app pairB.code (.cons (.quote pairB.code) l))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c738"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 172, "text": "/-- The homomorphism sending a permutation σ to the permutation matrix in GL_n(R) that maps e_i\nto e_{σ(i)}. -/\nabbrev permGL : Perm n →* GL n R := permMatrixHom.toHomUnits"};

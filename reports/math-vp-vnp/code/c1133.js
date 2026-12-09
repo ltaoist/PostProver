@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1133"] = {"file": "Nc/Dl/Run2.lean", "line": 137, "text": "theorem uwBits_wOf {u : List Bool} (h : u.length = ub) : uwBits (wOf ub u) = u.reverse := by\r\n  unfold wOf uwBits\r\n  apply List.ext_getElem\r\n  · simp [h]\r\n  · intro k h1 h2\r\n    rw [List.getElem_ofFn, List.getD_eq_getElem _ _ h2]"};

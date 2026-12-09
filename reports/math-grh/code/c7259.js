@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7259"] = {"file": "Lib/Weil/DualPair/TwoEdgesOnePair.lean", "line": 47, "text": "lemma kAdelic_mul_submatrix (B : Matrix n m (𝔸 E)) (h : HasDegreeGe wt 0 1 B) : D.kAdelic *\n  B.submatrix val id = U.x⁻¹.1 * B := by erw [Matrix.mul_assoc, hD, map_inclMatrix,\n  ← (eq_inclMatrix_mul_iff (.subtype _)).2]; simp_all; bound"};

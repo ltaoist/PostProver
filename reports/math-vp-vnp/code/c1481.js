@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1481"] = {"file": "Nc/Flag/Walk.lean", "line": 39, "text": "/-- The root mean square of a length. -/\r\nnoncomputable def Len.rms {G : Type*} [Group G] [Fintype G] (l : Len G) : ℝ :=\r\n  √((∑ g : G, l.val g ^ 2) / Fintype.card G)"};

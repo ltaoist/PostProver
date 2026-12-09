@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7477"] = {"file": "Lib/Weil/MixedModel/AdaptedSplitting.lean", "line": 25, "text": "@[simp] lemma Space.ratMap_mul_toAdele i (k : Matrix n₀ p E) :\n    V.ratMap V₀ i * (V₀.x⁻¹.1 * k.map toAdele) = V.x⁻¹.1 * (i * k).map toAdele := by simp"};

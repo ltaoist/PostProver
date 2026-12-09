@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4508"] = {"file": "Paper/Tensors.lean", "line": 164, "text": "theorem lem_exponents_wire_two (φ : Spec K I) (u v : I) : φ.F (Ten.wire K 2 u v) = 2 ^ φ.e u v := by\r\n  have := lem_exponents_wire φ u v (q := 2) (by norm_num)\r\n  exact_mod_cast this"};

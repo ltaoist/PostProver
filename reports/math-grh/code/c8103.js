@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8103"] = {"file": "New/Data/AdmissibleData.lean", "line": 145, "text": "/-- For a natural number j, the real number log j! − j·log(Ω/g), with Ω = `Parameters.bigOmega` and\ng = g₀g₁. -/\ndef jetSize := log (Nat.factorial j) - j * (P.bigOmega D.s / D.gProd).log"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8419"] = {"file": "New/Exchange/DeterminantVectors.lean", "line": 25, "text": "/-- The square matrix ζF, where ζ is the real adelic matrix formed from the coordinates of u\nthat join lines of equal sign. -/\nabbrev posCoordMatrix u :=\n  atRealPlace (vecToMat (realVec (posProj (realSigns E (homSigns s t)) *ᵥ u)) * F)"};

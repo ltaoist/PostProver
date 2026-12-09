@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c918"] = {"file": "Nc/Cut/Play.lean", "line": 26, "text": "/-- The unit `id` is held by the party `a`. -/\r\ndef Holds (h0 h1 : U → A) (a : A) (id : U) : Prop := a = h0 id ∨ a = h1 id"};

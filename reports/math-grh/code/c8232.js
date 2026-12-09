@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8232"] = {"file": "New/Data/WeilDataOfE.lean", "line": 39, "text": "lemma isCoprime_N₀_of_not_dvd :\n  IsCoprime (p : ℤ) P.N₀ := mod_cast by grind [hp.1.coprime_iff_not_dvd]"};

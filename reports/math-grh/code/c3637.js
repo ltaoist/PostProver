@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3637"] = {"file": "Lib/General/Algebra/AdicRingHomExt.lean", "line": 115, "text": "lemma eq_of_forall_pow_dvd_sub π [IsHausdorff (span {π}) R] (h : ∀ n, π ^ n ∣ x - y) : x = y :=\n  IsHausdorff.eq_iff_smodEq.2 (smodEq_span_pow_iff_dvd.2 <| h ·)"};

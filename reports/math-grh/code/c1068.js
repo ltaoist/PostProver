@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1068"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 110, "text": "/-- The function z ↦ (U_tσ)(z)/(U_tσ)(0): the twisted translate of the sigma function by the\n2-torsion point t, normalised to 1 at 0. -/\ndef CMLattice.θ := C.twistedTranslate 1 C.t C.σ z / C.twistedTranslate 1 C.t C.σ 0"};

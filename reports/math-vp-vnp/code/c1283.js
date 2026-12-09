@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1283"] = {"file": "Nc/FinDom.lean", "line": 43, "text": "/-- Their weights. -/\r\ndef fdWt (w : θ → F) : θ ⊕ D ⊕ ((Σ d, E d) × (Σ d, E d)) → F\r\n  | Sum.inl i => w i\r\n  | Sum.inr (Sum.inl _) => 0\r\n  | Sum.inr (Sum.inr (p, q)) => if p.1 = q.1 ∧ p ≠ q then 0 else 1"};

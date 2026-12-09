@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1740"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 42, "text": "/-- Cells. -/\r\nabbrev Cell (M : Sys F (K + K + A') E) (U0 U1 : ℕ) := Fin (K + K + A') × G.Uid (K + K) U0 M.N U1"};

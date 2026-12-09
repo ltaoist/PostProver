@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9839"] = {"file": "New/Seesaw/GradingsOfY.lean", "line": 106, "text": "/-- The chain of lifts ι_μ, on all forms of principal level g on Y₀. -/\ndef Data.ι := (Space.toAlgForm _ D.isHCParam_Y).1 ∘ₗ liftChainY ϑ _"};

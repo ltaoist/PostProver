@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1749"] = {"file": "Lib/ClassField/Places/Places.lean", "line": 42, "text": "lemma of_le_centrePrime (h : v.1 ≤ centrePrime K A) : IsPlaceOver A v :=\n  fun _ ↦ v.isMaximal.eq_of_le IsPrime.ne_top' h ▸ mem_centrePrime.symm"};

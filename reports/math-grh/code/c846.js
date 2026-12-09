@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c846"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 280, "text": "/-- For a space (J, x), the homomorphism γ ↦ x⁻¹ γ x from the rational unitary group U(J)(E) to\nG. -/\ndef ratEmbed := V.toRatCoords.symm.toMonoidHom.comp (U.map _ (by simp) rfl)"};

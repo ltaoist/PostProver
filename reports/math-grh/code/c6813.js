@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6813"] = {"file": "Lib/Weil/Construction/FiniteHeisenberg.lean", "line": 69, "text": "/-- For a finite adelic vector x, the complex number sc(x) = ψ_f(½c₀ȷαᾱ x*x). -/\ndef semichar (x : ι → _) := psi₀ E (traceOneAdele * half * star x ⬝ᵥ x)"};

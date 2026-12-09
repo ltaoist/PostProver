@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3537"] = {"file": "Nc/Uni/Prog.lean", "line": 145, "text": "/-- The columns of the record that is allocated. -/\r\ndef alc (r : P.Rl) (w : List (Fin 9 → Bool)) : List (Fin 4 → Bool) :=\r\n  w.map fun v => ![v 8, v (P.af r 0), v (P.af r 1), v (P.af r 2)]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1788"] = {"file": "Lib/ClassField/Places/SelmerDefs.lean", "line": 49, "text": "/-- The endomorphism g ↦ g^c = cgc of the Galois group of Ω over E, c the chosen complex\nconjugation. -/\ndef conjGal : Gal(Ω/E) →* Gal(Ω/E) :=\n  .mk' ({cmConj * ·.restrictScalars ℚ * cmConj with commutes' := by simp}) (by aesop)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4405"] = {"file": "Paper/Pieces.lean", "line": 240, "text": "/-- The number of pieces. -/\r\ndef pieceNum : ℕ := min (1 + C + b * (TT.depth * k)) (K + K + TT.A')"};

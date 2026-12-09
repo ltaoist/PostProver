@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4499"] = {"file": "Paper/Tensors.lean", "line": 57, "text": "/-- \"Push-forward … sends 1 to 1\". -/\r\ntheorem tensor_push_one (π : J → I) : Equi (Ten.push π (1 : Ten K J)) 1 := Equi.push_one π"};

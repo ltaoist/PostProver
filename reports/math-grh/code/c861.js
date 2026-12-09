@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c861"] = {"file": "Lib/Adelic/Unitary/SpaceGram.lean", "line": 33, "text": "lemma Space.map_J : V.J.map toAdele = V.x⁻¹.1ᴴ * stdForm E s * V.x⁻¹ :=\n  (gram_inv_of_gram_eq V.gram_point).symm"};

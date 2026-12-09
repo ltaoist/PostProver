@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c431"] = {"file": "NS1/Main.lean", "line": 181, "text": "theorem lg_ge_two {u : ℕ} (hu : 4 ≤ u) : 2 ≤ lg u := le_trans (by norm_num) (le_lg_of_two_pow_le (k := 2) (by omega))"};

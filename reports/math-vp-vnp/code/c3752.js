@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3752"] = {"file": "Nc/Vp/Gen.lean", "line": 53, "text": "theorem colCut_apply (A : U h) (c : ℕ) (i j : Fin h) :\r\n    mat (colCut A c) i j = if j.1 < c then mat A i j else (1 : Matrix (Fin h) (Fin h) F2) i j := rfl"};

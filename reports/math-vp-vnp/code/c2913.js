@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2913"] = {"file": "Nc/Tow/Net.lean", "line": 326, "text": "theorem zp_eq (z : (sys R FL Pl).Z) (d : Bool) : (sys R FL Pl).zp z d =\r\n    Pl.pt (partM R ch FL (eZ R FL Pl z).1 ((kindM R ch FL (eZ R FL Pl z).1).slEnd (eZ R FL Pl z).2 d)) := rfl"};

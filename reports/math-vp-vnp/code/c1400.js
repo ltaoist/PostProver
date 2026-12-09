@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1400"] = {"file": "Nc/Flag/Len.lean", "line": 86, "text": "/-- The diagonal idempotent of a set of indices. -/\r\ndef dg (S : Finset ι) : Matrix ι ι F2 := Matrix.diagonal fun i => if i ∈ S then 1 else 0"};

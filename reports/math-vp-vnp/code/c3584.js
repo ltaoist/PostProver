@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3584"] = {"file": "Nc/Uni/SortU.lean", "line": 72, "text": "theorem mem_bsl (b : Bl K) : b ∈ bsl K := by\r\n  rw [bsl, List.mem_ofFn]\r\n  exact ⟨Fintype.equivFin (Bl K) b, by simp⟩"};

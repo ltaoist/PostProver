@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6821"] = {"file": "Lib/Weil/Construction/FiniteMultiplier.lean", "line": 39, "text": "lemma ideleAbs_locFullIdele x : ideleAbs (locFullIdele w x) = ‖x.1‖ := finIdeleAbs_locIdele x"};

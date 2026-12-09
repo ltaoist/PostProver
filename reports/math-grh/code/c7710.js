@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7710"] = {"file": "Lib/Weil/Periods/DegreeAndUnipotent.lean", "line": 42, "text": "/-- The grade of a basis index of V: 0 on the indices of X, and s − 1 − 2i on the i-th vector of\nthe string (0 ≤ i < s). -/\n@[local simp] def gradeOf i := ((Y.indexEquiv.symm i).elim 0 (s - 1 - 2 * ·.1) : ℤ)"};

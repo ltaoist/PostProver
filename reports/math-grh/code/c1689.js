@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1689"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 100, "text": "lemma val_smul_lt_one (g : Γ) {x} : (g • A) (g • x) < 1 ↔ A x < 1 := by rw [smul_eq_comap]; simp"};

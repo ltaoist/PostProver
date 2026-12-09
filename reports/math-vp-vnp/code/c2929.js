@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2929"] = {"file": "Nc/Tow/Ok.lean", "line": 232, "text": "theorem lt_of_time {x y : Fin (Fintype.card (Mv T R ch FL))}\r\n    (hxy : timeM R ch FL (eE R FL x) < timeM R ch FL (eE R FL y)) : x < y := by\r\n  have := eE_lt R FL hxy\r\n  rwa [Equiv.symm_apply_apply, Equiv.symm_apply_apply] at this"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2943"] = {"file": "Nc/Tow/Path.lean", "line": 51, "text": "/-- The chamber after `s` steps. -/\r\ndef nodeAt (c : T.X j) (l : List (T.Ed j)) (s : ℕ) : T.X j := (l.take s).foldl (fun c e => T.step e c) c"};

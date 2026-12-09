@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2438"] = {"file": "Nc/Sort/Runs.lean", "line": 25, "text": "/-- The series is described by runs with emissions em and weights wt. -/\r\ndef IsRuns (P : Series F (Z × Γ)) {X : Type*} (em : X → Z → List Γ) (wt : X → F) : Prop :=\r\n  ∀ v, ∃ R : Finset X, (∀ x, x ∈ R ↔ em x = v) ∧ hat P v = ∑ x ∈ R, wt x"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8457"] = {"file": "New/Exchange/GridModuli.lean", "line": 94, "text": "lemma paramW_lt_of_orderW_lt τ a b : D.signsW j a = D.signsW j b → orderW j a < orderW j b →\n  D.paramW τ a < D.paramW τ b := by simp; grind"};

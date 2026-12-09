@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2220"] = {"file": "Nc/Price/Cover.lean", "line": 49, "text": "theorem nonneg (hη : 0 < η) (h : Cert D C A η t k W) : 0 ≤ W := by\r\n  obtain ⟨κ, _, u, v, -, -, hW⟩ := h\r\n  exact (Finset.sum_nonneg fun j _ => by positivity).trans hW"};

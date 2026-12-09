@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5645"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 206, "text": "lemma Ainf.mem_radical_of_not_isUnit (h : ¬IsUnit a) (hδ : ¬↑p ∣ δ) : a ∈ radical (span {↑p,\n  δ}) := by simp_all [radical, exists_dvd_pow, ↓isUnit_iff_isUnit_constantCoeff]"};

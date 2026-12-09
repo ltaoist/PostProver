@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4613"] = {"file": "Lib/General/Measure/HaarModulus.lean", "line": 62, "text": "lemma map_smul_eq_inv_distribHaarChar_smul (a : G) : ν.map (a • ·) =\n  ENNReal.ofReal (distribHaarChar A a)⁻¹ • ν := ext (by\n  simp_all [coe_nnreal_eq, measurable_const_smul, preimage_smul, ← distribHaarChar_mul])"};

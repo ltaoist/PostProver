@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c264"] = {"file": "NS1/Guess.lean", "line": 33, "text": "/-- The power of `c` that has a given name. -/\r\ndef combVal (c : R) : List Bool → R\r\n  | [] => 0\r\n  | [false] => c\r\n  | false :: _ :: _ => 0\r\n  | true :: p => combVal (c ^ 2) p"};

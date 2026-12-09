@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c267"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 124, "text": "@[local simp] lemma atPlace_atSplit_of_ne : u ≠ w → star u ≠ w → (atSplit hw g).atPlace u = 1 := by\n  simp_all [atSplit, atPlace, evalAt_star_locGL]"};

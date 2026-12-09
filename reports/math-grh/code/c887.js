@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c887"] = {"file": "Lib/Adelic/Witt/FrameAction.lean", "line": 157, "text": "lemma besselFrame_injective : 𝔰.besselFrame.Injective := by simp [Injective]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1094"] = {"file": "Nc/Dl/Run.lean", "line": 83, "text": "/-- The state after phase 1. -/\r\ndef S1 (q : Fin (K + 1) → Q) : NmT S M U0 U1 pS → Tree := fun x =>\r\n  if (own1 x).isSome then v1 qn q x else S0 pt x"};

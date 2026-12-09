@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3866"] = {"file": "Ov/Core/Unit.lean", "line": 104, "text": "/-- The other entries of a unit tensor are 0. -/\r\ntheorem unit_val_not {r : ℕ} {x : J → Fin r} (h : ¬ ∀ i j, x i = x j) :\r\n    (unit K J r).val x = 0 :=\r\n  if_neg h"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c428"] = {"file": "NS1/Main.lean", "line": 147, "text": "theorem le_lg_of_two_pow_le {n k : ℕ} (h : 2 ^ k ≤ n) : k + 1 ≤ lg n :=\r\n  Nat.succ_le_succ (Nat.le_log_of_pow_le (by norm_num) h)"};

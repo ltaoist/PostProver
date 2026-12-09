@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4303"] = {"file": "Lib/General/LinearAlgebra/Base.lean", "line": 107, "text": "lemma star_mulVec_dotProduct {m n} [Fintype m] [Fintype n] [StarRing A] (B : Matrix m\n  n A) x y : star (B *ᵥ x) ⬝ᵥ y = star x ⬝ᵥ Bᴴ *ᵥ y := by rw [star_mulVec, dotProduct_mulVec]"};

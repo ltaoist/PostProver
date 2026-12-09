@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c341"] = {"file": "NS1/Lists.lean", "line": 318, "text": "/-- Choose an element of a list. -/\r\ndef pickF (l : Fm) : Fm := app pickB.code (.cons (.quote pickB.code) l)"};

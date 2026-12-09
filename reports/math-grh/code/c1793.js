@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1793"] = {"file": "Lib/ClassField/Places/SelmerDefs.lean", "line": 81, "text": "/-- The inverse of the ℓ-adic cyclotomic character of Gal(Ω/E), with values in the ℤ_ℓ-algebra\nΛ. -/\ndef cycInv := (Units.coeHom _).comp (cycCharIn (Γ := Gal(Ω/E)) Λ Ω ℓ)⁻¹"};

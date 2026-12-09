@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4774"] = {"file": "Lib/LocalGL/Green/CuspidalFunction.lean", "line": 65, "text": "lemma sum_inverse_constOne : ∑ W : StableSubspace g, moebius (simClassOf W.endOnSub) =\n  (1 : Hall k) (simClassOf g) := by rw [← mu_mul_constOne]; simp [mul_simClassOf]"};

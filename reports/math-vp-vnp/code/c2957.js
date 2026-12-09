@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2957"] = {"file": "Nc/Tow/Path.lean", "line": 129, "text": "theorem pl_le (c c' γ : T.X 0) : R.pl c c' γ ≤ (R.path c c' γ).length :=\r\n  Nat.find_min' _ (Tower.walk_end (R.path_walk c c' γ))"};

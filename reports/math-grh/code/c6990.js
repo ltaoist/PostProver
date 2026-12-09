@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6990"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 299, "text": "/-- The theta kernel θ^{S,T}_{a,b}(f)(g, h) = θ(ω_{a,b}(g,h)f), for f in 𝒮(Hom(S,T)) and θ the\ntheta functional of Hom(S,T). -/\ndef pairTheta f p := Space.θ _ (pairWeil S T a b p f)"};

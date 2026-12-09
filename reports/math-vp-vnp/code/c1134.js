@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1134"] = {"file": "Nc/Dl/Run2.lean", "line": 144, "text": "theorem wOf_inj {u u' : List Bool} (h : u.length = ub) (h' : u'.length = ub) (e : wOf ub u = wOf ub u') : u = u' := by\r\n  have := congrArg uwBits e\r\n  rw [uwBits_wOf h, uwBits_wOf h'] at this\r\n  exact List.reverse_injective this"};

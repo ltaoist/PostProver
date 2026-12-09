@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4680"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 56, "text": "/-- The generator √−d = i√d of K = ℚ(i√d). -/\n@[simps! coe] def sqrtNegD : QuadField d := AdjoinSimple.gen .."};

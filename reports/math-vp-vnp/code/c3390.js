@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3390"] = {"file": "Nc/Uni/CmpU.lean", "line": 92, "text": "/-- Runs of the comparison. -/\r\nabbrev XG (κ : Type*) := κ × List (RdG κ) × (Bool × κ)"};

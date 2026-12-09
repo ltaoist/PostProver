@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9883"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 151, "text": "lemma N_modEq_one : D.N ≡ 1 [MOD D.cycloConductor] := by grind [N, ModEq.of_dvd,\n  N₁_mul_d_dvd_M_omega, sq]"};

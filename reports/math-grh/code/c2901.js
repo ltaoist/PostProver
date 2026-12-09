@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2901"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/FlenstedJensenInvariance.lean", "line": 18, "text": "@[fun_prop] lemma analyticAt_matrix_inv (h : s.det ≠ 0) : AnalyticAt ℂ (·⁻¹) s :=\n  by simpa [nonsing_inv_eq_ringInverse] using! analyticAt_inverse (s.nonsingInvUnit h.isUnit)"};

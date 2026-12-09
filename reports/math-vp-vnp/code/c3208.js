@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3208"] = {"file": "Nc/Tower/Inst.lean", "line": 97, "text": "theorem vert_th {j : ℕ} (i : Fin h) (u : U h) (c : XX h n j) : vert i ((th i u : G h n) • c) = vert i c := by\r\n  refine Subtype.ext ?_\r\n  rw [vert_val, vert_val, cor_th, ← mul_smul, ← map_mul, mul_inv_rev, mul_assoc, inv_mul_cancel, mul_one]"};

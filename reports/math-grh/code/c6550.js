@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6550"] = {"file": "Lib/Shimura/Uniformisation/ModuliPoint.lean", "line": 63, "text": "/-- The additive map E^n → (∏_v C)^n applying the CM-type embedding x ↦ (Φ_v(x))_v to each\ncoordinate. -/\n@[simps!] def toRealVectors := (@cmEmbedding E _ _).toAddMonoidHom.compLeft n"};

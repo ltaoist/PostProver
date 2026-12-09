@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3215"] = {"file": "Lib/GLn/Branching/BranchingVector.lean", "line": 31, "text": "@[simp] lemma weylNormSq_comp_smul {F} [FunLike F ℂ ℂ] [MulHomClass F ℂ ℂ] (σ : F) t :\n  weylNormSq (σ ∘ (t • ξ)) = ‖σ t‖ ^ 2 * weylNormSq (σ ∘ ξ) := by convert weylNormSq_smul ..; aesop"};

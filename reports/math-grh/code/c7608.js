@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7608"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 38, "text": "lemma G.mat_inv : g⁻¹.mat = stdForm E s * g.matᴴ * stdForm E s := U.coe_inv (by simp) g.toUnitary"};

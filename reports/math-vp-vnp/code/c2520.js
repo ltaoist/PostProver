@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2520"] = {"file": "Nc/Tape/Refine.lean", "line": 23, "text": "theorem cat_succ (A : Fin (K + 1) → List Γ) : cat A = A 0 ++ cat fun i => A i.succ := by\r\n  simp [cat, List.ofFn_succ]"};

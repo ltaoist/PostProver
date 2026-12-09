@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6143"] = {"file": "Lib/Shimura/HeckeTower/GroupRingOperators.lean", "line": 41, "text": "lemma single_one_mem_levelSpace : .single (mk 1) 1 ∈ levelSpace (ofMulAction k G (G ⧸ K)) K :=\n  (by simp [← mk_mul_of_mem 1 ·.2])"};

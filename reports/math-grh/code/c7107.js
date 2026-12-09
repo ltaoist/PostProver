@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7107"] = {"file": "Lib/Weil/DualPair/KernelDecay.lean", "line": 18, "text": "/-- For a matrix c over E and an adelic point g, the adelic matrix g⁻¹x⁻¹c, where x carries the\nform of S to the standard form. -/\nnoncomputable def Space.coordMatrix := g⁻¹.mat * (S.x⁻¹.1 * c.map toAdele)"};

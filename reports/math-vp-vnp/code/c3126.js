@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3126"] = {"file": "Nc/Tower/Coord.lean", "line": 85, "text": "theorem exists_other (h2 : 2 ≤ h) (k : Fin h) : ∃ i : Fin h, k ≠ i := by\r\n  by_contra hc\r\n  push Not at hc\r\n  have h1 := hc (k - 1)\r\n  exact sub_one_ne h2 k h1.symm"};

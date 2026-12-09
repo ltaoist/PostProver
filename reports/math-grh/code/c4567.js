@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4567"] = {"file": "Lib/General/LinearAlgebra/PartnerAlgebra.lean", "line": 36, "text": "/-- For an invertible matrix k and a splitting of the indices into two blocks, the rows of k⁻¹\nindexed by the first block. -/\nabbrev invFirstRows := k⁻¹.1.submatrix (e ∘ .inl) id"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8230"] = {"file": "New/Data/WeilDataOfE.lean", "line": 30, "text": "/-- An integer x of E lies in the prime v • w if and only if σ_v x lies in w, where σ_v ∈\nGal(E/K) is attached to the infinite place v. -/\n@[simp] lemma mem_smul {x} : x ∈ (v • w).1 ↔ galOfPlaceInt v x ∈ w.1 := .rfl"};

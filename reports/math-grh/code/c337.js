@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c337"] = {"file": "Lib/Adelic/CuspForms/AlgebraicForms.lean", "line": 87, "text": "lemma ofAlgForm_toAlgForm y : ofAlgForm l s (V.toAlgForm h y) = y := congr($((V.toAlgForm h).3 y))"};

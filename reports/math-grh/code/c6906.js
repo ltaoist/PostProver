@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6906"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 174, "text": "/-- For a Heisenberg representation R on a Banach space X, the bounded bilinear map (v, f) ↦ ∫\nv(y) R(y)f dμ(y), v in the reproducing space, f in X. -/\ndef Rep.integrated := he.kernelIntegral (.id _) R.ρ (by fun_prop) (by simp)"};

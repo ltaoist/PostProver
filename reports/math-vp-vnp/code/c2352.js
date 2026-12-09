@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2352"] = {"file": "Nc/RunSum.lean", "line": 110, "text": "/-- The contents. -/\r\ndef gCt (s : S) (p : Fin M) : Option Γ := g (.inr (.inr (.inr (s, p))))"};

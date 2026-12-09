@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c418"] = {"file": "NS1/Main.lean", "line": 79, "text": "/-- The constants. -/\r\ndef consts : KT R → Set R\r\n  | none => ∅\r\n  | leaf c => {c}\r\n  | node l r => l.consts ∪ r.consts"};

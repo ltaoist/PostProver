@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4404"] = {"file": "Paper/Pieces.lean", "line": 236, "text": "/-- The piece of a node. -/\r\nnoncomputable def pieceAt (n : Dl.NN K N) (o : TT.sys.N → Fin TT.U1) (p : Fin (K + K + TT.A')) : ℕ :=\r\n  (treeAt TT (n, o)).piece (given K TT.A') (TT.up n o) M (yhat N M C) k p"};

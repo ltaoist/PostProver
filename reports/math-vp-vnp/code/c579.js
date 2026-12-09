@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c579"] = {"file": "Nc/Acc/Main.lean", "line": 21, "text": "theorem size_quote (c : Tree) : (Fm.quote c).code.size = c.size + 2 := by\r\n  simp only [Fm.code, Tree.size, size_num]; ring"};

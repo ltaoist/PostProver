@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2309"] = {"file": "Nc/RunMn.lean", "line": 31, "text": "/-- The letter at a place of a word with its end mark. -/\r\ntheorem code1_le {u : List Γ} {p : Fin N} {y : Option Γ} (h : code1 N u (p, y) = true) :\r\n    (u.map some ++ [none])[p.1]? = some y := by simpa [code1] using h"};

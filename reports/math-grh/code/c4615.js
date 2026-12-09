@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4615"] = {"file": "Lib/General/Measure/HaarModulus.lean", "line": 75, "text": "lemma genIndex_eq_inv_distribHaarChar (a : Rˣ) : (↑(distribHaarChar R a))⁻¹ =\n  genIndex a.1 := by simp [genIndex]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1109"] = {"file": "Nc/Dl/Run.lean", "line": 277, "text": "/-- The row data are valid after the given last party. -/\r\ndef vr (h : ℕ) (d : RowData (K + K)) : Prop :=\r\n  if d.1 then d.2.1.1 = h ∧ d.2.2.1 = h else h ≤ d.2.1.1 ∧ d.2.1 ≤ d.2.2"};

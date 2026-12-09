@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c263"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 103, "text": "lemma Gf.componentOn_mem_supportedOn : componentOn n S g ∈ supportedOn n S := by aesop"};

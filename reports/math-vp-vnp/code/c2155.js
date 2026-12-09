@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2155"] = {"file": "Nc/PermGrid.lean", "line": 23, "text": "/-- The row that is chosen at `n`: `n` itself or its successor. -/\r\ndef pick (σ : Equiv.Perm N) (s : N → Bool) (n : N) : N := if s n then n else σ n"};

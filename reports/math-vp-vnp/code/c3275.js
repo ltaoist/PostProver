@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3275"] = {"file": "Nc/Tower/Ring.lean", "line": 31, "text": "/-- The class of a polynomial. -/\r\nnoncomputable def mkR (m : ℕ) : (ZMod 2)[X] →+* R m := Ideal.Quotient.mk (Ideal.span {(X : (ZMod 2)[X]) ^ m})"};

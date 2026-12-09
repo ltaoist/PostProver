@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4155"] = {"file": "Paper/Fields.lean", "line": 25, "text": "/-- The permanent with integer coefficients. -/\r\nnoncomputable def permInt (m : ℕ) : MvPolynomial (Fin m × Fin m) ℤ :=\r\n  ∑ σ : Equiv.Perm (Fin m), ∏ i, X (σ i, i)"};

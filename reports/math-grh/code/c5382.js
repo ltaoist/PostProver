@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5382"] = {"file": "Lib/PadicHodge/Crystalline/Jumps.lean", "line": 19, "text": "/-- The monoid homomorphism sending g in Γ to the matrix over Z_p of ρ(g) in a given finite\nZ_p-basis e of T. -/\ndef repMatrix := (LinearMap.toMatrixAlgEquiv e).toMonoidHom.comp (overZp ρ)"};

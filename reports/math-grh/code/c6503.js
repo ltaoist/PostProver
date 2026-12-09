@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6503"] = {"file": "Lib/Shimura/Uniformisation/LieExponential.lean", "line": 155, "text": "lemma IsAppellHumbert.sub_eq_riemannForm :\n  B u v - B v u = 2 * π * I * B.riemannForm u v := by simp_all [Complex.ext_iff, riemannForm]"};

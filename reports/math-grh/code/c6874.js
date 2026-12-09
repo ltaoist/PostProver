@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6874"] = {"file": "Lib/Weil/Construction/FockThetaFunctions.lean", "line": 37, "text": "lemma vecAtPoint_eq_adelicSum : V.vecAtPoint γ =\n  (adelicSum E ε).equiv (realImage γ, finiteImage γ) := by simp [adelicSum, Prod.ext_iff]"};

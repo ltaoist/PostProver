@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8575"] = {"file": "New/Exchange/SquareLawFourier.lean", "line": 89, "text": "lemma sum_eq_sum_fromRows (f : Matrix (N ⊕ n) a R → ℂ) :\n    ∑ w, f w = ∑ y, ∑ z, f (fromRows y z) := (sumPiEquivProdPi _).symm.sum_comp f ▸ sum_prod_type _"};

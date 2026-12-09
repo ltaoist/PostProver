@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3188"] = {"file": "Lib/DiscreteSeries/Theta/OscillatorDefs.lean", "line": 42, "text": "/-- The sign σ ε_r ε'_c of the variable X_rc. -/\nabbrev varSign := pairSign T.σ ε ε'"};

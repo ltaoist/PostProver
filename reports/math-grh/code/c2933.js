@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2933"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 70, "text": "/-- Integer vectors indexed by n, attached to the signs ε; they serve as doubled Harish-Chandra\nparameters l = 2λ and as integral weights of U(diag ε). -/\nabbrev HCParam {n : Type*} (_ : n → ℤˣ) := n → ℤ"};

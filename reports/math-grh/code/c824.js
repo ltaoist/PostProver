@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c824"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 168, "text": "/-- The subgroup of G_f of elements supported on S ∪ S̄, that is, with component 1 at every\nplace outside S ∪ S̄. -/\ndef Gf.supportedOn := ⨅ w, ⨅ _ : w ∉ S ∧ star w ∉ S, (atPlace (n := n) w).ker"};

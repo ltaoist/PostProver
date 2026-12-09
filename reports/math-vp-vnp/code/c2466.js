@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2466"] = {"file": "Nc/Sort/Words.lean", "line": 62, "text": "/-- The word w on every channel of zs. -/\r\ndef on (zs : Finset Z) (w : List Γ) : Z → List Γ := fun z => if z ∈ zs then w else []"};

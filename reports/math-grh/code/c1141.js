@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1141"] = {"file": "Lib/CM/Sigma/SigmaFunction.lean", "line": 52, "text": "@[simp] lemma area_pos : 0 < L.area := by        simpa [area, Basis.det, Basis.toMatrix,\n  det_succ_column_zero'] using basisOneI.isUnit_det L.basis"};

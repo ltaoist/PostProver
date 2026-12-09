@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5653"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 248, "text": "lemma Ainf.isAdicComplete_span_singleton (h : ¬IsUnit a) :\n  IsAdicComplete (span {a}) Ainf := by simpa using isAdicComplete_span_pair h h"};

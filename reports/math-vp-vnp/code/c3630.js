@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3630"] = {"file": "Nc/Uni/SpecU.lean", "line": 253, "text": "theorem emCm_true (y : XG (List (Bl K))) (k : Bool) :\r\n    (emCm y (.tp (.cm k) true) : List (Sy M K)) = encW (fOut (if k then QlG y else PlG y)) := by\r\n  cases k <;> simp [emCm, on, ← rk_flatMap]"};

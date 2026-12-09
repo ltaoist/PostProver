@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8222"] = {"file": "New/Data/Weights.lean", "line": 21, "text": "@[simp, bound] lemma nominalWeight_nonneg : 0 ≤ D.nominalWeight σ := (HasLogBound.pos D).le"};

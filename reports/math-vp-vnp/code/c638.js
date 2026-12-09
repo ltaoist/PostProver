@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c638"] = {"file": "Nc/Acc/Trie.lean", "line": 175, "text": "/-- Pairs of neighbours. -/\r\ndef pairL : List Tree → List Tree\r\n  | [] => []\r\n  | [a] => [.cons a .nil]\r\n  | a :: b :: l => .cons a b :: pairL l"};

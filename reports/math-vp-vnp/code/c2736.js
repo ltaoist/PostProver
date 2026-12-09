@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2736"] = {"file": "Nc/Tow/Flow.lean", "line": 80, "text": "/-- The number of units at a vertex. -/\r\nnoncomputable def tmin (L : Tg T m AA → ℕ) (l : LMv T FL) : ℕ := sInf {t | ∃ d, Fits FL L (withD FL l d) t}"};

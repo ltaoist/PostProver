@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1736"] = {"file": "Lib/ClassField/Places/PadicDecomposition.lean", "line": 72, "text": "lemma valuation_comap_intQpBar_lt_one :\n  ((intQpBar p).comap ι) p < 1 := by simp [val_comap_lt_one, _root_.norm_p_lt_one]"};

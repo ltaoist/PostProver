@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4408"] = {"file": "Lib/General/LinearAlgebra/ExpSurjective.lean", "line": 153, "text": "lemma mem_maxCompactU {g} : g ∈ maxCompactU ε ↔ ↑g ∈ blockDiagAlg ε := mem_U.trans (by\n  revert g; simp [mem_U, ↓mem_blockDiagAlg_iff_commute]; grind [signMatrix_mul_self,\n    mul_eq_one_comm, commute_iff_eq])"};

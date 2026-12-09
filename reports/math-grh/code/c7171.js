@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7171"] = {"file": "Lib/Weil/DualPair/PairSplitting.lean", "line": 116, "text": "lemma G.onHom_fin g h : let k : G E (homSigns s₁ s') := onHom ((1, g), 1, h); k = (1, k.2) := by\n  simp [onHom_eq]; rfl"};

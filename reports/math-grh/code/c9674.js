@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9674"] = {"file": "New/Rows/RowVolume.lean", "line": 25, "text": "/-- The lift Θ_ϑ: the composite `Data.iotaAtLevel` of the m theta lifts for the twist ϑ, restricted\nto the rows. -/\nnoncomputable abbrev Data.Θ (ϑ : D.MFoldTwist) := D.iotaAtLevel ϑ ∘ₗ D.rows.subtype"};

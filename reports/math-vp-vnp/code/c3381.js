@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3381"] = {"file": "Nc/Uni/Bounds.lean", "line": 66, "text": "theorem size_mul_le (a b : ℕ) : Nat.size (a * b) ≤ Nat.size a + Nat.size b := by\r\n  rw [Nat.size_le, pow_add]\r\n  exact Nat.mul_lt_mul'' (Nat.lt_size_self a) (Nat.lt_size_self b)"};

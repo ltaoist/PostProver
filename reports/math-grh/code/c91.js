@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c91"] = {"file": "Lib/Adelic/Adeles/AdelicAbs.lean", "line": 42, "text": "lemma ideleAbs_eq_one_of_mem_unitary [IsCMField E] (h : x.1 ∈ unitary _) : ideleAbs x = 1 := by\n  simpa using congr(√(ideleAbs $((Units.unitary_eq.ge h).1)))"};

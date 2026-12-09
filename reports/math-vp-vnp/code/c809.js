@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c809"] = {"file": "Nc/Cross/Count.lean", "line": 96, "text": "theorem pairs_mono {E E' : ℕ} (h : E ≤ E') : pairs E ⊆ pairs E' := fun s hs => by\r\n  rw [mem_pairs] at hs ⊢\r\n  exact ⟨hs.1, hs.2.trans h⟩"};

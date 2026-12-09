@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2439"] = {"file": "Nc/Sort/Runs.lean", "line": 29, "text": "/-- There is a series of dimension at most n with these runs. -/\r\ndef Runs (n : ℕ) {X : Type*} (em : X → Z → List Γ) (wt : X → F) : Prop :=\r\n  ∃ P : Series F (Z × Γ), RatLe n P ∧ IsRuns P em wt"};

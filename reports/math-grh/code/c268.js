@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c268"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 127, "text": "@[simp] lemma atSplit_mem_supportedOn : atSplit hw g ∈ supportedOn n {w} := by aesop"};

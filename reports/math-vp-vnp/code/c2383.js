@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2383"] = {"file": "Nc/RunWord.lean", "line": 181, "text": "/-- The one-hot code of the inputs. -/\r\ndef code [DecidableEq Γ] (N : ℕ) (u : Fin n → List Γ) (b : Fin N × Option Γ) : Bool :=\r\n  decide ((wordOf (List.ofFn u))[b.1.1]? = some b.2)"};

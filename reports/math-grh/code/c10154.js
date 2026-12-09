@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10154"] = {"file": "New/Selmer/FitTwists.lean", "line": 181, "text": "lemma Data.principalRep_mem_eigenPart (hy : y ∈ D.eigenPart V p) x :\n  (D.principalRep V).asAlgebraHom x y ∈ D.eigenPart V p := by\n  simp_all [eigenPart, ← End.mul_apply, (commute_heckeAlgebra_principalRep ..).eq]; aesop"};

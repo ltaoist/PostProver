@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3810"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 140, "text": "/-- For maps e_τ from rows to natural numbers, the array over R whose entry at row (τ,a), column\ni is 1 if e_τ(a)=i and 0 otherwise. -/\ndef permArray (e : ∀ τ, n τ → ℕ) (x : (Σ τ, n τ) × ℕ) := @ite R (e _ x.1.2 = x.2) _ 1 0"};

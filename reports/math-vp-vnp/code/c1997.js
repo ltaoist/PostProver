@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1997"] = {"file": "Nc/Grp/SumPut.lean", "line": 20, "text": "/-- Write the units of several strings. -/\r\ndef putsAll (ub : ℕ) : List (List (List Bool) × List Bool) → Tree → Tree\r\n  | [], t => t\r\n  | p :: r, t => putsAll ub r (putAll p.1 (fun i => uwBits (unitsOf ub p.2 i)) t)"};

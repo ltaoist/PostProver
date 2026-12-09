@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8246"] = {"file": "New/Data/WeilDataOfE.lean", "line": 143, "text": "/-- For p ≡ 1 mod N₁d, the Frobenius element `Parameters.frobElem` at p is trivial. -/\nlemma frobElem_eq_one : P.frobElem s p = 1 := by simp [placeOfInt, chiK_eq_one_of_modEq_one g,\n  natCast_eq_natCast' _ _ g.of_mul_right]"};

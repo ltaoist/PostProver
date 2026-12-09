@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c835"] = {"file": "Nc/Cross/Inv.lean", "line": 62, "text": "theorem prod_scal' (x : R) :\r\n    ∏ i, (scal' x : (Fin μ ⊕ Fin ν) ⊕ (Fin μ ⊕ Fin ν) → R) i = (1 - x ^ 2) ^ ν := by\r\n  simp [scal', Fintype.prod_sum_type]"};

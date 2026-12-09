@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1193"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 127, "text": "theorem size_bits {w : List Bool} {L : ℕ} (h : w.length ≤ L) : (ofBits w).size ≤ 4 * L + 1 :=\r\n  (size_ofBits w).trans (by omega)"};

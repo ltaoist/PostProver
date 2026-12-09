@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8572"] = {"file": "New/Exchange/SquareLawFourier.lean", "line": 74, "text": "/-- The point datum: the indicator function of the block matrix (1; 0) among (a⊕b)×a matrices over\nR. -/\nabbrev inclusionDatum (R : Type) [CommRing R] {a b : Type} : Matrix (a ⊕ b) a R → ℂ :=\n  Pi.single (inclMatrix R .inl) 1"};

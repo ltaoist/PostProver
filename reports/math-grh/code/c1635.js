@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1635"] = {"file": "Lib/ClassField/Places/CyclotomicCharacter.lean", "line": 120, "text": "lemma cycChar_eq_of_equivariant (e : ∀ x, j (g • x) = g' • j x) : cycChar Ω l g = cycChar Ω' l\n  g' := by simpa [cycCharMod_prime_pow_eq, ext_of_toZModPow, ← val_inj] using fun r : ℕ ↦\n  cycCharMod_eq_of_equivariant e (N := l ^ r)"};

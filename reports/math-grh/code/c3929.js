@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3929"] = {"file": "Lib/General/Geometry/EtaleCharts.lean", "line": 103, "text": "/-- For commutative k-algebras A and B, the k-algebra map A → A ⊗_k B, a ↦ a ⊗ 1, as a morphism\nin `CommAlg` k. -/\nabbrev tensorInl : A ⟶ of k (A ⊗[k] B) := ofHom includeLeft"};

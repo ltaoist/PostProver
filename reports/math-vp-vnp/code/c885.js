@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c885"] = {"file": "Nc/Cut/Blocks.lean", "line": 109, "text": "theorem mem_wordsLe {T : ℕ} {w : List Γ} : w ∈ wordsLe Γ T ↔ w.length ≤ T := by simp [wordsLe]"};

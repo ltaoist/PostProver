@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3289"] = {"file": "Lib/GLn/SchurModule/Gram.lean", "line": 149, "text": "@[simp] lemma fockPairing_toPoly_toPoly : fockPairing R (toPoly n κ ξ) (toPoly n κ η) =\n  hookNumber κ (rankAt n) * ξ ⬝ᵥ\n  weylGramOver *ᵥ η := by simp [← nablaCombination_weylGramOver_mulVec η, mul_rotate']"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2162"] = {"file": "Nc/PermGrid.lean", "line": 131, "text": "theorem sum_ind (c₀ : N × Option Bool) (a : R) :\r\n    ∑ c, MvPolynomial.C (ind c₀ a c) * (X c : MvPolynomial (N × Option Bool) R) =\r\n      MvPolynomial.C a * X c₀ := by\r\n  simp [ind, apply_ite MvPolynomial.C, ite_mul]"};

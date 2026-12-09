@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c920"] = {"file": "Nc/Cut/Play.lean", "line": 36, "text": "/-- The copies of all units in `Cur` agree. -/\r\ndef Agree (h0 h1 : U → A) (Cur : Finset U) (y : A → U → W) : Prop :=\r\n  ∀ id ∈ Cur, y (h0 id) id = y (h1 id) id"};

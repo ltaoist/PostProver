@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9748"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 315, "text": "/-- The substitution x_τ ↦ c_τᵀ x_τ g_τᵀ on complex polynomials in the entries of N×L matrices\nx_τ. -/\nabbrev twoSidedSubst := aeval (R := ℂ) fun (τ, a, b) ↦ ∑ i, ∑ j,\n  (c τ i a * g τ b j) • @X ℂ _ _ (τ, i, j)"};

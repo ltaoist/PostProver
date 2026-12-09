@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c356"] = {"file": "NS1/Lists.lean", "line": 478, "text": "/-- Formulas for elements of `A`. -/\r\ninductive WE where\r\n  /-- 0 -/\r\n  | zero"};

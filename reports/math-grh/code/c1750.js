@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1750"] = {"file": "Lib/ClassField/Places/Places.lean", "line": 46, "text": "lemma isPlaceOver_below {u : FinPlace L} (h : IsPlaceOver A u) : IsPlaceOver A (u.below K) :=\n  (algebraMap_apply K L Ω · ▸ h (mapRingHom _ _))"};

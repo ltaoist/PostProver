@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3352"] = {"file": "Lib/GLn/SchurModule/SchurMatrix.lean", "line": 158, "text": "lemma map_schur i j : φ (schur κ z i j) = schur κ (fun τ ↦ of (φ <| z τ · ·)) i j :=\n  schur_map h z φ ▸ rfl"};

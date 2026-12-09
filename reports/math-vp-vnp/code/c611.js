@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c611"] = {"file": "Nc/Acc/Prog.lean", "line": 140, "text": "/-- The letter with a given code. -/\r\ndef decL (c : List Bool) : Option (Option Bool) :=\r\n  if c = [true, false] then some (some false) else if c = [true, true] then some (some true)\r\n  else if c = [false, true] then some none else none"};

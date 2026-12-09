@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6967"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 191, "text": "lemma dataInner_rho : V.dataInner (V.ϱ x f) (V.ϱ x f') = V.dataInner f f' := modelInner_heisOp .."};

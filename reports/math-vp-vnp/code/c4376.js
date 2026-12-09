@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4376"] = {"file": "Paper/Means.lean", "line": 186, "text": "/-- \"δ_i = N(A_i − a) − N(A_i − 2a)\". -/\r\ndef meansDelta (N : ℤ × ℤ → ℝ) (a b : ℤ × ℤ) (M i : ℕ) : ℝ :=\r\n  N (meansPt a b M i - a) - N (meansPt a b M i - a - a)"};

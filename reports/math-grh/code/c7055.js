@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7055"] = {"file": "Lib/Weil/Construction/ThetaFunctional.lean", "line": 180, "text": "lemma mem_ratVectors_iff {y} : y ∈ V.ratVectors ↔ V.x *ᵥ y ∈ _root_.ratVectors E n :=\n  exists_congr fun _ ↦ inv_smul_eq_iff (g := V.x)"};

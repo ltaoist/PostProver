@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1597"] = {"file": "Lib/ClassField/Places/Conjugation.lean", "line": 20, "text": "/-- The element g if b is true, and g^{−c} = (g^c)⁻¹ if b is false. -/\nnoncomputable def idOrConjInv := cond b g (conjGal g)⁻¹"};

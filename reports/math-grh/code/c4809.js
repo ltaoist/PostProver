@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4809"] = {"file": "Lib/LocalGL/Green/FrobeniusOrbits.lean", "line": 95, "text": "lemma exists_pow_card_pow_eq_of_root {y} : aeval y P = 0 → ∃ i < P.natDegree, x ^ .card k ^ i = y :=\n  by simpa [hP.ne_zero] using congr(y ∈ $(aroots_eq_frobenius_orbit hP hx)).mp"};

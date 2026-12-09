@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2667"] = {"file": "Nc/Tow/Ever1.lean", "line": 94, "text": "/-- Units between the children of a chamber and their parent. -/\r\nnoncomputable def chs (j : ℕ) (x : T.X (j + 1)) : ℕ := ∑ c : T.X j, if hostj hh Lf c = x then fb Lf j c else 0"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c774"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 391, "text": "lemma card_Ohat_quot_span : .card (_ ⧸ span {(a : Ô E)}) = (span {a}).absNorm :=\n  (card_eq_of_bijective _ (bijective_quot_Ô h (ext (by simp_all [↓dvd_iff_Ô])) (by simp))).symm"};

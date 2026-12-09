@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3357"] = {"file": "Nc/Uni/Alpha.lean", "line": 60, "text": "/-- Letters of records as letters. -/\r\ndef be : Bl K → Sy M K\r\n  | .inl k => .kd k\r\n  | .inr c => .col c"};

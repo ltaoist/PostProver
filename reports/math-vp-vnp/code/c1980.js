@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1980"] = {"file": "Nc/Grp/Steps.lean", "line": 113, "text": "theorem mem_wrs {l : List (WStep F Ce W)} {c : Ce} : c ∈ wrs l ↔ ∃ s ∈ l, c ∈ s.wr := by\r\n  induction l with\r\n  | nil => simp [wrs]\r\n  | cons s l ih => simp [wrs, ih]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4156"] = {"file": "Paper/Fields.lean", "line": 29, "text": "theorem map_permInt (F : Type u) [Field F] (m : ℕ) :\r\n    MvPolynomial.map (Int.castRingHom F) (permInt m) = genPerm F m := by\r\n  simp only [permInt, genPerm, Matrix.permanent, Matrix.of_apply, map_sum, map_prod, map_X]"};

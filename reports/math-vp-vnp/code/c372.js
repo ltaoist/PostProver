@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c372"] = {"file": "NS1/Machine.lean", "line": 72, "text": "/-- A list of bits as a tree. -/\r\ndef ofBits : List Bool → Tree\r\n  | [] => nil\r\n  | b :: w => cons (bit b) (ofBits w)"};

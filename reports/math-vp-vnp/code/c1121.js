@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1121"] = {"file": "Nc/Dl/Run2.lean", "line": 35, "text": "theorem nm7_inj : Function.Injective (nm7 : Ix7 M U0 U1 → NmT S M U0 U1 pS) := by\r\n  rintro (x | c | id) (x' | c' | id') h <;> simp only [nm7, reduceCtorEq, Nm.num.injEq, Nm.cond.injEq, Nm.cut.injEq] at h <;>\r\n    rw [h]"};

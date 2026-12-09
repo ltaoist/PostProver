@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3793"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 60, "text": "/-- For a filling T and a row map e, the product over columns of T of the minors `minor`\nwhose rows are the e-images of the column's entries. -/\ndef tableauPoly e (T : Tableau σ N k) := ∏ h, ∏ j, @minor m R _ _ (e ∘ T h j)"};

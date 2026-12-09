@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6905"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 156, "text": "lemma eq_zero_of_modelInner_self {v} (h : he.modelInner v v = 0) : v = 0 :=\n  norm_eq_zero.1 (by simp_all [↓modelInner_self, norm_eq, integral_eq_zero_iff_of_nonneg, Pi.le_def,\n  integrable_norm_sq, v.2.1, Filter.EventuallyEq])"};

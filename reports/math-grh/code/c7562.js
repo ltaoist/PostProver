@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7562"] = {"file": "Lib/Weil/MixedModel/NameModulus.lean", "line": 119, "text": "lemma liftFn_one : 𝔪.liftFn 1 = boxIndicator n 𝔪.places := by aesop"};

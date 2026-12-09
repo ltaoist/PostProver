@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10162"] = {"file": "New/Selmer/FitTwists.lean", "line": 239, "text": "/-- The pair p = (ν, z) is ramified: the tame part of ν is non-trivial exactly\nat the chosen places. -/\ndef Data.Pair.IsRamified {D} (p : @Pair P D) := ∀ w, p.ψ w ≠ 1 ↔ D.IsChosen w"};

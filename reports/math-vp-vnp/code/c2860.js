@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2860"] = {"file": "Nc/Tow/Load4.lean", "line": 134, "text": "/-- The bound for the loads after the start. -/\r\ndef nhat (T : Tower h b D J r) (Uu AA lhat : ℕ) : ℕ := Uu * (lhat / Fintype.card (T.X 0) + 2 * AA)"};

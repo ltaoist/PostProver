@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3294"] = {"file": "Nc/Tower/Ring.lean", "line": 108, "text": "/-- The value at s = 0. -/\r\nnoncomputable def ev (m : ℕ) : R (m + 1) →+* ZMod 2 := liftR (Polynomial.evalRingHom 0) (by simp)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3502"] = {"file": "Nc/Uni/PM.lean", "line": 113, "text": "/-- Accepting runs. -/\r\ndef Seq : State (M := M) (K := K) → List P.Step → Prop\r\n  | σ, [] => σ.mode = P.mh ∧ σ.inp = []\r\n  | σ, st :: tr => Fire σ st ∧ Seq (nxt σ st) tr"};

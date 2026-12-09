@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7850"] = {"file": "Lib/Weil/Unramified/SphericalHecke.lean", "line": 182, "text": "lemma levelSpace_levelOf_apply {v} (hv : v ∈ levelSpace π _ (χ.comp (levelOf.reduction ..))) k (x :\n  H) (e : Kf.reduceFamily w k = x.1) : π k v = χ x • v := by cases x; aesop (add simp mem_levelOf)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2779"] = {"file": "Nc/Tow/FromPrice.lean", "line": 108, "text": "theorem out_mk {Fl : Type} (q : Sym2 Fl) : s(q.out.1, q.out.2) = q := Quot.out_eq q"};

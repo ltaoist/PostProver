@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5570"] = {"file": "Lib/PadicHodge/PeriodRings/BdRPlus.lean", "line": 88, "text": "/-- The ring homomorphism θ from B_dR^+ to C_p: projection to B^+/ξB^+ followed by the\nisomorphism of that quotient with C_p. -/\ndef thetaBdR : BdRPlus →ₐ[ℚ_[p]] ℂ_[p] := .comp thetaEquiv ⟨(AdicCompletion.evalOneₐ _).1, by tauto⟩"};

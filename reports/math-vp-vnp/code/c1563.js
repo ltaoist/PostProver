@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1563"] = {"file": "Nc/G/Defs.lean", "line": 236, "text": "/-- The current units before move `x`. -/\r\ndef cur (x : ℕ) : Finset (Uid A U0 M.N U1) := seenAt n o x \\ P.used n o x"};

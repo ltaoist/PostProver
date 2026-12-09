@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4572"] = {"file": "Paper/Tree.lean", "line": 771, "text": "/-- The constant in front of the bounds for loads. -/\r\ndef cKap (c : ℕ) : ℕ := 2 * c * (c * (c * (2 * c + 1) ^ 7 * c * (1 + 2 * c ^ 2)))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4672"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 18, "text": "/-- The Legendre symbol (·/d) as an integer-valued Dirichlet character modulo the prime d; for d\n≡ 3 mod 4 it is the character χ_K of K = ℚ(√−d). -/\ndef chiK : DirichletCharacter ℤ d := open Calc in quadraticChar _"};

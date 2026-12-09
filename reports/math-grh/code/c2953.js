@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2953"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 153, "text": "/-- The order o has distinct values and puts every index of sign +1 before every index of sign\n−1. -/\ndef IsPosFirstOrder (ε : n → ℤˣ) (o : n → ℤ) := o.Injective ∧ ∀ i j, ε i = 1 → ε j = -1 → o i < o j"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c715"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 58, "text": "lemma Kf.map_eq_one {g} : map n f g = 1 ↔\n    ∀ i j, f (⟨_, mem_Kf.1 g.2 i j⟩ - ⟨_, mem_Kf.1 (one_mem _) i j⟩) = 0 := intGL.map_eq_one"};

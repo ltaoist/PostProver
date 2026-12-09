@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6719"] = {"file": "Lib/SiegelWeil/SingularForms/SingularForms.lean", "line": 184, "text": "/-- The endomorphism of the adelic unitary group that keeps the components on S ∪ S̄ and\nreplaces all others by 1. -/\ndef closurePart : G E s →* G E s := .prodMap 1 (componentOn n S)"};

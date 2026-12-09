@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4313"] = {"file": "Lib/General/LinearAlgebra/Base.lean", "line": 130, "text": "lemma inv_fromBlocks_zero₂₁_of_isUnit_iff' B (h : IsUnit A ↔ IsUnit D) : (fromBlocks A B 0 D)⁻¹ =\n  fromBlocks A⁻¹ (-(A⁻¹ * B * D⁻¹)) 0 D⁻¹ := by convert A.inv_fromBlocks_zero₂₁_of_isUnit_iff B D h"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5573"] = {"file": "Lib/PadicHodge/PeriodRings/BdRPlus.lean", "line": 98, "text": "/-- For y in B^+ and a natural number n, ξ^n divides the image of y in B_dR^+ if and only if ξ^n\ndivides y in B^+. -/\nlemma BdRPlus.xi_pow_dvd_iff {n} : (xi : BdRPlus) ^ n ∣ y ↔ (xi : BPlus) ^ n ∣ y :=\n  pow_dvd_iff (y := y)"};

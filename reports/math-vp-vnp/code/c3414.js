@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3414"] = {"file": "Nc/Uni/Det.lean", "line": 133, "text": "/-- The state after a step. -/\r\nnoncomputable def nx (θ : List Bool → A) (σ : St supp) (r : Ru supp) (p q s : ℕ) : St supp :=\r\n  Mach.nxt (P := UM θ supp) σ (r, envOf σ p q s)"};

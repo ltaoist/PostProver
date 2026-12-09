@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6955"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 147, "text": "/-- The real vacuum projection: the bounded operator f ↦ ∫ exp(−|y|²/2) ϱ(y)f dy on 𝒮(V), y over\nreal vectors in Fock coordinates with measure `realMeasure`. -/\nabbrev projReal := V.integrated vacVector"};

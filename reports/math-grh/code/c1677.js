@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1677"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 48, "text": "/-- The decomposition group of a valuation subring A of Ω: the elements of Γ mapping A onto\nitself. -/\nabbrev decompGroup := stabilizer Γ A"};

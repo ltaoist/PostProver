@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3086"] = {"file": "Nc/Tow/Slp5.lean", "line": 29, "text": "theorem lev_le (x : Inp) (j : ℕ) (e : T.Ed j) : lev (L x) j e ≤ Y := by\r\n  unfold lev\r\n  split_ifs\r\n  · exact (hL x _).trans hB.w\r\n  · exact Nat.zero_le _"};

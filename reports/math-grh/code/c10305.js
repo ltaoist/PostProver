@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10305"] = {"file": "New/Trace/GoodIdempotent.lean", "line": 164, "text": "/-- The good idempotent e₀ of the data D is a central self-adjoint idempotent of its group\nalgebra. -/\nlemma Data.isCentralProj_e₀ {P} (D : Data P) : IsCentralProj D.e₀ := isCentralProj_sum_tupleIdem"};

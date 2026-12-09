@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3323"] = {"file": "Nc/Tower/UT.lean", "line": 77, "text": "theorem lo_lt_hi {h : ℕ} (j : Fin (h - 1)) : lo j < hi j := by\r\n  rw [Fin.lt_def]; simp [lo, hi]"};

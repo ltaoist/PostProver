@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1986"] = {"file": "Lib/Cohomology/Etale/Defs.lean", "line": 59, "text": "/-- The functor sending a set-valued functor Y on C to Z[Y], whose value at A is the free\nabelian group on Y(A). -/\ndef freeAb : (D ⥤ Type 1) ⥤ D ⥤ Ab.{1} := (whiskeringRight ..) free"};

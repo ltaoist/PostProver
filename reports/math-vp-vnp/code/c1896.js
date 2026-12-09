@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1896"] = {"file": "Nc/Grp/Seg.lean", "line": 23, "text": "/-- Flags: 0 = nothing is taken, 1 = something, 2 = anything. -/\r\ndef okFlag (f : ℕ) (tk : Bool) : Bool :=\r\n  match f with\r\n  | 0 => !tk\r\n  | 1 => tk\r\n  | _ => true"};

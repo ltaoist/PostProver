@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3033"] = {"file": "Lib/DiscreteSeries/Haar/RegularRepL2.lean", "line": 26, "text": "lemma isCompact_U_norm_le T : IsCompact {y : U J | ‖y.1.1‖ ≤ T} := by simpa only [←\n    mem_closedBall_zero_iff] using! isClosedEmbedding_U.isCompact_preimage (isCompact_closedBall ..)"};

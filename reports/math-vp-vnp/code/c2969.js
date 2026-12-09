@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2969"] = {"file": "Nc/Tow/Plan.lean", "line": 47, "text": "/-- The enumeration of units. -/\r\nnoncomputable def ix (u : Un R FL Pl U0 U1) : ℕ := (Fintype.equivFin (Un R FL Pl U0 U1) u).1"};

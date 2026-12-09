@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c34"] = {"file": "Lib/Adelic/Adeles/AdeleIdempotent.lean", "line": 35, "text": "@[local simp] lemma idem_apply : idem S w = ite (w ∈ S) 1 0 := rfl"};

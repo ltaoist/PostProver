@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c473"] = {"file": "NS1/Postpone.lean", "line": 216, "text": "theorem sum_flatMap_map {α β : Type*} (l : List α) (f : α → List β) (g : β → R) :\r\n    ((l.flatMap f).map g).sum = (l.map fun a => ((f a).map g).sum).sum := by\r\n  induction l with\r\n  | nil => simp\r\n  | cons a l ih => simp [List.flatMap_cons, ih]"};

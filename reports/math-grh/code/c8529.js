@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8529"] = {"file": "New/Exchange/GridParameters.lean", "line": 105, "text": "lemma card_gridIndex_mod_two z i j : card (D.GridIndex z i j) % 2 = ite z 0 ((i + j + 1) % 2) := by\n  induction i <;> induction j <;> grind"};

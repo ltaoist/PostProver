@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3198"] = {"file": "Nc/Tower/Inst.lean", "line": 68, "text": "theorem evX_pr {j : ℕ} (c : XX h n j) : evX (pr c) = evX c := by\r\n  induction c using QuotientGroup.induction_on with\r\n  | H a => rfl"};

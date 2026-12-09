@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5568"] = {"file": "Lib/PadicHodge/PeriodRings/BdRPlus.lean", "line": 81, "text": "lemma BPlus.mu_ne_zero : (mu : BPlus) ≠ 0 := mod_cast ne_zero_of_map constantCoeff_mu_ne_zero"};

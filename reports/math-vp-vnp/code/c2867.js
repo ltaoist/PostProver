@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2867"] = {"file": "Nc/Tow/Load4.lean", "line": 219, "text": "theorem sqrt_pow' {x : ℝ} (hx : 0 ≤ x) (j : ℕ) : √(x ^ j) = √x ^ j := by\r\n  induction j with\r\n  | zero => simp\r\n  | succ j ih => rw [pow_succ, pow_succ, Real.sqrt_mul (pow_nonneg hx j), ih]"};

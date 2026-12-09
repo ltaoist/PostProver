@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3317"] = {"file": "Lib/GLn/SchurModule/Nabla.lean", "line": 46, "text": "lemma fockPairing_comm : fockPairing R p q = fockPairing R q p := by\n  simp [fockPairing, jet_eq_sum]; grind [sum_congr_of_eq_on_inter]"};

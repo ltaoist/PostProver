@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4257"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 380, "text": "/-- For all a, b in A there is an idempotent e of the subring R such that ea lies in Rb and (1 −\ne)b lies in Ra. -/\nabbrev IsValuationPair := ∀ a b : A, ∃ e : R, e.1 * e = e ∧ R ∙ a ⊔ R ∙ b ≤ R ∙ (a - e * (a - b))"};

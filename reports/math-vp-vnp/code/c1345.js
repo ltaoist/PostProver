@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1345"] = {"file": "Nc/Flag/Blow.lean", "line": 84, "text": "/-- The complement of the blow-up of one. -/\r\ndef blowC (e : μ × κ ↪ ι) : Matrix ι ι F2 := 1 - blow e 1"};

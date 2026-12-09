@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c386"] = {"file": "Lib/Adelic/CuspForms/ClassReps.lean", "line": 91, "text": "/-- The set of classes of I_n at level K: double cosets of the finite adelic unitary group by\nits rational points on the left and K on the right. -/\nabbrev StdClasses (K : Subgroup (Gf E n)) := DoubleCosets (stdSpace ..).Γf K"};

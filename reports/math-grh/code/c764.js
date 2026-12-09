@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c764"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 325, "text": "lemma conj_unitriangular_mem_proIwahori (ht : t ∈ dominantTorus) (hu :\n  g ∈ unitriangular id F ⊓ proIwahori) : diagGL t * g * (diagGL t)⁻¹ ∈ proIwahori :=\n  diagGL_conj_mem_proIwahori hu.2 (by simp_all; grind [ht.reflect_lt])"};

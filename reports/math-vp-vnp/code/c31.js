@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c31"] = {"file": "NS1/ApproxBack.lean", "line": 156, "text": "/-- The sizes of the fixed programs of the extraction. -/\r\ndef xcst : ℕ := combF.code.size + 2 * AZ.code.size + UF.code.size + WF.code.size + 1000"};

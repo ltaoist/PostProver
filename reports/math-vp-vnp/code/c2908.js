@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2908"] = {"file": "Nc/Tow/Net.lean", "line": 311, "text": "/-- Channels by their moves. -/\r\nnoncomputable def eN : (sys R FL Pl).N ≃ NM R FL (ch := ch) :=\r\n  Equiv.sigmaCongrLeft (β := fun mv => (kindM R ch FL mv).Cn) (eE R FL)"};

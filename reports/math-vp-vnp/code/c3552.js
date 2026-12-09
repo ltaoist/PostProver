@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3552"] = {"file": "Nc/Uni/Prog.lean", "line": 284, "text": "/-- Emissions of the phase that appends the lookups to the list. -/\r\ndef emAp (w : List (Sy M K)) : Zc K → List (Sy M K) := fun z => on {tp .lk true, lsF} w z ++ on {lsF} [.bar] z"};

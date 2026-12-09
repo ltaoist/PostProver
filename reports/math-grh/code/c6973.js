@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6973"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 216, "text": "/-- For f in 𝒮(V) and an adelic vector y, θ(ϱ(y)f) is the value f̃(y) of the function on 𝔸^n\nattached to f. -/\nlemma θ_ϱ : V.θ (V.ϱ y f) = f y := by simp"};

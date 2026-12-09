@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2730"] = {"file": "Nc/Tow/Flow.lean", "line": 57, "text": "/-- The type `i` is chosen at stage `j`. -/\r\ndef IsMin (L : Tg T m AA → ℕ) (j : Fin (J + 1)) (i : Fin h) : Prop :=\r\n  (∀ i', sqs L j i ≤ sqs L j i') ∧ ∀ i' < i, ¬ ∀ i'', sqs L j i' ≤ sqs L j i''"};

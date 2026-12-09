@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7001"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 53, "text": "lemma exists_rho_integrated_eq : ∃ w, ∀ f, V.ϱ y (V.integrated v f) =\n  V.integrated w (V.finHeisOp (finCoord y) f) := ⟨(semichar (finCoord y))⁻¹ • realHeisOp\n  (realCoord y) v, by simp [rho_integrated_realCoord, finVec.eq_unfold]⟩"};

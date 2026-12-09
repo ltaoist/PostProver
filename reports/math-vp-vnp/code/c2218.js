@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2218"] = {"file": "Nc/Price/Cover.lean", "line": 31, "text": "theorem mon_single [DecidableEq B] (A : B → M) (β : B) (n : ℕ) :\r\n    mon A (fun γ => if γ = β then n else 0) = A β ^ n := by\r\n  rw [mon, Finset.prod_eq_single β]\r\n  · simp\r\n  · intro γ _ h\r\n    simp [h]\r\n  · simp"};

@@ -318,6 +318,34 @@ fs::path Resolve_Path(const fs::path& base, const std::string& requested) {
   return (base / path).lexically_normal();
 }
 
+bool Test_PathUnder(const fs::path& root, const fs::path& file) {
+  const fs::path relative = file.lexically_relative(root);
+  if (relative.empty()) return false;
+  return relative.begin() == relative.end() || *relative.begin() != "..";
+}
+
+// Reports never expose absolute paths: every document is shown relative to the
+// common ancestor of the task inputs (the project directory of a Lean corpus).
+fs::path Compute_InputRoot(const std::vector<fs::path>& files) {
+  if (files.empty()) return {};
+  fs::path root = files.front().parent_path();
+  for (const auto& file : files) {
+    while (!root.empty() && !Test_PathUnder(root, file)) root = root.parent_path();
+    if (root.empty()) break;
+  }
+  return root;
+}
+
+std::string Make_DisplayPath(const fs::path& root, const fs::path& file) {
+  if (!root.empty()) {
+    const fs::path relative = file.lexically_relative(root);
+    if (!relative.empty() && (relative.begin() == relative.end() || *relative.begin() != "..")) {
+      return relative.generic_u8string();
+    }
+  }
+  return file.filename().u8string();
+}
+
 std::string ConvertTo_NormalizedPath(std::string value) {
   std::replace(value.begin(), value.end(), '\\', '/');
   return value;
@@ -453,8 +481,7 @@ std::vector<fs::path> Expand_InputSpec(const std::vector<InputSpec>& inputs,
       const fs::path base = fs::u8path(baseText);
       std::error_code ec;
       if (!fs::is_directory(base, ec)) {
-        errors.push_back("input '" + input.path + "' has no existing base directory '" +
-                         ConvertTo_Utf8(base) + "'");
+        errors.push_back("input '" + input.path + "' has no existing base directory");
         continue;
       }
       fs::recursive_directory_iterator iterator(
@@ -490,7 +517,7 @@ std::vector<fs::path> Expand_InputSpec(const std::vector<InputSpec>& inputs,
     std::error_code ec;
     const fs::file_status status = fs::status(full, ec);
     if (ec || !fs::exists(status)) {
-      errors.push_back("input path does not exist: " + ConvertTo_Utf8(full));
+      errors.push_back("input path does not exist: " + input.path);
       continue;
     }
 
@@ -499,7 +526,7 @@ std::vector<fs::path> Expand_InputSpec(const std::vector<InputSpec>& inputs,
       continue;
     }
     if (!fs::is_directory(status)) {
-      errors.push_back("input path is neither a file nor a directory: " + ConvertTo_Utf8(full));
+      errors.push_back("input path is neither a file nor a directory: " + input.path);
       continue;
     }
 
@@ -800,6 +827,7 @@ std::string Build_RootSummary(const std::string& taskId, const std::string& pars
     else if (finding.severity == Severity::Warning) ++warnings;
   }
   std::string out;
+  out += Message("report.summary.experimental") + "\n\n";
   out += "- " + Message("report.summary.task", {taskId}) + "\n";
   out += "- " + Message("report.summary.parser", {parserName, parserId, parserVersion}) + "\n";
   out += "- " +
@@ -1039,17 +1067,25 @@ RunSummary Invoke_Config(const Config& config, const RunOptions& options) {
           taskErrors.push_back(storeError);
           taskOk = false;
         } else {
-          for (const auto& record : parseStore->Get_Log().Get_RecordList()) {
+          const std::vector<ParseRecord>& records = parseStore->Get_Log().Get_RecordList();
+          std::vector<fs::path> recordPaths;
+          recordPaths.reserve(records.size());
+          for (const auto& record : records) recordPaths.push_back(fs::u8path(record.path));
+          const fs::path inputRoot = Compute_InputRoot(recordPaths);
+          for (const auto& record : records) {
             const bool recordOk = record.status == ParseStatus::Ok && record.root.Test_Valid();
+            const std::string displayPath =
+                Make_DisplayPath(inputRoot, fs::u8path(record.path));
             ReportFileRecord fileRecord;
-            fileRecord.path = record.path;
+            fileRecord.path = displayPath;
             fileRecord.ok = recordOk;
             fileRecord.tokens = record.tokenCount;
             fileRecord.errors = record.errorCount;
             fileRecord.warnings = record.warningCount;
             fileRecords.push_back(std::move(fileRecord));
             EvalDocument document;
-            document.path = record.path;
+            document.path = displayPath;
+            document.sourcePath = record.path;
             document.root = record.root;
             document.tokenCount = record.tokenCount;
             document.errorCount = record.errorCount;
@@ -1099,14 +1135,17 @@ RunSummary Invoke_Config(const Config& config, const RunOptions& options) {
 
         struct ParseJobResult {
           std::string displayPath;
+          std::string sourcePath;
           SourceFile source;
           ParseResult parsed;
           std::string readError;
           bool readOk = false;
         };
         std::vector<ParseJobResult> jobResults(inputFiles.size());
+        const fs::path inputRoot = Compute_InputRoot(inputFiles);
         for (std::size_t index = 0; index < inputFiles.size(); ++index) {
-          jobResults[index].displayPath = ConvertTo_Utf8(inputFiles[index]);
+          jobResults[index].displayPath = Make_DisplayPath(inputRoot, inputFiles[index]);
+          jobResults[index].sourcePath = ConvertTo_Utf8(inputFiles[index]);
         }
 
         std::size_t workerCount =
@@ -1159,7 +1198,7 @@ RunSummary Invoke_Config(const Config& config, const RunOptions& options) {
             source.path = result.displayPath;
             std::string readError;
             if (!Read_File(inputFiles[index], source.text, readError)) {
-              result.readError = readError;
+              result.readError = "unable to read file: " + result.displayPath;
               noteProgress();
               return;
             }
@@ -1187,7 +1226,7 @@ RunSummary Invoke_Config(const Config& config, const RunOptions& options) {
             if (parseStore) {
               AstNode emptyTree;
               std::string commitError;
-              parseStore->Commit_File(result.displayPath, 0, emptyTree, 0, ParseStatus::Failed,
+              parseStore->Commit_File(result.sourcePath, 0, emptyTree, 0, ParseStatus::Failed,
                                       commitError);
             }
             continue;
@@ -1221,7 +1260,7 @@ RunSummary Invoke_Config(const Config& config, const RunOptions& options) {
             const std::uint64_t fingerprint = Compute_Fingerprint(result.source.text);
             std::string commitError;
             rootId = parseStore->Commit_File(
-                result.displayPath, fingerprint, result.parsed.ast, result.parsed.tokenCount,
+                result.sourcePath, fingerprint, result.parsed.ast, result.parsed.tokenCount,
                 parseOk ? ParseStatus::Ok : ParseStatus::Failed, commitError, errorCount,
                 warningCount);
             if (!rootId.Test_Valid() && parseOk) {
@@ -1232,6 +1271,7 @@ RunSummary Invoke_Config(const Config& config, const RunOptions& options) {
 
           EvalDocument evalDocument;
           evalDocument.path = result.displayPath;
+          evalDocument.sourcePath = result.sourcePath;
           evalDocument.root = rootId;
           evalDocument.tokenCount = result.parsed.tokenCount;
           evalDocument.errorCount = errorCount;

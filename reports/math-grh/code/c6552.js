@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6552"] = {"file": "Lib/Shimura/Uniformisation/ModuliPoint.lean", "line": 72, "text": "/-- The O_E-linear map sending y in Eⁿ to the class of the adelic vector g⁻¹y in the torsion\nmodule (𝔸_f/Ô)ⁿ. -/\n@[simps! -isSimp apply] noncomputable def frameTorsionClass :=\n  torsionClass ∘ₗ (frameCoords g).restrictScalars _"};

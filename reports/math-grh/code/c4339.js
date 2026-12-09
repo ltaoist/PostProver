@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4339"] = {"file": "Lib/General/LinearAlgebra/BlockMatrices.lean", "line": 67, "text": "lemma index_rangeParabolic : (rangeParabolic (R := R) u).index =\n  (parabolic (R := R) (· ∉ range u)).index := by simp [rangeParabolic]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4607"] = {"file": "Lib/General/LinearAlgebra/ValuedMatrix.lean", "line": 77, "text": "lemma v_matrix_mul_le {m l} {A : Matrix m n F} {B : Matrix n l F} {c d} (hA : ∀ a b, v (A a b) ≤ c)\n  (hB : ∀ a b, v (B a b) ≤ d) a b : v ((A * B) a b) ≤ c * d := v.map_sum_le (by grind [mul_le_mul'])"};

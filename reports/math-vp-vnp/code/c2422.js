@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2422"] = {"file": "Nc/Sort/Radix.lean", "line": 93, "text": "/-- The check of neighbours. -/\r\ndef chk : Option (Fin n → B) → List (Rc n B) → Prop\r\n  | _, [] => True\r\n  | p, r :: l => (r.1 = false ∨ p = some r.2) ∧ chk (some r.2) l"};

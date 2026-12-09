@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2894"] = {"file": "Nc/Tow/Net.lean", "line": 239, "text": "/-- A chamber of a vertex. -/\r\nnoncomputable def atv {j : ℕ} (hj : j ≤ J) (i : Fin h) (ω : T.V j i) (f : T.Fl) : T.X j :=\r\n  (Equiv.ofBijective _ (T.vx_co hj i)).symm (ω, f)"};

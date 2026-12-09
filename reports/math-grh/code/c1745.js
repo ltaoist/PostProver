@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1745"] = {"file": "Lib/ClassField/Places/Places.lean", "line": 16, "text": "lemma algebraMap_ringOfIntegers_mem (x : 𝓞 K) : algebraMap K Ω x ∈ A :=\n  Subring.isIntegrallyClosedIn_iff.1 inferInstance x.2.algebraMap.tower_top"};

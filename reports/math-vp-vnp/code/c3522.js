@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3522"] = {"file": "Nc/Uni/Prog.lean", "line": 38, "text": "/-- The sides of all register tapes. -/\r\ndef rgs (b : Bool) : Finset (Zc K) := univ.image fun i => tp (.rg i) b"};

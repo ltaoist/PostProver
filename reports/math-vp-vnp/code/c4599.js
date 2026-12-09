@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4599"] = {"file": "Solution.lean", "line": 22, "text": "/-- And conversely. -/\r\ndef ofNc {F : Type u} [CommSemiring F] (f : Nc.Family F) : Family F := { vars := f.X, fin := f.fin, poly := f.poly }"};

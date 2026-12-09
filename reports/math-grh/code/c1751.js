@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1751"] = {"file": "Lib/ClassField/Places/Places.lean", "line": 52, "text": "lemma centrePrime_liesOver : (centrePrime Ω A).LiesOver v.1 :=\n  ⟨(ext (mem_centrePrime.trans <| h ·)).symm⟩"};

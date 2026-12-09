@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2878"] = {"file": "Nc/Tow/Net.lean", "line": 75, "text": "/-- Targets. -/\r\ninductive Tg (T : Tower h b D J r) (m AA : ℕ) where\r\n  /-- a node and its parent -/\r\n  | done"};

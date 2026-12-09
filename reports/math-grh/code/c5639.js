@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5639"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 164, "text": "@[simp] lemma not_p_dvd_xi : ¬↑p ∣ xi := constantCoeff_mu_ne_zero ∘ by aesop"};

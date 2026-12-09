@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6151"] = {"file": "Lib/Shimura/HeckeTower/WildType.lean", "line": 47, "text": "@[simp] lemma dualComponent_conjAtSplit : dualComponent w (conjAtSplit w g) =\n  g := by simp [dualComponent]"};

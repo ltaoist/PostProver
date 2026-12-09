@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8357"] = {"file": "New/Exchange/AlgebraicPartDefs.lean", "line": 233, "text": "/-- The natural number g^(4fz) · (gd)^deg, with deg = Σ_τ (c_τ − z); it clears the denominators\nof the lift Ξ. -/\nnoncomputable def denomBound := D.gProd ^ (2 * D.f * (2 * p.z)) * (D.gProd * P.d) ^ ∑ τ,\n  (p.c τ - p.z)"};

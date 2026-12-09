@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1083"] = {"file": "Nc/Dl/Run.lean", "line": 30, "text": "/-- An outcome as a digit. -/\r\ndef digO (j : Fin U1) : Fin D := ⟨j, lt_of_lt_of_le j.2 hU1⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3581"] = {"file": "Nc/Uni/SortU.lean", "line": 63, "text": "/-- The channels where a pass of the distribution ends a block. -/\r\ndef barSet : Finset (Zc K) := insert lsT (univ.image fun b : Bl K => (.tp (.bk b) false : Zc K))"};

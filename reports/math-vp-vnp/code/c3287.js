@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3287"] = {"file": "Nc/Tower/Ring.lean", "line": 75, "text": "theorem two_eq_zero (m : ℕ) : (2 : R m) = 0 := by\r\n  have h : cst m 2 = 2 := map_ofNat _ 2\r\n  rw [← h, show (2 : ZMod 2) = 0 from rfl, map_zero]"};

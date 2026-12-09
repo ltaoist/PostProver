@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3236"] = {"file": "Nc/Tower/Inst.lean", "line": 280, "text": "/-- The index of a type seen from the type i. -/\r\nnoncomputable def idx (i k : Fin h) (hk : k ≠ i) : Fin (h - 1) := (exists_sh hk).choose"};

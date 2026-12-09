@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3021"] = {"file": "Nc/Tow/Slp0.lean", "line": 191, "text": "theorem forall_mem {κ : Type*} (s : Finset κ) {a : ℕ} {P : κ → Inp → Prop} (hs : s.card ≤ Y)\r\n    (hP : ∀ i ∈ s, PY D H Y a (P i)) : PY D H Y (a + 2) fun x => ∀ i ∈ s, P i x :=\r\n  CostP.mono (CostP.forall_mem hA.one_lt s hP) (hA.sum_step hs)"};

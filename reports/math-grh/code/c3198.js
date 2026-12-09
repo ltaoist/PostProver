@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3198"] = {"file": "Lib/DiscreteSeries/Theta/OscillatorDefs.lean", "line": 92, "text": "/-- Φ is killed by the Laplacians of the row group: for ε_a ≠ ε_b, Σ ∂_ac∂_bc Φ = 0, summed over\nthe columns c where X_ac has sign −1. -/\ndef IsRowHarmonic := ∀ a b, ε a ≠ ε b → T.fockLaplacian a b Φ = 0"};

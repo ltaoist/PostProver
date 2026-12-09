@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3427"] = {"file": "Lib/GaloisRep/BaseChange/BaseChangePlaces.lean", "line": 138, "text": "lemma baseChangeGf_mem_Kf : baseChangeGf g ∈ Kf E' n ↔\n  g ∈ Kf .. := by simp [mem_Kf, baseChangeGf, U.map]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9716"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 129, "text": "/-- The linear map ξ ↦ P_ξ: apply the matrix `mixedCartan`, read the result as a polynomial\n(`toPoly`), and substitute the Fock variables by `fockLetters`. -/\ndef harmonicPoly := O.tensorPoly ∘ₗ ((mixedCartan ..).1.map (↑)).mulVecLin"};

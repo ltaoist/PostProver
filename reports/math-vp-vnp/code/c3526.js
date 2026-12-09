@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3526"] = {"file": "Nc/Uni/Prog.lean", "line": 55, "text": "/-- The three words of a round of the counter. -/\r\ndef cn (r : List Bool × List Unit) : List Bool := r.1 ++ false :: List.replicate r.2.length true"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c798"] = {"file": "Nc/Cat/Window.lean", "line": 92, "text": "theorem bd_place : Bd place :=\r\n  ⟨1, fun n b i k => by rw [abs_of_nonneg (place_nonneg _ _ _ _)]; exact place_le_one _ _ _ _⟩"};

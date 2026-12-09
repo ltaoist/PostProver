@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2053"] = {"file": "Nc/Grp/Trans.lean", "line": 127, "text": "/-- Distinguish numbers. -/\r\ndef switchF (t : Fm) : List Fm → Fm\r\n  | [] => .fail\r\n  | f :: fs => .ite t (switchF (.tl t) fs) f"};

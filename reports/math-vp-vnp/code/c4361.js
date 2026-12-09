@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4361"] = {"file": "Paper/Means.lean", "line": 52, "text": "theorem meanNorm_le_meanLength : meanNorm W g ≤ meanLength W g := by\r\n  simpa using meanNorm_le W g one_pos"};

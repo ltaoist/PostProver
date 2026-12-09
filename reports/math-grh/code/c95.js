@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c95"] = {"file": "Lib/Adelic/Adeles/AdelicModulus.lean", "line": 27, "text": "lemma isValuationPair_Ohat : IsValuationPair (Ô E) := fun a b ↦ ⟨⟨_, idem_mem_Ô {w | v (a w) ≤\n  v (b w)}⟩, by aesop (add simp [exists_eq_mul_iff_v_le, idem_apply, le_of_lt])⟩"};

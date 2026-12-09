@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3587"] = {"file": "Lib/GaloisRep/Pseudocharacter/SemisimpleReps.lean", "line": 44, "text": "lemma isIdempotentElem_map_piMatrixUnit (f : PiMat k d →ₐ[k] B) i :\n  IsIdempotentElem (f (piMatrixUnit i)) := .map (symm (by simp)) f"};

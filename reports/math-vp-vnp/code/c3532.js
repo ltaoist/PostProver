@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3532"] = {"file": "Nc/Uni/Prog.lean", "line": 102, "text": "/-- The first address. -/\r\ndef i1 (l : List Unit) : List Bool := List.replicate l.length false ++ [true]"};

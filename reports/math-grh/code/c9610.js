@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9610"] = {"file": "New/Rows/LineCoordinates.lean", "line": 93, "text": "/-- The j-th auxiliary pair `Data.auxPair` at the trivial twist. -/\nabbrev untwistedAuxPair := D.auxPair .one j"};

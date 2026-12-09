@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6982"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 260, "text": "/-- The determinant, as a homomorphism from the adelic unitary group of signs s to the group of\nadeles x of E with x x̄ = 1. -/\ndef G.det := (U.det (isUnit_stdForm.map detMonoidHom)).comp (toUnitary : G E s ≃* _).toMonoidHom"};

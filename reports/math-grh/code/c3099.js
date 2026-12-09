@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3099"] = {"file": "Lib/DiscreteSeries/Rigidity/CasimirBound.lean", "line": 57, "text": "lemma apply_apply_eq_swap_add_bracket X Y : ρ X (ρ Y x) =\n  ρ Y (ρ X x) + ρ (X * Y - Y * X) x := by simp [map_bracket]"};

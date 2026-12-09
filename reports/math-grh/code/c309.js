@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c309"] = {"file": "Lib/Adelic/Adeles/RationalPoints.lean", "line": 156, "text": "lemma volÔ_eq : volÔ E = ((rootDiscr E / 2) ^ numInfPlaces E)⁻¹ := by simp [volÔ, Norm.norm,\n           abs_discr_eq_rootDiscr_pow, card_eq_nrRealPlaces_add_nrComplexPlaces, div_pow,\n  (rootDiscr_pos E).le]"};

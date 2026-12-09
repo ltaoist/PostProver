@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3769"] = {"file": "Ov/Core/Basic.lean", "line": 47, "text": "/-- The same legs with another array. -/\r\ndef withVal (t : Ten K I) (v : (∀ p, t.ι p) → K) : Ten K I where\r\n  ι := t.ι\r\n  val := v"};

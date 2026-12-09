@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1466"] = {"file": "Nc/Flag/Uni.lean", "line": 95, "text": "/-- The matrix of a window element. -/\r\ndef wm (A : Matrix (Fin n) (Fin n) F2) : Matrix (Fin h) (Fin h) F2 :=\r\n  wi hp * A * (wi hp)ᵀ + (1 - wi hp * (1 : Matrix (Fin n) (Fin n) F2) * (wi hp)ᵀ)"};

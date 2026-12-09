@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1628"] = {"file": "Lib/ClassField/Places/CyclotomicCharacter.lean", "line": 89, "text": "lemma map_cycCharMod_mul (μ : _ →+ DiscreteUnits Ω) (g : Γ) a :\n    μ ((cycCharMod Ω N g).1 * a) = unitsRep g\n  (μ a) := by simp [cycCharMod_eq_iff_unitsRep.1 (@zmod_eq_natCast_val N ..), ← map_nsmul]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c859"] = {"file": "Nc/Cross/Near.lean", "line": 135, "text": "/-- The paper's `E(T)`, for `T = (T₁, T₂)`. -/\r\ndef enT {K : ℕ} (T : Finset (Fin K ⊕ Fin K)) : ℕ :=\r\n  ∑ r ∈ T, Sum.elim (fun r : Fin K => 2 * (r : ℕ) + 1) (fun r : Fin K => 2 * (r : ℕ) + 1) r"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2589"] = {"file": "Nc/Tow/Cards.lean", "line": 73, "text": "/-- The bound for the number of relays. -/\r\ndef rmN (h r m J AA X0 : ℕ) : ℕ := AA * (AA * (X0 * (2 * m))) + (J * (h + 4) + 1) * (h * r * X0)"};

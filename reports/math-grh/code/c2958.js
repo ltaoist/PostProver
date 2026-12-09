@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2958"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 181, "text": "/-- For weights u_τ and a tuple h in U(diag ε)^Φ, the product over τ of the quotients of minors\n`holMinors` of weight u_τ at h_τ. -/\ndef holMinorsPi (u : Φ → _) (h : Φ → USign ε) := ∏ τ, holMinors ε (u τ) (h τ)"};

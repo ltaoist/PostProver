@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c141"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 171, "text": "@[simp] lemma v_locMap_le_one {x} : v (locMap f h x) ≤ 1 ↔ v x ≤ 1 := by\n  grind [exists_v_locMap_eq_pow f h, pow_le_one_iff]"};

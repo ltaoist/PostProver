@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c446"] = {"file": "Lib/Adelic/CuspForms/LevelForms.lean", "line": 162, "text": "/-- For σ ∈ Aut ℂ, the number ‖φ‖²_σ: the class sum of the squared Gram norms of the vectors\nσ(φ(g)). -/\ndef normSqAt := classSum stdRatPoints (levelOf _ H) fun g ↦ weylNormSq (σ ∘ φ g)"};

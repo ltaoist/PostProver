@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5494"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 170, "text": "lemma OFlat.frobEnd_apply : frobEnd x = x ^ p := (pow_mul ..).trans congr($(one_smul FrobGal x) ^ p)"};

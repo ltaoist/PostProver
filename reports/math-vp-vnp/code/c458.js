@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c458"] = {"file": "NS1/Postpone.lean", "line": 56, "text": "/-- Numbers with `J` digits. -/\r\ndef words : ℕ → List (List Bool)\r\n  | 0 => [[]]\r\n  | J + 1 => [false, true].flatMap fun b => (words J).map (b :: ·)"};

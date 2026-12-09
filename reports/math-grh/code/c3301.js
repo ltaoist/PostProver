@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3301"] = {"file": "Lib/GLn/SchurModule/Hook.lean", "line": 52, "text": "lemma schur_mulVec_weylEval_of_detExp_zero (h : FitsRanks n n' κ) (d :\n  schurDetExp n n' κ = 0) z (y : _ → R) : schur κ z *ᵥ weylEval n κ y = weylEval n'\n  κ fun x ↦ ∑ a, z _ x.1.2 a * y (⟨_, a⟩, x.2) := by simp [← schur_mulVec_weylEval, *]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c405"] = {"file": "NS1/Machine.lean", "line": 314, "text": "theorem Dt.cons {a b : Fm} {x o p : Tree} {k j : ℕ} (ha : Dt θ a x o k) (hb : Dt θ b x p j) :\r\n    Dt θ (.cons a b) x (.cons o p) (k + j + 1) := by\r\n  have := Ev.cons ha hb\r\n  simpa [Dt, Run.det, Run.seq, Run.tick] using this"};

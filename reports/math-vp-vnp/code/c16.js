@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c16"] = {"file": "NS1/ApproxAdd.lean", "line": 22, "text": "/-- Two of three bits are 1. -/\r\ndef maj (a b c : Bool) : Bool := (a && b) || (c && (a || b))"};

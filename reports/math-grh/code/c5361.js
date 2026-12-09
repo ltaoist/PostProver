@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5361"] = {"file": "Lib/PadicHodge/Crystalline/HodgeTateFrame.lean", "line": 45, "text": "/-- `b ⊗ x ↦ b ⊗ f x` along a map `B → B'` of period rings -/\nnoncomputable def periodTensorMap := AlgebraTensorModule.map (Algebra.linearMap B B') f"};

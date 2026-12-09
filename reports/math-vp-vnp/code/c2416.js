@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2416"] = {"file": "Nc/Sort/Radix.lean", "line": 26, "text": "/-- One pass: distribute by letter j, collect. -/\r\ndef pass (bs : List B) (j : Fin n) (l : List (Rc n B)) : List (Rc n B) :=\r\n  bs.flatMap fun b => l.filter fun r => r.2 j = b"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2889"] = {"file": "Nc/Tow/Net.lean", "line": 212, "text": "/-- The third chamber of an initial unit. -/\r\nnoncomputable def gam (a : Fin AA) (k : ℕ) : T.X 0 :=\r\n  (Fintype.equivFin (T.X 0)).symm ⟨k % Fintype.card (T.X 0), Nat.mod_lt _ (Fintype.card_pos_iff.2 ⟨ch a⟩)⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6993"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 29, "text": "lemma rho_finVec : V.ϱ (finVec x) (V.ϱ (finVec y) f) = psi₀ E (half * star y ⬝ᵥ x) • V.ϱ\n  (finVec (x + y)) f := by simp [← heisRep_right_rho, stdLattice.finHeis]"};

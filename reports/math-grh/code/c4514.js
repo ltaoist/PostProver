@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4514"] = {"file": "Lib/General/LinearAlgebra/HuaIntegral.lean", "line": 51, "text": "/-- For indices a, b, the composite A_a∘B_b on polynomials, with A_a = X_a or −∂_a and B_b = ∂_b\nor X_b according as the sign is positive or negative. -/\ndef glOp := raiseOp ε a * lowerOp ε b"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c55"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 23, "text": "@[simp] lemma algebraMap_ResField_eq_zero {w x} : algebraMap (𝓞 E) (ResField w) x = 0 ↔ x ∈ w.1 :=\n  residue_eq_iff_valuation_sub_lt_one.trans (by simp [valuation_lt_one_iff_mem])"};

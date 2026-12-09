@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c346"] = {"file": "NS1/Lists.lean", "line": 366, "text": "theorem tget_nil (p : List Bool) : tget p .nil = .nil := by\r\n  induction p with\r\n  | nil => rfl\r\n  | cons b p ih => cases b <;> exact ih"};

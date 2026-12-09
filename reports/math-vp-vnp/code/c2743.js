@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2743"] = {"file": "Nc/Tow/Flow.lean", "line": 108, "text": "/-- The number of alive units with target `τ`. -/\r\nnoncomputable def load (τ : Tg T m AA) : ℕ := ld R ch FL lhat n o (num R ch FL lhat n o) τ"};

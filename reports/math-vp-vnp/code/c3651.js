@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3651"] = {"file": "Nc/Uni/SpecU2.lean", "line": 72, "text": "theorem fOut_inj : Function.Injective (fOut : List (Rk K) → _) := by\r\n  refine List.map_injective_iff.2 ?_\r\n  rintro ⟨f, w⟩ ⟨f', w'⟩ h\r\n  simp only [Prod.mk.injEq] at h\r\n  rw [h.1, List.map_injective_iff.2 (Option.some_injective _) h.2]"};

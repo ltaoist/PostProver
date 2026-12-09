@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3631"] = {"file": "Lib/General/Algebra/AdicRingHomExt.lean", "line": 86, "text": "/-- A p-adic place of ℂ: a choice of ring homomorphism ιₚ from ℂ to C_p. -/\nclass PadicPlace (p : outParam ℕ) [Fact p.Prime] where ιₚ : ℂ →+* ℂ_[p]"};

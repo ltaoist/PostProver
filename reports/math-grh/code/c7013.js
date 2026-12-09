@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7013"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 111, "text": "lemma finHeisOp_comm : V.finHeisOp x (V.finHeisOp y f) =\n  psi₀ E (star y ⬝ᵥ x) • V.finHeisOp y (V.finHeisOp x f) := by simp [finHeisOp_finHeisOp,\n  add_comm, star_dotProduct x, ← star_mul', -star_mul, psi₀_star, ← map_add_eq_mul]; grind"};

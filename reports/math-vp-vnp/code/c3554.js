@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3554"] = {"file": "Nc/Uni/Prog.lean", "line": 298, "text": "/-- Runs of the program. -/\r\nabbrev XP (P : Mach A M K) := List Unit × List (List Bool × List Unit) × List (P.Rl × List (Fin 9 → Bool)) ×\r\n  (List (Fin 5 → Bool) × List Bool) × List (Sy M K) × XU M K"};

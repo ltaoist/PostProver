@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4935"] = {"file": "Lib/LocalGL/Shintani/LabelCharacters.lean", "line": 118, "text": "lemma IsRootChoice.apply_emb_eq_one γ : π (j γ) = 1 := by grind [pow_orderOf_eq_one]"};

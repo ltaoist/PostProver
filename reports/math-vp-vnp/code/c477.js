@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c477"] = {"file": "NS1/Postpone.lean", "line": 305, "text": "/-- The value of a list of runs. -/\r\ndef val (κ : List Bool → R) (l : List (Run A)) : R := (l.map (wt κ)).sum"};

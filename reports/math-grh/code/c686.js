@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c686"] = {"file": "Lib/Adelic/Reduction/MinkowskiSecond.lean", "line": 142, "text": "lemma isCompact_closedBall_prod_integral (r := 1) :\n    @IsCompact (𝔸 E) _ (closedBall 0 r ×ˢ Ô E) := (isCompact_closedBall ..).prod isCompact_Ô"};

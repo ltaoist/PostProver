@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c312"] = {"file": "Lib/Adelic/Adeles/RationalPoints.lean", "line": 184, "text": "/-- For a space (J, x), the finite part x_f of x, in GL_n(𝔸_f). -/\n@[local simp] noncomputable def Space.xFin := V.x.map (.snd ..)"};

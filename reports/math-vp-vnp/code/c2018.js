@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2018"] = {"file": "Nc/Grp/SumSeg.lean", "line": 50, "text": "/-- The condition on the segments of a tape. -/\r\ndef CutOk {m : ℕ} (fl : Fin m → ℕ) (l : List Γ) (X : Fin m → List Γ) : Prop :=\r\n  cat X = l ∧ ∀ b, okFlag (fl b) (decide (X b ≠ [])) = true"};

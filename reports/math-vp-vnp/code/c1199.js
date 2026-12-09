@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1199"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 151, "text": "/-- The size of the fixed parts of the program. -/\r\ndef dealC : ℕ := 4 * (dstepF []).code.size + 2 * partStep.code.size + 2 * (wordB .nil .nil).code.size +\r\n  2 * (tmF (.tl .id) (.hd .id)).code.size + 5000"};

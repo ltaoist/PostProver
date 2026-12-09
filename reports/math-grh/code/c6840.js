@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6840"] = {"file": "Lib/Weil/Construction/FiniteMultiplier.lean", "line": 167, "text": "/-- For g in the finite adelic unitary group, the number Δ_f(g) = `glMultiplier` of its underlying\ninvertible matrix. -/\ndef finMultiplier := glMultiplier g.1"};

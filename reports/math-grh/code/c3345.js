@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3345"] = {"file": "Lib/GLn/SchurModule/SchurMatrix.lean", "line": 117, "text": "@[local simp] lemma schur_diagonal_eq_prod : schur κ (diagonal <| x ·) = diagonal fun i ↦ ∏ τ, ∏ h,\n  ∏ j, ∏ s, x τ ((i τ).1 h j s) :=\n  schur_eq_of_expansion (by simp [diagonal, nablaBasis, rowSubst, ← prod_mul_distrib])"};

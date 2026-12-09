@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c587"] = {"file": "Lib/Adelic/QuotientMeasure/Packing.lean", "line": 59, "text": "lemma IsCutoff.ae_lt_top : IsCutoff ν β → ∀ᵐ x ∂μ, β x < ⊤ | h@⟨_, _⟩ => by simp (disch :=\n  measurability) [← h.measurePreserving.hasLaw.ae_iff, ae_prod_iff_ae_ae, MeasureTheory.ae_lt_top]"};

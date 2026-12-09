@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1360"] = {"file": "Lib/ClassField/HeckeCharacter/CharacterConjugates.lean", "line": 21, "text": "lemma norm_map_unitary : ‖φ γ‖ = 1 := norm_coe_unitary (map ⟨φ.1, by simp⟩ γ)"};

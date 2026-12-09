@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3175"] = {"file": "Nc/Tower/Grp.lean", "line": 143, "text": "/-- The generators: involutions of type k. -/\r\nnoncomputable def gen (h2 : 2 ≤ h) (k : Fin h) : G h n :=\r\n  ⟨transvection (k - 1) k (tt n k), det_transvection_of_ne _ _ (sub_one_ne h2 k) _⟩"};

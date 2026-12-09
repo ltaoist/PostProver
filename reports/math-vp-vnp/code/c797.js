@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c797"] = {"file": "Nc/Cat/Window.lean", "line": 87, "text": "theorem place_le_one (n : ℕ) (b : Bool) (i k : ℤ) : place n b i k ≤ 1 := by\r\n  unfold place\r\n  apply div_le_one_of_le₀ _ (by positivity)\r\n  exact_mod_cast cl_le (n ^ 2) i"};

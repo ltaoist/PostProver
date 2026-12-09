@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8515"] = {"file": "New/Exchange/GridParameters.lean", "line": 26, "text": "/-- A bijection listing the indices of node (i, j) of grid z: r + z base indices, i blocks of\nsize t + z, j blocks of size t − z (z = 0 or 1). -/\ndef gridBlockEquiv {z i} := show D.GridIndex z i j ≃ _ from equivSum (equivSum (D.gridNumber z) i) j"};

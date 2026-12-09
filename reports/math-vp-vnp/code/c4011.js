@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4011"] = {"file": "Paper/Approximate.lean", "line": 20, "text": "/-- VP closure: like VP, with approximating circuits. -/\r\ndef VPBar (F : Type u) [Field F] : Set (Family F) :=\r\n  {f | ∃ C : ℕ, ∀ n, Fintype.card (f.X n) ≤ n ^ C + C ∧ (f.poly n).totalDegree ≤ n ^ C + C ∧\r\n    Approximates (f.poly n) (n ^ C + C)}"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8153"] = {"file": "New/Data/Different.lean", "line": 183, "text": "lemma Parameters.phi_mul v v' x : Φ (v * v') x = Φ v (P.galOfPlace s v' x) := by simp [Φ]"};

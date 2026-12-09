@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5630"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 121, "text": "lemma theta_iterate_frobEnd_xi j : theta (frobEnd^[j + 1] xi) = p := by\n  have := theta_iterate_frobEnd_mu j; simp_all [← coe_pow, xi]"};

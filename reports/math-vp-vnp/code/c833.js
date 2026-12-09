@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c833"] = {"file": "Nc/Cross/Inv.lean", "line": 50, "text": "/-- The energy of a word. -/\r\ndef enW (s : Wd μ) : ℕ := ∑ i, (2 * s.1 i + 1) + ∑ i, (2 * s.2 i + 1)"};

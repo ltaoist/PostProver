@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c999"] = {"file": "Nc/Dl/Code.lean", "line": 16, "text": "/-- The first `L` binary digits. -/\r\ndef bitsN (L n : ℕ) : List Bool := List.ofFn fun i : Fin L => n.testBit i"};

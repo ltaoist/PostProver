@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1884"] = {"file": "Nc/Grp/Script.lean", "line": 33, "text": "/-- Instructions. -/\r\ninductive Ins where\r\n  /-- a block, from state number `q` to state number `q'` -/\r\n  | block (q q' : ℕ) (B : Body)"};

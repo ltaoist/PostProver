@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7487"] = {"file": "Lib/Weil/MixedModel/AdelicSum.lean", "line": 30, "text": "/-- The complex-valued indicator function of the finite adelic n-vectors that are integral at\nevery place of S. -/\ndef boxIndicator x := ite (x ∈ integralBox n S) (1 : ℂ) 0"};

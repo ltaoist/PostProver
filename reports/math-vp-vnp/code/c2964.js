@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2964"] = {"file": "Nc/Tow/Plan.lean", "line": 25, "text": "/-- Numbers of initial units. -/\r\ndef nn (n : Fin AA → Fin AA → Fin (U0 + 1)) : Fin AA → Fin AA → ℕ := fun a c => (n a c).1"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c287"] = {"file": "Lib/Adelic/Adeles/RationalPoints.lean", "line": 28, "text": "/-- The additive subgroup of m×n adelic matrices that is the image of the m×n matrices over E\nunder the entrywise diagonal embedding. -/\nnoncomputable def ratMatrices := toAdele (E := E).toAddMonoidHom.mapMatrix (m := m) (n := n).range"};

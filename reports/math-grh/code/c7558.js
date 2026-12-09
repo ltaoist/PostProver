@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7558"] = {"file": "Lib/Weil/MixedModel/NameModulus.lean", "line": 102, "text": "lemma valued_generator w : Valued.v (𝔪.generator.1 w) = .exp (-multiplicity w.1 𝔪.ideal) := by grind"};

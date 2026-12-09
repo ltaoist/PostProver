@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c631"] = {"file": "Lib/Adelic/Reduction/Defs.lean", "line": 133, "text": "/-- The function x ↦ ∏_w e_{l_w}(x_w) on G_∞, the product over the infinite places of the\nfunctions `dsKernel` on U(diag s) with parameters l_w. -/\nabbrev _root_.typeKernel (l : _ → n → ℤ) (s : n → _) (x : GInf E s) := ∏ w, dsKernel (l w) (x w)"};

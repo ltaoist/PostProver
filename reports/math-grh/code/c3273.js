@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3273"] = {"file": "Lib/GLn/SchurModule/Gram.lean", "line": 40, "text": "lemma map_weylKernel : map φ (weylKernel n κ y) =\n  weylKernel n κ (φ ∘ y) := by simp [weylKernel, rowSubst, map_bind₁, ← C_mul']"};

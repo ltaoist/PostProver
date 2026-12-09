@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7468"] = {"file": "Lib/Weil/Lift/Staircase.lean", "line": 119, "text": "@[simp] lemma reductionK₀_map_modulusResidue 𝔪 {w} h (k : Kf E n) : (reductionK₀ 𝔪 k).1.map\n  (modulusResidue _ h) = (Kf.reduceAt w k).1 := by ext; apply_rules [modulusResidue_reduction]"};

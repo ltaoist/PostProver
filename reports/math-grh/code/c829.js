@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c829"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 189, "text": "lemma mem_Kf {g} : g ∈ Kf E n ↔ ∀ i j, g.1 i j ∈ Ô E :=\n  mem_intGL.trans (U.inv_val_eq_conjTranspose g ▸ by simp_all [star_mem_Ô])"};

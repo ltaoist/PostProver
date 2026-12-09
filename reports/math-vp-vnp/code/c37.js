@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c37"] = {"file": "NS1/ApproxExtract.lean", "line": 33, "text": "/-- A run that gives budgets and the digits of a counter, and multiplies by a coefficient. -/\r\nstructure RelX (κ : List Bool → E) (S : Set (List Bool)) (c : ℕ) (r : Run A) (q : Bt × E × List Bool)"};

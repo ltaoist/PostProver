@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2256"] = {"file": "Nc/Price/Network.lean", "line": 22, "text": "/-- A product of wires: one of size n e from a e to b e for every e. -/\r\ndef wires (K : Type) [Field K] (a b : E → I) (n : E → ℕ) : Ten K I :=\r\n  Ten.prod fun e => wire K (n e) (a e) (b e)"};

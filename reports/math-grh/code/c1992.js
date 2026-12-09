@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1992"] = {"file": "Lib/Cohomology/Etale/Defs.lean", "line": 82, "text": "/-- For α: N' → N, the homomorphism Ext^n(N,F) → Ext^n(N',F) given by precomposition with α. -/\ndef H.map {N N'} F (α : N' ⟶ N) n : @H C _ N F n →+ H N' F n := (mk₀ α).precomp F n.zero_add"};

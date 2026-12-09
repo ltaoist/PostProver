@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3305"] = {"file": "Nc/Tower/Tower.lean", "line": 81, "text": "/-- The edges along a list of types. -/\r\nnoncomputable def path (h2 : 2 ≤ h) {j : ℕ} : List (Fin h) → XX h n j → List (EE h n h2 j)\r\n  | [], _ => []\r\n  | k :: l, c => edge h2 k c :: path h2 l ((gen h2 k : G h n) • c)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6816"] = {"file": "Lib/Weil/Construction/FiniteMultiplier.lean", "line": 18, "text": "/-- For a subring S and units g, u of a ring: u and gu lie in S and lu + m·gu = 1 for some l, m\nin S. For matrices this says uΛ = Λ ∩ g⁻¹Λ. -/\ndef Sat := ↑u ∈ S ∧ g.1 * u ∈ S ∧ ∃ l ∈ S, ∃ m ∈ S, u⁻¹ = l + m * g"};

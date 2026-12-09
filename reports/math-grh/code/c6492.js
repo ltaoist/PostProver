@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6492"] = {"file": "Lib/Shimura/Uniformisation/LieExponential.lean", "line": 113, "text": "lemma riemannForm_swap : B.riemannForm v u = -B.riemannForm u v := by simp"};

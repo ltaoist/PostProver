@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9600"] = {"file": "New/Rows/LineCoordinates.lean", "line": 47, "text": "/-- For a natural number i, the basis index of Y₀ whose number under `Data.basisNumber` is min(i, r\n− 1). -/\ndef basisVec i := D.basisNumber.symm ⟨i ⊓ (D.r - 1), by grind⟩"};

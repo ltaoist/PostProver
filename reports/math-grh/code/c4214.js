@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4214"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 143, "text": "/-- For a subring O of R, the subgroup GL_n(O) of GL_n(R): matrices with entries in O whose\ninverse has entries in O. -/\ndef intGL n [Fintype n] (O : Subring R) := (GeneralLinearGroup.map (n := n) O.subtype).range"};

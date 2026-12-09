@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c330"] = {"file": "NS1/Lists.lean", "line": 194, "text": "/-- Concatenation. -/\r\ndef appF (a b : Fm) : Fm := foldF .id b (foldF .id (.quote .nil) a)"};

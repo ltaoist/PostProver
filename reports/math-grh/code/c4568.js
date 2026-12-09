@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4568"] = {"file": "Lib/General/LinearAlgebra/PartnerAlgebra.lean", "line": 41, "text": "lemma invFirstRows_mul_firstCols : invFirstRows e k * firstCols e k = 1 := by simp"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c419"] = {"file": "NS1/Main.lean", "line": 85, "text": "theorem consts_finite (K : KT R) : K.consts.Finite := by\r\n  induction K with\r\n  | none => exact Set.finite_empty\r\n  | leaf c => exact Set.finite_singleton c\r\n  | node l r ihl ihr => exact ihl.union ihr"};

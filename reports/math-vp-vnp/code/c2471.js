@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2471"] = {"file": "Nc/Sort/Words.lean", "line": 88, "text": "/-- A fixed word on the channels of zs. -/\r\ntheorem word (zs : Finset Z) (w : List Γ) :\r\n    Runs (2 * (zs.card * w.length) + 1) (fun _ : Unit => on zs w) (fun _ => (1 : F)) := by\r\n  refine (const (on zs w)).mono ?_\r\n  rw [sum_on]"};

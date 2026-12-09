@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3854"] = {"file": "Lib/General/Analysis/HolomorphicIntegral.lean", "line": 13, "text": "lemma strongIntegral_eval (f : C(K, ℂ)) : strongIntegral μ (evalCLM ℂ) f = ∫ k, f k ∂μ :=\n  strongIntegral_apply _ _ (·.memLp μ ℂ |>.integrable le_rfl) f"};

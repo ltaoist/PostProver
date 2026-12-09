@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2932"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 66, "text": "/-- For signs ε and a matrix g, the matrix keeping the entries g_ij with ε_i=ε_j and having zero\nelsewhere. -/\ndef blockDiagPart (ε : n → ℤˣ) := entryMask (ε · = ε ·)"};

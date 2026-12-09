@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c182"] = {"file": "NS1/DSteps.lean", "line": 20, "text": "/-- The values of a trie. -/\r\ndef gets (W : Tree) : List Bool → Tree := fun p => tget p W"};

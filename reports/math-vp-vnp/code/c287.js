@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c287"] = {"file": "NS1/Guess.lean", "line": 245, "text": "/-- The budgets of the powers of a constant. -/\r\ndef gcomb (ν : ℕ → ℕ) (J : ℕ) (pre : List Bool) : ℕ → ℕ → Fm\r\n  | _, 0 => .quote .nil\r\n  | b, n + 1 => .cons (.cons (.cons (.quote .nil) (gw ν pre b 0 J)) (gcomb ν J pre (b + 1) n)) (.quote .nil)"};

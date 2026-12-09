@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2497"] = {"file": "Nc/Tape/ProgRun.lean", "line": 27, "text": "/-- The words of the program, followed by idle letters. -/\r\ndef Series.idle (P : Series F Ω) : Series F (Option Ω) := Series.mul\r\n  (fun o => if o.all Option.isSome then P o.reduceOption else 0) (fun o => if o.all Option.isNone then 1 else 0)"};

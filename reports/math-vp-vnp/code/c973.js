@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c973"] = {"file": "Nc/Dl/Bd1.lean", "line": 76, "text": "/-- Steps that keep values short and have bounded cost. -/\r\nstructure OkStep (Lc X : ℕ) (st : DStep)"};

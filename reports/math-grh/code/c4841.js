@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4841"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 43, "text": "/-- The endomorphism of the quotient of V by a g-stable subspace W induced by g. -/\ndef StableSubspace.endOnQuot {g : End k V} (W : StableSubspace g) := W.1.mapQ _ g W.2"};

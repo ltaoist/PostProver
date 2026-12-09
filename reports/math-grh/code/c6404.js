@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6404"] = {"file": "Lib/Shimura/Transfer/MarkedPairs.lean", "line": 21, "text": "lemma isSignedFrame_mul_iff z (h : g ∈ GU E n) : IsSignedFrame (x * g) ℓ ↔\n  IsSignedFrame (toFinGL z * x) (ratConj z ℓ) :=\n  ⟨(by simpa [mul_assoc] using ·.mul z (inv_mem h)), (by simpa [ratConj] using ·.mul z⁻¹ h)⟩"};

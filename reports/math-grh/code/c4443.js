@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4443"] = {"file": "Lib/General/LinearAlgebra/ExtendColumns.lean", "line": 87, "text": "/-- The indices of the frame (f_1, …, f_n) = (e_1, …, e_ϱ, z) in the basis of the whole space. -/\ndef Shape.besselFrame : Fin (𝔰.ϱ + 1) → 𝔰.BesselIndex := snoc .inl 𝔰.z"};

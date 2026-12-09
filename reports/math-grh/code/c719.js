@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c719"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 76, "text": "lemma isOpen_principalLevel (h : a ≠ 0) : (principalLevel n a).IsOpen :=\n  (copy_eq ..).symm.subst (isOpen_congruenceGL_span h).preimage_val"};

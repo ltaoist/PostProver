@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2465"] = {"file": "Nc/Sort/Words.lean", "line": 52, "text": "theorem flatten_ofFn_nil {k : ℕ} (w : Fin k → List Γ) (h : ∀ j, w j = []) : (List.ofFn w).flatten = [] := by\r\n  rw [List.flatten_eq_nil_iff]\r\n  intro l hl\r\n  obtain ⟨j, rfl⟩ := List.mem_ofFn.1 hl\r\n  exact h j"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2562"] = {"file": "Nc/Tape/Task.lean", "line": 55, "text": "/-- The value of a program, with contents of total length at most `t`. -/\r\nnoncomputable def val (t : ℕ) (P : Series F (Ch S J × Γ)) (u : J → List Γ) : F :=\r\n  ∑ W ∈ contents S Γ t, hat P (tup W u)"};

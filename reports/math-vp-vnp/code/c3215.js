@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3215"] = {"file": "Nc/Tower/Inst.lean", "line": 126, "text": "theorem gen_gen {j : ℕ} (h2 : 2 ≤ h) (k : Fin h) (c : XX h n j) :\r\n    (gen h2 k : G h n) • (gen h2 k : G h n) • c = c := by rw [← mul_smul, gen_mul_self, one_smul]"};

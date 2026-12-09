@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2945"] = {"file": "Nc/Tow/Path.lean", "line": 57, "text": "theorem walk_end {c c' : T.X j} {l : List (T.Ed j)} (hw : T.Walk c l c') : nodeAt c l l.length = c' := by\r\n  induction l generalizing c with\r\n  | nil => exact hw\r\n  | cons e l ih =>\r\n    rw [List.length_cons, nodeAt_cons]\r\n    exact ih hw.2"};

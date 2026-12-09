@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4529"] = {"file": "Lib/General/LinearAlgebra/HuaIntegral.lean", "line": 147, "text": "lemma principalMinor_of_forall_not (h : ∀ i, ¬p i) : principalMinor x p = 1 := by aesop"};

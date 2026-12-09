@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3843"] = {"file": "Ov/Core/Spec.lean", "line": 121, "text": "/-- F is subadditive for sums of arrays. -/\r\ntheorem le_sum_val {κ : Type} [Fintype κ] (s : Ten K I) (v : κ → (∀ p, s.ι p) → K)\r\n    (h : ∀ x, s.val x = ∑ k, v k x) : F.F s ≤ ∑ k, F.F (s.withVal (v k)) :=\r\n  F.le_sum s _ (SumRestr.of_withVal s v h)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1456"] = {"file": "Nc/Flag/Uni.lean", "line": 43, "text": "theorem mat_mk {h : ℕ} (M : Matrix (Fin h) (Fin h) F2) (h0 : ∀ i j, j < i → M i j = 0)\r\n    (h1 : ∀ i, M i i = 1) : mat (mk M h0 h1) = M := rfl"};

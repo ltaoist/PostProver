@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3274"] = {"file": "Lib/GLn/SchurModule/Gram.lean", "line": 43, "text": "lemma rowSubst_highestPoly : rowSubst (fun τ ↦ of fun i a ↦ y (⟨τ, a⟩, i.1)) (highestPoly R κ N) =\n  ∏ τ, ∏ h ∈ range (N τ), (of fun s t : Fin h ↦ ∑ a,\n  y (⟨τ, a⟩, s) • X (⟨τ, a⟩, ↑t)).det ^ κ τ h := by simp [highestPoly, prod_range, rowSubst]"};

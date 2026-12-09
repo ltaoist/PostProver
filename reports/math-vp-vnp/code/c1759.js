@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1759"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 153, "text": "theorem pairwise_roleList : (roleList grp g M).Pairwise fun r r' => r ≠ r' ∧ r.1 ≤ r'.1 :=\r\n  pairwise_allRoles.filter _"};

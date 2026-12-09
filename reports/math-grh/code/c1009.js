@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1009"] = {"file": "Lib/CM/LocalHeight/IntegralParameter.lean", "line": 156, "text": "/-- The naive p-adic height h(w) = max(|ι(σ(w))|, |ι(θ(w))|) of the point w, for the functions σ\nand θ of C and a ring map ι : ℂ → ℂ_p. -/\nnoncomputable abbrev CMLattice.naiveHeight := max ‖ιₚ (C.σ w)‖ ‖ιₚ (C.θ w)‖"};

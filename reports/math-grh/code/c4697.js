@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4697"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 130, "text": "lemma sqrtNegDInt_sq : sqrtNegDInt d ^ 2 = -d := by simp [two_mul]"};

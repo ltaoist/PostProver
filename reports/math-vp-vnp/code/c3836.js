@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3836"] = {"file": "Ov/Core/Spec.lean", "line": 87, "text": "/-- F of the product of a family indexed by 0, …, n-1. -/\r\ntheorem prod_fin {n : ℕ} (b : Fin n → Ten K I) : F.F (Ten.prod b) = ∏ k, F.F (b k) := by\r\n  induction n with\r\n  | zero => rw [F.congr (Equi.prod_empty b), F.one]; simp"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6275"] = {"file": "Lib/Shimura/ThetaGroup/SectionLifts.lean", "line": 118, "text": "lemma H0_ext {r s : L.H0 R} (h : ∀ {i}, (r.1 i).IsRegularOn (L.opens i) →\n  (s.1 i).IsRegularOn (L.opens i) → ∀ B t, LandsIn t (L.opens i) → r.1 i B t = s.1 i B t) : r =\n  s := by ext; grind [r.2.symm, s.2.symm, IsSection]"};

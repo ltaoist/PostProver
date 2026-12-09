@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c717"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 68, "text": "lemma map_eq_one_of_principalLevel (e : f a = 0) : map n f ⟨_, hk.1⟩ = 1 := (map_eq_one n).2\n  fun i j ↦ (RingHom.ker f).mem_of_dvd (by simpa [dvd_def, Subtype.ext_iff] using! hk.2 ..) e"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3101"] = {"file": "Nc/Tow/Tree.lean", "line": 86, "text": "/-- A function on the nodes. -/\r\ndef onN (f : ∀ j, T.X j → ℕ) (f0 : ℕ) : Nd T → ℕ\r\n  | none => f0\r\n  | some ⟨j, c⟩ => f j.1 c"};

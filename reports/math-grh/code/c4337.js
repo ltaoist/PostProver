@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4337"] = {"file": "Lib/General/LinearAlgebra/BlockMatrices.lean", "line": 59, "text": "lemma mem_rangeParabolic_iff : x ∈ rangeParabolic u ↔ ∀ i, ∀ j ∉ range u, x (u i) j = 0 := by\n  erw [← inv_mem_iff, mem_image_equiv]; aesop"};

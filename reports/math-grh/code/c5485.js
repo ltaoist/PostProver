@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5485"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 120, "text": "/-- For a ring A with an action of ℕ × G_p, the ring endomorphism given by the generator of ℕ\npaired with the identity of G_p, the Frobenius φ. -/\ndef frobEnd := toRingHom FrobGal A (.ofAdd 1, 1)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c234"] = {"file": "NS1/Eval.lean", "line": 112, "text": "/-- Recursive call. -/\r\ndef rec' (b a x s : Fm) : Fm := .run (.hd b) (.cons (.hd b) (.cons a (.cons x s)))"};

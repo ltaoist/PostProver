@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c716"] = {"file": "Nc/Cat/Core.lean", "line": 110, "text": "/-! ### Points at fraction `t` -/\r\n\r\n/-- `b` is the point at fraction `t` between `x` and `v`. -/\r\ndef IsPt (x v : X) (t : ℝ) (b : X) : Prop :=\r\n  ∀ z, dist z b ^ 2 ≤ (1 - t) * dist z x ^ 2 + t * dist z v ^ 2 - t * (1 - t) * dist x v ^ 2"};

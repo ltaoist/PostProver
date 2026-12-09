@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2943"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 117, "text": "/-- The degree deg_λ: the inverse of the integral of |ψ_λ(g)|² over U(diag ε), for l = 2λ. -/\ndef HCParam.formalDegree := (∫ g : USign ε, ‖l.dsCoeff g‖ ^ 2)⁻¹"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4263"] = {"file": "Lib/General/Groups/VirtualCharacters.lean", "line": 13, "text": "lemma isChar_monoidHom (l : G →* ℂ) : IsChar l :=\n  ⟨.of (.comp .smulOneHom l), funext (Algebra.trace_self_apply <| l ·)⟩"};

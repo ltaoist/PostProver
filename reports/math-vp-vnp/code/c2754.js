@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2754"] = {"file": "Nc/Tow/Flow.lean", "line": 178, "text": "theorem numS_zero_of_le {τ : ℕ} {mv : Mv T R ch FL} (h : τ ≤ timeM R ch FL mv) : numS R ch FL lhat n o τ mv = 0 := by\r\n  induction τ with\r\n  | zero => rfl\r\n  | succ τ ih =>\r\n    rw [numS, if_neg (by omega)]\r\n    exact ih (by omega)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4"] = {"file": "Lib/Adelic/Adeles/AdditiveCharBasic.lean", "line": 32, "text": "lemma eq_zero_of_forall_mul_integral {a} (H : ∀ x, x * a ∈ Ô E) : a = 0 :=\n  pure_le_nhds_iff.1 fun _ ↦ (fun ⟨_, n, h⟩ ↦\n  (isUnit_natCast_finAdele n).unit.mul_inv_cancel_left a ▸ h _ (H _)) ∘ mem_nhds_zero_finAdele_iff.1"};

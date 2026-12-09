@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c456"] = {"file": "NS1/Postpone.lean", "line": 41, "text": "/-- The height: a bound for the length of names. -/\r\ndef ht : KT R → ℕ\r\n  | none => 0\r\n  | leaf _ => 0\r\n  | node l r => max l.ht r.ht + 1"};

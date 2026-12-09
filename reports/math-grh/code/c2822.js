@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2822"] = {"file": "Lib/DiscreteSeries/Character/LaurentAlternants.lean", "line": 50, "text": "/-- For a relation r on signs and an index a, the number of indices b with r(ε_a, ε_b) and l_b <\nl_a, as an integer. -/\ndef _root_.HCParam.lowerCount a := (#{b | r (ε a) (ε b) ∧ l b < l a} : ℤ)"};

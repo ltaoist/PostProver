@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4794"] = {"file": "Lib/LocalGL/Green/FrobeniusOrbits.lean", "line": 23, "text": "/-- A chosen injective multiplicative character from the algebraic closure of k to ℂ (arbitrary\nif there is none). -/\ndef faithfulChar k [Field k] : MulChar (AlgebraicClosure k) ℂ := epsilon (Injective ·)"};

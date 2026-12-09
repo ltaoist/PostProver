@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2491"] = {"file": "Nc/Tape/Loop.lean", "line": 21, "text": "/-- The series of one word. -/\r\ndef Series.word {Ω : Type*} [DecidableEq Ω] (w : List Ω) : Series F Ω := fun o => if o = w then 1 else 0"};

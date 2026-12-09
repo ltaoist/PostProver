@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2945"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 126, "text": "/-- The number of indices i with sign a_i = −1. -/\n@[local simp] def negCount := card {x // a x = -1}"};

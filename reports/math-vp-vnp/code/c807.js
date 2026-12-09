@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c807"] = {"file": "Nc/Cross/Count.lean", "line": 62, "text": "theorem card_glueSet {k : ℕ} (I : Fin k → Finset ℕ) : (glueSet k I).card = ∑ r, (I r).card := by\r\n  have := sum_glueSet I fun _ => 1\r\n  simpa using this"};

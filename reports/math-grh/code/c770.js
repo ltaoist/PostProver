@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c770"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 371, "text": "lemma mem_prod_finPlace_iff (hw : w.Injective) {x} : x ∈ ∏ i, (w i).1 ↔ ∀ i, x ∈ (w i).1 := by\n  rw [prod_eq_iInf_of_pairwise_isCoprime] <;> simp_all [Set.Pairwise, (w _).isCoprime_of_ne, hw.ne]"};

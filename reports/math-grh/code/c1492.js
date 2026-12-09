@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1492"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 91, "text": "lemma locIdele_mem_idelesUnitOff {x} (h : Valued.v x.1 = 1) {S} :\n  locIdele v x ∈ idelesUnitOff S := by simp_all [← and_forall_ne v]"};

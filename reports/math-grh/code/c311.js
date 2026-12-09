@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c311"] = {"file": "Lib/Adelic/Adeles/RationalPoints.lean", "line": 182, "text": "lemma Space.mat_ratEmbed γ : (V.ratEmbed γ).mat = V.x⁻¹ * γ.1.1.map toAdele * V.x := rfl"};

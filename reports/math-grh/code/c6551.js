@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6551"] = {"file": "Lib/Shimura/Uniformisation/ModuliPoint.lean", "line": 67, "text": "/-- The coordinates in the adelic frame g: the E-linear map y ↦ g⁻¹y from Eⁿ to n-tuples of finite\nadeles. -/\nnoncomputable def frameCoords :=\n  g⁻¹.1.mulVecLin.restrictScalars E ∘ₗ (Algebra.linearMap ..).compLeft n"};

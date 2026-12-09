@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3411"] = {"file": "Nc/Uni/Det.lean", "line": 119, "text": "/-- States of the universal machine. -/\r\nabbrev St (supp : Finset (List Bool)) := Mach.State (M := Md (Nm supp)) (K := Kd)"};

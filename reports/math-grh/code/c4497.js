@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4497"] = {"file": "Lib/General/LinearAlgebra/HaarUnique.lean", "line": 45, "text": "lemma star_dot_self_eq_norm_sq :\n    star x ⬝ᵥ x = ‖WithLp.toLp 2 x‖ ^ 2 := mod_cast by simp [star_dot_self_eq_sum, norm_sq_eq_of_L2]"};

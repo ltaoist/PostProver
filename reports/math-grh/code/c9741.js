@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9741"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 254, "text": "/-- The image in the residue ring R₀ = O_E/M² of the idele `AuxPair.genIdele` generating M; it\ndepends on O only, not on V. -/\nabbrev genResidue (_ : DividedSplitting N m a O z) := O.chosenModulusSq.reduction O.genIntAdele"};

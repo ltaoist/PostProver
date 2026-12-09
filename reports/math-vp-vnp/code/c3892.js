@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3892"] = {"file": "Ov/Core/Wire.lean", "line": 59, "text": "/-- A tensor with all its legs at one party costs at most 1. -/\r\ntheorem push_const_le (q : I) (t : Ten K J) : F.F (Ten.push (fun _ => q) t) ≤ 1 := by\r\n  rw [← F.one]\r\n  exact F.mono (Restr.push_const q t)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5352"] = {"file": "Lib/PadicHodge/Crystalline/Defs.lean", "line": 115, "text": "/-- For a homomorphism r from Γ to GL_n(R), the representation on R^n in which g acts by\nmultiplying column vectors by r(g). -/\nabbrev matrixRep {n} [Fintype n] (r : Γ →* GL n R) := actionRep R (n → R) ((Units.coeHom _).comp r)"};

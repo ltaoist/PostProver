@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c791"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 20, "text": "lemma matrix_ext_evalAt {m n} {M N : Matrix m n (𝔸f E)} (h : ∀ u, M.map (evalAt u) =\n  N.map (evalAt u)) : M = N := by ext; simp_all [← ext_iff]"};

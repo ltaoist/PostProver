@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6823"] = {"file": "Lib/Weil/Construction/FiniteMultiplier.lean", "line": 50, "text": "/-- For g in GL_ι(𝔸_f), a chosen u in GL_ι(𝔸_f) with u and gu integral and u⁻¹ = l + mg for some\nintegral matrices l, m (`Sat`). -/\ndef saturatingElem := (nonempty_subtype.2 (Sat.exists_saturating g)).some"};

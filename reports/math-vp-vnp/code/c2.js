@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2"] = {"file": "NS1/Accel.lean", "line": 30, "text": "/-- The universal plain sum: the sum of the weights of all accepting runs of the program `z.hd` at `z.tl`. -/\r\nnoncomputable def pv (θ : List Bool → A) (z : Tree) : A := pval (evl θ (Fm.ofTree z.hd) z.tl)"};

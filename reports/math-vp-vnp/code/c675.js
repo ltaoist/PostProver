@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c675"] = {"file": "Nc/CaseI/Hub.lean", "line": 31, "text": "theorem dist_endPos (e : Pr k) : dist (endPos e 0) (endPos e 1) = 1 := by\r\n  rw [endPos_zero, endPos_one, dist_eq_norm, smul_neg, sub_neg_eq_add, ← add_smul]\r\n  norm_num"};

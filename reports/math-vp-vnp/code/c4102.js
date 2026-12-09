@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4102"] = {"file": "Paper/Fan.lean", "line": 258, "text": "/-- \"… and let W_n be the pull-back of n² times the distance\". -/\r\ndef fanDist (d : FanPts Y → FanPts Y → ℝ) (T n : ℕ) (P P' : Bool × ℤ × ℤ) : ℝ :=\r\n  (n : ℝ) ^ 2 * d (fanPt T n P) (fanPt T n P')"};

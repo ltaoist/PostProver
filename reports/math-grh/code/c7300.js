@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7300"] = {"file": "Lib/Weil/Fock/EntireTheta.lean", "line": 16, "text": "/-- For f in 𝒮(V), the function Θ_f(y) = θ(ϱ(y)f)·exp(|y|²/2) of a real vector y in Fock\ncoordinates, placed in the adelic vectors with finite part zero. -/\nnoncomputable def Space.entireTheta (f : 𝒮 V) y := f (realVec y) / realVac y"};

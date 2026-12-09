@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c143"] = {"file": "NS1/Comp.lean", "line": 93, "text": "theorem hl (h : Does θ F x Q c) : Hl θ F x := by\r\n  obtain ⟨l, h1, -⟩ := h\r\n  exact h1.hl"};

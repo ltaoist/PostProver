@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c473"] = {"file": "Lib/Adelic/CuspForms/RealConvolution.lean", "line": 69, "text": "lemma le_prod_opNorm [Nonempty n] (g : GInf E s) : 1 ≤ ∏ w, ‖(g w).1.1‖ ∧ ∀ w, ‖(g w).1.1‖ ≤\n    ∏ w, ‖(g w).1.1‖ := ⟨by simp [one_le_prod₀], (by grw [← Finset.subset_univ {·}] <;> simp)⟩"};

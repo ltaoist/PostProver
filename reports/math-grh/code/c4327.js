@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4327"] = {"file": "Lib/General/LinearAlgebra/BlockMatrices.lean", "line": 20, "text": "lemma map_inclMatrix [CommRing ι] (f : R →+* ι) (u : r' → n') : (inclMatrix R u).map f =\n  inclMatrix ι u := by aesop"};

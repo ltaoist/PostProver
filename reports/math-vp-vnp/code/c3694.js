@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3694"] = {"file": "Nc/Uni/Trace.lean", "line": 100, "text": "/-- The content of a record of numbers. -/\r\ndef cN (L : ℕ) (ρ : Rec K) : List (Bl K) := cont ρ.1 (unb L ρ.2)"};

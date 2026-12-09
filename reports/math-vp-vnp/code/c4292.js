@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4292"] = {"file": "Paper/Heavy.lean", "line": 206, "text": "theorem hd_head {p : Fin P} (h : T.Head giv u M Y k p) : T.hd giv u M Y k p = p := by\r\n  unfold hd\r\n  generalize T.depth - T.stage p = d\r\n  cases d with\r\n  | zero => rfl\r\n  | succ d => rw [top, if_pos h]"};

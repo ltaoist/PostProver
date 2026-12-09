@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3364"] = {"file": "Nc/Uni/Bin.lean", "line": 14, "text": "/-- The value of a word of bits. -/\r\ndef bv : List Bool → ℕ\r\n  | [] => 0\r\n  | b :: w => (if b then 2 ^ w.length else 0) + bv w"};

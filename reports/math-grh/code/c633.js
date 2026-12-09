@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c633"] = {"file": "Lib/Adelic/Reduction/Defs.lean", "line": 142, "text": "/-- The representation of G_f on complex functions on G by right translation. -/\nabbrev _root_.finRightRep : Representation ℂ (Gf E n) (G E s → ℂ) :=\n  (rightRegular ..).comp (.inr ..)"};

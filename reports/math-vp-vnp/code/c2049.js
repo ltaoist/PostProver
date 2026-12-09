@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2049"] = {"file": "Nc/Grp/Trans.lean", "line": 82, "text": "/-- Push a constant word. -/\r\ndef pushF : List Tree → Fm → Fm\r\n  | [], b => b\r\n  | t :: ts, b => .cons (.quote t) (pushF ts b)"};

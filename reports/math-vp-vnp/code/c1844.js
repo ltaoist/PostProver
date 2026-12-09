@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1844"] = {"file": "Nc/Grp/Put.lean", "line": 122, "text": "/-- Write the units of a string: argument (yardstick, (keys, (rest, trie))). -/\r\ndef putF : Fm := lett (foldF putStep (.cons (.hd .id) (.tl (.tl .id))) (.hd (.tl .id)))\r\n  (.ite (.hd (.tl .id)) .fail (.tl (.tl .id)))"};

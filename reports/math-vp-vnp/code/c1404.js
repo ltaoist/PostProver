@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1404"] = {"file": "Nc/Flag/Len.lean", "line": 113, "text": "theorem permU_conj (σ : Equiv.Perm ι) (M : Matrix ι ι F2) :\r\n    (permU σ : Matrix ι ι F2) * M * ((permU σ)⁻¹ : GLM ι) = M.submatrix σ σ := by\r\n  ext i j\r\n  simp [permU, Matrix.mul_apply, Matrix.one_apply]"};

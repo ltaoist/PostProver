@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c93"] = {"file": "Lib/Adelic/Adeles/AdelicModulus.lean", "line": 20, "text": "lemma norm_locField_eq_q_zpow {x : LocField w} : x ≠ 0 → ‖x‖ = w.q ^ (v x).log := by\n  simp_all [FinitePlace.norm_def, WithZeroMulInt.toNNReal, toAdd_unzero_eq_log]"};

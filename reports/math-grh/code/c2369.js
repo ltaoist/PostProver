@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2369"] = {"file": "Lib/Cohomology/ProjectiveLine/LineChernClass.lean", "line": 174, "text": "/-- For a point q of P¹(B) with chosen representing pair (u, v), its row (1 + uv, v) in B × B of\nhomogeneous coordinates. -/\ndef projLine.unimodularRow := (1 + q.1.out.1 * q.1.out.2, q.1.out.2)"};

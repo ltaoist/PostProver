@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c814"] = {"file": "Nc/Cross/Count.lean", "line": 125, "text": "/-- The logarithm of the number of states. -/\r\nnoncomputable def lp (E : ℕ) : ℝ := Real.log (pairs E).card"};

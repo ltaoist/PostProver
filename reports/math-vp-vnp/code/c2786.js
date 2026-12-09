@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2786"] = {"file": "Nc/Tow/Load.lean", "line": 30, "text": "/-- The square of the norm of a load on pairs. -/\r\nnoncomputable def NN2 (n : Sym2 T.Fl → ℕ) : ℝ :=\r\n  ((b : ℝ) * (b - 1) / 2) * ∑ q : Sym2 T.Fl, if q.IsDiag then 0 else (n q : ℝ) ^ 2"};

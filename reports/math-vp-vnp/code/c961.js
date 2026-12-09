@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c961"] = {"file": "Nc/Cut/Units.lean", "line": 27, "text": "/-- The `k`-th unit of a string. -/\r\ndef uword (L : List Bool) (k : ℕ) : Fin ub → Bool := fun b => (L ++ [true]).getD (k * ub + b) false"};

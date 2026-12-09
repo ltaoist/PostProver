@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4463"] = {"file": "Lib/General/LinearAlgebra/ExtendColumns.lean", "line": 183, "text": "lemma inclMatrix_mulVecLin_injective k [Field k] : (⇑(inclMatrix k ι).mulVecLin).Injective :=\n  mulVec_injective_iff.2 ((linearIndependent_cols_of_isUnit isUnit_one).comp ι ι.2)"};

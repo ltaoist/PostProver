@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c285"] = {"file": "Lib/Adelic/Adeles/RationalPoints.lean", "line": 21, "text": "/-- The image of E in its adeles under the diagonal embedding, as an additive subgroup. -/\nnoncomputable def ratAdeles := toAdele (E := E).toAddMonoidHom.range"};

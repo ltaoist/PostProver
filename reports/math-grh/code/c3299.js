@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3299"] = {"file": "Lib/GLn/SchurModule/Hook.lean", "line": 41, "text": "lemma PolyRep.eval_rowSubst z y f : eval y (@rowSubst Φ R _ n n' _ z f) = eval (fun x ↦ ∑ a,\n    z _ x.1.2 a * y (⟨_, a⟩, x.2)) f := (aeval_bind₁ ..).trans (by simp)"};

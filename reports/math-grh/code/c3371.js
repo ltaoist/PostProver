@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3371"] = {"file": "Lib/GLn/SchurModule/WeightRepBasic.lean", "line": 28, "text": "/-- For an integer vector l and an index i, the number of indices j with l_j > l_i. -/\ndef decrPosition (l : n → ℤ) i := #{j | l i < l j}"};

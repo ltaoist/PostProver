@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2027"] = {"file": "Nc/Grp/SumSim.lean", "line": 98, "text": "theorem length_pushOf (z : Letter S Unit Γ) (j : Fin (nT S + nT S)) : (pushOf cb z j).reverse = pushOf cb z j := by\r\n  unfold pushOf\r\n  split\r\n  · rfl\r\n  · split_ifs <;> rfl"};

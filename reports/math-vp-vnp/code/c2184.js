@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2184"] = {"file": "Nc/Plus/UnitBits.lean", "line": 15, "text": "/-- The bits of a unit. -/\r\ndef uwBits {ub : ℕ} : UW ub → List Bool\r\n  | none => []\r\n  | some w => List.ofFn w"};

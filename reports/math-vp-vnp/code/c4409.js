@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4409"] = {"file": "Paper/Pieces.lean", "line": 253, "text": "theorem given_le (A' : ℕ) (p : Fin (K + K + A')) : given K A' p ≤ 1 := by\r\n  unfold given\r\n  split_ifs <;> omega"};

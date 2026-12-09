@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2695"] = {"file": "Nc/Tow/Ever3.lean", "line": 223, "text": "/-- The number of units given in law moves at a node. -/\r\nnoncomputable def NL (P : Nd T) : ℕ := ∑ l : LMv T FL, ∑ f : T.Fl,\r\n  if nd T (l.1 + 1) l.1.2 (atv l.1.2 l.2.1 l.2.2.1 f) = P then num R ch FL lhat n o (.inr l) else 0"};

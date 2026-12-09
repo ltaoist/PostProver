@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3917"] = {"file": "Ov/Duality/Minimal.lean", "line": 41, "text": "/-- A tensor of a given class. -/\r\nnoncomputable def rep (m : Cls K I) : Ten K I := Quotient.out (s := tenSetoid K I) m"};

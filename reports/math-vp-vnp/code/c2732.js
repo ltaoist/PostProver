@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2732"] = {"file": "Nc/Tow/Flow.lean", "line": 67, "text": "/-- The pair of a slot. -/\r\ndef pr (d : FL.Di) (e : (FL.L d).Sl) : Sym2 T.Fl := s(FL.ro d ((FL.L d).a e), FL.ro d ((FL.L d).b e))"};

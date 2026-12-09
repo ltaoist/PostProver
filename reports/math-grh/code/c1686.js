@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1686"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 90, "text": "lemma conj_mem_decompGroup_smul : σ ∈ decompGroup Γ A →\n  g * σ * g⁻¹ ∈ decompGroup Γ (g • A) := by simp_all [mul_smul]"};

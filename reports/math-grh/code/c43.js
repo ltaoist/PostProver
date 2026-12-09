@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c43"] = {"file": "Lib/Adelic/Adeles/AdeleIdempotent.lean", "line": 57, "text": "@[simp] lemma reduceAt_eq_zero {x} : reduceAt w x = 0 ↔ v (x.1 w) < 1 :=\n  sub_zero (x.1 w) ▸ residue_eq_iff_valuation_sub_lt_one"};

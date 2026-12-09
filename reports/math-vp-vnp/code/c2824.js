@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2824"] = {"file": "Nc/Tow/Load2.lean", "line": 221, "text": "theorem sum_union_le {κ : Type*} [DecidableEq κ] (s t : Finset κ) (f : κ → ℕ) :\r\n    ∑ x ∈ s ∪ t, f x ≤ ∑ x ∈ s, f x + ∑ x ∈ t, f x := by\r\n  rw [← Finset.sum_union_inter]\r\n  exact Nat.le_add_right _ _"};

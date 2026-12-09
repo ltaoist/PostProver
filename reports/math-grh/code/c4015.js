@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4015"] = {"file": "Lib/General/Geometry/PointFunctions.lean", "line": 59, "text": "lemma ofSection_appLE {W} e s (h : LandsIn x W) : ofSection (p.appLE U W e s) A x = ofSection s A (x\n  ≫ p) := by rw [ofSection_eq, ofSection_eq, evalSection, evalSection, ← appLE_comp_appLE] <;> tauto"};

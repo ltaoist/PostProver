@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c138"] = {"file": "NS1/Comp.lean", "line": 64, "text": "theorem mem_bindW_of {Q : List (A × Tree)} {R : Tree → List (A × Tree)} {q r : A × Tree} (hq : q ∈ Q)\r\n    (hr : r ∈ R q.2) : (q.1 * r.1, r.2) ∈ bindW Q R :=\r\n  List.mem_flatMap.2 ⟨q, hq, List.mem_map.2 ⟨r, hr, rfl⟩⟩"};

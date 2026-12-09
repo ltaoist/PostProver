@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3346"] = {"file": "Nc/Tower/Words.lean", "line": 149, "text": "theorem lt_last {i : Fin h} (hi : i ≠ last h) : i < last h := by\r\n  rw [Fin.lt_def]\r\n  have h1 := i.2\r\n  have h3 : i.1 ≠ h - 1 := fun e => hi (Fin.ext e)\r\n  simp only [last]\r\n  omega"};

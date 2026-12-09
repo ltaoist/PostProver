@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1089"] = {"file": "Nc/Dl/Run.lean", "line": 60, "text": "/-- The state at the beginning. -/\r\ndef S0 : NmT S M U0 U1 pS → Tree\r\n  | .part κ => pt κ\r\n  | _ => .nil"};

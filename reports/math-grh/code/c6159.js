@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6159"] = {"file": "Lib/Shimura/HeckeTower/WildType.lean", "line": 92, "text": "lemma commute_scalar_GL z (g : GL n (𝔸f E)) : Commute g (.scalar n z) := (g.scalar_commute z).symm"};

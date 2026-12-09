@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6842"] = {"file": "Lib/Weil/Construction/FiniteMultiplier.lean", "line": 175, "text": "lemma finMultiplier_eq_one_of_mem {k} : k ∈ Kf E ι →\n  finMultiplier k = 1 := by simp_all [mem_Kf, finMultiplier, glMultiplier_eq ∘ .of_mem]"};

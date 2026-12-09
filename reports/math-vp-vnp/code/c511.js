@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c511"] = {"file": "NS1/Step.lean", "line": 173, "text": "/-- One round: guess budgets, multiply, form the plain instance, cut it with `G`, apply `D` to the pieces. -/\r\ndef stepF (D G p : Tree) (g : Fm) : Fm :=\r\n  app (LP D).code (.cons (.quote (LP D).code) (app G (ZE (.quote p) g)))"};

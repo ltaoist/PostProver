@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c235"] = {"file": "NS1/Eval.lean", "line": 115, "text": "/-- First call, with the environment kept. -/\r\ndef call1 : Fm := .cons .id (rec' .id (.hd (fA .id)) (fX .id) (fS .id))"};

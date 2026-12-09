@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5492"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 153, "text": "lemma OFlat.mk_untiltRoot : ↑(untiltRoot n x) = x.coeff n := by simp [untiltRoot]"};

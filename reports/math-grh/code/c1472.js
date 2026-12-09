@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1472"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 20, "text": "/-- The diagonal homomorphism from K^× to the finite ideles of K. -/\nabbrev principalIdele := map (algebraMap K (𝔸f K)).1"};

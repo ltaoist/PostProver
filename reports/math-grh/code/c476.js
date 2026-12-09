@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c476"] = {"file": "Lib/Adelic/CuspForms/RealConvolution.lean", "line": 94, "text": "@[simp] lemma Space.formRep_apply k y g : V.formRep α k y g = y (g * (1, k)) := rfl"};

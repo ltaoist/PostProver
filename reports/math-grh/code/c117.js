@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c117"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 73, "text": "/-- A chosen uniformiser of the completion of E at the finite place w. -/\ndef uniformizer :=\n  Units.mk0 (w.valuedAdicCompletion_surjective E (exp (-1))).choose (by grind [exp_pos])"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9756"] = {"file": "New/Seesaw/AdmissibleComb.lean", "line": 24, "text": "lemma single x (hx : x ∈ A) : IsAdmissibleComb v A n d p 1 (v x) :=\n  ⟨.single x 1, by simp_all [apply_ite]⟩"};

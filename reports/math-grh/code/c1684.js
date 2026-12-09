@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1684"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 85, "text": "lemma mem_decompGroup_iff : σ ∈ decompGroup Γ A ↔ ∀ x, σ • x ∈ A ↔ x ∈ A :=\n  ext'_iff.trans mem_stabilizer_set"};

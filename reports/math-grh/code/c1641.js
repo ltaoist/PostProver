@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1641"] = {"file": "Lib/ClassField/Places/CyclotomicCharacter.lean", "line": 149, "text": "/-- The cyclotomic field ℚ(ζ_N) inside ℚ̄, defined as the fixed field of `cycloGalGroup` N. -/\nnoncomputable abbrev cycloField := fixedFieldOf (cycloGalGroup N)"};

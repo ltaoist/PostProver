@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9882"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 148, "text": "/-- The level N of the data is a prime number. -/\nlemma N_prime : D.N.Prime := by grind [N]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1188"] = {"file": "Lib/ClassField/GaloisCohomology/CyclicClass.lean", "line": 24, "text": "/-- For a class a in ℚ/ℤ, its unique rational representative in the interval [0,1). -/\ndef QZ.fracRep := (a.equivIco 1 0).1"};

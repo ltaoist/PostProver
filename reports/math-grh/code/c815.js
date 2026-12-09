@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c815"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 124, "text": "/-- The diagonal adelic matrix that is diag(s) at every infinite place and the identity at the\nfinite places. -/\ndef stdForm := diagonal (α := 𝔸 E) fun i ↦ (fun _ ↦ s i, 1)"};

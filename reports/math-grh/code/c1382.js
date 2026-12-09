@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1382"] = {"file": "Lib/ClassField/HeckeCharacter/CharacterDefs.lean", "line": 25, "text": "/-- The group of continuous circle-valued characters of U(1)(𝔸), the norm-one adeles of the CM\nfield E, trivial on elements coming from E. -/\nabbrev AutChar := ↥(charsTrivialOnRat E (unitary _) Subtype.val)"};

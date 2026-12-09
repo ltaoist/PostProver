@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4273"] = {"file": "Paper/Heavy.lean", "line": 50, "text": "/-- The sum over the children. -/\r\ndef kids (f : Fin P → ℕ) (p : Fin P) : ℕ := ∑ q ∈ univ.filter (fun q => q ≠ T.root ∧ T.par q = p), f q"};

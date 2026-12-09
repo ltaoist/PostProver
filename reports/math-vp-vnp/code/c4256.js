@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4256"] = {"file": "Paper/Groups.lean", "line": 701, "text": "theorem windowSum_nonneg (u L : ℕ) (z : Z) : 0 ≤ windowSum A u L z := sum_nonneg fun _ _ => sq_nonneg _"};

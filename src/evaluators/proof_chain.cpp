@@ -147,7 +147,8 @@ pp::AstNodeView Find_Role(const pp::AstNodeView& node, const std::string& role) 
 
 struct DeclarationNode {
   pp::LeanDeclarationInfo info;
-  std::string file;
+  std::string file;        // display path, relative to the task input root
+  std::string sourcePath;  // absolute path used to slice source evidence
   std::vector<std::string> bodyReferences;  // references in the proof / definition body
   std::set<std::string> localNames;         // binders, patterns, tactic-introduced names
   std::vector<int> dependencies;            // resolved body references
@@ -356,6 +357,7 @@ class ProofChainEvaluator final : public pp::Evaluator {
         DeclarationNode node;
         node.info = declaration;
         node.file = document.path;
+        node.sourcePath = document.sourcePath.empty() ? document.path : document.sourcePath;
         const pp::AstNodeView declarationView(context.parse, declaration.objectId);
         node.bodyReferences = pp::Collect_LeanReferencesIn(declarationView, "body");
         node.localNames = pp::Collect_LeanBoundNames(declarationView);
@@ -395,9 +397,10 @@ class ProofChainEvaluator final : public pp::Evaluator {
       static const std::string empty;
       if (!codeLoaded[static_cast<std::size_t>(index)]) {
         codeLoaded[static_cast<std::size_t>(index)] = 1;
-        auto found = sourceCache.find(nodes[index].file);
+        auto found = sourceCache.find(nodes[index].sourcePath);
         if (found == sourceCache.end()) {
-          found = sourceCache.emplace(nodes[index].file, Read_SourceFile(nodes[index].file)).first;
+          found = sourceCache.emplace(nodes[index].sourcePath,
+                                      Read_SourceFile(nodes[index].sourcePath)).first;
         }
         codeTexts[static_cast<std::size_t>(index)] =
             Slice_Code(found->second, nodes[index].info.span);

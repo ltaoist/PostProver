@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6205"] = {"file": "Lib/Shimura/IntegralModel/NeatLevel.lean", "line": 137, "text": "/-- The principal level K(𝔑): the similitudes in GL_n(Ô) that are congruent to 1 modulo 𝔑Ô. -/\ndef levelGU := GU E n ⊓ congruenceGL (Ô E ∙ algebraMap _ _ 𝔑) id"};

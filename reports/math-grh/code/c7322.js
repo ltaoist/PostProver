@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7322"] = {"file": "Lib/Weil/Fock/FockTensor.lean", "line": 31, "text": "/-- The bounded sesquilinear form on 𝓕, conjugate-linear in the first variable, (c, c′) ↦ ∫ c̄\nc′. -/\nabbrev realInner : fockSpace ε →L⋆[ℂ] fockSpace ε →L[ℂ] ℂ := modelInner"};

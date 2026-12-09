@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3787"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 32, "text": "/-- The polynomial ring over R in variables y_{a,i} indexed by a row a in m and a column i in ℕ. -/\nabbrev MatrixPoly := MvPolynomial (m × ℕ) R"};

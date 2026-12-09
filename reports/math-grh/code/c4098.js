@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4098"] = {"file": "Lib/General/Geometry/ReducedClosure.lean", "line": 63, "text": "/-- For p: Y → X and a function f on ring-valued points of X, the function t ↦ f(p∘t) on\nring-valued points of Y. -/\n@[simp] noncomputable def PointFn.pull (f : PointFn X) : PointFn Y := (f · <| · ≫ p)"};

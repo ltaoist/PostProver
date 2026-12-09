@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2188"] = {"file": "Nc/Price/Basic.lean", "line": 40, "text": "theorem continuous_comp {X Y : Type*} (f : X → Y) :\r\n    Continuous fun (d : Y → Y → ℝ) (a b : X) => d (f a) (f b) := by\r\n  fun_prop"};

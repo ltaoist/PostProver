@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7363"] = {"file": "Lib/Weil/Fock/MixedFockModel.lean", "line": 55, "text": "lemma isRapidDatum_vacVector : IsRapidDatum (vacVector : fockSpace ε) :=\n  polyVector_one.subst (weightedNorm_polyVector_ne_top · 1)"};

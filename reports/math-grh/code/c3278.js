@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3278"] = {"file": "Lib/GLn/SchurModule/Gram.lean", "line": 62, "text": "lemma nablaCombination_weylGramOver_mulVec : nablaCombination κ (weylGramOver *ᵥ ξ) =\n  toPoly n κ ξ := rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3694"] = {"file": "Lib/General/Algebra/FittingDuality.lean", "line": 53, "text": "/-- The length of S/(S ∩ T) as an A-module, for submodules S, T of M. -/\ndef relLength := length A (S ⧸ T.submoduleOf S)"};

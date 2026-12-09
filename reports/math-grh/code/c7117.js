@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7117"] = {"file": "Lib/Weil/DualPair/Kronecker.lean", "line": 29, "text": "lemma map_kronecker {a b c d R S} [Ring R] [Ring S] (f : R →+* S) (A : Matrix a b R)\n    (B : Matrix c d R) : (A ⊗ₖ B).map f = A.map f ⊗ₖ B.map f := by aesop"};

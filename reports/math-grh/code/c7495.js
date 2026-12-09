@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7495"] = {"file": "Lib/Weil/MixedModel/AdelicSum.lean", "line": 70, "text": "lemma detOn_eq_prod (S : Finset _) : detOn S g.1 = ∏ w ∈ S, locFullIdele w (g.atPlace w).det := by\n  ext v <;> simp [locFullIdele, fst_prod, snd_prod, ← evalAt_apply]\n  simp_all [S.prod_eq_ite v, eq_comm]"};

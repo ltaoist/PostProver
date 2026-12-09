@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1064"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 95, "text": "/-- The period lattice Λ ⊂ ℂ of a CM datum. -/\nabbrev CMLattice.Λ := C.lattice"};

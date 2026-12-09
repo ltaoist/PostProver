@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c217"] = {"file": "NS1/Deal.lean", "line": 66, "text": "/-- All bit lists of a given length. -/\r\ndef allBits : ℕ → List (List Bool)\r\n  | 0 => [[]]\r\n  | n + 1 => (allBits n).map (true :: ·) ++ (allBits n).map (false :: ·)"};

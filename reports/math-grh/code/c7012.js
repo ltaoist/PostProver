@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7012"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 106, "text": "lemma integrated_finHeisOp : V.integrated v (V.finHeisOp y f) =\n  V.finHeisOp y (V.integrated v f) := by simp [rho_integrated, finVec.eq_unfold]"};

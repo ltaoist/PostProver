@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2835"] = {"file": "Lib/DiscreteSeries/Character/LaurentAlternants.lean", "line": 115, "text": "lemma torusEval_rootProd_noncompact_comp (hw : ε ∘ w = ε) x : torusEval (x ∘ w) (l.rootProd Ne) =\n  torusEval x (l.rootProd Ne) :=\n  by simp_all [↓torusEval_rootProd_noncompact]; rw [prod_equiv (w.prodCongr w)] <;> aesop"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6161"] = {"file": "Lib/Shimura/HeckeTower/WildType.lean", "line": 105, "text": "lemma tau_mem_spanOn {j} : heckeSum n k w j ∈ spanOn k (range (heckeIsogeny w)) :=\n  _root_.sum_mem (by aesop)"};

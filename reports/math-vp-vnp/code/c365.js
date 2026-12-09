@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c365"] = {"file": "NS1/Machine.lean", "line": 41, "text": "/-- The number of nodes. -/\r\ndef size : Tree → ℕ\r\n  | nil => 1\r\n  | cons a b => a.size + b.size + 1"};

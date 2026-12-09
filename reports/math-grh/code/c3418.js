@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3418"] = {"file": "Lib/GaloisRep/BaseChange/BaseChangePlaces.lean", "line": 100, "text": "/-- The action of σ in Gal(E'/E) on the finite adelic unitary group over E', entry by entry. -/\nnoncomputable abbrev galoisGf : Gf E' n →* Gf E' n := U.mapEnd (adeleMap_star σ)"};

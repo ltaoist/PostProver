@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5491"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 149, "text": "/-- For n and x in O^♭, the element (x^{1/p^n})^♯ of the ring of integers of C_p, the untilt of\nthe p^n-th root of x. -/\ndef OFlat.untiltRoot := untilt ((frobeniusEquiv _ p).symm^[n] x)"};

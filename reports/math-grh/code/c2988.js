@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2988"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean", "line": 110, "text": "lemma one_le_cast_card n [Fintype n] [Nonempty n] : (1 : ℝ) ≤\n  Fintype.card n := mod_cast NeZero.one_le"};

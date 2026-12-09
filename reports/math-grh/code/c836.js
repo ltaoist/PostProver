@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c836"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 225, "text": "/-- The n×n matrix over the adeles of an element g of the adelic unitary group G. -/\n@[local simp] def G.mat := g.toUnitary.1.1"};

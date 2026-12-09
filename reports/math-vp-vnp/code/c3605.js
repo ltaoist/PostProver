@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3605"] = {"file": "Nc/Uni/SpecU.lean", "line": 103, "text": "theorem bar_encW (l : List (Bool × List (Option (Bl K)))) : (Sy.bar : Sy M K) ∉ encW l := by\r\n  rw [encW, List.mem_flatMap]\r\n  rintro ⟨r, -, h⟩\r\n  exact bar_rw' _ _ h"};

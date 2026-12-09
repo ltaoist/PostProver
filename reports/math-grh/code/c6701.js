@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6701"] = {"file": "Lib/SiegelWeil/SingularForms/AdaptedHom.lean", "line": 172, "text": "lemma sourceTerm_eq_adapted_mixedTerm [WeilData E] x : A.sourceTerm T x =\n  (A.homSource T).mixedTerm ((adaptedHomBasis p T)⁻¹.1ᴴ *ᵥ matToVec x) := by\n  simp [mixedTerm, sourceTerm, kronecker_mulVec_eq_matToVec]"};

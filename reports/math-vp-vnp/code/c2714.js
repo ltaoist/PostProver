@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2714"] = {"file": "Nc/Tow/Ever6.lean", "line": 24, "text": "/-- Units between the children of a chamber and the chamber. -/\r\nnoncomputable def chF (hh : 0 < h) (Lf : ∀ j, T.Ed j → ℕ) : ∀ j, T.X j → ℕ\r\n  | 0, _ => 0\r\n  | j + 1, c => chs hh Lf j c"};

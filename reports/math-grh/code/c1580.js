@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1580"] = {"file": "Lib/ClassField/Places/AdeleNorm.lean", "line": 56, "text": "lemma exists_valuation_eq_of_mem_sup {a} : a ∈ principalIdele.range ⊔ idelesUnitOff S → ∃ x,\n  ∀ w ∉ S, w.valuation K (Units.val x) = v (a.1 w) := by aesop (add simp mem_sup)"};

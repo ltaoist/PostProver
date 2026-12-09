@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5579"] = {"file": "Lib/PadicHodge/PeriodRings/BdRPlus.lean", "line": 132, "text": "/-- The image of ξ in B_dR^+ is a prime element. -/\nlemma BdRPlus.prime_xi : Prime (xi : BdRPlus) := by simp [Prime, Ainf.prime_xi.1]"};

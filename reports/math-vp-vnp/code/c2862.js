@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2862"] = {"file": "Nc/Tow/Load4.lean", "line": 146, "text": "theorem kbar_nonneg : 0 ≤ kbar FL Uu AA lhat := by\r\n  unfold kbar\r\n  have := Real.sqrt_nonneg FL.C₁\r\n  positivity"};

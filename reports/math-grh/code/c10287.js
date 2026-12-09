@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10287"] = {"file": "New/Trace/GoodIdempotent.lean", "line": 61, "text": "/-- The principal finite idele of E given by the nonzero element π. -/\ndef piIdele := principalIdele (.mk0 D.π (by simp) : D.Eˣ)"};

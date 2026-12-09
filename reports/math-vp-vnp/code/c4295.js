@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4295"] = {"file": "Paper/Heavy.lean", "line": 236, "text": "theorem piece_hd {p q : Fin P} (e : T.piece giv u M Y k p = T.piece giv u M Y k q) :\r\n    T.hd giv u M Y k p = T.hd giv u M Y k q := rank_inj (hd_spec p).1 (hd_spec q).1 e"};

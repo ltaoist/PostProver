@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3700"] = {"file": "Lib/General/Algebra/FittingDuality.lean", "line": 73, "text": "@[simp] lemma relLength_bot : relLength S ⊥ = length A S := by rw [← ker_id, relLength_ker,\n  S.map_id]"};

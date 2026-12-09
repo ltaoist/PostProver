@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c730"] = {"file": "Nc/Cat/Length.lean", "line": 33, "text": "/-- The distance of two translates of the base point. -/\r\ndef df (W : ℕ → Bool → ℤ × ℤ → ℤ × ℤ → ℝ) (u v : ℤ × ℤ) : Fn :=\r\n  fun n b i k => W n b ((i, k) + u) ((i, k) + v)"};

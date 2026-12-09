@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1059"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 67, "text": "/-- The Taylor series of f at 0 with the ring homomorphism ι : ℂ → K applied to its\ncoefficients. -/\nabbrev taylorVia {K} [Semiring K] (ι : ℂ →+* K) f := (taylorAtZero f).map ι"};

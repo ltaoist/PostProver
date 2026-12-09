@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7344"] = {"file": "Lib/Weil/Fock/FockTensor.lean", "line": 195, "text": "lemma realBoxProd_polyVector P Q : realBoxProd he (polyVector _ P) (polyVector _ Q) =\n  rename (e ∘ inl) P * rename (e ∘ inr) Q\n  := by ext; simp [realBoxProd, reindex_equiv e, by simpa using congrFun he]; ring!"};

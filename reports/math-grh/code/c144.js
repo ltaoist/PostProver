@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c144"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 180, "text": "lemma v_locMap_eq_of_surjective (s : (⇑f).Surjective) : ∀ x, v (locMap f h x) = v x :=\n  v_locMap_eq_of_isUnit_log f h\n  (((w.valuation_surjective L).comp s (exp 1)).imp' (algebraMap ..) (by aesop))"};

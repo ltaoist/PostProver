@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1826"] = {"file": "Nc/Grp/Pack.lean", "line": 33, "text": "/-- The number of flags. -/\r\ndef flen (l : List (List ℕ)) : ℕ := (l.map List.length).sum"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c794"] = {"file": "Nc/Cat/Window.lean", "line": 78, "text": "theorem prod_add_mk (i k : ℤ) (h : ℤ × ℤ) : ((i, k) : ℤ × ℤ) + h = (i + h.1, k + h.2) := rfl"};

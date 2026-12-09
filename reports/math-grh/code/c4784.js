@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4784"] = {"file": "Lib/LocalGL/Green/CuspidalInnerProduct.lean", "line": 43, "text": "lemma thetaChar_mul : y ^ (Q - 1) = 1 → z ^ (Q - 1) = 1 → thetaChar T Q (x * y) z =\n  thetaChar T Q x z * thetaChar T Q y z := by grind [thetaChar_spec T,\n  @thetaChar_apply_pow (m := 1), mul_pow, map_mul (thetaChar T Q z) x y]"};

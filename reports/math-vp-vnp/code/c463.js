@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c463"] = {"file": "NS1/Postpone.lean", "line": 79, "text": "theorem ok_cons (t : Bt) (p : List Bool) (b : List (List Bool)) :\r\n    ok t (p :: b) = ((Bt.dec p t).map fun t' => ok t' b).getD false := by\r\n  unfold ok\r\n  simp only [Bt.decAll]\r\n  cases Bt.dec p t <;> rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3440"] = {"file": "Lib/GaloisRep/BaseChange/OrbitClassSum.lean", "line": 23, "text": "/-- The relation a·z(γ)* = z(γ) between a matrix a, a polynomial z and a unitary γ; when z(γ) is\ninvertible it says a = z(γ)/z(γ)*. -/\nabbrev IsRootQuotient a := a * (z.aeval γ.1.1)ᴴ = z.aeval ↑γ"};

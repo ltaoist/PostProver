@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8127"] = {"file": "New/Data/Different.lean", "line": 43, "text": "/-- The natural number N₁ = 3^c 2^s N₀, where 3^c 2^s = `towerDeg` s. -/\nabbrev N₁ := P.N₀ * towerDeg s"};

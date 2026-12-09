@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8840"] = {"file": "New/Filling/LatticeChart.lean", "line": 77, "text": "lemma card_resField_eq_levelPrime i (w : S.chosenPlaces i) : .card (ResField w.1) =\n  S.levelPrime i := by grind [card_ResField, chosenPlaces_q]"};

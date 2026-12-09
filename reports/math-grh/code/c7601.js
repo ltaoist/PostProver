@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7601"] = {"file": "Lib/Weil/MixedModel/Names.lean", "line": 85, "text": "@[local simp] lemma name_schrodingerAct_boxIndicator y f :\n  V.name S (schrodingerAct S y (boxIndicator n S)) f = V.ϱ (finVec (idem S.conjClosure • y))\n  (V.projOn S f) := by simpa using V.name_schrodingerComb hS (.single y 1) f"};

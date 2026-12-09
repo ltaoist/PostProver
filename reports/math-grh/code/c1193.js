@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1193"] = {"file": "Lib/ClassField/GaloisCohomology/CyclicClass.lean", "line": 38, "text": "/-- Continuous characters `G → ℚ/ℤ`. -/ abbrev QZChar := Z1 (.trivial ℤ G QZ)"};

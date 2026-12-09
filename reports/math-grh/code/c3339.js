@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3339"] = {"file": "Lib/GLn/SchurModule/SchurMatrix.lean", "line": 88, "text": "lemma sum_coords_nablaBasis (h : f ∈ nablaFam R n κ) : ∑ i,\n  invFun (nablaCombination κ) f i • nablaBasis R n κ i = f := invFun_eq (span_nablaBasis.ge h)"};

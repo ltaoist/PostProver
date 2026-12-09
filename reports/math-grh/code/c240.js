@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c240"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 30, "text": "lemma isOpen_Kw : (Kw n w).IsOpen := isOpen_intGL (Valued.isOpen_integer _)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4742"] = {"file": "Lib/General/NumberTheory/Valuation.lean", "line": 41, "text": "lemma ellVal_natCast (h : f ≠ 0) : @ellVal ℓ _ f =\n  padicValNat ℓ f := have := PadicAlgCl.norm_extends ℓ f\n  by simp_all [Padic.norm_eq_zpow_neg_valuation, Fact.out]"};

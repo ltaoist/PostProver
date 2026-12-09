@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2161"] = {"file": "Lib/Cohomology/Hodge/CupProduct.lean", "line": 108, "text": "lemma map_comp : map Φ (comp x y) = comp (map Φ x) (map Φ y) := by\n  apply x.induction_on .. <;> apply y.induction_on .. <;> simp_all"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3748"] = {"file": "Nc/Uni/Vals.lean", "line": 210, "text": "/-- The conditions for a matched run. -/\r\nstructure MX (x : XP P) (bits : List Bool)"};

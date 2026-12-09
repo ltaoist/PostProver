@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3835"] = {"file": "Ov/Core/Spec.lean", "line": 83, "text": "/-- Equivalent tensors have the same price. -/\r\ntheorem congr {s t : Ten K I} (h : Equi s t) : F.F s = F.F t :=\r\n  le_antisymm (F.mono h.1) (F.mono h.2)"};

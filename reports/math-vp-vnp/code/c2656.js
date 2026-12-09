@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2656"] = {"file": "Nc/Tow/Ends.lean", "line": 25, "text": "/-- The nodes that hold an initial unit. -/\r\ndef hB (ch : Fin AA ↪ T.X 0) (a c : Fin AA) : Sym2 (Nd T) := s(nd T 0 (Nat.zero_le _) (ch a), nd T 0 (Nat.zero_le _) (ch c))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2474"] = {"file": "Nc/Tape/Hat.lean", "line": 29, "text": "theorem proj_append (o₁ o₂ : List (Z × Γ)) (z : Z) : proj (o₁ ++ o₂) z = proj o₁ z ++ proj o₂ z := by\r\n  simp [proj]"};

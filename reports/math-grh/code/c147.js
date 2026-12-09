@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c147"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 195, "text": "/-- For an extension of number fields L over K, the inclusion of the finite adeles of K in those\nof L. -/\nabbrev finAdeleIncl [Algebra K L] := adeleMap (algebraMap K L)"};

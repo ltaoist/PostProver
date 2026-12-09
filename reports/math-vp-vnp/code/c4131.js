@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4131"] = {"file": "Paper/Fan.lean", "line": 533, "text": "/-- \"Let Λ₂ = E L², over both sheets\". -/\r\nnoncomputable def fanΛ₂ (d : ℕ → FanPts Y → FanPts Y → ℝ) (z : Y) : ℝ :=\r\n  mean ((fun n b i _ => fanL d z n b i : Fn) * (fun n b i _ => fanL d z n b i : Fn))"};

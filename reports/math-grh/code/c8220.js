@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8220"] = {"file": "New/Data/Magnitudes.lean", "line": 209, "text": "/-- The number k + t + 1 is at most the half-gap h₂ = r⁸. -/\nlemma k_add_t_add_one_le_h₂ : D.k + D.t + 1 ≤ D.h₂ := D.nat_le_of_hasLogBound"};

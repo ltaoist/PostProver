@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2556"] = {"file": "Nc/Tape/Run.lean", "line": 27, "text": "/-- The run is matched: both sides of every tape agree, and the inputs are `u`. -/\r\ndef Matched (o : List (Letter S J Γ)) (u : J → List Γ) : Prop :=\r\n  (∀ s, emit o (.tp s false) = emit o (.tp s true)) ∧ ∀ j, emit o (.inp j) = u j"};

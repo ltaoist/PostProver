@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7166"] = {"file": "Lib/Weil/DualPair/PairSplitting.lean", "line": 102, "text": "/-- The image of a pair (g, h) in the unitary group of Hom(S,T) acts on an adelic vector x, read\nas an n′ × n matrix, by x ↦ hxg⁻¹. -/\nlemma G.onHom_mulVec x : (onHom p).mat *ᵥ x = matToVec (p.2.mat * vecToMat x * p.1⁻¹.mat) := by simp"};

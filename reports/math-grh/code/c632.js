@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c632"] = {"file": "Lib/Adelic/Reduction/Defs.lean", "line": 137, "text": "/-- Right convolution over the real points: R(k)F(g) = ∫_{G_∞} k(x) F(gx) dx, for k on G_∞ and F\non G. -/\ndef _root_.realConv (k F : _ → ℂ) (g : G E s) := ∫ x, k x * F (g * (x, 1))"};

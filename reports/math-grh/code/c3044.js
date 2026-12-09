@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3044"] = {"file": "Lib/DiscreteSeries/Haar/SkewCoordinates.lean", "line": 24, "text": "lemma continuous_U_iff_matrix {X} [TopologicalSpace X] {f : X → U J} : Continuous f ↔\n  Continuous (f · |>.1.1) := isClosedEmbedding_U.continuous_iff"};

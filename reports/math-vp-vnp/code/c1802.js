@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1802"] = {"file": "Nc/Grp/Lang.lean", "line": 54, "text": "theorem sumL_congr {l : List (A × α)} {G G' : α → A} (h : ∀ p ∈ l, G p.2 = G' p.2) : sumL l G = sumL l G' := by\r\n  unfold sumL\r\n  congr 1\r\n  exact List.map_congr_left fun p hp => by rw [h p hp]"};

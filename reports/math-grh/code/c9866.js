@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9866"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 65, "text": "lemma finite_isChosen :\n  {w | D.IsChosen w}.Finite := by simp [IsChosen, ← dvd_span_singleton, finite_factors]"};

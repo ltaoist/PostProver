@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c229"] = {"file": "Lib/Adelic/Adeles/IdeleHilbert90.lean", "line": 113, "text": "@[local simp] lemma algebraMap_eq_finAdeleIncl : algebraMap .. = finAdeleIncl K L := rfl"};

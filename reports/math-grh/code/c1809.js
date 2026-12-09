@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1809"] = {"file": "Lib/ClassField/Places/UnramifiedCharacters.lean", "line": 31, "text": "lemma isEquiv_placeOfEmb : (valuation.comap σ).IsEquiv ((placeOfEmb σ).valuation E) :=\n    (isEquiv_valuation_valuationSubring _).trans (IsPlaceOver.of_le_centrePrime le_rfl).isEquiv"};

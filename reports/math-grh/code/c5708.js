@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5708"] = {"file": "Lib/PadicHodge/WachGamma/KisinModuleDefs.lean", "line": 213, "text": "/-- The type of A_inf-linear maps from W(C^♭) ⊗ L to B_dR. -/\nabbrev Functional := L.Ambient →ₗ[Ainf] BdR"};

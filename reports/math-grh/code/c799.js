@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c799"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 50, "text": "lemma isCompact_intGL [T2Space R] (h : @IsCompact R _ O) : IsCompact (SetLike.coe (intGL n O)) :=\n  Eq.subst (by ext; exact mem_intGL.symm) (O.matrix.units_isCompact h.matrix)"};

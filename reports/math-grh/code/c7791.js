@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7791"] = {"file": "Lib/Weil/Unramified/HeckeGL.lean", "line": 60, "text": "/-- The map from E_w to the residue field at w that reduces integral elements and sends all\nothers to 0. -/\ndef residueOrZero (x : LocField w) : ResField w := if h : v x ≤ 1 then residue _ ⟨x, h⟩ else 0"};

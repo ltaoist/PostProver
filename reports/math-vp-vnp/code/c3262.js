@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3262"] = {"file": "Nc/Tower/Layer.lean", "line": 73, "text": "theorem red_s_pow (n : ℕ) : red (n + 1) (s (n + 2) ^ (n + 1)) = 0 := by\r\n  rw [map_pow, red_s]\r\n  exact s_pow_self _"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9897"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 224, "text": "instance hasWeight_liftChar {ϑ j} : (D.liftChar ϑ j).HasWeight (-D.w j ·)\n  (D.liftTamePart ϑ j) := by simpa using! (mu₀_hasWeight ..).mul ϑ.hasWeight"};

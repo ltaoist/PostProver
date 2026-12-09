@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6650"] = {"file": "Lib/SiegelWeil/RallisInner/SharpData.lean", "line": 75, "text": "/-- The matrix coefficient g ↦ ⟨f′, ω(g, 1)f⟩ on the adelic unitary group of S, for ω = `pairWeil`\nwith characters 1 and b; by default f′ = f. -/\nabbrev weilMatrixCoeff f (f' := f) g := dataInner _ f' (pairWeil S T 1 b (g, 1) f)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5935"] = {"file": "Lib/Shimura/AbelianScheme/KernelRing.lean", "line": 50, "text": "/-- Isogenies: finite, flat and surjective homomorphisms. -/\nclass abbrev IsIsogeny := IsAddMonHom f, IsFinite f.left, Flat f.left, Surjective f.left"};

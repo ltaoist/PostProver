@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3808"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 129, "text": "/-- The condition, at every place τ, that |n_τ| ≤ |n'_τ| and κ_τ(h) = 0 for |n_τ| < h < |n'_τ|. -/\n@[grind] def FitsRanks := ∀ τ, rankAt n τ ≤ rankAt n' τ ∧ ∀ h ∈ Ioo (rankAt n τ) (rankAt n' τ),\n  κ τ h = 0"};

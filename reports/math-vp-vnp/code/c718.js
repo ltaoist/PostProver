@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c718"] = {"file": "Nc/Cat/Core.lean", "line": 132, "text": "theorem IsPt.symm {x v b : X} {t : ℝ} (h : IsPt x v t b) : IsPt v x (1 - t) b := by\r\n  intro z\r\n  have := h z\r\n  rw [dist_comm v x]\r\n  linarith"};

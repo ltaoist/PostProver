@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4845"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 61, "text": "/-- The function on similarity classes equal to F on classes of dimension n and zero on the\nothers. -/\n@[simp] def Hall.rankPart (n : ℕ) (F : Hall k) : Hall k := fun c ↦ ite (c.dim = n) (F c) 0"};

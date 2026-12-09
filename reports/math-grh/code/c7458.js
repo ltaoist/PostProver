@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7458"] = {"file": "Lib/Weil/Lift/Staircase.lean", "line": 45, "text": "/-- For every adelic g, the function h ↦ F(g·(h,1)) on the archimedean group is holomorphic of\nweight u for the order o (`IsHolOfWeight`). -/\ndef IsAdelicHol := ∀ g, IsHolOfWeight s o' u' (F' <| g * ⟨·, 1⟩)"};

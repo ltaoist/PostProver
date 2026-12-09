@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3529"] = {"file": "Lib/GaloisRep/Main/AttachedDefs.lean", "line": 31, "text": "lemma isRoot_of_isRoot_charpoly {K} [Field K] {M : Matrix n n K} {P x} (h : Polynomial.aeval M P =\n  0) : M.charpoly.IsRoot x → P.IsRoot x := (by aesop) ∘ (·.dvd (charpoly_dvd_charpoly_aeval_comp P))"};

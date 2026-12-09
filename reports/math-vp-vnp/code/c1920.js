@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1920"] = {"file": "Nc/Grp/Seg.lean", "line": 118, "text": "/-- The results of a program without weights. -/\r\nabbrev encL (l : List (List (List Bool))) : List (A × Tree) := l.map fun l => ((1 : A), listT (l.map ofBits))"};

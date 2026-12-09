@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1615"] = {"file": "Nc/G/PlayThm.lean", "line": 75, "text": "theorem length_ids {z : M.Z} : (P.ids n o z).length = (P.cons n o z).card := by\r\n  rw [← List.toFinset_card_of_nodup]\r\n  · congr 1\r\n    ext id\r\n    rw [List.mem_toFinset, mem_ids]\r\n  · exact (Finset.nodup_toList _).filter _"};

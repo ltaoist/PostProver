@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9718"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 136, "text": "/-- The adelic character μ·υ^{⌊n/2⌋}, for μ the character of the auxiliary pair and n the rank\nof V. -/\nabbrev b := rankTwist O.μ n"};

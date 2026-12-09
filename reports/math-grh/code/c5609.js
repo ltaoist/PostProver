@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5609"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 27, "text": "lemma Ainf.isUnit_iff_isUnit_constantCoeff : IsUnit a ↔ IsUnit (constantCoeff a) :=\n  ⟨.map _, (⟨mkUnit ·.unit_spec.symm, rfl⟩)⟩"};

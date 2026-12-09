@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4858"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 110, "text": "@[simp] lemma Hall.one_apply : (1 : Hall k) c = if c.dim = 0 then 1 else 0 := rfl"};

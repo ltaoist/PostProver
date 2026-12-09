@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1402"] = {"file": "Lib/ClassField/HeckeCharacter/LevelModulus.lean", "line": 57, "text": "lemma Modulus.stdLevelIndex_levelOfSubgroup {H : Subgroup (GL n 𝔪.ResRing)} :\n  stdLevelIndex (𝔪.levelOfSubgroup H) = H.index := by\n  simp [relIndex, subgroupOf, comap_map_eq, index_comap_of_surjective]"};

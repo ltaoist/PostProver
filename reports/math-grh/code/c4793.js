@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4793"] = {"file": "Lib/LocalGL/Green/FrobeniusOrbits.lean", "line": 19, "text": "/-- The finite set of monic polynomials of degree r over the finite field k. -/\ndef monicsOfDegree k [Field k] [Finite k] r := @Set.toFinset k[X] {_c | _}\n    (.ofEquiv _ ((monicEquivDegreeLT r).trans (degreeLTEquiv ..).toEquiv).symm)"};

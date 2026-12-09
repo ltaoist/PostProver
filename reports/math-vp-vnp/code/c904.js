@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c904"] = {"file": "Nc/Cut/Defs.lean", "line": 84, "text": "/-- The string on a side: for every block the label and the string of the law. -/\r\ndef sideString {B : ℕ} (len : I → ℕ) (i : Fin B → I) (g : ∀ k, Fin (len (i k)) → Bool) : List Bool :=\r\n  (List.ofFn fun k => List.ofFn (lab (i k)) ++ List.ofFn (g k)).flatten"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8578"] = {"file": "New/Exchange/SquareLawFourier.lean", "line": 106, "text": "lemma inclMatrix_inl : inclMatrix R .inl = fromRows 1 (0 : Matrix b a R) := by aesop"};

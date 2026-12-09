@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8173"] = {"file": "New/Data/Different.lean", "line": 282, "text": "lemma star_zetaInt_pow_mul c : star (P.zetaInt s) ^ c * P.zetaInt s ^ c = 1 :=\n  ext (by simp [isPrimitiveRoot_zeta.ne_zero])"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5947"] = {"file": "Lib/Shimura/AbelianScheme/KernelRing.lean", "line": 129, "text": "@[simp] lemma specOver.map_id : map (.id R C) = 𝟙 _ := OverMorphism.ext (Spec.map_id _)"};

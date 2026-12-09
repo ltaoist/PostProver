@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1320"] = {"file": "Nc/Flag/Act.lean", "line": 71, "text": "theorem card_pos' : (0 : ℝ) < ∑ _g : G, (1 : ℝ) := by\r\n  rw [sum_const, card_univ, nsmul_eq_mul, mul_one]\r\n  exact_mod_cast Fintype.card_pos"};

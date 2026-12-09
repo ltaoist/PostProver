@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1917"] = {"file": "Nc/Grp/Seg.lean", "line": 109, "text": "theorem sgOut_gives : Gives θ sgOut (.cons p (segS f tk cur fs as rest out)) (listT (out.map ofBits)) 8 :=\r\n  (Gives.id _).tl.tl.tl.tl.tl.tl.tl"};

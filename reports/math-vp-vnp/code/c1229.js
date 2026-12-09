@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1229"] = {"file": "Nc/Dl/SizeScript.lean", "line": 19, "text": "theorem size_numT (k : ℕ) : (num k).size = 2 * k + 1 := by\r\n  induction k with\r\n  | zero => rfl\r\n  | succ k ih =>\r\n    simp only [num, Tree.size, ih]\r\n    omega"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3235"] = {"file": "Lib/GLn/Dual/ClassSum.lean", "line": 30, "text": "/-- The condition that |N| ≤ |n| and that the column multiplicities kp(τ, h) vanish for all τ\nand all heights h with |N| ≤ h < |n|. -/\nabbrev HasColumnsBelow n N [Fintype n] [Fintype N] (kp : Φ → _) := FitsRanks N n kp ∧\n  schurDetExp N n kp = 0"};

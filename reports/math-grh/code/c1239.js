@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1239"] = {"file": "Lib/ClassField/GaloisCohomology/SylowReduction.lean", "line": 29, "text": "lemma funModule_apply_one (u : U.1) F : (M.funModule U).ρ u F ⟦1⟧ = (M.restrictTo U).ρ u (F ⟦1⟧) :=\n  congrArg (_ ∘ F) (by simp [QuotientGroup.eq])"};

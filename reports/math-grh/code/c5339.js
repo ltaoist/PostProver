@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5339"] = {"file": "Lib/PadicHodge/Crystalline/Defs.lean", "line": 48, "text": "/-- T is crystalline: the elements of B⊗T fixed by all of Γ span B⊗T over B. -/\nabbrev IsCrystalline := IsAdmissible ρ ⊤"};

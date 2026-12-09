@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1011"] = {"file": "Nc/Dl/Cut.lean", "line": 40, "text": "/-- The code of a letter. -/\r\ndef lT (cb : Option Γ → Fin c → Bool) (a : Γ) : Tree := ofBits (List.ofFn (cb (some a)))"};

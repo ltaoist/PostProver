@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8409"] = {"file": "New/Exchange/CrudeModularData.lean", "line": 111, "text": "lemma Modulus.card_resRing_le {k : ℕ} (h : ↑k ∈ 𝔪.ideal) (p : 0 < k) : .card 𝔪.ResRing ≤\n  k ^ (2 * numInfPlaces (P.E s)) :=\n  Nat.le_of_dvd (by bound) ((map_dvd absNorm (dvd_span_singleton.2 h)).trans (by simp))"};

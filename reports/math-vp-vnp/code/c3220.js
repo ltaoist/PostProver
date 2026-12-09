@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3220"] = {"file": "Nc/Tower/Inst.lean", "line": 158, "text": "theorem edge_type {j : ℕ} (h2 : 2 ≤ h) (k : Fin h) (c : XX h n j) : (edge h2 k c).1.1 = k := by\r\n  unfold edge\r\n  split_ifs <;> rfl"};

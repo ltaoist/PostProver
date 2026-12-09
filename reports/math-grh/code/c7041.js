@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7041"] = {"file": "Lib/Weil/Construction/SubmoduleNormedSpace.lean", "line": 40, "text": "lemma IsVacuum.norm_le_one (he : H.IsVacuum μ e) : ‖e x‖ ≤ 1 := by simpa [he.3, ← sq,\n  he.integral_norm_sq_eq_one] using (he.5 x x ▸ MeasureTheory.norm_integral_le_integral_norm _ :)"};

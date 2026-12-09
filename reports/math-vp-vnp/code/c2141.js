@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2141"] = {"file": "Nc/LowDegree.lean", "line": 29, "text": "/-- `p` is computed by an arithmetic circuit with `s` gates (inputs and constants count as gates). -/\r\ndef Computes (p : MvPolynomial σ F) (s : ℕ) : Prop :=\r\n  ∃ l : ℕ → MvPolynomial σ F, (∀ k < s, IsStep l k) ∧ ∃ k < s, l k = p"};

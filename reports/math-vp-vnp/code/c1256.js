@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1256"] = {"file": "Nc/Dl/Tab.lean", "line": 150, "text": "theorem exec_con {dst : NmT S M U0 U1 pS} {t : Tree} (hz : st .zero = .nil) :\r\n    (C.con dst t).exec m (byPath C.nm st) = [byPath C.nm (Function.update st dst t)] := by\r\n  rw [con, exec_op C.nm_inj, hz]\r\n  rfl"};

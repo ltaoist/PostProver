@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6646"] = {"file": "Lib/SiegelWeil/RallisInner/SharpData.lean", "line": 49, "text": "/-- For a coset γ of the elements of G_f integral at A, the component above A ∪ Ā of a chosen\nelement of γ; it represents γ. -/\ndef cosetRep {A} (γ : Gf E n ⧸ localLevel n A) : supportedOn n A :=\n  ⟨componentOn n A γ.out, by aesop⟩"};

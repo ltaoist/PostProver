@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6800"] = {"file": "Lib/Weil/Construction/FiniteHeisenberg.lean", "line": 26, "text": "/-- The integer c₀ of the Weil data (c₀ + c̄₀ = 1), viewed as a finite adele of E. -/\ndef traceOneAdele : 𝔸f E := (WeilData.traceOne : E)"};

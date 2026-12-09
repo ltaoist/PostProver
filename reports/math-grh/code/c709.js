@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c709"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 34, "text": "lemma GL_map_surjective (f : R →+* S) [IsLocalHom f] : Surjective f →\n    Surjective (GeneralLinearGroup.map (n := n) f) := (surjective_units_map_of_local_ringHom _\n  ·.comp_left.comp_left ⟨by simp [↓isUnit_iff_isUnit_det, ↓← f.map_det]⟩)"};

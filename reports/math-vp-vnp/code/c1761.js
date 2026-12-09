@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1761"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 164, "text": "theorem role_eq_of_rp {x : Fin E} {p p' : (M.kind x).Ro} (h : M.rp ⟨x, p⟩ = M.rp ⟨x, p'⟩) : p = p' :=\r\n  M.inj x h"};

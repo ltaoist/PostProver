@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1425"] = {"file": "Lib/ClassField/HeckeCharacter/LineParabolic.lean", "line": 87, "text": "/-- The function g ↦ ∫ θ^{S,T}_{a,b}(f)(g,h) dh on U(S), the integral taken over [U(T)]. -/\ndef thetaIntegral g := ∫ h, pairTheta S T a b f (g, h) ∂T.quotMeasure"};

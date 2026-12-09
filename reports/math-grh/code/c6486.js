@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6486"] = {"file": "Lib/Shimura/Uniformisation/LieExponential.lean", "line": 81, "text": "/-- The Riemann form E of B is positive: E(u, iu) > 0 for every u ≠ 0. -/\n@[mk_iff pr_iff] class IsPosRiemann where riemannForm_pos : ∀ u ≠ 0, 0 < B.riemannForm u (I • u)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3652"] = {"file": "Nc/Uni/SpecU2.lean", "line": 78, "text": "/-- A word without the letter bar. -/\r\ndef toNB (w : List (Sy M K)) (h : Sy.bar ∉ w) : List (NB M K) := w.attachWith _ fun _ hγ e => h (e ▸ hγ)"};

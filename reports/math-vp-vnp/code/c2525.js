@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2525"] = {"file": "Nc/Tape/Refine.lean", "line": 78, "text": "/-- `X` is a common refinement of `A` (rows) and `B` (columns). -/\r\nstructure IsRef (A B : Fin K → List Γ) (X : Fin K → Fin K → List Γ)"};

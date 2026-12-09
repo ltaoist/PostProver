@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c900"] = {"file": "Lib/Adelic/Witt/SpaceOperations.lean", "line": 34, "text": "lemma exists_isUnit_sub_star_Ohat : ∃ z : Ô E, IsUnit (z - star z) := ‹StablyUnram\n  E›.exists_isUnit_sub_star.imp' (algebraMap ..) fun _ ↦ Eq.subst (by aesop) ∘ .map (algebraMap ..)"};

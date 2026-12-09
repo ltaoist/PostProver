@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3868"] = {"file": "Lib/General/Analysis/OstrowskiTaussky.lean", "line": 33, "text": "lemma rootCoeffEval_map (f : R →+* S) q : @rootCoeffEval a _ _ (s.map f) q = f (rootCoeffEval s\n  q) := by simp [rootCoeffEval, ← coeff_map, Polynomial.map_multiset_prod, RingHom.eq_intCast']; rfl"};

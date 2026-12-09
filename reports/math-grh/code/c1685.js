@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1685"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 88, "text": "lemma smul_eq_comap : g • A = A.comap (toRingHom _ _ g⁻¹) := ext' (Set.preimage_smul_inv ..).symm"};

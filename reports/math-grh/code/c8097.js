@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8097"] = {"file": "New/Data/AdmissibleData.lean", "line": 123, "text": "/-- The product g = g₀g₁ of the two primes of the data. -/\ndef gProd := D.g 0 * D.g 1 deriving NeZero"};

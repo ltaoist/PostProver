@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4238"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 245, "text": "lemma continuous_map [TopologicalSpace R] [TopologicalSpace S] (hf : Continuous f := by fun_prop)\n    {h J' h'} : Continuous (map f h h' : U J → U J') := .subtype_mk (by simp; fun_prop) _"};

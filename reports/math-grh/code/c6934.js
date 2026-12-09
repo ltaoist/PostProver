@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6934"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 35, "text": "/-- For an adelic vector y, the finite adelic vector with coordinates α⁻¹ times the finite part\nof y_i, α the finite idele of the Weil data. -/\nabbrev finCoord i := α⁻¹.1 * (y i).2"};

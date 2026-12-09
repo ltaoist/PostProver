@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c231"] = {"file": "Lib/Adelic/Adeles/IdeleHilbert90.lean", "line": 119, "text": "lemma adeleCombination_repr x : adeleCombination b (Pi.map (fun _ ↦ (↑)) (b.repr x)) = x := .trans\n    (by simp [Algebra.smul_def, Fintype.linearCombination]) congr($(b.sum_repr x))"};

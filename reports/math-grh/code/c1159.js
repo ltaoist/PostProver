@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1159"] = {"file": "Lib/CM/Sigma/SigmaFunction.lean", "line": 169, "text": "@[simp] lemma sigma_eq_zero_iff {z} : L.σ z = 0 ↔ z ∈ L.lattice :=\n  (thetaSpace_two_eq_span sigma_mem_thetaSpace σ_ne_zero sigma_apply_zero).1 z"};

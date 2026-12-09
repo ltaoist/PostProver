@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4205"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 112, "text": "/-- For a map u: m → n of index sets, the n×m matrix whose j-th column is the standard basis\nvector e_{u(j)}. -/\ndef inclMatrix R [Zero R] [One R] (u : m → n) := (1 : Matrix n n R).submatrix id u"};

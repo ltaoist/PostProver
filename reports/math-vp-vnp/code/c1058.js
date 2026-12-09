@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1058"] = {"file": "Nc/Dl/Names.lean", "line": 89, "text": "/-- A trie for a function on a finite type. -/\r\nnoncomputable def trieOf {α : Type} [Fintype α] (code : α → List Bool) (f : α → Tree) : Tree :=\r\n  mkTrie ((Finset.univ : Finset α).toList.map fun a => (code a, f a))"};

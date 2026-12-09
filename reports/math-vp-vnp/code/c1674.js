@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1674"] = {"file": "Nc/Grp/BaseProg.lean", "line": 65, "text": "/-- The simulation of `T` steps. -/\r\nnoncomputable def simSem (T : ℕ) (q q' : Fin (Fintype.card Q)) : List (A × Outs S) :=\r\n  bindL (runL θ (simTab θ mu cb) T (q, Fin.elim0, fun _ => [])) fun s => if s.1 = q' then [((1 : A), s.2.2)] else []"};

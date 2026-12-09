@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2299"] = {"file": "Nc/RunGood.lean", "line": 99, "text": "/-- The first place of a channel in a run. -/\r\ndef place0 (o : Fin t → Letter S (Fin n) Γ) : Ch S (Fin n) → ℕ\r\n  | .tp _ _ => 0\r\n  | .inp j => base (fun j => emit (List.ofFn o) (.inp j)) j"};

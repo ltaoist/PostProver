@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c757"] = {"file": "Nc/Cat/Mean.lean", "line": 113, "text": "theorem mean_const (c : ℝ) : mean (fun _ _ _ _ => c) = c := by\r\n  refine mean_eq (Bd.const c) ?_\r\n  refine tendsto_const_nhds.congr' ?_\r\n  filter_upwards [eventually_ne_atTop 0] with n hn\r\n  exact (avg_const hn c).symm"};

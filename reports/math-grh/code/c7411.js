@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7411"] = {"file": "Lib/Weil/GaussSum/LocalHomUnit.lean", "line": 143, "text": "lemma TensorChain.pure_smul (c : ℕ → ℂ) m : (∀ j < m, g j = c j • f j) → pure g m =\n  (range m).prod c • pure f m := m.rec (by aesop) fun m i h ↦ by\n  erw [prod_range_succ_comm, ← smul_tmul_smul, ← h, ← i] <;> bound"};

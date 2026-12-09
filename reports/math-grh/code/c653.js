@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c653"] = {"file": "Lib/Adelic/Reduction/FirstMinimum.lean", "line": 30, "text": "lemma le_firstMinimum_iff {l} : l ≤ V.firstMinimum ↔ l ≤ 1 ∧ ∀ y ∈ V.baseLattice, y ≠ 0 →\n  l ≤ ‖V.archCoords y‖ := (le_csInf_iff ⟨0, by aesop_cat⟩ (by simp)).trans (by grind)"};

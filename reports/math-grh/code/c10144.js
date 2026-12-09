@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10144"] = {"file": "New/Selmer/FitTwists.lean", "line": 116, "text": "/-- w is a split place (w̄ ≠ w), and neither w nor w̄ is one of the chosen places over g. -/\ndef Data.IsSplitOffLevel w := w.IsSplit ∧ w ∉ (Set.range D.chosen).conjClosure"};

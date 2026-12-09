@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c72"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 99, "text": "lemma exists_forall_mul_mem_Ô {ι} [Finite ι] (x : ι → _) : ∃ N ≠ 0, ∀ i, N.cast * x i ∈ Ô E := by\n  simpa using\n    exists_natCast_smul_mem_of_isCompact E (finite_range x).isCompact (isOpen_Ô.mem_nhds (by simp))"};

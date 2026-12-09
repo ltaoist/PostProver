@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7216"] = {"file": "Lib/Weil/DualPair/PairSumNegation.lean", "line": 51, "text": "lemma G.det_of_supportedOn (hA : A.IsConjDisjoint) {g} (hg : g ∈ supportedOn n A) : detFin s g =\n  divStar (detOn A g.1) := by\n  ext1; convert! congr(_ * $(detOn_star _).1); ext <;> simp_all\n  split_ifs <;> simp_all; grind"};

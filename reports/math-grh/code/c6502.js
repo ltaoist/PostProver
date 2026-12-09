@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6502"] = {"file": "Lib/Shimura/Uniformisation/LieExponential.lean", "line": 148, "text": "lemma mem_dualLattice_nsmul : a ∈ ((m : ℕ) • B).dualLattice ↔ m • a ∈ B.dualLattice :=\n  forall_congr' (by simp)"};

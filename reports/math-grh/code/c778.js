@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c778"] = {"file": "Lib/Adelic/Unitary/SpaceBasic.lean", "line": 37, "text": "@[fun_prop] lemma G.continuous_reindex e h : Continuous (reindex e h : G E s → G E t) := by\n  simp [continuous_iff]; fun_prop"};

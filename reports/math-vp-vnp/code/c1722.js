@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1722"] = {"file": "Nc/Grp/GroupProg.lean", "line": 103, "text": "/-- All contents are lists of at most `ub` bits. -/\r\ndef TOk (ub : ℕ) (t : Tree) : Prop := ∀ k, ∃ w : List Bool, tget k t = ofBits w ∧ w.length ≤ ub"};

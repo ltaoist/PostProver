@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3870"] = {"file": "Lib/General/Analysis/OstrowskiTaussky.lean", "line": 44, "text": "/-- The subgroup U of G is an open subset of G. -/\n@[to_additive] protected abbrev Subgroup.IsOpen {G} [Group G] [TopologicalSpace G]\n  (U : Subgroup G) := @IsOpen G _ U"};

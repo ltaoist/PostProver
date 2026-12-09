@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7197"] = {"file": "Lib/Weil/DualPair/PairSplitting.lean", "line": 251, "text": "lemma homTarget_kAdelic : (D.homTarget T).kAdelic = D.kAdelic ⊗ₖ T.dualFrameᵀ := by simp"};

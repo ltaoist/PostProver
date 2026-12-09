@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1430"] = {"file": "Nc/Flag/Rank.lean", "line": 35, "text": "/-- Facts about `f = l ∘ τ`. -/\r\nstructure Good (f : Matrix ι ι F2 → ℝ) (m : ℕ) (s : ℝ)"};

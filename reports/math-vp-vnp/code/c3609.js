@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3609"] = {"file": "Nc/Uni/SpecU.lean", "line": 118, "text": "/-- What it writes. -/\r\ndef fOut (l : List (Rk K)) : List (Bool × List (Option (Bl K))) := l.map fun r => (r.1, r.2.map some)"};

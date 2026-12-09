@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2056"] = {"file": "Nc/Grp/Trans.lean", "line": 166, "text": "/-- States of a transducer. -/\r\nabbrev TSt (nC nI nO : ℕ) (Λ : Type) := Fin nC × (Fin nI → List Bool) × (Fin nO → List Λ)"};

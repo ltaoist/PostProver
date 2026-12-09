@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1097"] = {"file": "Nc/Dl/Run.lean", "line": 135, "text": "/-- Values of phase 2. -/\r\ndef v2 (ρ : Option S × Fin (K + K) → RowData (K + K)) : NmT S M U0 U1 pS → Tree\r\n  | .flag s p => flagT (ρ (s, p))\r\n  | .rd s p => ofBits (C.rc (ρ (s, p)))\r\n  | _ => .nil"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2936"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 81, "text": "/-- For an integral weight l, the number c_l = ∫_K |m_l(k)|² dk, with K = U(diag ε) ∩ U(n) of\nmass one and m_l = `weightMinors`. -/\nabbrev HCParam.kTypeNormSq (l : HCParam ε) := ∫ k, ‖weightMinors l k‖ ^ 2 ∂haarK ε"};

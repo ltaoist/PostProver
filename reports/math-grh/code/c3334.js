@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3334"] = {"file": "Lib/GLn/SchurModule/SchurMatrix.lean", "line": 56, "text": "lemma PolyRep.rowSubst_minor τ I : rowSubst z (minor R (⟨τ, I ·⟩)) =\n  det ((z τ).submatrix I (rowPos n τ).symm) •\n  minor R (⟨τ, (rowPos n τ).symm ·⟩) := by simp [rowSubst, reindex_equiv (rowPos n τ).symm]; rfl"};

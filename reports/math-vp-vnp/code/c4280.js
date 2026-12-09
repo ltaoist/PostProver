@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4280"] = {"file": "Paper/Heavy.lean", "line": 80, "text": "theorem below_refl (p : Fin P) : T.Below p p := ⟨le_rfl, by rw [Nat.sub_self]; rfl⟩"};

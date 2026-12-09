@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4094"] = {"file": "Lib/General/Geometry/ReducedClosure.lean", "line": 31, "text": "/-- The function f is regular on U: for points t: Spec A → X landing in U, its value commutes\nwith all ring maps φ: A → B. -/\ndef PointFn.IsRegularOn (f : PointFn X) U := ∀ ⦃A B⦄ φ t, LandsIn t U → f B (Spec.map φ ≫ t) =\n  φ (f A t)"};

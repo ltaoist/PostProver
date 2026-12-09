@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1823"] = {"file": "Lib/ClassField/Places/UnramifiedCharacters.lean", "line": 107, "text": "/-- For an infinite place v and ι : ℂ → F, the embedding x ↦ ι(Φ_v(x̄)) of E in F, with Φ the CM\ntype. -/\nnoncomputable abbrev weightEmbedding (ι : ℂ →+* F) v :=\n  (ι.comp (Φ v)).comp (starRingEnd E)"};

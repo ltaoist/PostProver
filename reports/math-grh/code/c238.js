@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c238"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 24, "text": "lemma map_evalAt_cutGL S [Decidable (w ∈ S)] (g : GL n _) :\n    (cutGL (idem_mul_self S) g).map (evalAt w) = ite (w ∈ S) (g.map (evalAt w)) 1 := by aesop"};

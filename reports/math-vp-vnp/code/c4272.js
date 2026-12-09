@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4272"] = {"file": "Paper/Heavy.lean", "line": 47, "text": "/-- The sum over the nodes below. -/\r\nnoncomputable def below (f : Fin P → ℕ) (p : Fin P) : ℕ := ∑ q, if T.Below q p then f q else 0"};

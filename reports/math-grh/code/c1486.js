@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1486"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 65, "text": "@[simp] lemma mem_idelesUnitOff : a ∈ idelesUnitOff S ↔ ∀ v ∉ S, Valued.v (a.1 v) = 1 := by\n  simp [idelesUnitOff, ← val_inj, ideleAt]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c135"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 144, "text": "/-- For an extension L/K, the finite place of K below the finite place w of L. -/\nabbrev FinPlace.below K [Field K] [Algebra K L] w := comap (algebraMap K L) w"};

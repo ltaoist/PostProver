@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9913"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 287, "text": "/-- The sign (−1)^{o + a + min(a − o, j)} of natural numbers o, j, a, with a − o truncated at\nzero. -/\ndef entrySign : ℕ → ℕ → ℕ → ℤˣ | o + 1, 0, a => -entrySign o 0 a | o, j, a => (-1) ^ (o + a + min (a - o) j)"};

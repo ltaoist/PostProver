@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8456"] = {"file": "New/Exchange/GridModuli.lean", "line": 91, "text": "lemma isPosFirstOrder_orderW : IsPosFirstOrder (D.signsW j) (orderW j) := by grind [IsPosFirstOrder,\n  Function.Injective, D.basisNumber.injective]"};

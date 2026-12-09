@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3212"] = {"file": "Lib/GLn/Branching/BranchingVector.lean", "line": 21, "text": "/-- For a complex coordinate vector ξ, the real part of ξ* G ξ, where G is the integer Gram\nmatrix. -/\nnoncomputable def weylNormSq := (star ξ ⬝ᵥ (weylGram n κ).map (↑) *ᵥ ξ).re"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8141"] = {"file": "New/Data/Different.lean", "line": 116, "text": "lemma algHom_eq_of_mk_eq {φ ψ : P.E s →ₐ[P.K] ℂ} (h : InfinitePlace.mk φ.1 = .mk ψ.1) : φ = ψ :=\n  (mk_eq_iff.1 h).elim (by grind [AlgHom]) (by simpa using congr($(·).comp (algebraMap P.K _)))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4306"] = {"file": "Lib/General/LinearAlgebra/Base.lean", "line": 116, "text": "@[simp] lemma fromBlocks_one' [Zero R] [One R] :\n  fromBlocks 1 0 0 1 = (1 : Matrix (m ⊕ n) (m ⊕ n) R) := by simp [← ext_iff, one_apply]"};

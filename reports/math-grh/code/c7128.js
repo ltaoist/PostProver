@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7128"] = {"file": "Lib/Weil/DualPair/Lift.lean", "line": 77, "text": "lemma lift_omega_left (hy : S.IsAutomorphic y) k : lift K (K.ω (k, 1) φ) y =\n  lift K φ (y <| · * k⁻¹) := funext (by simpa using K.lift_equivariant hy (K.ω (k, 1) φ) k⁻¹ 1)"};

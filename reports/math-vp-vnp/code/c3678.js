@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3678"] = {"file": "Nc/Uni/TopU.lean", "line": 189, "text": "theorem pv_eq {τ : ℕ} {z : Tree} (h : Plain θ τ z) : pv θ z = tot (fun _ => 1) (evl θ (Fm.ofTree z.hd) z.tl) := by\r\n  unfold pv tot pval\r\n  congr 1\r\n  refine List.map_congr_left fun r hr => ?_\r\n  rw [if_pos (h.2 r hr).1, mul_one]"};

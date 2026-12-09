@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7553"] = {"file": "Lib/Weil/MixedModel/NameModulus.lean", "line": 84, "text": "lemma disjoint_places_star : 𝔪.places.IsConjDisjoint := by grind"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2271"] = {"file": "Lib/Cohomology/Hodge/WitnessCocycles.lean", "line": 27, "text": "/-- The universal property of Z[Y]: the bijection between maps Z[Y] → F of functors to abelian\ngroups and maps Y → F of functors to sets. -/\nabbrev freeAb.homEquiv := (adj.whiskerRight C).homEquiv"};

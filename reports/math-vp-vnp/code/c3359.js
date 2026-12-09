@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3359"] = {"file": "Nc/Uni/Alpha.lean", "line": 70, "text": "theorem ol_inj : Function.Injective (ol : Option (Bl K) → Sy M K) := by\r\n  rintro (_ | (a | a)) (_ | (b | b)) h <;> simp [ol, be] at h <;> simp [h]"};

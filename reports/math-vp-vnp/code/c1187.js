@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1187"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 97, "text": "theorem size_tmApp (a b : Tm) : (Tm.app a b).tree.size = a.tree.size + b.tree.size + 11 := by\r\n  simp only [Tm.tree, Tree.size, size_num]; ring"};

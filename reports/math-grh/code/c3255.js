@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3255"] = {"file": "Lib/GLn/SchurModule/Bordering.lean", "line": 23, "text": "lemma columnOrder_lt_of_eq_above i δ : (∀ j > i, γ j = δ j) → γ i < δ i → γ ≺[columnOrder] δ :=\n  (⟨_, ·, ·⟩)"};

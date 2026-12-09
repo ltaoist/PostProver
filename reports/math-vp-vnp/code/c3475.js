@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3475"] = {"file": "Nc/Uni/EvalU.lean", "line": 180, "text": "/-- The bound for the lengths of names. -/\r\ndef Lm (supp : Finset (List Bool)) : ℕ := supp.sup List.length"};

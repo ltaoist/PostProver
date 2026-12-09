@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7650"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 265, "text": "/-- g in G is adapted to t in GL_p(𝔸): the matrix g⁻¹(l t*⁻¹, kt, ι) has orthonormal columns at\nevery infinite place and integral finite entries. -/\ndef IsAdapted := IsOrthoIntegral (D.frameAt g t)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6671"] = {"file": "Lib/SiegelWeil/RallisInner/SharpData.lean", "line": 383, "text": "/-- The two functions k(false), k(true) on G_∞ are complex conjugates of each other, and each\nsatisfies `IsCuspKernel` of order 0. -/\ndef IsConjKernelPair := ∀ d, IsCuspKernel 0 (k d) ∧ k (!d) = star (k d)"};

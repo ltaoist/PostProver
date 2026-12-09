@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3262"] = {"file": "Lib/GLn/SchurModule/Bordering.lean", "line": 52, "text": "/-- For a finitely supported l : ℕ → ℕ, the finite set of finitely supported γ with γ(i) ≤ l(i)\n− l(i+1) for all i, the subtraction truncated at 0. -/\ndef interlacing := Icc 0 (l - l.comapDomain .succ (by simp))"};

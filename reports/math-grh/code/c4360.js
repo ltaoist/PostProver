@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4360"] = {"file": "Lib/General/LinearAlgebra/ColumnLattices.lean", "line": 168, "text": "lemma isOpen_intVectors [TopologicalSpace A] (h : @IsOpen A _ R := by tauto) :\n  IsOpen (intVectors R n).carrier := isOpen_pi_iff'.2 (by tauto)"};

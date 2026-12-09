@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c313"] = {"file": "Lib/Adelic/Adeles/RationalPoints.lean", "line": 187, "text": "lemma Space.coe_embFin γ :\n    V.embFin γ = V.xFin⁻¹ * .map (algebraMap ..) γ.1 * V.xFin := by erw [Subtype.coe_mk]; aesop"};

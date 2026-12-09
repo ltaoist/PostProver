@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3916"] = {"file": "Ov/Duality/Minimal.lean", "line": 38, "text": "theorem cls_eq {s t : Ten K I} : cls s = cls t ↔ Ten.Equi s t :=\r\n  ⟨fun h => Quotient.exact (s := tenSetoid K I) h, fun h => Quotient.sound (s := tenSetoid K I) h⟩"};

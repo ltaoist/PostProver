@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c884"] = {"file": "Nc/Cut/Blocks.lean", "line": 105, "text": "/-- Words of length at most `T`. -/\r\nnoncomputable def wordsLe (Γ : Type*) [Fintype Γ] (T : ℕ) : Finset (List Γ) :=\r\n  (List.finite_length_le Γ T).toFinset"};

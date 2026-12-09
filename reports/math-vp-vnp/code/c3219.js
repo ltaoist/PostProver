@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3219"] = {"file": "Nc/Tower/Inst.lean", "line": 153, "text": "/-- The edge of type k at a chamber. -/\r\nnoncomputable def edge {j : ℕ} (h2 : 2 ≤ h) (k : Fin h) (c : XX h n j) : EE h n h2 j :=\r\n  open Classical in\r\n  if hc : FQ h2 k (evX c) then ⟨(k, c), hc⟩ else ⟨(k, (gen h2 k : G h n) • c), (FQ_gen h2 k c).2 hc⟩"};

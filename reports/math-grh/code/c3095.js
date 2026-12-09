@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3095"] = {"file": "Lib/DiscreteSeries/Rigidity/CasimirBound.lean", "line": 36, "text": "/-- For a list of index pairs (a₁,b₁),…,(a_s,b_s), the endomorphism E_{a₁b₁}⋯E_{a_s b_s} of M,\nthe product taken in list order. -/\ndef word w := (List.map ρ.E.uncurry w).prod"};

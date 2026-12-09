@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4470"] = {"file": "Lib/General/LinearAlgebra/FramedCoefficient.lean", "line": 30, "text": "lemma norm_smul_le_of_le_one (ρ : ℝ) (a : ‖X‖ ≤ σ) (h : 0 ≤ ρ ∧ ρ ≤ 1 := by grind) : ‖ρ • X‖ ≤\n  σ := by grw [norm_smul_of_nonneg, h.2, a] <;> bound"};

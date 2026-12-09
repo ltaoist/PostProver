@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3336"] = {"file": "Nc/Tower/Words.lean", "line": 43, "text": "/-- Elementary matrices. -/\r\nnoncomputable def El (i j : Fin h) (hij : i ≠ j) (y : R (n + 1)) : G h n :=\r\n  ⟨transvection i j y, det_transvection_of_ne _ _ hij y⟩"};

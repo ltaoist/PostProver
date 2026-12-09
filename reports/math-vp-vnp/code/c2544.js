@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2544"] = {"file": "Nc/Tape/Rep.lean", "line": 69, "text": "/-- The series of a representation. -/\r\ndef series (r : Rep F Ω Q) : Series F Ω := fun o => r.lam ⬝ᵥ r.tail o"};

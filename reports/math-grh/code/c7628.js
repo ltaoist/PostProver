@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7628"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 159, "text": "/-- g preserves the span of the isotropic frame k of D and acts on the frame by the matrix c:\ngk = kc in adelic coordinates. -/\n@[simp] abbrev ActsOnFrame (g : G E s) (c : Matrix p p (𝔸 E)) := g.mat * D.kAdelic = D.kAdelic * c"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1695"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 122, "text": "/-- The inertia group of A: the σ in Γ stabilising the valuation subring A with σx − x in the\nmaximal ideal for every x in A. -/\ndef inertiaGroup : Subgroup Γ :=\n  ⟨⟨⟨{σ | IsFrob A 1 σ}, (·.mul_iff.2)⟩, by simp⟩, (·.mul_iff.1 (by simp))⟩"};

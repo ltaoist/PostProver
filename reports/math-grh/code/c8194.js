@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8194"] = {"file": "New/Data/Magnitudes.lean", "line": 37, "text": "/-- For reals F and l, the statement that |F| ≤ exp(l). -/\nabbrev HasLogUpper := D.HasLogBound true"};

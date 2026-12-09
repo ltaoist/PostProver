@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8617"] = {"file": "New/Exchange/TriangleLevelExponent.lean", "line": 158, "text": "/-- The pair with the same character as p whose point is z clamped to the interval from 1 to the\npoint of p. -/\ndef Pair.lowerPoint z :=\n  {p with z := 1 ⊔ z ⊓ p.z, z_mem := by grind [Pair], le_c := by grind [Pair, le_c]}"};

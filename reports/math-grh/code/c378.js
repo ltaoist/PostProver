@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c378"] = {"file": "Lib/Adelic/CuspForms/ClassReps.lean", "line": 48, "text": "lemma weylGauge_sum_le : 0 ≤ C → (∀ a ∈ s, weylGauge κ e g (f a) ≤ C) →\n  weylGauge κ e g (∑ a ∈ s, f a) ≤ C := by\n  simp_all [weylGauge, comp_def, ← s.sum_fn, mulVec_sum, norm_sum_le_of_forall_le_of_nonneg]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5838"] = {"file": "Lib/PadicHodge/WachKisin/HodgeFrame.lean", "line": 147, "text": "/-- The element g of G_p fixes the image of Λ = W(F_{p^𝔣}) in A_inf pointwise. -/\nabbrev FixesLambda f (g : Gp p) := ∀ a, g • algebraMap (WittFq f) Ainf a = algebraMap _ _ a"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8941"] = {"file": "New/Filling/RowDimension.lean", "line": 10, "text": "lemma Data.decrPosition_paramW v i : decrPosition (D.paramW v) i = D.basisNumber i :=\n  D.card_filter_basisNumber 0 _ (by simp [paramW_lt_iff]) (by simp)"};

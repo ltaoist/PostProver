@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4132"] = {"file": "Paper/Fan.lean", "line": 537, "text": "theorem fanW_price (hd : ∀ n, IsFan K w x m z D T (max n 1) (d n)) (n : ℕ) : IsPrice K (fanW d T n) :=\r\n  (hd n).fanDist_price"};

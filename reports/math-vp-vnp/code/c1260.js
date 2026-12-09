@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1260"] = {"file": "Nc/Dl/Total.lean", "line": 141, "text": "/-- All steps. -/\r\nnoncomputable def allSteps (i e : Q) : List DStep :=\r\n  steps1 C qn i e ++ (steps2 C ++ (steps3 C hU0 ++ (steps4 C hU1 ++ ((steps5 C ++ (steps6 C tab ++ steps7 C tab)) ++\r\n    (steps8 C ++ steps9 C)))))"};

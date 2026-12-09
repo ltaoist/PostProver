@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4493"] = {"file": "Lib/General/LinearAlgebra/HaarUnique.lean", "line": 26, "text": "/-- Lebesgue measure on ℂ^ι divided by π to the power of the number of coordinates. -/\nnoncomputable def realMeasure ι [Fintype ι] : Measure (ι → ℂ) :=\n  NNReal.pi⁻¹ ^ Fintype.card ι • volume"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3589"] = {"file": "Nc/Uni/SortU.lean", "line": 112, "text": "/-- Dimension of a pass. -/\r\ndef dimPs (m k : ℕ) : ℕ := (k * (10 + 3 + ((k + 1) * 5 + 1) + 7) + 1) + ((2 * (k + 1) + 1) + (k * (m * 5 + 1 + 3) + 1 + 3))"};

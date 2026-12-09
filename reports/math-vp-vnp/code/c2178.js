@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2178"] = {"file": "Nc/PermValiant.lean", "line": 41, "text": "theorem C_mem_affIn (o : Option ι) (b : F) : (C b : MvPolynomial ι F) ∈ affIn (F := F) o := by\r\n  have := (affIn (F := F) o).smul_mem b (one_mem_affIn o)\r\n  rwa [MvPolynomial.smul_eq_C_mul, mul_one] at this"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2876"] = {"file": "Nc/Tow/Net.lean", "line": 46, "text": "/-- Names of relays. -/\r\ninductive RM (T : Tower h b D J r) (m AA : ℕ) where\r\n  /-- step `s` of the path of a batch -/\r\n  | start (a c : Fin AA) (γ : T.X 0) (s : Fin (2 * m))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8165"] = {"file": "New/Data/Different.lean", "line": 249, "text": "lemma Parameters.prod_phi_eq_norm : ∏ v, Φ v y = Algebra.norm P.K y := by\n  simp [← phi_algebraMap _ s 1, Φ, Algebra.norm_eq_prod_automorphisms, ← (galOfPlace ..).prod_comp]"};

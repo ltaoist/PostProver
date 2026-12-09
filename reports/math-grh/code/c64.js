@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c64"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 70, "text": "lemma isOpen_Ô : IsOpen (Ô E : Set (𝔸f E)) := (Set.ext fun _ ↦ mem_Ô).substr (isOpen_forall_mem out)"};

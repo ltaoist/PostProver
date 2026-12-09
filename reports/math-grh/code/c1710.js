@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1710"] = {"file": "Lib/ClassField/Places/LocalDefs.lean", "line": 61, "text": "/-- The number of elements of the residue field of the valuation ring of K induced by A (zero if\ninfinite). -/\nabbrev residueCard := Nat.card (IsLocalRing.ResidueField (valRingBelow K A))"};

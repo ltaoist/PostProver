@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4105"] = {"file": "Paper/Fan.lean", "line": 270, "text": "theorem fanPt_mk (T n : ℕ) (b : Bool) (i k : ℤ) :\r\n    (fanPt T n (b, (i, k)) : FanPts Y) = G b (cl (n ^ 2) i) (cl (n ^ 2 * T) (i + k + n)) := rfl"};

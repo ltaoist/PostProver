@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10086"] = {"file": "New/Selmer/BlocksAndCocycles.lean", "line": 39, "text": "/-- The index sets of the blocks of a row plus string: r for the row, one point for each of the\nt characters. -/\ndef RowBlockIndex (r : Type) {t} : Option (Fin t) → Type | none => r | _ => Unit"};

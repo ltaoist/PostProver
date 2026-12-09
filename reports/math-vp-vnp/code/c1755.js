@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1755"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 132, "text": "theorem mem_allRoles (r : M.R) : r ∈ allRoles M := by\r\n  obtain ⟨x, p⟩ := r\r\n  exact List.mem_flatMap.2 ⟨x, List.mem_finRange x, List.mem_map.2 ⟨p, Finset.mem_toList.2 (mem_univ p), rfl⟩⟩"};

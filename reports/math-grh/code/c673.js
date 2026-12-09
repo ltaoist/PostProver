@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c673"] = {"file": "Lib/Adelic/Reduction/MinkowskiSecond.lean", "line": 70, "text": "/-- The set of vectors y of the lattice of V (`Space.baseLattice`) whose length (`Space.archCoords`)\nis at most r. -/\nabbrev Space.latticeBall r := {y ∈ V.baseLattice | ‖V.archCoords y‖ ≤ r}"};

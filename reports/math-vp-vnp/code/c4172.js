@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4172"] = {"file": "Paper/Flat.lean", "line": 47, "text": "/-- The literals of the clause σ_a = ρ. -/\r\nnoncomputable def fklLits {k ℓ : ℕ} (κ : Val k ℓ) : List ((Pr k × Fin ℓ) × Bool) :=\r\n  (univ : Finset ({b : Fin k // b ≠ κ.1.1} × Fin ℓ)).toList.map fun p =>\r\n    ((pairOf κ.1.1 p.1.1 p.1.2, p.2), κ.1.2 p.1.1 p.2)"};

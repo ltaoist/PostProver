@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7138"] = {"file": "Lib/Weil/DualPair/ModularDataDecay.lean", "line": 28, "text": "@[simp] lemma modulusResidue_reduction (𝔪 : Modulus E) {w} h x :\n  modulusResidue 𝔪 h (𝔪.reduction x) = reduceAt w x := 𝔪.apply_reduction_eq_of_algebraMap x"};

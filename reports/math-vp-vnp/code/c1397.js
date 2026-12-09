@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1397"] = {"file": "Nc/Flag/Len.lean", "line": 65, "text": "/-- Invertible matrices. -/\r\nabbrev GLM (ι : Type*) [Fintype ι] [DecidableEq ι] := (Matrix ι ι F2)ˣ"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3111"] = {"file": "Nc/Tower/Chain.lean", "line": 18, "text": "/-- The kernel of the value at s = 0. -/\r\nnoncomputable def Ker (h n : ℕ) [NeZero h] : Subgroup (G h n) := (evG : G h n →* SL2 h).ker"};

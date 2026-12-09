@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4271"] = {"file": "Lib/General/Groups/VirtualCharacters.lean", "line": 52, "text": "lemma IsChar.apply_inv g : χ g⁻¹ = conj (χ g) := by\n  simp [← (h.exists_sum_addChar_zpowers g).choose_spec, ← map_neg_eq_conj]; rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c79"] = {"file": "NS1/ApproxOrd.lean", "line": 105, "text": "theorem Span.of_algebraMap (a : A) (n : ℕ) : Span n (algebraMap A E[T;T⁻¹] a) := fun i hi => by\r\n  rw [coeff_algebraMap] at hi\r\n  by_cases h : i = 0\r\n  · simp [h]\r\n  · exact absurd (if_neg h) hi"};

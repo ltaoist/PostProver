@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c606"] = {"file": "Nc/Acc/Prog.lean", "line": 109, "text": "/-- The brackets of a tree, in preorder: 0 = empty, 1 = a node. -/\r\ndef tbits : Tree → List Bool\r\n  | .nil => [false]\r\n  | .cons a b => true :: (tbits a ++ tbits b)"};

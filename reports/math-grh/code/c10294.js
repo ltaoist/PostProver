@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10294"] = {"file": "New/Trace/GoodIdempotent.lean", "line": 99, "text": "/-- For index j, the rank r diagonal hermitian space W_j over E whose diagonal entries are the\nsigns `Data.signsW` j. -/\nabbrev spaceW := signedSpace D.E (D.signsW j)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1443"] = {"file": "Lib/ClassField/HeckeCharacter/LocalCharacters.lean", "line": 16, "text": "lemma spaceChar_rankTwist [WeilData E]\n    {ν : AutChar E} : 2 ∣ card n → (rankTwist ν n).spaceChar (card n) =\n  ν.baseChange := by simp_all [dvd_def, AutChar.spaceChar, rankTwist, pow_mul]"};

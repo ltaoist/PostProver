@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6640"] = {"file": "Lib/SiegelWeil/Mass/TorusMajorant.lean", "line": 129, "text": "/-- The principal ideles: the image of E^× in the unit group of the adeles. -/\nnoncomputable def principalAdeleUnits := (Units.map (toAdele (E := E)).1).range"};

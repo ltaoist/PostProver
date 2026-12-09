@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c364"] = {"file": "NS1/Machine.lean", "line": 36, "text": "/-- Second subtree. -/\r\ndef tl : Tree → Tree\r\n  | nil => nil\r\n  | cons _ b => b"};

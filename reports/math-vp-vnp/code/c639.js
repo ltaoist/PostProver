@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c639"] = {"file": "Nc/Acc/Trie.lean", "line": 181, "text": "theorem length_pairL (l : List Tree) : (pairL l).length = (l.length + 1) / 2 := by\r\n  induction l using pairL.induct with\r\n  | case1 => rfl\r\n  | case2 a => simp [pairL]\r\n  | case3 a b l ih =>\r\n    simp only [pairL, List.length_cons, ih]\r\n    omega"};

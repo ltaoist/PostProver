@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10076"] = {"file": "New/Selmer/AptTuples.lean", "line": 53, "text": "lemma IsLatticeIn.eq_one (h : IsLatticeIn R u) {g} (e : R g = 1) : u g = 1 :=\n  h.exists_algHom.elim (by aesop)"};

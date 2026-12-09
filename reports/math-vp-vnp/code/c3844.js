@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3844"] = {"file": "Ov/Core/Spec.lean", "line": 126, "text": "/-- A restriction of a product costs at most the product of the prices. -/\r\ntheorem le_mul {s t u : Ten K I} (h : Restr s (t * u)) : F.F s ≤ F.F t * F.F u := by\r\n  rw [← F.mul]; exact F.mono h"};

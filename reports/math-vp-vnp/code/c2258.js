@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2258"] = {"file": "Nc/Price/Norm.lean", "line": 24, "text": "/-- The norm of a load: √(Σ n_e²/α e). -/\r\nnoncomputable def nrm (α : E → ℝ) (n : E → ℝ) : ℝ := √(∑ e, n e ^ 2 / α e)"};

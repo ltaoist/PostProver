@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3696"] = {"file": "Nc/Uni/Trace.lean", "line": 105, "text": "/-- The key of a record of numbers. -/\r\ndef kyN (L : ℕ) (ρ : Rec K) : Fin (L + 1) → Bl K := fun i => (cN L ρ).get (i.cast (length_cN L ρ).symm)"};

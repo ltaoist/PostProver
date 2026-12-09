@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3592"] = {"file": "Lib/GaloisRep/Pseudocharacter/SemisimpleReps.lean", "line": 81, "text": "lemma mul_intertwiner U z : f z * intertwiner f f' U = intertwiner f f' U * f' z :=\n  (Pi.basis fun _ ↦ stdBasis\n  ..).sum_repr z ▸ by simp [sum_prod_type, stdBasis_eq_single, intertwiner_mul_piMatrixUnit]"};

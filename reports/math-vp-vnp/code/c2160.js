@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2160"] = {"file": "Nc/PermGrid.lean", "line": 118, "text": "/-- The indicator of a column. -/\r\ndef ind (c₀ : N × Option Bool) (a : R) (c : N × Option Bool) : R := if c = c₀ then a else 0"};

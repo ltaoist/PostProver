@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3248"] = {"file": "Lib/GLn/Dual/ClassSum.lean", "line": 112, "text": "lemma classSum_le_card_mul_sq {f M} (h : ∀ g, √(f g) ≤ M) : classSum Γ K f ≤ Nat.card (DoubleCosets\n  Γ K) * M ^ 2 := by simp_all [Real.sqrt_le_iff]; grw [(h _).2, Nat.cast_inv_le_one]; simp"};

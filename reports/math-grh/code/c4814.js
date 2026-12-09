@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4814"] = {"file": "Lib/LocalGL/Green/GreenTau.lean", "line": 42, "text": "lemma root_pow_card_pow_pred_eq_one : x ^ (.card k ^ P.natDegree - 1) = 1 ∧ 2 ≤\n  .card k ^ P.natDegree := by aesop (add simp [(root_pow_card_pow_eq_self_iff hP), Nat.succ_le_iff,\n  hP.natDegree_pos.ne', aeval_def])"};

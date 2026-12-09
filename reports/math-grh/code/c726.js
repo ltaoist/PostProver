@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c726"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 111, "text": "/-- The homomorphism from K₀ to ∏_i GL_n(k_{w_i}) given by reduction modulo each place of the\nfamily w_i. -/\ndef Kf.reduceFamily : Kf E n →* ∀ i, GL n (ResField (w i)) := .pi (reduceAt <| w ·)"};

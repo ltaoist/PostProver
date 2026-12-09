@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4412"] = {"file": "Paper/Pieces.lean", "line": 273, "text": "theorem pieceFin_iff (p : Fin (K + K + TT.A')) (g : Fin (pieceNum TT k)) :\r\n    pieceFin TT k n o p = g ↔ pieceAt TT k n o p = g.val := by rw [Fin.ext_iff, pieceFin_val hn hg hK hM hk]"};

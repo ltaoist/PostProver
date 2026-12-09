@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4296"] = {"file": "Paper/Heavy.lean", "line": 239, "text": "theorem piece_head {p : Fin P} (h : T.Head giv u M Y k p) : T.piece giv u M Y k p = T.rank giv u M Y k p := by\r\n  rw [piece, hd_head h]"};

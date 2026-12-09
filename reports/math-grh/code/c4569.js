@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4569"] = {"file": "Lib/General/LinearAlgebra/PartnerAlgebra.lean", "line": 44, "text": "lemma hasLeftInv_invLastRows_transpose : HasLeftInv (invLastRows e k)ᵀ :=\n  ⟨_, invFirstRows_mul_firstCols (.trans (.sumComm ..) e) (invTransposeGL k)⟩"};

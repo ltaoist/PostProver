@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c780"] = {"file": "Lib/Adelic/Unitary/SpaceBasic.lean", "line": 48, "text": "@[ext] lemma ext {V V' : Space E n s} (h : V.x = V'.x) : V = V' := by\n  simp_all [mk.injEq _, ← (map_injective (@toAdele E ..).injective).eq_iff]"};

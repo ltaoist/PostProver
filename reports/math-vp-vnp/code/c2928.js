@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2928"] = {"file": "Nc/Tow/Ok.lean", "line": 226, "text": "theorem time_lt_of_tg {ν : NM R FL (ch := ch)} {z : ZM R FL (ch := ch)} (hν : tgM R ch FL ν.1 ν.2 = inpZ z) :\r\n    timeM R ch FL ν.1 < timeM R ch FL z.1 := by\r\n  have h1 := tg_time ν\r\n  rw [hν] at h1\r\n  exact lt_of_lt_of_le h1 (inpZ_time z)"};

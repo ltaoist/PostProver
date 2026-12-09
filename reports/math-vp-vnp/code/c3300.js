@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3300"] = {"file": "Nc/Tower/Ring.lean", "line": 132, "text": "theorem isUnit_t (m : ℕ) : IsUnit (t m) := by\r\n  have h : IsNilpotent (s m) := ⟨m, s_pow_self m⟩\r\n  exact h.isUnit_one_add"};

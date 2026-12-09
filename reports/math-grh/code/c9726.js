@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9726"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 177, "text": "/-- The difference of ranks t = n − r = dim V − dim W (truncated at zero) of the auxiliary pair. -/\nabbrev rankDiff (_ : AuxPair E r n) := card n - card r"};

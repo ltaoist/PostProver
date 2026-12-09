@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6203"] = {"file": "Lib/Shimura/IntegralModel/NeatLevel.lean", "line": 119, "text": "/-- The split places of E that are safe for K₀ and the level 𝔑, in the sense of\n`IsSafe`. -/\nabbrev SafePlace := {w : SplitFinPlace E // IsSafe 𝔑 w}"};

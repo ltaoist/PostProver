@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1144"] = {"file": "Nc/Dl/Scr.lean", "line": 20, "text": "/-- A list of templates. -/\r\ndef listTm : List Tm → Tm\r\n  | [] => .c .nil\r\n  | t :: ts => .cons t (listTm ts)"};

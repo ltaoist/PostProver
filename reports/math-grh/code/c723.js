@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c723"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 97, "text": "lemma Kf.reduceAt_eq_of_atPlace {t} (h : k.1.atPlace w = .map (LocInt w).subtype t) : reduceAt w k =\n  .map (residue _) t := congr(reduceGL ⟨$h, t, by aesop⟩)"};

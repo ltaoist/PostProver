@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c616"] = {"file": "Lib/Adelic/QuotientMeasure/Unimodular.lean", "line": 84, "text": "lemma quotMeasure_bot : Subgroup.qms ⊥ μ = μ := by\n    simpa using (identDistrib_orbitMeasure ⟨measurable_one, by simp⟩ measurable_id (by simp)).3"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10297"] = {"file": "New/Trace/GoodIdempotent.lean", "line": 113, "text": "/-- The good forms on V: the image of the idempotent e₀ of ℂ[𝖦] acting on forms of principal\nlevel at the chosen places above g. -/\ndef goodForms := ((D.principalRep V).asAlgebraHom D.e₀).range"};

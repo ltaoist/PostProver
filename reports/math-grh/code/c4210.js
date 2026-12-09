@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4210"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 128, "text": "/-- The homomorphism sending a family of units of R to the diagonal matrix in GL_n(R) with these\nentries. -/\ndef diagGL : (n → Rˣ) →* GL n R :=\n  (Units.map (diagonalRingHom n R).1).comp MulEquiv.piUnits.symm.toMonoidHom"};

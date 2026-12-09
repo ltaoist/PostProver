@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1617"] = {"file": "Lib/ClassField/Places/CyclotomicCharacter.lean", "line": 49, "text": "lemma cycCharMod_spec (g : Γ) (h : ζ ^ N = 1) : g • ζ = ζ ^ (cycCharMod Ω N g).1.val :=\n  modularCyclotomicCharacter.spec Ω _ _ (mkOfPowEq ζ h).2 ▸ rfl"};

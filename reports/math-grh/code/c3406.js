@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3406"] = {"file": "Lib/GaloisRep/BaseChange/BaseChangeLevel.lean", "line": 32, "text": "lemma notMem_inertia_of_comap_ne {u : FinPlace E'} (h : u.comap σ ≠ u) : σ ∉ u.1.inertia _ :=\n  fun a ↦ h (by ext x; simpa using! u.1.add_mem_iff_right (b := x) (a x))"};

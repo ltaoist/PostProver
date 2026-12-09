@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3645"] = {"file": "Nc/Uni/SpecU2.lean", "line": 43, "text": "/-- The records after j rotations. -/\r\ndef recs (j : ℕ) (l : List (Rc n (Bl K))) : List (Bool × List (Option (Bl K))) := l.map fun r => (r.1, rot j r.2)"};

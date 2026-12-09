@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5604"] = {"file": "Lib/PadicHodge/PeriodRings/CpIntegers.lean", "line": 129, "text": "lemma OC.exists_dvd_pow {s t : OC} : ¬IsUnit s → t ≠ 0 → ∃ n, t ∣ s ^ n := by\n  simp_all [isUnit_iff_dvd_one, exists_pow_lt_of_lt_one, le_iff_lt_or_eq, exists_or, or_imp]"};

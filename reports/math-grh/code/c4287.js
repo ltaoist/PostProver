@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4287"] = {"file": "Lib/General/LinearAlgebra/AdelicRingDefs.lean", "line": 67, "text": "lemma IsIntMatrix.isInt_transpose : IsIntMatrix R M → IsIntMatrix R Mᵀ := by aesop"};

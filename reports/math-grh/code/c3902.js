@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3902"] = {"file": "Lib/General/Combinatorics/Average.lean", "line": 103, "text": "@[simp] lemma finMean_const_mul c : finMean (c * f ·) = c * finMean f := by simp [mul_div]"};

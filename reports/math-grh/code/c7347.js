@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7347"] = {"file": "Lib/Weil/Fock/FockVacuum.lean", "line": 23, "text": "lemma principalMinor_sign_eq_det u : principalMinor u (ε · = -1) = (posProj ε + (1 - posProj ε) *\n  u).det := by rw [principalMinor_eq_det, sub_mul, congrArg det]; aesop"};

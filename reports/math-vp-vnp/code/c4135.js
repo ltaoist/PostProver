@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4135"] = {"file": "Paper/Fan.lean", "line": 549, "text": "theorem fan_w_nonneg (hd : ∀ n, IsFan K w x m z D T (max n 1) (d n)) (a b : Y) : 0 ≤ w a b := by\r\n  rw [← (hd 0).old]\r\n  exact (hd 0).price.nonneg _ _"};

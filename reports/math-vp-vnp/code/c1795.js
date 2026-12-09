@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1795"] = {"file": "Nc/Grp/Lang.lean", "line": 27, "text": "/-- The weighted sum of a function. -/\r\ndef sumL (l : List (A × α)) (G : α → A) : A := (l.map fun p => p.1 * G p.2).sum"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4600"] = {"file": "Lib/General/LinearAlgebra/ValuedMatrix.lean", "line": 27, "text": "lemma commute_conjTranspose_aeval [StarRing R] (x : type_of% x) [IsStarNormal x] {w z : R[X]} :\n  Commute (aeval x w)ᴴ\n  (aeval x z) := aeval_semiconj (Commute.star_left (aeval_semiconj (star_comm_self' x) w).symm) _"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3423"] = {"file": "Lib/GaloisRep/BaseChange/BaseChangePlaces.lean", "line": 124, "text": "lemma atPlace_baseChangeGf : (baseChangeGf g).atPlace u =\n  .map (locMap _ rfl) (g.atPlace (u.below E)) := rfl"};

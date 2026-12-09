@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4333"] = {"file": "Lib/General/LinearAlgebra/BlockMatrices.lean", "line": 42, "text": "lemma extendGL_spec : (extendGL u g).1.submatrix u u = g ∧ ∀ i ∉ range u, ∀ j, extendGL u g i j =\n    (1 : Matrix ..) i j := by simp [eq_comm]; aesop"};

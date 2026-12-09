@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c896"] = {"file": "Lib/Adelic/Witt/MaximalCompact.lean", "line": 19, "text": "/-- The subgroup K_∞K₀ of G: elements that are unitary matrices at each infinite place and lie\nin GL_n(Ô) at the finite places. -/\nnoncomputable def maxCompact : Subgroup (G E s) := .prod (.pi .univ fun _ ↦ maxCompactU s) (Kf ..)"};

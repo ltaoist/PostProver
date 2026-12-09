@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3211"] = {"file": "Nc/Tower/Inst.lean", "line": 116, "text": "/-- The edges: pairs of type k, represented by their first chambers. -/\r\nabbrev EE (h2 : 2 ≤ h) (j : ℕ) : Type := {p : Fin h × XX h n j // FQ h2 p.1 (evX p.2)}"};

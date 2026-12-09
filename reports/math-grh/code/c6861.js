@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6861"] = {"file": "Lib/Weil/Construction/FiniteVacuum.lean", "line": 34, "text": "@[simp] lemma _root_.latticeMeasure_stdLattice : latticeMeasure E ι (stdLattice E ι) = 1 :=\n  addHaarMeasure_self"};

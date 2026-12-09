@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4233"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 218, "text": "/-- For invertible J and a matrix M with MᴴJM = J, the element of U(J) with matrix M. -/\n@[simps! coe_val] def of (hJ : IsUnit J) M (h : Mᴴ * J * M = J) : U J :=\n  ⟨(isUnit_of_mul_isUnit_right (h ▸ hJ)).unit, h⟩"};

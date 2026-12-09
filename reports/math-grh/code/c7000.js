@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7000"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 49, "text": "lemma rho_integrated_realCoord : V.ϱ y (V.integrated v f) =\n  V.integrated (realHeisOp (realCoord y) v) (V.ϱ (0, y · |>.2) f) := by rw [integrated_realHeisOp,\n  ← rho_integrated, mul, realVec_realCoord_add] <;> simp [adelicHeis, dotProduct]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3699"] = {"file": "Lib/General/Algebra/FittingDuality.lean", "line": 69, "text": "lemma relLength_add_length_inf : relLength S T + length A ↥(S ⊓ T) = length A S := by\n  erw [add_comm, ← length_eq_add_of_exact _ _ (inclusion_injective inf_le_left) (mkQ_surjective _)]\n  simp! [exact_iff, range_inclusion, submoduleOf]"};

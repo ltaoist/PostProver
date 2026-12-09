@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3131"] = {"file": "Nc/Tower/Coord.lean", "line": 113, "text": "theorem FQ_iff (h2 : 2 ≤ h) (k : Fin h) (q : SL2 h) : FQ h2 k (evG (gen h2 k : G h n) * q) ↔ ¬ FQ h2 k q := by\r\n  rw [evG_gen]\r\n  exact (exists_firstQ h2 k).choose_spec q"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7735"] = {"file": "Lib/Weil/Periods/FiniteBesselGroup.lean", "line": 17, "text": "/-- The involution of the basis indices of V that fixes the indices of X and exchanges the\nstring vectors i and s − 1 − i. -/\ndef Grading.stringReversal i := Y.indexEquiv ((Y.indexEquiv.symm i).map id .rev)"};

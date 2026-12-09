@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1673"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 19, "text": "/-- The valuation subrings of Ω: its finite places, together with Ω itself (the trivial\nvaluation). -/\nabbrev ClosurePlace := ValuationSubring Ω"};

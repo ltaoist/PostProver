@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7848"] = {"file": "Lib/Weil/Unramified/SphericalHecke.lean", "line": 168, "text": "/-- The Hecke polynomial at w as an operator on π: X ↦ ∑_{i=0}^{n} (−X)^i q^{binom(i,2)}\nT_{w,i}, with q the norm of w. -/\nnoncomputable def heckePolyOp := heckePolyEval n w (heckeSplit π hw)"};

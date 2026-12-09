@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9662"] = {"file": "New/Rows/PartnerCut.lean", "line": 25, "text": "/-- The function of an N×r matrix σ equal to χ(det of the rows e of σ) if w·φ(σ) = w·inc(e), and\n0 otherwise. -/\nnoncomputable def columnDatum σ :=\n  ite (w * map σ φ = w * inclMatrix S e) (χ (submatrix σ e id).det) 0"};

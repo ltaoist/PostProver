@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c608"] = {"file": "Nc/Acc/Prog.lean", "line": 120, "text": "/-- The letter as a tree. -/\r\ndef ltr : Option Bool → Tree\r\n  | some false => lt0\r\n  | some true => lt1\r\n  | none => lt2"};

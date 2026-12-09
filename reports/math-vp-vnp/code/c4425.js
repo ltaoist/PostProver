@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4425"] = {"file": "Paper/Postpone.lean", "line": 19, "text": "/-- The instance z_e of the paper: run p on the argument and accept exactly the runs whose bill uses each name the\r\nprescribed number of times. -/\r\ndef postponed (p z : Tree) (e : Bt) : Tree := zq p z e"};

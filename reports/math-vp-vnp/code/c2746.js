@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2746"] = {"file": "Nc/Tow/Flow.lean", "line": 122, "text": "theorem alvN_inr (l : LMv T FL) (ν : (kindM R ch FL (.inr l)).Cn) (t : ℕ) :\r\n    alvN R ch FL o ⟨.inr l, ν⟩ t = if GoodL R ch FL o l t then o ⟨.inr l, ν⟩ else min (o ⟨.inr l, ν⟩) t := rfl"};

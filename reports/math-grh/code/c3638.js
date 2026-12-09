@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3638"] = {"file": "Lib/General/Algebra/AdicRingHomExt.lean", "line": 118, "text": "lemma isUnit_of_dvd_sub [IsAdicComplete (span {π}) R] (u : IsUnit y) (h : π ∣ x - y) : IsUnit x :=\n  by simpa [sub_mul] using mem_jacobson_bot.1 (HenselianRing.jac (mem_span_singleton.2 h)) ↑u.unit⁻¹"};

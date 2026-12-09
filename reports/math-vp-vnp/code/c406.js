@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c406"] = {"file": "NS1/Machine.lean", "line": 319, "text": "/-- Weights and costs of runs after a step without guesses. -/\r\ndef Run.delay (k : ℕ) (r : Run A) : Run A := ⟨k + r.cost, r.th, r.bill, r.out⟩"};

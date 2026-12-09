@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4143"] = {"file": "Lib/General/Groups/ArtinDefs.lean", "line": 79, "text": "lemma star_locIdele {E} [Field E] [NumberField E] [NumberField.IsCMField E] {v : FinPlace E} x :\n  star (locIdele v x) = locIdele _ (x.map (conjLoc rfl).1) :=\n  Units.ext (by simp [locIdele, star_singleAdele])"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c377"] = {"file": "Lib/Adelic/CuspForms/ClassReps.lean", "line": 44, "text": "lemma weylGauge_le_one_iff ξ (hk : k ∈ integralAbove n p) : weylGauge κ e k ξ ≤ 1 ↔\n  ∀ i, ‖ιₚ (ξ i)‖ ≤ 1 := by\n  rw [← one_mul k, weylGauge_mul _ hk]; simp [weylGauge, weylRep, pi_norm_le_iff_of_nonneg]"};

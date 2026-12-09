@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c186"] = {"file": "NS1/DSteps.lean", "line": 31, "text": "/-- Steps. -/\r\ninductive DStep where\r\n  /-- choose an option (a list of assignments) from the list that the table has at the value of `p` -/\r\n  | pick (p : List Bool) (tab : Tree)"};

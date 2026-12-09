@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2960"] = {"file": "Nc/Tow/PlaceE.lean", "line": 20, "text": "/-- The node of a base party. -/\r\ndef baseNd (T : Tower h b D J r) (ch : Fin AA ↪ T.X 0) : Fin AA ↪ Nd T where\r\n  toFun a := nd T 0 (Nat.zero_le _) (ch a)\r\n  inj' a c hac := ch.injective (nd_inj.1 hac)"};

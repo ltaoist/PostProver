@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4837"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 31, "text": "/-- The similarity class of an endomorphism g of a finite-dimensional k-vector space V, obtained\nby choosing a basis of V. -/\ndef simClassOf : SimClass k := .mk _ ⟨_, (finBasis ..).equivFun.conj g⟩"};

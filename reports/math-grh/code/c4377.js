@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4377"] = {"file": "Lib/General/LinearAlgebra/ElementOfMatrix.lean", "line": 13, "text": "/-- The element of the adelic unitary group of signs s given by an adelic matrix m with m*εm =\nε, ε the standard form. -/\nnoncomputable def G.ofMat m h := (toUnitary.symm (U.of isUnit_stdForm m h) : G E s)"};

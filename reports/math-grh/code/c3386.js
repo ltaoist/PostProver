@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3386"] = {"file": "Lib/GLn/SchurModule/WeightRepBasic.lean", "line": 102, "text": "lemma stdSpace_ratEmbed_apply w : (((stdSpace E n).ratEmbed γ).1 w).1.1 =\n  (PlaceEmbedding.Φ w).mapMatrix γ := by erw [Subtype.coe_mk]; aesop"};

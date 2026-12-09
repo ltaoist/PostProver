@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1966"] = {"file": "Nc/Grp/StepRole.lean", "line": 56, "text": "theorem mem_cnList {L : G.Law A} {p : L.Ro} (ν : L.CnAt p) : ν ∈ cnList L p := Finset.mem_toList.2 (mem_univ ν)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3097"] = {"file": "Nc/Tow/Tree.lean", "line": 61, "text": "/-- The parent of a chamber. -/\r\nnoncomputable def hostj {j : ℕ} (c : T.X j) : T.X (j + 1) := T.host (imin hh Lf j) (T.vx (imin hh Lf j) c)"};

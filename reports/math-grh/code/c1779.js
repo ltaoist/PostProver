@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1779"] = {"file": "Lib/ClassField/Places/ProfiniteGalois.lean", "line": 124, "text": "lemma finrank_fixedFieldOf : finrank K (fixedFieldOf H) = H.index :=\n  eq_fixingSubgroup_of_isProGalois.2.symm"};

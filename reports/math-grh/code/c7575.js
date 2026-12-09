@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7575"] = {"file": "Lib/Weil/MixedModel/NameWeilAction.lean", "line": 57, "text": "lemma Std.apply_finVec x : D.φ (finVec x) =\n  finVec (D.finEquiv x) := by convert D.apply_adelicSum (0, x) <;> aesop (add simp adelicSum)"};

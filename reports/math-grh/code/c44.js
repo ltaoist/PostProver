@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c44"] = {"file": "Lib/Adelic/Adeles/AdeleIdempotent.lean", "line": 60, "text": "@[simp] lemma isUnit_Ô {x : Ô E} : IsUnit x ↔ ∀ w, v (x.1 w) = 1 := by simp [isUnit_iff_dvd_one,\n  dvd_def, Subtype.ext_iff, exists_eq_mul_iff_v_le, le_antisymm_iff, mem_Ô.1]"};

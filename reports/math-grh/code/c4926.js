@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4926"] = {"file": "Lib/LocalGL/Shintani/LabelCharacters.lean", "line": 22, "text": "/-- For every s in E with π(s) = σ and every γ in G with s^{ord σ} = j(γ), h(s) = f(γ). -/\ndef DescendsOnCoset (j : G → E) (h : E → ℂ) (f : G → ℂ) := ∀ s γ, π s = σ → s ^ orderOf σ = j γ →\n  h s = f γ"};

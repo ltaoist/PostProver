@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c519"] = {"file": "Lib/Adelic/Hecke/ClassMean.lean", "line": 108, "text": "lemma card_classes_eq_classSum : (Nat.card (DoubleCosets Γ K) : ℝ) = classSum Γ K 1 := by aesop"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4001"] = {"file": "Paper/ApproxScales.lean", "line": 42, "text": "/-- The scales that are large enough. -/\r\nstructure LargeScale (h cB U : ℕ)"};

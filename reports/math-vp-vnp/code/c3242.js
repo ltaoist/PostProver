@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3242"] = {"file": "Nc/Tower/Inst.lean", "line": 344, "text": "/-- The covering on edges. -/\r\nnoncomputable def prE {j : ℕ} (h2 : 2 ≤ h) (e : EE h n h2 j) : EE h n h2 (j + 1) :=\r\n  ⟨(e.1.1, pr e.1.2), by rw [evX_pr]; exact e.2⟩"};

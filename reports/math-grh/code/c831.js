@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c831"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 194, "text": "/-- Known result: Adelic points of unitary groups, levels and Haar measures. -/\nlemma isCompact_Kf : IsCompact (SetLike.coe (Kf E n)) :=\n  (isCompact_intGL isCompact_Ô).preimage_val (isClosed_U _)"};

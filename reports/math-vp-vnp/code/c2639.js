@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2639"] = {"file": "Nc/Tow/EndB.lean", "line": 151, "text": "/-- The relay belongs to an edge. -/\r\ndef OfEd (j : Fin J) (e : T.Ed j) (x : RM T m AA) : Prop := (∃ i, x = .inn j i e) ∨ ∃ s, x = .mid j e s"};

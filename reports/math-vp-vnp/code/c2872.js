@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2872"] = {"file": "Nc/Tow/Net.lean", "line": 27, "text": "/-- The node of a chamber. -/\r\ndef nd (T : Tower h b D J r) (j : ℕ) (hj : j ≤ J) (c : T.X j) : Nd T := some ⟨⟨j, Nat.lt_succ_of_le hj⟩, c⟩"};

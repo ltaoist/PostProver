@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5401"] = {"file": "Lib/PadicHodge/Crystalline/Jumps.lean", "line": 199, "text": "/-- For Z_p-linear maps f_i: T' → S_i and a pair (i, γ), the map f_i regarded as semilinear\nalong the structure map Z_p → R; it does not depend on γ. -/\ndef asSemilinear (i : ι × κ) : T' →ₛₗ[algebraMap ℤ_[p] R] S i.1 := ⟨f i.1, by simp⟩"};

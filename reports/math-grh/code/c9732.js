@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9732"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 208, "text": "lemma places_levelModulus_false {c} [NeZero c] : (S.levelModulus c false).places =\n  Set.range S.chosenPlace := Set.ext (by simp [Modulus.places, levelModulus,\n  IsPrime.pow_le_iff NeZero.out, _root_.prod_places_le_iff])"};

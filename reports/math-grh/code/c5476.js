@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5476"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 71, "text": "/-- A chosen element e of O^♭ with (e^p)^♯ = 1 and e^♯ ≠ 1; it is ε^{1/p} for a compatible\nsystem ε = (1, ζ_p, ζ_{p²}, …). -/\ndef epsRoot := epsPow (.ofAdd p⁻¹)"};

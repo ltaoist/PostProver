@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3072"] = {"file": "Nc/Tow/Slp4.lean", "line": 66, "text": "/-- The unit is made at some time. -/\r\ndef SeenU (n : Fin AA → Fin AA → Fin (U0 + 1)) (o : (sys R FL Pl).N → Fin U1) : Un R FL Pl U0 U1 → Prop\r\n  | .init a c k => k.1 < (n a c).1\r\n  | .new ν k => k.1 ≤ (o ν).1"};

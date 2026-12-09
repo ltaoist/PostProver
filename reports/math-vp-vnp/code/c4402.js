@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4402"] = {"file": "Paper/Pieces.lean", "line": 228, "text": "/-- The given nodes: blocks and parts. -/\r\ndef given (K A' : ℕ) (p : Fin (K + K + A')) : ℕ := if (p : ℕ) < K + K then 1 else 0"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1251"] = {"file": "Nc/Dl/Tab.lean", "line": 126, "text": "/-- Unary operation on digits: `dst := f (value of x)`. -/\r\nnoncomputable def un (x dst : NmT S M U0 U1 pS) (f : Fin D → Tree) : DStep :=\r\n  .op (C.nm x) (C.nm .zero) (C.nm dst) (trieOf C.dc fun d => .cons (f d) .nil)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c615"] = {"file": "Lib/Adelic/QuotientMeasure/Unimodular.lean", "line": 82, "text": "@[to_additive addCutoff] instance hasCutoff_count : HasCutoff (@count Γ _) G := inferInstance"};

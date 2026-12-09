@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9039"] = {"file": "New/Filling/StableCells.lean", "line": 34, "text": "lemma IsNormalForm.inv : IsNormalForm j γ → IsNormalForm j γ⁻¹ := .imp' star fun c h ↦\n  h.imp (by simp [mul_comm]) (forall₂_imp fun _ _ ⟨x, y, _⟩ ↦ ⟨star c • y, star c • x, by\n    simp_all [↓frameImage_mulVec (Units.val _), mul_comm]⟩)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4396"] = {"file": "Lib/General/LinearAlgebra/ExpSurjective.lean", "line": 102, "text": "lemma IsBorelMatrix.inv_apply_diag i : b⁻¹ i i =\n  (b i i)⁻¹ := eq_inv_of_mul_eq_one_left (by simp [← hb.inv.mul_apply_diag, *, hb.2])"};

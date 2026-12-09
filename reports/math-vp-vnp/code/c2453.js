@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2453"] = {"file": "Nc/Sort/Runs.lean", "line": 253, "text": "theorem mono {n m : ℕ} {X : Type*} {em : X → Z → List Γ} {wt : X → F} (h : Runs n em wt) (hm : n ≤ m) :\r\n    Runs m em wt := by\r\n  obtain ⟨P, h1, h2⟩ := h\r\n  exact ⟨P, h1.mono hm, h2⟩"};

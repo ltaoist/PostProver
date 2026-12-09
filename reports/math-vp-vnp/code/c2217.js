@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2217"] = {"file": "Nc/Price/Cover.lean", "line": 28, "text": "theorem mon_add (A : B → M) (v w : B → ℕ) : mon A (fun β => v β + w β) = mon A v * mon A w := by\r\n  simp [mon, pow_add, Finset.prod_mul_distrib]"};

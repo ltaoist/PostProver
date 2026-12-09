@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2784"] = {"file": "Nc/Tow/Load.lean", "line": 22, "text": "/-- The units of type `i` at a chamber. -/\r\ndef be {j : ℕ} (i : Fin h) (n : T.Ed j → ℕ) (c : T.X j) : ℕ :=\r\n  ∑ e, if T.ty e = i ∧ (T.e0 e = c ∨ T.e1 e = c) then n e else 0"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4438"] = {"file": "Lib/General/LinearAlgebra/ExtendColumns.lean", "line": 68, "text": "/-- The rank k of X₀: the number of elements of κ. -/\nabbrev Shape.k := Fintype.card 𝔰.κ"};

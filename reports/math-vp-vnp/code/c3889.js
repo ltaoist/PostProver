@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3889"] = {"file": "Ov/Core/Wire.lean", "line": 50, "text": "/-- Distances are at most 1. -/\r\ntheorem e_le_one (p q : I) : F.e p q ≤ 1 := (Paper.lem_exponents_unit_interval F p q).2"};

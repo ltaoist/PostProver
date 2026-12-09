@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c303"] = {"file": "Lib/Adelic/Adeles/RationalPoints.lean", "line": 129, "text": "lemma mem_maximalRealSubfield_iff_star_eq {x} : x ∈ maximalRealSubfield E ↔ star x = x :=\n  (complexConj_eq_self_iff ..).symm"};

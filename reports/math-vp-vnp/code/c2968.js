@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2968"] = {"file": "Nc/Tow/Plan.lean", "line": 44, "text": "/-- The set of alive units. -/\r\nnoncomputable def Al : Finset (Un R FL Pl U0 U1) := univ.filter (AlU R FL Pl lhat n o)"};

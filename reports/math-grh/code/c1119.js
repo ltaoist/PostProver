@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1119"] = {"file": "Lib/CM/Sigma/PadicSeriesDefs.lean", "line": 41, "text": "/-- Every section of degree 0 of the CM datum C, that is, every entire Λ-periodic function, is\nconstant. -/\nlemma CMLattice.sections_zero_le_const : C.sections 0 ≤ 1 := fun f k ↦\n  ⟨_, .symm (funext (by simpa using apply_smul_of_nonpos k 1))⟩"};

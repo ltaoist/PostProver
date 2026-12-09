@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1139"] = {"file": "Nc/Dl/Run2.lean", "line": 180, "text": "/-- Phase 9: contents of cut units. -/\r\nnoncomputable def steps9 : List DStep := (univ : Finset (G.Uid (K + K) U0 M.N U1)).toList.map fun id =>\r\n  DStep.bits (C.nm (.cut id)) (C.nm (.cont id))"};

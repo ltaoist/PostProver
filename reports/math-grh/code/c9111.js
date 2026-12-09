@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9111"] = {"file": "New/Forms/AuxiliaryPair.lean", "line": 13, "text": "/-- The product of the groups GL_n(k_w) over the chosen places w in the family Q, k_w the\nresidue field at w. -/\nabbrev LevelPlaces.TwistGL {E} [Field E] [CMType E] (S : LevelPlaces E) n [Fintype n] :=\n  ∀ i, GL n (ResField (S.placeAt (.inr i)))"};

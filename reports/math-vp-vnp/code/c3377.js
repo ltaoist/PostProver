@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3377"] = {"file": "Nc/Uni/Bounds.lean", "line": 26, "text": "theorem tU_mono {b T T' L L' : ℕ} (hT : T ≤ T') (hL : L ≤ L') : tU b T L ≤ tU b T' L' := by\r\n  unfold tU\r\n  gcongr"};

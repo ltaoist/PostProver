@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3617"] = {"file": "Nc/Uni/SpecU.lean", "line": 149, "text": "theorem not_barSet {z : Zc K} (h1 : z ≠ lsT) (h2 : ∀ b, z ≠ .tp (.bk b) false) : z ∉ barSet := by\r\n  simp only [barSet, mem_insert, mem_image, mem_univ, true_and, not_or, not_exists]\r\n  exact ⟨h1, fun b e => h2 b e.symm⟩"};

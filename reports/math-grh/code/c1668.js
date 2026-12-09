@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1668"] = {"file": "Lib/ClassField/Places/FrobeniusOnRoots.lean", "line": 11, "text": "lemma isUniformiser_ell : IsUniformiser (intQpBar ℓ) (Units.mk0 (ℓ : ℚ_[ℓ]) NeZero.out).1 := (by\n  simpa [valuation_intQpBar_le_iff, norm_p_eq_inv] using ·.norm_lt_pow_iff_norm_le_pow_sub_one 0)"};

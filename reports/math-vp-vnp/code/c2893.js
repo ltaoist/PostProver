@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2893"] = {"file": "Nc/Tow/Net.lean", "line": 234, "text": "/-- The law of a move. -/\r\ndef kindM (FL : FlagLaws F T) : Mv T R ch FL → Law F\r\n  | .inl _ => relay F\r\n  | .inr l => FL.L l.2.2.2"};

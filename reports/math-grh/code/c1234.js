@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1234"] = {"file": "Lib/ClassField/GaloisCohomology/DiscreteUnits.lean", "line": 232, "text": "@[simp] lemma _root_.DiscreteUnits.val_unitsRep (g : Γ) : (unitsRep g x).toMul.1 = g • x.toMul :=\n  rfl"};

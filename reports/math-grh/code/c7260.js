@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7260"] = {"file": "Lib/Weil/DualPair/TwoEdgesOnePair.lean", "line": 51, "text": "lemma kAdelic_mulVec {y} (h : ∀ i, ¬0 < wt i → y i = 0) : D.kAdelic *ᵥ y ∘ val = ↑U.x⁻¹ *ᵥ y :=\n  congr(($(kAdelic_mul_submatrix D hD (replicateCol _ y) (by simp; bound)) · ()))"};

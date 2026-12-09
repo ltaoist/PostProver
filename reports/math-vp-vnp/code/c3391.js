@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3391"] = {"file": "Nc/Uni/CmpU.lean", "line": 95, "text": "/-- The list read on the first copy. -/\r\ndef PlG (y : XG κ) : List (Bool × κ) := (false, y.1) :: y.2.1.map RdG.snd"};

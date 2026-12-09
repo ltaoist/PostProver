@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2813"] = {"file": "Nc/Tow/Load2.lean", "line": 30, "text": "theorem load_def (τ : Tg T m AA) : load R ch FL lhat n o τ = bt R ch lhat n τ +\r\n    ∑ ν : NM R FL (ch := ch), if tgM R ch FL ν.1 ν.2 = τ then alv R ch FL lhat n o ν else 0 := rfl"};

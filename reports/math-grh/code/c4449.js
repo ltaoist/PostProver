@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4449"] = {"file": "Lib/General/LinearAlgebra/ExtendColumns.lean", "line": 121, "text": "/-- The group of block upper triangular matrices all of whose diagonal blocks are the identity. -/\nabbrev unitriangular (lev : n → α) R [CommRing R] := agreeWithOneOn (lev · ≥ lev ·) R"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3643"] = {"file": "Nc/Uni/SpecU2.lean", "line": 37, "text": "theorem rot_zero (x : Fin n → Bl K) : rot 0 x = (List.ofFn x).map some ++ [none] := by simp [rot]"};

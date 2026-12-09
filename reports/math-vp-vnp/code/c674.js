@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c674"] = {"file": "Nc/CaseI/Hub.lean", "line": 28, "text": "theorem endPos_one (e : Pr k) : endPos e 1 = (1 / 2 : ℝ) • -EuclideanSpace.single e.1.1 1 := by\r\n  simp [endPos, smul_neg, neg_smul]"};

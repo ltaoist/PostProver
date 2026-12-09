@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6489"] = {"file": "Lib/Shimura/Uniformisation/LieExponential.lean", "line": 103, "text": "@[fun_prop] lemma differentiable_of_symm (s : ∀ u v, B u v = B v u) : Differentiable ℂ B :=\n  { B with map_smul' := by aesop }.differentiable"};

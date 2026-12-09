@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3377"] = {"file": "Lib/GLn/SchurModule/WeightRepBasic.lean", "line": 54, "text": "lemma nablaBasis_eq_one j :\n  nablaBasis R n κ j = 1 := by simp [nablaBasis, tableauPoly, prod_fin_eq_prod_range, *, ne_of_lt]"};

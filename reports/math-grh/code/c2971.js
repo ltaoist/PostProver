@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2971"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean", "line": 21, "text": "def SmoothMat : Submodule ℂ (Matrix n n ℂ → E) := by\n  use! {f | ContDiff ℝ ∞ f}, (·.out.add), contDiff_const (n := ∞); simp; fun_prop"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4076"] = {"file": "Paper/Cuts.lean", "line": 31, "text": "theorem exists_generates (A : Type) [CommRing A] [Algebra.FiniteType ℤ A] : ∃ θ : List Bool → A, Generates θ :=\r\n  Nc.Dl.exists_theta A"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6848"] = {"file": "Lib/Weil/Construction/FinitePart.lean", "line": 20, "text": "@[simp] lemma vacElem_mem_finitePart : V.vacElem ∈ V.finitePart := subset_span ⟨0, by simp⟩"};

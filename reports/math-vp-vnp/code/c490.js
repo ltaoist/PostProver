@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c490"] = {"file": "NS1/Scale.lean", "line": 35, "text": "theorem size_LP (D : Tree) : (LP D).code.size ≤ D.size + 300 := by\r\n  simp only [LP, Fm.code, Tree.size, size_num]\r\n  omega"};

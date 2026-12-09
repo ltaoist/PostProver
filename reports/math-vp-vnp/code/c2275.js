@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2275"] = {"file": "Nc/Rate/Defs.lean", "line": 55, "text": "/-- The exponent g of the unit tensor with a leg at `π a` for every `a`: a spectral point has the value n ^ g at the\r\none of size n. -/\r\nnoncomputable def hexp (F : Spec K I) (π : A → I) : ℝ :=\r\n  Real.logb 2 (F.F (Ten.push π (Ten.unit K A 2)))"};

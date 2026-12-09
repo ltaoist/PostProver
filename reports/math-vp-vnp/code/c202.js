@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c202"] = {"file": "NS1/DSteps.lean", "line": 375, "text": "/-- Recursive call of the expansion. -/\r\ndef tmRec (t : Fm) : Fm := .run (.hd .id) (.cons (.hd .id) (.cons t (.tl (.tl .id))))"};

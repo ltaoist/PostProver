@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1482"] = {"file": "Nc/Flag/Walk.lean", "line": 43, "text": "theorem Len.rms_nonneg {G : Type*} [Group G] [Fintype G] (l : Len G) : 0 ≤ l.rms :=\r\n  Real.sqrt_nonneg _"};

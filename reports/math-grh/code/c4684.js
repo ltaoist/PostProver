@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4684"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 76, "text": "lemma finrank_K : finrank ℚ (QuadField d) = 2 :=\n  adjoin.finrank (isIntegral_sqrtNegD d) ▸ minpoly_sqrtNegD d ▸ natDegree_X_pow_sub_C"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2828"] = {"file": "Lib/DiscreteSeries/Character/LaurentAlternants.lean", "line": 77, "text": "lemma eq_of_torusEval_eq (h : ∀ x, torusEval x P = torusEval x Q) : P = Q :=\n  ext (orthonormal_mFourier.linearIndependent.of_comp _ (by aesop))"};

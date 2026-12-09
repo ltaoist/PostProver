@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2997"] = {"file": "Lib/DiscreteSeries/Haar/CompactDualMeasure.lean", "line": 41, "text": "/-- The volume ∏_{i<j} 2π^(i+1)/i! of the compact unitary group U(j). -/\ndef volU j := ∏ i ∈ .range j, sphereDensity (i + 1) 1"};

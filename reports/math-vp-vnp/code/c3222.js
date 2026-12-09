@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3222"] = {"file": "Nc/Tower/Inst.lean", "line": 169, "text": "theorem edge_self {j : ℕ} (h2 : 2 ≤ h) (e : EE h n h2 j) : edge h2 e.1.1 e.1.2 = e := by\r\n  unfold edge\r\n  rw [dif_pos e.2]"};

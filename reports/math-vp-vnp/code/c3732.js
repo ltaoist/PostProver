@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3732"] = {"file": "Nc/Uni/Vals.lean", "line": 57, "text": "/-- The records that are looked up. -/\r\ndef lks (x : XP P) : List (List (Bl K)) := x.2.2.1.map fun s => cont (P.lk s.1) (ldc P s.1 s.2)"};

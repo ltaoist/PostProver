@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6929"] = {"file": "Lib/Weil/Construction/OrthogonalSum.lean", "line": 117, "text": "lemma OrthogonalSum.tmul_vacElem : S.tmul vacElem vacElem = vacElem := by simp [← S.3]"};

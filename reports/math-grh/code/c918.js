@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c918"] = {"file": "Lib/Adelic/Witt/SpaceOperations.lean", "line": 163, "text": "lemma stdForm_sum : fromBlocks (stdForm E s) 0 0 (stdForm E t) = stdForm E (s ⊕ᵥ t) := by simp"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4145"] = {"file": "Lib/General/Groups/ArtinDefs.lean", "line": 92, "text": "/-- The type of algebraic Hecke characters of K: pairs (θ, n) of a character of the finite\nideles and its infinity type, as in `algHeckeChars`. -/\nabbrev AlgHeckeChar := ↥(algHeckeChars K)"};

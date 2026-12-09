@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7634"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 186, "text": "/-- The Levi element of a splitting attached to a in GL_p(𝔸) and g in the group of V₀ sends the\nadelic isotropic frame k to ka. -/\nlemma levi_mul_kAdelic a g : D.ActsOnFrame (D.levi (a, g)) a.1 := by simp"};

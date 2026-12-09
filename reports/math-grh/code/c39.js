@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c39"] = {"file": "Lib/Adelic/Adeles/AdeleIdempotent.lean", "line": 46, "text": "lemma exists_idele_eq_uniformizer_zpow (d : _ → ℤ) (hd : d.HasFiniteSupport) : ∃ x : (𝔸f E)ˣ, ∀ w,\n  x.1 w = ↑((uniformizer w)⁻¹ ^ d w) := ⟨mkUnit _ (hd.subset (by aesop_cat)), fun _ ↦ rfl⟩"};

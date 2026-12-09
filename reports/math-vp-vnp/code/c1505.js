@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1505"] = {"file": "Nc/Flag/Words.lean", "line": 20, "text": "/-- The total length of the generators. -/\r\nnoncomputable def Len.S (l : Len (U n)) : ℝ := ∑ j : Fin (n - 1), l.val (x n j)"};

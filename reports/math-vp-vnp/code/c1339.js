@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1339"] = {"file": "Nc/Flag/Blow.lean", "line": 22, "text": "theorem inc_t_mul (e : μ × κ ↪ ι) : (inc e)ᵀ * inc e = 1 := by\r\n  ext x y\r\n  simp [Matrix.mul_apply, inc, Matrix.one_apply, eq_comm]"};

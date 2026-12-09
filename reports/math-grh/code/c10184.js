@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10184"] = {"file": "New/Selmer/LevelPlacesChosen.lean", "line": 20, "text": "lemma Data.algebraMap_mem_cycloField x : algebraMap D.E Ω x ∈ cycloField D.cycloConductor :=\n  Subtype.prop _"};

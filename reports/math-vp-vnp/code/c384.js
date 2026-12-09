@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c384"] = {"file": "NS1/Machine.lean", "line": 119, "text": "/-- Formulas. -/\r\ninductive Fm where\r\n  /-- a fixed tree -/\r\n  | quote (c : Tree)"};

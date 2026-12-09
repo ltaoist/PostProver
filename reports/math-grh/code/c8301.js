@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8301"] = {"file": "New/Endgame/PrimeError.lean", "line": 23, "text": "/-- The weight λ(ν) = Λ(ν)(1 − (ν/d)) for ν ≡ 1 mod M, and 0 otherwise; Λ is von Mangoldt's\nfunction and (ν/d) the Legendre symbol. -/\ndef lambdaClass ν := @residueClass M 1 ν * (1 - chiK d ν)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1116"] = {"file": "Nc/Dl/Run.lean", "line": 343, "text": "/-- Phase 6: the straight-line program. -/\r\nnoncomputable def steps6 : List DStep := (List.finRange pS).map (slpStep C tab)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3798"] = {"file": "Ov/Core/Equi.lean", "line": 25, "text": "/-- Every tensor is equivalent to itself. -/\r\ntheorem Equi.refl (t : Ten K I) : Equi t t := ⟨Restr.refl t, Restr.refl t⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7618"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 101, "text": "lemma gram_ki : D.kᴴ * V.J * D.i = 0 := by simpa [conjTranspose_J] using congr($D.gram_ikᴴ)"};

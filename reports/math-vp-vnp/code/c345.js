@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c345"] = {"file": "NS1/Lists.lean", "line": 360, "text": "/-- Write a value. -/\r\ndef tset : List Bool → Tree → Tree → Tree\r\n  | [], v, t => .cons v t.tl\r\n  | true :: p, v, t => .cons t.hd (.cons t.tl.hd (tset p v t.tl.tl))\r\n  | false :: p, v, t => .cons t.hd (.cons (tset p v t.tl.hd) t.tl.tl)"};

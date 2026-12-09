@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4363"] = {"file": "Paper/Means.lean", "line": 62, "text": "theorem meanNorm_nonneg : 0 ≤ meanNorm W g :=\r\n  le_meanNorm W g fun S _ => by rw [zero_mul]; exact meanLength_nonneg _ _"};

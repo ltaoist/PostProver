@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9713"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 113, "text": "/-- The representation of ∏_M GL_r(k_w) on the forms on V in which s acts by ∏ψ_w(det s_w) times\ntranslation by diag(s,1). -/\ndef formAction : Representation ℂ (O.ChosenGL r) O.FormV := chosenGLRep .."};

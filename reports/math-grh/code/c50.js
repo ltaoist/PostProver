@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c50"] = {"file": "Lib/Adelic/Adeles/AdeleSelfDual.lean", "line": 17, "text": "lemma ψf_half [IsCMField E] x : ψf E ((2⁻¹ : E) * (x + star x)) = ψf E x := by\n  simpa [ψf_star (_ * star _)] using congr(ψf E ($(add_halves (1 : E)) * x))"};

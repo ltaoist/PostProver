@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6892"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 102, "text": "/-- The function e itself, viewed as an element of the reproducing space it defines. -/\ndef vacElem : Model H := ⟨e, he.6, by simpa [he.2] using he.5 0⟩"};

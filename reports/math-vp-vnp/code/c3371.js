@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3371"] = {"file": "Nc/Uni/Bin.lean", "line": 72, "text": "theorem bv_append (u v : List Bool) : bv (u ++ v) = bv u * 2 ^ v.length + bv v := by\r\n  induction u with\r\n  | nil => simp [bv]\r\n  | cons b u ih =>\r\n    rw [List.cons_append, bv, bv, ih, List.length_append, pow_add]\r\n    split_ifs <;> ring"};

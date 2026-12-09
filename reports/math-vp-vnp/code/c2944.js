@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2944"] = {"file": "Nc/Tow/Path.lean", "line": 54, "text": "theorem nodeAt_cons (c : T.X j) (e : T.Ed j) (l : List (T.Ed j)) (s : ℕ) :\r\n    nodeAt c (e :: l) (s + 1) = nodeAt (T.step e c) l s := rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2542"] = {"file": "Nc/Tape/Rep.lean", "line": 51, "text": "/-- A linear representation with state space `Q`. -/\r\nstructure Rep (F Ω Q : Type*) where\r\n  /-- initial weights -/\r\n  lam : Q → F\r\n  /-- transition weights -/\r\n  mu : Ω → Matrix Q Q F\r\n  /-- final weights -/\r\n  gam : Q → F"};

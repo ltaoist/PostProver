@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3633"] = {"file": "Nc/Uni/SpecU.lean", "line": 267, "text": "theorem emU_lsF (x : XU M K) : emU x lsF = blocks Sy.bar (x.1.map fun p => cOut p.2) := by\r\n  unfold emU\r\n  rw [emFi_other _ (by simp) (by simp), emCm_other _ (by simp)]\r\n  simp only [emPs_lsF]\r\n  simp [blocks, List.flatMap_map]"};

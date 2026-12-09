@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5522"] = {"file": "Lib/PadicHodge/PeriodRings/AmaxStructure.lean", "line": 200, "text": "lemma Amax.p_pow_dvd_of_mem_pow {n a} (h : a ∈ span {↑p, xi} ^ n) : (p : Amax) ^ n ∣ a\n    := mem_span_singleton.1 ((span_singleton_pow ..).le (le_comap_pow _ _\n  (pow_right_mono (by simp [span_insert, mul_mem_right]) n h)))"};

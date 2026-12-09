@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9"] = {"file": "Lib/Adelic/Adeles/AdditiveCharBasic.lean", "line": 56, "text": "lemma trace_eq_sum_Φ x : trace ℚ E x = ∑ w, 2 * (Φ w x).re := congr($(trace_eq_sum_embeddings ℂ\n  (K := ℚ)).re).trans (by simp [reindex_equiv (RingHom.equivRatAlgHom ..),\n  sum_embeddings_eq_sum_pairs, two_mul])"};

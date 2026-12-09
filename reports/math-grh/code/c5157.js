@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5157"] = {"file": "Lib/PadicComparison/Descent/ReductionModP.lean", "line": 235, "text": "lemma IsReductionMod.lTensor (h : IsReductionMod m f) : IsReductionMod m (f.lTensor L) :=\n  ⟨lTensor_surjective _ h.1,\n  congr(Exact $(map_natCast (End.lTensorAlgHom ..) m) _).mp (lTensor_exact L h.2 h.1)⟩"};

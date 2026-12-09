@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c841"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 236, "text": "@[fun_prop] lemma G.continuous_mat : Continuous (mat : G E s → _) := by\n  simp +unfoldPartialApp [toUnitary, mkAdelicGL]; fun_prop"};

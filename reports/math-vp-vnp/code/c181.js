@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c181"] = {"file": "NS1/Compose.lean", "line": 219, "text": "theorem size_compC (G G' : Tree) : (compC G G').code.size ≤ G.size + 3 * G'.size + 3000 := by\r\n  simp only [compC, stepC, appF, foldF, foldB, lett, app, Fm.code, Tree.size, size_num]\r\n  omega"};

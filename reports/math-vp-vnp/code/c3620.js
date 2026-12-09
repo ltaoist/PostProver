@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3620"] = {"file": "Nc/Uni/SpecU.lean", "line": 177, "text": "theorem emCo_other (m : Bl K → List (NB M K)) {z : Zc K} (h1 : z ≠ lsF) (h2 : ∀ b, z ≠ .tp (.bk b) true) :\r\n    emCo m z = [] := by\r\n  unfold emCo\r\n  rw [flatten_ofFn_nil]\r\n  · simp [on, h1]\r\n  · intro i\r\n    simp [on, h1, h2]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3703"] = {"file": "Lib/General/Algebra/FittingDuality.lean", "line": 84, "text": "lemma mem_obeying : c ∈ obeying R B ↔ ∀ f ∈ R, relEval B f c = 0 := by simp [obeying]"};

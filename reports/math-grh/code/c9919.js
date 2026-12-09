@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9919"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 312, "text": "/-- The element e₀ of ℂ[𝖦], the sum of `tupleIdem` c over c in `goodTupleFamilies` for the integer\n`Parameters.Mω`. -/\ndef e₀ := ∑ c ∈ D.goodTupleFamilies, tupleIdem D.RowIndex c"};

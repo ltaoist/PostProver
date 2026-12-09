@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3588"] = {"file": "Nc/Uni/SortU.lean", "line": 108, "text": "/-- Emissions of a pass. -/\r\nnoncomputable def emPs (p : Ps M K) : Zc K → List (Sy M K) := fun z =>\r\n  (p.1.flatMap fun d => emDr d z) ++ (on barSet [Sy.bar] z ++ emCo p.2 z)"};

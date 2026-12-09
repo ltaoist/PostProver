@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3683"] = {"file": "Nc/Uni/TopU.lean", "line": 261, "text": "/-- **The universal machine.** -/\r\ntheorem sum_machine (hθ : ∀ q, q ∉ supp → θ q = 0) {τ : ℕ} {z : Tree} (h : Plain θ τ z) :\r\n    Mach.SumTo (UM θ supp) (σ0 supp z) (pv θ z) (3 * z.size + Cc supp * τ + 10) :=\r\n  start hθ h (ok_σ0 z) rfl rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7343"] = {"file": "Lib/Weil/Fock/FockTensor.lean", "line": 192, "text": "lemma realWeil_piTensor : realWeil (blockU u) (piTensor v) = piTensor fun τ ↦ realWeil (u τ)\n  (v τ) := by ext; simp [realAction]; simp [mulVec, blockDiagonal, realHeis, diagonal]; tauto"};

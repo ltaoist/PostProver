@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7486"] = {"file": "Lib/Weil/MixedModel/AdelicSum.lean", "line": 27, "text": "/-- The additive group of finite adelic n-vectors that are integral at every place of S. -/\ndef integralBox := (stdLattice E n).comap (idem S • .id _)"};

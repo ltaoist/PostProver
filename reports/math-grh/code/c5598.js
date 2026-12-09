@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5598"] = {"file": "Lib/PadicHodge/PeriodRings/CpIntegers.lean", "line": 98, "text": "@[simp] lemma smul_coe_Cp (g : Gp p) x : g • x = (g x : ℂ_[p]) := mod_cast rfl"};

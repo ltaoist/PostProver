@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6995"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 35, "text": "lemma dataInner_finHeisOp : V.dataInner (V.finHeisOp x f) (V.finHeisOp x f') =\n  V.dataInner f f' := by simp [semichar, psi₀_apply, ← coe_inv_eq_conj]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c816"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 130, "text": "/-- The function F on G = G_∞ × G_f has level K ⊂ G_f: F(g·(1, k)) = F(g) for all k ∈ K and g ∈\nG. -/\n@[simp] abbrev HasLevel {W S} [Membership _ S] (F : G E s → W) (K : S) :=\n  ∀ k ∈ K, ∀ g, F (g * (1, k)) = F g"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c591"] = {"file": "Nc/Acc/Main.lean", "line": 62, "text": "theorem size_walkF (m : ℕ) : (walkF m).code.size = (stepW.code.size + 17) * m + 5 := by\r\n  induction m with\r\n  | zero => simp [walkF, size_id]\r\n  | succ m ih =>\r\n    rw [walkF, size_lett, ih]\r\n    ring"};

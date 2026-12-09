@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4683"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 72, "text": "lemma minpoly_sqrtNegD : X ^ 2 - C (-d : ℚ) = minpoly ℚ (I * √d) :=\n  minpoly.eq_of_irreducible_of_monic (X_pow_sub_C_irreducible_of_prime Fact.out\n  (sq_nonneg · |>.not_gt <| by simp [·])) (by simp) (by monicity!)"};

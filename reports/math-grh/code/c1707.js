@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1707"] = {"file": "Lib/ClassField/Places/LocalDefs.lean", "line": 44, "text": "/-- The kernel of a continuous character χ : Γ → ℚ/ℤ, as a subgroup of Γ. -/\nabbrev QZChar.ker := (toHom χ).ker"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c340"] = {"file": "NS1/Lists.lean", "line": 314, "text": "/-- Choose an element of a list. The argument is (this program, list). -/\r\ndef pickB : Fm := .ite (.tl .id)\r\n  (.ite .guess (.hd (.tl .id)) (.run (.hd .id) (.cons (.hd .id) (.tl (.tl .id))))) .fail"};

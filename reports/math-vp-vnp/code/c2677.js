@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2677"] = {"file": "Nc/Tow/Ever1.lean", "line": 182, "text": "theorem nR_fin (e : T.Ed J) : nR R ch FL lhat n o (.fin e) ≤ ldL R ch FL lhat n o J e := by\r\n  classical\r\n  unfold nR\r\n  split_ifs with hx\r\n  · refine (num_inl hr hb _).trans (le_of_eq ?_)\r\n    exact lev_last e\r\n  · exact Nat.zero_le _"};

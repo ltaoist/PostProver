@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4369"] = {"file": "Lib/General/LinearAlgebra/CommonEigenvectors.lean", "line": 64, "text": "/-- The integers e_i are free: vectors α, β of natural numbers with Σα_i = Σβ_i ≤ (n+1)² and\nΣα_i e_i = Σβ_i e_i are equal. -/\ndef FreeInts {n} (e : Fin n → ℤ) := ∀ d ≤ (n + 1) ^ 2, {α | degree α = d}.InjOn (weight e)"};

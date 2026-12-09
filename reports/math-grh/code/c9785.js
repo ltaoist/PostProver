@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9785"] = {"file": "New/Seesaw/EdgePair.lean", "line": 39, "text": "lemma zeroTermFin_finHeisOp_finFrameVector b {z w} (h : z = D.finFrameVector 1 1 0 w b) f :\n    zeroTermFin D (V.finHeisOp z f) = V₀.finHeisOp w (zeroTermFin D f) :=\n  h ▸ by simp [finHeisOp, ↓Splitting.star_dot_finFrameVector, ← rho_integrated]"};

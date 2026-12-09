@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3498"] = {"file": "Nc/Uni/PM.lean", "line": 76, "text": "/-- The weight of a list of steps. -/\r\ndef wts [CommMonoid A] (tr : List P.Step) : A := (tr.map fun st => P.wt st.1).prod"};

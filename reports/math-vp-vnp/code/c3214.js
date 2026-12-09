@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3214"] = {"file": "Nc/Tower/Inst.lean", "line": 123, "text": "theorem FQ_gen {j : ℕ} (h2 : 2 ≤ h) (k : Fin h) (c : XX h n j) :\r\n    FQ h2 k (evX ((gen h2 k : G h n) • c)) ↔ ¬ FQ h2 k (evX c) := by rw [evX_smul, FQ_iff]"};

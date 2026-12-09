@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2390"] = {"file": "Nc/SlpCalc.lean", "line": 95, "text": "/-- `h` is computed in at most `c` steps from functions of `A`. -/\r\ninductive Cost (D : ℕ) (A : Set (Inp → ℕ)) : ℕ → (Inp → ℕ) → Prop\r\n  /-- available -/\r\n  | base {h : Inp → ℕ} : h ∈ A → Cost D A 0 h"};

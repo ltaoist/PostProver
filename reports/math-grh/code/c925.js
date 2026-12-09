@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c925"] = {"file": "Lib/Adelic/Witt/SpaceOperations.lean", "line": 191, "text": "/-- For stably unramified E, a chosen idele that is 1 at the infinite places and whose finite\npart is an integral ε with ε̄ε = −1. -/\ndef normNegOneIdele : (𝔸 E)ˣ := Weil.normNegOne.map (.prod 1 (Ô E).subtype.1)"};

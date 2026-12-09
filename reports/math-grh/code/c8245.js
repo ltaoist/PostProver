@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8245"] = {"file": "New/Data/WeilDataOfE.lean", "line": 139, "text": "@[local simp] lemma not_dvd_N₁_mul_d_of_modEq_one : ¬p ∣ P.N₁ s * P.d :=\n  g.dvd_iff.mt (by simp [hp.1.ne_one])"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2073"] = {"file": "Lib/Cohomology/Etale/Partitions.lean", "line": 71, "text": "lemma H.map_map (u : X ⟶ Y) (v : Y ⟶ K) x : map F (freeAb.map u) n (map F (freeAb.map v) n x) =\n  map F (freeAb.map (u ≫ v)) n x := by simp [map]"};

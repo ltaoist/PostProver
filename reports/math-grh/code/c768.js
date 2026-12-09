@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c768"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 363, "text": "lemma card_GL_le R [CommRing R] [Finite R] : Nat.card (GL n R) ≤ .card R ^ Fintype.card n ^ 2 :=\n  (card_le_card_of_injective _ Units.val_injective).trans (by simp [Matrix, card_pi, sq, pow_mul])"};

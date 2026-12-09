@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c843"] = {"file": "Nc/Cross/Meix.lean", "line": 51, "text": "theorem mC_succ (y : R) (r n : ℕ) :\r\n    mC y (r + 1) (n + 1) = mC y r (n + 1) + y * mC y r n - mC y (r + 1) n := by rw [mC]"};

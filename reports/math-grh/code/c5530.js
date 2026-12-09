@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5530"] = {"file": "Lib/PadicHodge/PeriodRings/AmaxStructure.lean", "line": 259, "text": "/-- The ring homomorphism from the period ring A to the integers of C_p that extends Fontaine's\nθ on A_inf and sends X = ξ/p to 0. -/\ndef thetaAmax := (exists_lift theta 0 (by simp)).choose"};

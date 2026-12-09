@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9616"] = {"file": "New/Rows/LineCoordinates.lean", "line": 120, "text": "/-- The character μ_j⁰ϑ·υ^{j + ⌊(t+k−1)/2⌋} of [U(1)], with μ_j⁰ϑ = `Data.liftChar` ϑ j. -/\nabbrev bigChar := D.liftChar ϑ j * upsilonU1 ^ bigCharExp j"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7625"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 136, "text": "@[local simp] lemma conjTranspose_coord : D.kCoordᴴ = stdForm E s * D.lAdelic ∧\n    D.lCoordᴴ = stdForm E s * D.kAdelic ∧ D.iCoordᴴ =\n  stdForm E s * D.iAdelic * stdForm E s₀ := by simp [kCoord, iCoord, lCoord]"};

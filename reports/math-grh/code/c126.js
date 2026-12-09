@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c126"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 100, "text": "/-- Reduction modulo w: the ring homomorphism from the integral finite adeles to the residue\nfield at w. -/\ndef reduceAt : Ô E →+* ResField w :=\n  (residue _).comp (((evalAt w).domRestrict _).codRestrict _ (mem_Ô.1 ·.2 w))"};

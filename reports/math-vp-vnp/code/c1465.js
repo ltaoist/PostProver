@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1465"] = {"file": "Nc/Flag/Uni.lean", "line": 90, "text": "theorem wi_mul_not' (A : Matrix (Fin n) (Fin n) F2) {j : Fin h} (hj : ∀ a, j ≠ we hp a)\r\n    (i : Fin h) : (wi hp * A * (wi hp)ᵀ) i j = 0 := by\r\n  rw [wi_mul_apply]\r\n  simp [hj]"};

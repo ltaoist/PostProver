@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1600"] = {"file": "Lib/ClassField/Places/Conjugation.lean", "line": 28, "text": "@[fun_prop] lemma continuous_conjGal : Continuous (conjGal (E := E)) :=\n  continuous_of_equivariant_emb _ cmConj_conjGal_smul"};

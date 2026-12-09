@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4676"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 33, "text": "/-- For an odd prime d, the number γ − Re L'/L(1, χ), with γ Euler's constant and χ the Legendre\nsymbol modulo d. -/\ndef chowlaSelbergConst := .eulerMascheroniConstant - (logDeriv (entireL (@quadTwist 1 1 d _)) 1).re"};

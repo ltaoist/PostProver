@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6540"] = {"file": "Lib/Shimura/Uniformisation/ModuliPoint.lean", "line": 23, "text": "lemma torsionClass_eq_iff : torsionClass x = torsionClass y ↔ ∀ i, x i - y i ∈ Ô E :=\n  eq_iff_sub_mem.trans (by aesop)"};

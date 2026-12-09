@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4181"] = {"file": "Lib/General/Groups/RatModInt.lean", "line": 12, "text": "lemma Continuous.of_isOpen_ker (f : G →* H) (h : f.ker.IsOpen) : Continuous f :=\n    continuous_of_tendsto_nhds_one f (tendsto_nhds_of_eventually_eq (h.mem_nhds f.map_one))"};

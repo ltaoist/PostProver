@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7516"] = {"file": "Lib/Weil/MixedModel/AdelicSum.lean", "line": 248, "text": "/-- The sign function on pairs (infinite place, coordinate) that returns the sign of the\ncoordinate, ignoring the place. -/\nabbrev realSigns : InfinitePlace E × n → ℤˣ := fun p ↦ s p.2"};

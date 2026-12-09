@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4564"] = {"file": "Paper/Tree.lean", "line": 475, "text": "theorem valid_of (n : Fin AA → Fin AA → Fin (N + 1)) (h : ∀ a, ∑ c, ((n a c).1 + (n c a).1) ≤ N) : Valid N (nn n) := by\r\n  intro a\r\n  refine le_trans (Finset.sum_le_sum fun c _ => ?_) (h a)\r\n  split_ifs\r\n  · exact Nat.zero_le _\r\n  · exact le_rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2762"] = {"file": "Nc/Tow/Flow.lean", "line": 277, "text": "theorem sqs_congr {L L' : Tg T m AA → ℕ} {j : Fin (J + 1)} (hL : ∀ e, L (.edge j e) = L' (.edge j e)) (i : Fin h) :\r\n    sqs L j i = sqs L' j i := by\r\n  unfold sqs\r\n  simp only [hL]"};

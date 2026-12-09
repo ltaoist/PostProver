@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c243"] = {"file": "NS1/Eval.lean", "line": 164, "text": "theorem Dt.fA {b : Fm} {y f x : Tree} {t : Bt} {k : ℕ} (h : Dt θ b y (env f x t) k) : Dt θ (fA b) y f.tl (k + 3) :=\r\n  .tl (.hd (.tl h))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3546"] = {"file": "Nc/Uni/Prog.lean", "line": 221, "text": "theorem st1_ne (r : P.Rl) (v : Fin 9 → Bool) : ∃ z, st1 P r v z ≠ [] := ⟨tp .fr true, by simp [st1]⟩"};

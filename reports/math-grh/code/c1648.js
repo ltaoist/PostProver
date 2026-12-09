@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1648"] = {"file": "Lib/ClassField/Places/DecompositionLocal.lean", "line": 37, "text": "lemma isPlaceOver_placeOfEmb : IsPlaceOver ((intQpBar p).comap j)\n  (placeOfEmb (j.comp (algebraMap K Ω))) := by simp [IsPlaceOver, val_comap_lt_one]"};

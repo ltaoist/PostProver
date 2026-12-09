@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6985"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 276, "text": "/-- The restriction of υ to the norm-one ideles, as a character of U(1)(𝔸) trivial on rational\npoints. -/\ndef WeilData.upsilonU1 :\n    AutChar E := ⟨υ.1.comp ⟨Unitary.toUnits, .of_coeHom_comp (by fun_prop)⟩, fun _ ↦ (υ.2 _ ·)⟩"};

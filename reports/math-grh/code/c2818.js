@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2818"] = {"file": "Lib/DiscreteSeries/Character/LaurentAlternants.lean", "line": 27, "text": "/-- The Laurent polynomial Σ sgn(w) x^(l∘w), summed over the permutations w that preserve the\nsigns ε (the Weyl group of K). -/\ndef alternant : ℂ[n → ℤ] := ∑ w : Perm n, ite (ε ∘ w = ε) (.single (l ∘ w) w.sign) 0"};

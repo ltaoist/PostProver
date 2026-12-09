@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7854"] = {"file": "Lib/Weil/Unramified/SphericalHecke.lean", "line": 198, "text": "lemma apply_liftResidue_eq (v : levelSpace π _ (χ.comp (levelOf.reduction ..))) k {s} (e :\n  Kf.reduceFamily w k = s) : π (liftResidue s).1 v =\n  π k v := by simpa using congr(π k $(levelSpace_levelOf_apply v.2 (k⁻¹ * _) 1 (by aesop)))"};

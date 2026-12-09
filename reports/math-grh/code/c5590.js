@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5590"] = {"file": "Lib/PadicHodge/PeriodRings/CpIntegers.lean", "line": 58, "text": "lemma untilt_surjective_of_isAIC [h : IsAIC R] :\n    (PreTilt.untilt : PreTilt R p → R).Surjective := (⟨_, teichmuller₀_mapMonoidHom_idealQuotientMk\n    (x := ⟨Nat.rec · _, fun _ ↦ Function.surjInv_eq (h.exists_pow_eq p) _⟩)⟩)"};

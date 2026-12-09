@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2355"] = {"file": "Nc/RunSum.lean", "line": 117, "text": "@[simp] theorem elim_vPl (z : Ch S (Fin n)) (τ : Fin (t + 1)) (m : Fin M) :\r\n    Sum.elim x (hot g) (vPl z τ m) = decide (gPl g z τ = m) := rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2364"] = {"file": "Nc/RunWord.lean", "line": 20, "text": "theorem emit_appendR (o o' : List (Letter S J Γ)) (z : Ch S J) : emit (o ++ o') z = emit o z ++ emit o' z := by\r\n  unfold emit\r\n  rw [List.reduceOption_append, proj_append]"};

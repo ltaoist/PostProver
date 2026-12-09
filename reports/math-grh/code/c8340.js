@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8340"] = {"file": "New/Exchange/AlgebraicPartDefs.lean", "line": 123, "text": "instance LValueData.b_hasWeight : X.auxPair.b.HasWeight (-X.jetDeg ·) X.ψ :=\n  X.hasWeight.hasWeight_rankTwist.of_weight_eq (by simp)"};

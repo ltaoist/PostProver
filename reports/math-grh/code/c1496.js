@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1496"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 114, "text": "/-- The condition that the finite idele character ψ is trivial on the local units at the finite\nplace v. -/\ndef CharUnramifiedAt v := ∀ u, Valued.v u.1 = 1 → ψ (locIdele v u) = 1"};

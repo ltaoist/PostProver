@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1480"] = {"file": "Nc/Flag/Walk.lean", "line": 34, "text": "theorem Contr.comap {G H : Type*} [Group G] [Group H] {l : Len H} {m : ℕ} {s : ℝ}\r\n    (h : Contr l m s) (φ : G →* H) : Contr (l.comap φ) m s := by\r\n  intro τ hτ i\r\n  exact h (fun M => φ (τ M)) (fun M N => by rw [hτ, map_mul]) i"};

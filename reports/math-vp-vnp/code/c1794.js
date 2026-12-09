@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1794"] = {"file": "Nc/Grp/Lang.lean", "line": 23, "text": "/-- First `l`, then `f`. -/\r\ndef bindL (l : List (A × α)) (f : α → List (A × β)) : List (A × β) :=\r\n  l.flatMap fun p => (f p.2).map fun r => (p.1 * r.1, r.2)"};

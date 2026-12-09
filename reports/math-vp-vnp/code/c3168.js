@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3168"] = {"file": "Nc/Tower/Grp.lean", "line": 104, "text": "theorem evG_th0 (i : Fin h) (A : SL2 h) (a b : Fin h) : (evG (th0 i A : G h n)).1 a b = A.1 (a - i) (b - i) := by\r\n  rw [evG_apply, th0_val, shMat_apply, map_mul, map_mul, ev_wt, ev_wt_inv, ev_cst, one_mul, mul_one]"};

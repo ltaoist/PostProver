@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2033"] = {"file": "Nc/Grp/SumSim.lean", "line": 160, "text": "/-- What a run reads. -/\r\ndef rdr (w : List (Letter S Unit Γ)) : Option S → List Γ\r\n  | none => emit w (.inp ())\r\n  | some s => emit w (.tp s true)"};

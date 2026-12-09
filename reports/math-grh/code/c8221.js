@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8221"] = {"file": "New/Data/Weights.lean", "line": 14, "text": "lemma nominalWeight_mem_Icc :\n  D.nominalWeight σ ∈ Icc (D.a / D.x₁) (D.a / D.x) := by\n  simp [mem_Icc]; split <;> simp_all <;> use D.le_of_hasLogBound"};

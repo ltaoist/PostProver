@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1262"] = {"file": "Nc/End/ApproxThm.lean", "line": 21, "text": "theorem OrdGe.map_C (g : MvPolynomial Y F) : OrdGe 0 (MvPolynomial.map (HahnSeries.C : F →+* LaurentSeries F) g) := by\r\n  intro d i hi\r\n  rw [coeff_map, HahnSeries.C_apply, HahnSeries.coeff_single_of_ne (by omega)]"};

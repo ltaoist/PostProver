@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c741"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 187, "text": "lemma permGL_mul_transvectionGL (a : R) : permGL σ * transvectionGL h a =\n  transvectionGL (σ.injective.ne h) a * permGL σ := by aesop"};

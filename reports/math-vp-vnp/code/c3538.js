@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3538"] = {"file": "Nc/Uni/Prog.lean", "line": 149, "text": "/-- What a step writes on a register tape. -/\r\ndef rgw (s : Bool) (r : P.Rl) (w : List (Fin 9 → Bool)) (i : Fin 5) : List Bool :=\r\n  if s then cw w (rv i) else cw w (P.dr r i)"};

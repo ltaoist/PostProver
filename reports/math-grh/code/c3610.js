@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3610"] = {"file": "Lib/GaloisRep/WeightCongruence/WeightCongruence.lean", "line": 195, "text": "/-- Says that the place of E induced by the l-adic embedding x ↦ ιΦ_v(x̄) is w or w̄. -/\ndef InducesPlacePair v := let u := placeOfEmb (weightEmbedding ιℓ.toRingHom v); u = star w ∨ u = w"};

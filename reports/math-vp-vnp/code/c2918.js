@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2918"] = {"file": "Nc/Tow/Ok.lean", "line": 112, "text": "theorem inpR_ne_done {x : RM T m AA} : inpR T x ≠ .done := by\r\n  rcases x with ⟨a, c, γ, s⟩ | ⟨j', i', e⟩ | ⟨j', e, s⟩ | e\r\n  · simp [inpR]\r\n  · simp [inpR]\r\n  · rw [inpR_mid]\r\n    split_ifs <;> simp\r\n  · simp [inpR]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10280"] = {"file": "New/Trace/GoodIdempotent.lean", "line": 25, "text": "/-- The number of lifts satisfies m = 2ϱ + 2, where ϱ = `Data.ϱ` is ⌊m/2⌋ − 1 truncated at\nzero; so m is even and at least 2. -/\n@[grind! .] lemma m_eq_two_mul_varrho_add_two : D.m = 2 * D.ϱ + 2 := by grind [ϱ]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3258"] = {"file": "Nc/Tower/Layer.lean", "line": 45, "text": "/-- The element 1 + s^{n+1} A. -/\r\nnoncomputable def lay (A : Matrix (Fin h) (Fin h) (ZMod 2)) (hA : A.trace = 0) : G h (n + 1) :=\r\n  ⟨layMat n A, by rw [det_layMat, hA, map_zero, zero_mul, add_zero]⟩"};

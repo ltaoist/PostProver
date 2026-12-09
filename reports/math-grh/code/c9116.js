@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9116"] = {"file": "New/Forms/AuxiliaryPair.lean", "line": 72, "text": "/-- Twice the Harish-Chandra parameter λ + ρ of the weight (κ, e) of O on V, at the place w,\nlisted along the standard numbering of the basis. -/\nnoncomputable def AuxPair.paramV w i := hcParameter O.κ O.detExp (card n) w (equivFin n i)"};

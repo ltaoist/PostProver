@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3579"] = {"file": "Nc/Uni/SortU.lean", "line": 35, "text": "/-- Emissions of a round of the distribution. -/\r\ndef emDr (d : Dr K) : Zc K → List (Sy M K) := fun z =>\r\n  on {lsT} (rw' d.1 (some d.2.1 :: d.2.2)) z ++ on {.tp (.bk d.2.1) false} (rw' d.1 (d.2.2 ++ [some d.2.1])) z"};

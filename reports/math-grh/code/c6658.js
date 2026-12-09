@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6658"] = {"file": "Lib/SiegelWeil/RallisInner/SharpData.lean", "line": 201, "text": "/-- The integral of Φ over the points of the adelic unitary group G whose finite part is\nintegral at every place of A. -/\ndef partialIntegral A (Φ : G E s → ℂ) := ∫ g in {g | g.2 ∈ localLevel n A}, Φ g"};

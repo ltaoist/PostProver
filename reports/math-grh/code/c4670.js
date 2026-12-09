@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4670"] = {"file": "Lib/General/NumberTheory/LocalProduct.lean", "line": 25, "text": "lemma mem_O_locProd {x : LocProd P} : x ∈ SemilocalField.O ↔ ∀ i, v (x i) ≤ 1 := Set.mem_univ_pi"};

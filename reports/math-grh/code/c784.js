@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c784"] = {"file": "Lib/Adelic/Unitary/SpaceBasic.lean", "line": 64, "text": "lemma stdForm_vecAtPoint y z : star (V.vecAtPoint y) ⬝ᵥ stdForm E s *ᵥ V.vecAtPoint z =\n  star y ⬝ᵥ V.J *ᵥ z := by simp [star_mulVec_dotProduct]; simp [dotProduct]"};

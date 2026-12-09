@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2046"] = {"file": "Nc/Grp/Trans.lean", "line": 55, "text": "theorem nthF_gives {b : Fm} {x : Tree} {l : List Tree} {c : ℕ} (k : ℕ) (h : Gives θ b x (listT l) c) :\r\n    Gives θ (nthF k b) x (l.getD k .nil) (c + k + 1) := by\r\n  induction k generalizing b l c with\r\n  | zero => rw [← listT_hd]; exact h.hd"};

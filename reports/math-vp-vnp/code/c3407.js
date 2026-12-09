@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3407"] = {"file": "Nc/Uni/Det.lean", "line": 71, "text": "/-- The rules that are chosen by the input or by a guess. -/\r\ndef Sp (r : Ru supp) : Prop := r = .inl .pr0 ∨ r = .inl .pr1 ∨ ∃ b, r = .inl (.d7 b)"};

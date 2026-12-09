@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1680"] = {"file": "Nc/Grp/BaseProg.lean", "line": 163, "text": "/-- The output lists of an input party. -/\r\nnoncomputable def inOuts (part : List (List Bool)) : Outs S := fun j => if outOf j = (none, false) then part else []"};

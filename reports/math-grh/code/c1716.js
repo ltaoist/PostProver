@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1716"] = {"file": "Lib/ClassField/Places/LocalDefs.lean", "line": 95, "text": "/-- For a finite prime v of the number field K, a chosen valuation subring of Ω lying over v. -/\ndef placeOver [Algebra K _root_.Ω] : ClosurePlace := epsilon (IsPlaceOver · v)"};

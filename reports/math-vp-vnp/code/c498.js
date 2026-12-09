@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c498"] = {"file": "NS1/Step.lean", "line": 35, "text": "/-- Sums over runs, with a function of the value. -/\r\ndef sumF (κ : List Bool → R) (l : List (Run A)) (f : Tree → R) : R := (l.map fun r => wt κ r * f r.out).sum"};

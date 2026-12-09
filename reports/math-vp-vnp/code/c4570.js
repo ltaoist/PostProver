@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4570"] = {"file": "Paper/Tree.lean", "line": 759, "text": "theorem lg_two {M : ℕ} (hM : 2 ≤ M) : 2 ≤ lg M := by\r\n  unfold lg\r\n  have := Nat.log_pos (b := 2) (n := M) (by norm_num) hM\r\n  omega"};

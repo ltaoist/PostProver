@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6548"] = {"file": "Lib/Shimura/Uniformisation/ModuliPoint.lean", "line": 54, "text": "/-- The ring homomorphism from E to the product of copies of C over infinite places, x ↦\n(Φ_v(x))_v, given by the CM type. -/\nabbrev cmEmbedding {E : Type} [Field E] [CMType E] := RingHom.pi ‹CMType E›.Φ"};

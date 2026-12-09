@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4302"] = {"file": "Lib/General/LinearAlgebra/Base.lean", "line": 56, "text": "/-- The type of elements of a submodule S of a module M over a semiring A. -/\nabbrev SubmoduleElem (S : Submodule A M) := ↥S"};

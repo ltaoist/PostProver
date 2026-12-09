@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6702"] = {"file": "Lib/SiegelWeil/SingularForms/AdaptedHom.lean", "line": 177, "text": "lemma IsOrthoIntegral.kronecker {B : Matrix r p _} : IsOrthoIntegral M → IsOrthoIntegral B →\n  IsOrthoIntegral (M ⊗ₖ Bᴴᵀ) := by\n  simp_all [mul_mem, map_kronecker, B.conjTranspose_map (evalInf _) (by tauto), star_mem_Ô]"};

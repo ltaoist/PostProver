@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7748"] = {"file": "Lib/Weil/Periods/FiniteBesselGroup.lean", "line": 88, "text": "@[simp] lemma Grading.J_inv_eq_gradedGram : V.J⁻¹ = gradedGram Y.indexEquiv N⁻¹ := inv_eq_left_inv\n  (by simp [Y.2, gradedGram, entrywise, reindex_equiv Y.indexEquiv]; grind [Grading])"};

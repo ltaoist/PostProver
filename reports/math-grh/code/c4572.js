@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4572"] = {"file": "Lib/General/LinearAlgebra/PartnerAlgebra.lean", "line": 56, "text": "lemma isPrimitiveMatrix_firstCols {k} (hk : k ∈ intGL n O) :\n  IsPrimitiveMatrix O (firstCols e k) := by use ?_, invFirstRows e k <;> aesop_cat"};

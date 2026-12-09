@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c847"] = {"file": "Nc/Cross/Near.lean", "line": 25, "text": "/-- The states of energy at most `E`. -/\r\ndef pairs (E : ℕ) : Finset (Finset ℕ × Finset ℕ) :=\r\n  ((range E).powerset ×ˢ (range E).powerset).filter\r\n    fun s => s.1.card = s.2.card ∧ en s.1 + en s.2 ≤ E"};

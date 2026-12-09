@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c924"] = {"file": "Nc/Cut/Play.lean", "line": 54, "text": "theorem ext_self {h0 h1 : U → A} {New : Finset U} {y : A → U → W} {z : U → W} {a : A} {id : U}\r\n    (h : id ∈ New) (ha : Holds h0 h1 a id) : ext h0 h1 New y z a id = z id := by simp [ext, h, ha]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6957"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 159, "text": "lemma ϱ_apply : V.ϱ y f x = (adelicHeis E s).β x y * f (x + y) := (by aesop : V.rawTheta _ = _)"};

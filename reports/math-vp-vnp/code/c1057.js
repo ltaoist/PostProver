@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1057"] = {"file": "Nc/Dl/Names.lean", "line": 86, "text": "/-- A trie with given entries. -/\r\ndef mkTrie (l : List (List Bool × Tree)) : Tree := l.foldr (fun a t => tset a.1 a.2 t) .nil"};

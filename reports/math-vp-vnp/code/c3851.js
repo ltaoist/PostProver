@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3851"] = {"file": "Ov/Core/Tensor.lean", "line": 42, "text": "/-- s is a restriction of t: s arises from t by local maps. -/\r\ndef Restr (s t : Ten K I) : Prop := ∃ L : Loc s t, ∀ x, s.val x = app L x"};

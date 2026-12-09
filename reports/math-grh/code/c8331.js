@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8331"] = {"file": "New/Exchange/AlgebraicPartDefs.lean", "line": 52, "text": "/-- For 1 ≤ j ≤ m, exactly m − j basis indices of W_j have sign −1. -/\nlemma Data.card_neg_signsW : negCount (D.signsW j) =\n  D.m - j := by grind [negCount, D.card_filter_basisNumber (D.posRank j) D.r]"};

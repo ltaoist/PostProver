@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2883"] = {"file": "Nc/Tow/Net.lean", "line": 121, "text": "theorem π_ne {j : ℕ} (hj : j < J) (e : T.Ed j) : T.π (T.e0 e) ≠ T.π (T.e1 e) := by\r\n  intro heq\r\n  have h1 := T.π_ends hj e\r\n  rw [heq, Sym2.eq_iff] at h1\r\n  have := T.e_ne (T.πE e)\r\n  rcases h1 with ⟨h2, h3⟩ | ⟨h2, h3⟩ <;> exact this (h2.trans h3.symm)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c561"] = {"file": "Lib/Adelic/Poincare/BesselSubgroup.lean", "line": 48, "text": "/-- For s in the unitary group, the sum σ(s) of the entries just above the diagonal of the block\nof s on the frame indices e₁,…,e_ϱ,z. -/\ndef simpleRootSum := ∑ a, s.1 (𝔰.besselFrame (.castSucc a)) (𝔰.besselFrame a.succ)"};

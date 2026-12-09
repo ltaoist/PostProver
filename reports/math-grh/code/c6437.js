@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6437"] = {"file": "Lib/Shimura/Uniformisation/Frames.lean", "line": 80, "text": "/-- J is a reflection: J = u wᵀ − 1 with w·u = 2, so J is 1 on the line of u and −1 on the\nkernel of w. -/\ndef IsReflection := ∃ u w, w ⬝ᵥ u = 2 ∧ J = vecMulVec u w - 1"};

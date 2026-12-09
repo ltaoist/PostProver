@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5597"] = {"file": "Lib/PadicHodge/PeriodRings/CpIntegers.lean", "line": 87, "text": "@[simp] lemma valuation_intQpBar_lt_one_iff {z} : intQpBar p z < 1 ↔ ‖z‖ < 1 := by simpa using\n  (valuation_intQpBar_le_iff 1 z).not"};

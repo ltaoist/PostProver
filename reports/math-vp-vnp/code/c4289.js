@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4289"] = {"file": "Paper/Heavy.lean", "line": 176, "text": "theorem head_of_heavy {p : Fin P} (h : T.Heavy giv u M Y k p) : T.Head giv u M Y k p := by\r\n  by_cases hp : p = T.root\r\n  · exact Or.inl hp\r\n  · exact Or.inr (prop_pieces_heavy_up hp h)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3303"] = {"file": "Lib/GLn/SchurModule/Hook.lean", "line": 59, "text": "lemma PolyRep.eval_weylKernel_permArray : (weylKernel n κ (permArray e)).eval (permArray e) =\n  (1 : R) := by simp [reindex_equiv (e _).symm, ← diagonal.eq_1]"};

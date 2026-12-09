@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c862"] = {"file": "Lib/Adelic/Unitary/SpaceGram.lean", "line": 36, "text": "/-- The matrix J over E of a space (J, x) is invertible. -/\n@[simp] lemma Space.isUnit_J : IsUnit V.J := isUnit_of_mapMatrix toAdele (by simp [map_J])"};

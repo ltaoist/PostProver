@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7685"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 596, "text": "lemma summable_norm_mixedTerm : Summable fun ξ ↦ ‖D.mixedTerm (toAdele ∘ ξ) f‖ :=\n  (ENNReal.summable_toReal ((D.tsum_enorm_mixedTerm_le.choose_spec f).trans_lt (by tauto)).ne :)"};

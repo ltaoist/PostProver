@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3466"] = {"file": "Nc/Uni/EvalU.lean", "line": 50, "text": "theorem KS.heap {H H' : List (Rec Kd)} (hH : H ⊆ H') {k : ℕ} {inp : List Bool} {o : Tree} {S : A} {B : ℤ}\r\n    (h : KS θ supp H k inp o S B) : KS θ supp H' k inp o S B :=\r\n  fun σ v h1 h2 h3 h4 h5 h6 h7 => h σ v h1 h2 h3 h4 (fun _ hc => h5 (hH hc)) h6 h7"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c14"] = {"file": "Lib/Adelic/Adeles/AdditiveCharDefs.lean", "line": 17, "text": "lemma fourierChar_eq_one {t} : 𝐞 t = 1 ↔ ∃ n : ℤ, t = n := Circle.exp_eq_one.trans (by field_simp)"};

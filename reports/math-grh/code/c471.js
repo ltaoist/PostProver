@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c471"] = {"file": "Lib/Adelic/CuspForms/RealConvolution.lean", "line": 53, "text": "lemma measureReal_pos_of_isLevel (K : Subgroup (Gf E n)) [o : IsLevel K] : 0 < volume.real\n  (SetLike.coe K) := ENNReal.toReal_pos (o.2.measure_ne_zero _ (by simp)) o.isCompact.measure_ne_top"};

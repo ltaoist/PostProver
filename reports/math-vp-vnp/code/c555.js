@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c555"] = {"file": "Nc/Acc/Loop.lean", "line": 49, "text": "/-- A step of the walk. The argument is (tree, path so far, reversed). -/\r\ndef stepW : Fm := .ite .guess (.cons (.tl (.hd .id)) (.cons (.quote one) (.tl .id)))\r\n  (.cons (.hd (.hd .id)) (.cons (.quote .nil) (.tl .id)))"};

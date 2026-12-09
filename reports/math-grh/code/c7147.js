@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7147"] = {"file": "Lib/Weil/DualPair/PairReal.lean", "line": 47, "text": "lemma det_eq_prod_principalMinor {u : USign s} (h : ↑u ∈ blockDiagAlg s) : u.1.1.det = ∏ σ,\n  principalMinor u (s · = σ) := by\n  simpa using! BlockTriangular.det_fintype (mem_blockDiagAlg.1 h · · ·.ne')"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2447"] = {"file": "Nc/Sort/Runs.lean", "line": 203, "text": "/-- The word on the channels, channel by channel. -/\r\nnoncomputable def chanWord (w : Z → List Γ) : List (Z × Γ) :=\r\n  (univ : Finset Z).toList.flatMap fun z => (w z).map fun a => (z, a)"};

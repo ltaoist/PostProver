@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6798"] = {"file": "Lib/Weil/Construction/FiniteHeisenberg.lean", "line": 16, "text": "/-- The standard lattice Ô^ι, as an additive subgroup of the finite adelic vectors indexed by ι. -/\ndef _root_.stdLattice (E ι : Type _) [Field E] [NumberField E] :\n    AddSubgroup (ι → 𝔸f E) := (intVectors (Ô E) ι).toAddSubgroup"};

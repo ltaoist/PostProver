@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3523"] = {"file": "Nc/Uni/Prog.lean", "line": 41, "text": "theorem mem_rgs (b : Bool) (z : Zc K) : z ∈ rgs b ↔ ∃ i, z = tp (.rg i) b := by\r\n  simp [rgs, eq_comm]"};

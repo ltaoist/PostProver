@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8092"] = {"file": "New/Data/AdmissibleData.lean", "line": 103, "text": "/-- The least multiple of N₁ that is at least a/x; it is the weight w₀⁻ (`Data.w` less h₂, at j = 0)\nat thick places. -/\ndef b₁ := D.roundUp (D.a / D.x)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8530"] = {"file": "New/Exchange/GridParameters.lean", "line": 108, "text": "lemma w_add_gap_le a b (h : a < b) : D.w a τ + ite (a + 1 < b) 2 1 * D.h ≤ D.w b τ := by\n  induction h <;> grind [w]"};

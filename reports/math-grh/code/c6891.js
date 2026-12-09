@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6891"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 98, "text": "/-- For x in W, the Heisenberg operator on the reproducing space of the vacuum: it sends v to\nthe function z ↦ β(x,z) v(z−x). -/\nabbrev heisOp : Model H →L[ℂ] Model H := heisRep.ρ x"};

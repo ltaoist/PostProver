@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1771"] = {"file": "Lib/ClassField/Places/ProfiniteGalois.lean", "line": 67, "text": "lemma DiscreteUnits.ofBase_bijective : Bijective (ofBase Γ Ω (K := K)) :=\n  ⟨coind_injective _ (map_injective (by aesop_cat)), fun x ↦ (G.1.3.1 _ (congr($(x.2 ·).1))).rec\n  (⟨mk0 · (by grind [ne_zero]), val_injective <| ext ·⟩)⟩"};

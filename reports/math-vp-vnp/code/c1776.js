@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1776"] = {"file": "Nc/Grp/GrpTime.lean", "line": 140, "text": "theorem holds0 (id : G.Uid (K + K) U0 M.N U1) : Holds (G.hold0 M.np) (G.hold1 M.np) (G.hold0 M.np id) id := Or.inl rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4735"] = {"file": "Lib/General/NumberTheory/Valuation.lean", "line": 18, "text": "lemma not_dvd_pow_sub_one [NeZero f] : ¬p ∣ p ^ f - 1 := by simp [← natCast_eq_zero_iff, pos, ne]"};

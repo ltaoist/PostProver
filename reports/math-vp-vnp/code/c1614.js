@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1614"] = {"file": "Nc/G/PlayThm.lean", "line": 72, "text": "theorem mem_ids {z : M.Z} {id : Uid A U0 M.N U1} : id ∈ P.ids n o z ↔ id ∈ P.cons n o z := by\r\n  simp [ids, allIds]"};

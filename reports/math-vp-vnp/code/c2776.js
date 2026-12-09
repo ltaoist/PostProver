@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2776"] = {"file": "Nc/Tow/FromPrice.lean", "line": 22, "text": "/-- The norm of loads on pairs of chambers at a vertex. -/\r\nnoncomputable def vN2 {Fl : Type} [Fintype Fl] [DecidableEq Fl] (b : ℕ) (n : Sym2 Fl → ℕ) : ℝ :=\r\n  ((b : ℝ) * (b - 1) / 2) * ∑ q : Sym2 Fl, if q.IsDiag then 0 else (n q : ℝ) ^ 2"};

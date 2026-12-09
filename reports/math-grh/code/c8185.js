@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8185"] = {"file": "New/Data/Different.lean", "line": 349, "text": "/-- The integer ϖ_E = `Parameters.ϖ` of E is purely imaginary: its complex conjugate is −ϖ_E. -/\nlemma star_ϖ : star (P.ϖ s) = -P.ϖ s := by grind [ϖ, star_mul, star_sqrtNegDInE]"};

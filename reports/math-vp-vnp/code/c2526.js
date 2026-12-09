@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2526"] = {"file": "Nc/Tape/Refine.lean", "line": 84, "text": "/-- Replace one entry. -/\r\ndef upd (X : Fin K → Fin K → List Γ) (a b : Fin K) (l : List Γ) : Fin K → Fin K → List Γ :=\r\n  fun a' b' => if a' = a ∧ b' = b then l else X a' b'"};

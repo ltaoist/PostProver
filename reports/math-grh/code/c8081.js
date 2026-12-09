@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8081"] = {"file": "New/Data/AdmissibleData.lean", "line": 68, "text": "/-- The natural number N₁ = 3^c 2^s N₀ (`Parameters.N₁`) for the exponent s of the data. -/\nabbrev N₁ := P.N₁ D.s"};

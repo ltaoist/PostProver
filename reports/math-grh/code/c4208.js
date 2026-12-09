@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4208"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 123, "text": "lemma mul_inclMatrix {l} (M : Matrix l n R) (u : m → n) : M * inclMatrix R u = M.submatrix id u :=\n  mul_submatrix_one 1 .."};

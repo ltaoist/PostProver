@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5943"] = {"file": "Lib/Shimura/AbelianScheme/KernelRing.lean", "line": 107, "text": "/-- For c in Pic A and T-points x, y of A, the class ⟨x, y⟩ = (x + y)^*c − x^*c − y^*c + 0^*c in\nPic T. -/\ndef pairing := c.atPoint (x + y) - c.atPoint x - c.atPoint y + c.atPoint 0"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c400"] = {"file": "NS1/Machine.lean", "line": 303, "text": "/-- A run without guesses and weights. -/\r\ndef Dt (θ : List Bool → A) (F : Fm) (x o : Tree) (k : ℕ) : Prop := Ev θ F x [.det k o]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2092"] = {"file": "Nc/Hc/Segments.lean", "line": 76, "text": "/-- The place of a side of a gadget on its option: the gadgets of an option are put in some order. -/\r\nnoncomputable def slot : G × Bool ≃ Σ o, Fin (T.len o) :=\r\n  (Equiv.sigmaFiberEquiv T.port).symm.trans (Equiv.sigmaCongrRight fun _ => Fintype.equivFin _)"};

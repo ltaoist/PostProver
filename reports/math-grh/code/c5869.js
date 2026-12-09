@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5869"] = {"file": "Lib/PadicHodge/WachKisin/HodgeFrame.lean", "line": 305, "text": "/-- For a square matrix W over B_dR^+ and integers k_i, the matrix W·diag(t^k_i) over B_dR. -/\ndef hodgeMatrix (W : Matrix ι ι BdRPlus) (k : ι → ℤ) := W.map (↑) * diagonal (tUnit ^ k · |>.1)"};

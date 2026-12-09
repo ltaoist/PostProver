@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4945"] = {"file": "Lib/LocalGL/Shintani/LabelCharacters.lean", "line": 221, "text": "/-- The fixed field of σ ∈ Gal(k'/k) is k₀: the image of k₀ in k' is exactly the set of elements\nfixed by σ. -/\nabbrev HasFixedField (σ : Gal(k'/k)) := .range (algebraMap k₀ _) = fixedPoints σ"};

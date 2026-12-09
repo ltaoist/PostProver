@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5514"] = {"file": "Lib/PadicHodge/PeriodRings/AmaxStructure.lean", "line": 165, "text": "/-- The image of the period ring A in B^+ = A[1/p], as an A_inf-subalgebra. -/\ndef amaxImage := (toAlgHom Ainf Amax BPlus).range"};

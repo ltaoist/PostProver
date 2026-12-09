@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7015"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 119, "text": "lemma map_projOn_eq_const {f c} : (∀ y ∈ stdLattice E n, L (V.finHeisOp (idem S.conjClosure • y)\n  f) = c) → L (V.projOn S f) = c := (by simp [V.map_projOn L ·])"};

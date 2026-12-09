@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3373"] = {"file": "Lib/GLn/SchurModule/WeightRepBasic.lean", "line": 35, "text": "/-- The integer 2λ_p + N − 1 − 2p, entry p (counted from 0) of twice λ + ρ in rank N, where λ_p\n= e_w + Σ_{p<h<N} κ_w(h) at the place w. -/\ndef hcParameter N w p := 2 * (e w + diagramWeight (fun _ ↦ N) κ (w, p)) + N - 1 - 2 * p"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4289"] = {"file": "Lib/General/LinearAlgebra/AdelicRingDefs.lean", "line": 71, "text": "lemma Filling.mem_span_unit_iff {x} : x ∈ R ∙ g.1 ↔ g⁻¹ * x ∈ R := by aesop"};

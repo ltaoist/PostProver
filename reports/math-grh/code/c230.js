@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c230"] = {"file": "Lib/Adelic/Adeles/IdeleHilbert90.lean", "line": 115, "text": "/-- For a finite basis b of L over K, the linear map sending a family (a_i) of finite adeles of\nK to the finite adele ∑ a_i b_i of L. -/\nnoncomputable abbrev adeleCombination := Fintype.linearCombination (𝔸f K) ((↑) ∘ b : _ → 𝔸f L)"};

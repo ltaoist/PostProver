@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c723"] = {"file": "Nc/Cat/Len.lean", "line": 31, "text": "/-- Homogeneous along natural numbers. -/\r\ndef Homog (N : ℤ × ℤ → ℝ) : Prop := ∀ (m : ℕ) h, N (m • h) = m * N h"};

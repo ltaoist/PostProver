@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10090"] = {"file": "New/Selmer/Corepresentable.lean", "line": 53, "text": "/-- I is auxiliary for the finite set S: every place v of I has prime norm, v and v̄ lie outside\nS, and v̄ lies outside I. -/\n@[grind] def IsAuxiliary := ∀ v ∈ I', v ∉ S ∧ v.q.Prime ∧ star v ∉ I' ∧ star v ∉ S"};

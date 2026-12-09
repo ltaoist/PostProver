@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3447"] = {"file": "Nc/Uni/EvThm2.lean", "line": 20, "text": "theorem tot_map (m : Run A → A) (l : List (Run A)) (f : Run A → Tree) :\r\n    tot m (l.map fun r => r.tick (f r)) = tot (fun r => m (r.tick (f r))) l := by\r\n  unfold tot\r\n  rw [List.map_map]\r\n  rfl"};

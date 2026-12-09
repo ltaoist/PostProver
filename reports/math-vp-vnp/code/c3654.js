@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3654"] = {"file": "Nc/Uni/SpecU2.lean", "line": 84, "text": "theorem nb_inj : Function.Injective (List.map (Subtype.val : NB M K → Sy M K)) :=\r\n  List.map_injective_iff.2 Subtype.val_injective"};

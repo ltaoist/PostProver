@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3801"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 100, "text": "/-- The module of Borel semi-invariant polynomials in rows (τ,a), coloured by τ, whose weight is\nthe partition tuple built from κ using heights below |n_τ|. -/\nabbrev nablaFam := nabla R (@Sigma.fst _ n) (diagramWeight (rankAt n) κ)"};

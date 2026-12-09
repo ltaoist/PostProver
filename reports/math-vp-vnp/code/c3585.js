@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3585"] = {"file": "Nc/Uni/SortU.lean", "line": 76, "text": "theorem bsl_nodup : (bsl K).Nodup := by\r\n  rw [bsl, List.nodup_ofFn]\r\n  exact Equiv.injective _"};

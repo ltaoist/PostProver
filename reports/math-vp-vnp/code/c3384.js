@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3384"] = {"file": "Nc/Uni/CmpU.lean", "line": 44, "text": "/-- Rounds of the comparison. -/\r\nabbrev RdG (κ : Type*) := ((Bool × κ) × κ) ⊕ (Bool × κ)"};

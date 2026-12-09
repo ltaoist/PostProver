@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1682"] = {"file": "Nc/Grp/BaseProg.lean", "line": 184, "text": "/-- Items for what is written. -/\r\nnoncomputable def itemsR (flags : List (List ℕ)) (o : Outs S) : List Item :=\r\n  List.ofFn fun i : Fin (nT S) => (flags.getD i.rev [], o (Fin.castAdd (nT S) i.rev))"};

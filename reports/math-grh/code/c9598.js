@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9598"] = {"file": "New/Rows/LineCoordinates.lean", "line": 38, "text": "/-- The index set of V°: the r indices of W_j and t − 9m − 1 − r further ones. -/\nabbrev SmallIndex {P : Parameters} (D : Data P) := D.RowIndex ⊕ Fin (D.t - 9 * D.m - 1 - D.r)"};

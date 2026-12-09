@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c772"] = {"file": "Nc/Cat/Mean.lean", "line": 328, "text": "theorem nm_sq {f : Fn} (hf : Bd f) : nm f ^ 2 = mean (f * f) :=\r\n  Real.sq_sqrt (mean_nonneg (hf.mul hf) fun _ _ _ _ => mul_self_nonneg _)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c724"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 100, "text": "lemma Kf.reduceAt_eq_one_of_atPlace : k.1.atPlace w = 1 →\n  reduceAt w k = 1 := by simpa using reduceAt_eq_of_atPlace (t := 1)"};

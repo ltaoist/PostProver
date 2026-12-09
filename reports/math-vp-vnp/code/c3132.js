@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3132"] = {"file": "Nc/Tower/Coord.lean", "line": 117, "text": "theorem exists_firstU (l : Fin (h - 1)) : ∃ F : U h → Prop, ∀ u, F (x h l * u) ↔ ¬ F u := by\r\n  refine exists_first _ (fun u => ?_) fun u e => ?_\r\n  · rw [← mul_assoc, x_mul_self, one_mul]\r\n  · exact x_ne_one l (by simpa using e)"};

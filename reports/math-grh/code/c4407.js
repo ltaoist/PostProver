@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4407"] = {"file": "Lib/General/LinearAlgebra/ExpSurjective.lean", "line": 150, "text": "lemma maxCompactU.coe_inv (k : maxCompactU ε) : k.1.1.1⁻¹ = kᴴ :=\n  inv_eq_left_inv (U_one_mem_unitaryGroup ⟨_, k.2⟩).1"};

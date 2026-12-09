@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4400"] = {"file": "Lib/General/LinearAlgebra/ExpSurjective.lean", "line": 132, "text": "lemma mem_blockDiagAlg_iff_commute : x ∈ blockDiagAlg ε ↔ Commute (signMatrix ε) x := forall_eq"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3076"] = {"file": "Nc/Tow/Slp4.lean", "line": 116, "text": "/-- The outcomes. -/\r\nnoncomputable def oX (oI : Inp → (sys R FL Pl).N → Fin U1) (x : Inp) : NM R FL (ch := ch) → ℕ := oo R FL Pl (oI x)"};

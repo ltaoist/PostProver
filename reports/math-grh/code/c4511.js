@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4511"] = {"file": "Lib/General/LinearAlgebra/HuaIntegral.lean", "line": 40, "text": "lemma holCoord_eq : holCoord ε x = fun i ↦\n  ite (ε i = 1) (star x i) (x i) := by aesop (add simp [holCoord, posProj])"};

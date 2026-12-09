@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4597"] = {"file": "Lib/General/LinearAlgebra/ValuedMatrix.lean", "line": 18, "text": "lemma map_aeval_matrix (Y : Matrix n n R) z : (aeval Y z).map ψ = aeval (Y.map ψ) (z.map ψ) := by\n  induction z using recOnHorner <;> simp [*, algebraMap, Matrix.map_add]"};

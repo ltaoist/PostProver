@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c598"] = {"file": "Lib/Adelic/QuotientMeasure/PeriodicMean.lean", "line": 27, "text": "/-- For a subgroup B₀ with B/B₀ compact and F : B → ℂ, the integral of F at chosen coset\nrepresentatives against the Haar probability measure of B/B₀. -/\nnoncomputable def quotMean := ∫ q : B ⧸ B₀, F q.out ∂.addHaarMeasure ⊤"};

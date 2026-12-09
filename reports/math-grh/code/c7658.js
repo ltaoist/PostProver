@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7658"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 342, "text": "lemma realMatrix_orthonormal (h : IsOrthoIntegral A) : (realMatrix A)ᴴ * realMatrix A = 1 := by\n  simp_all [realMatrix, ← ext_iff, mul_apply, IsOrthoIntegral]; aesop"};

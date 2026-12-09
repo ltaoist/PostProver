@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3302"] = {"file": "Nc/Tower/Ring.lean", "line": 138, "text": "theorem ev_t (m : ℕ) : ev m (t (m + 1)) = 1 := by rw [t, map_add, map_one, ev_s, add_zero]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3736"] = {"file": "Lib/General/Algebra/InertResidue.lean", "line": 31, "text": "lemma isSplit_of_q_prime (h : w.q.Prime) :\n  w.IsSplit := by grind [exists_sq_eq_q_of_inert, h.pow_eq_iff]"};

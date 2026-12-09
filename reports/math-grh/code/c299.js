@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c299"] = {"file": "Lib/Adelic/Adeles/RationalPoints.lean", "line": 107, "text": "/-- The field E is a lattice of covolume one in its adeles. -/\ninstance isCovolOneLattice_ratAdeles : IsCovolOneLattice (ratAdeles E) :=\n  exists_hasFundDomain_toAdele.choose_spec.2.isCovolOneLattice"};

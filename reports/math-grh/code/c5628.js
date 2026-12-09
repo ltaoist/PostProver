@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5628"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 115, "text": "@[simp] lemma theta_tau_ne_zero :\n  theta tau ≠ 0 := by simp [(isPrimitiveRoot_untilt_epsPow _).ne_one, ne, elim]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6801"] = {"file": "Lib/Weil/Construction/FiniteHeisenberg.lean", "line": 29, "text": "/-- The number ½, viewed as a finite adele of E. -/\ndef half {E : Type _} [Field E] [NumberField E] : 𝔸f E := (2⁻¹ : E)"};

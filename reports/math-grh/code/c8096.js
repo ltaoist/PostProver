@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8096"] = {"file": "New/Data/AdmissibleData.lean", "line": 118, "text": "/-- The natural number k + j − 1, the number of positive basis vectors of W_j. -/\nabbrev posRank := D.k + j - 1"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6497"] = {"file": "Lib/Shimura/Uniformisation/LieExponential.lean", "line": 126, "text": "@[simp] lemma thetaShift_pow : (n • B).thetaShift u (f ^ n) = B.thetaShift u f ^ n := by simp"};

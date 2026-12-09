@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7280"] = {"file": "Lib/Weil/DualPair/TwoLineTerms.lean", "line": 38, "text": "/-- The theta kernel θ^{S,T}_{a,b}[Ψ, P](g, (1, h)) for T = I_{n′} the sum of n′ norms and h a\nfinite adelic point of its unitary group. -/\nabbrev modKernelI Ψ P g h := modKernel S (stdSpace E n') a b 𝔪 Ψ P g (1, h)"};

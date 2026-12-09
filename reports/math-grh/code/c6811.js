@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6811"] = {"file": "Lib/Weil/Construction/FiniteHeisenberg.lean", "line": 63, "text": "lemma psi₀_eq_one_of_mem {o} : o ∈ Ô E →\n  psi₀ E o = 1 := by grind [forall_psi₀_mul_eq_one_iff, (Ô E).one_mem]"};

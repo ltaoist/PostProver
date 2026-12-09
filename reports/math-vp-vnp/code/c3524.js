@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3524"] = {"file": "Nc/Uni/Prog.lean", "line": 44, "text": "theorem card_rgs (b : Bool) : (rgs b : Finset (Zc K)).card = 5 := by\r\n  rw [rgs, Finset.card_image_of_injective, Finset.card_univ, Fintype.card_fin]\r\n  intro i j h\r\n  simpa using h"};

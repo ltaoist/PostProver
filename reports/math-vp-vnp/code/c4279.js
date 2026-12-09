@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4279"] = {"file": "Paper/Heavy.lean", "line": 75, "text": "/-- The piece of a node. -/\r\nnoncomputable def piece (p : Fin P) : ℕ := T.rank giv u M Y k (T.hd giv u M Y k p)"};

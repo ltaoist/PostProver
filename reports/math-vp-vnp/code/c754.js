@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c754"] = {"file": "Nc/Cat/Mean.lean", "line": 99, "text": "theorem mean_eq {f : Fn} (hf : Bd f) {c : ℝ}\r\n    (h : Tendsto (fun n => avg n (f n)) atTop (𝓝 c)) : mean f = c :=\r\n  tendsto_nhds_unique (tendsto_mean hf) (h.mono_left Nat.hyperfilter_le_atTop)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4761"] = {"file": "Lib/General/Topology/LocalDefs.lean", "line": 77, "text": "lemma isIntegralUnit_iff_isUnit {u : V.O} : IsIntegralUnit u.1 ↔\n  IsUnit u := by simp [isUnit_iff_exists_inv', Subtype.ext_iff]"};

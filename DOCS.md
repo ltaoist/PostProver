@@ -41,7 +41,7 @@ The current repository layout is:
 | `tools/ppb_reader/` | FLTK workspace viewer |
 | `res/` | Sigma and Graphology scripts and the `locale/` language packs |
 | `config/` | task configurations |
-| `samples/` | sample Lean inputs |
+| `math/` | Lean project inputs (vp-vnp, grh-compact, primes, pythagoras) |
 | `tests/` | unit tests and the test framework |
 
 ## Pipeline
@@ -127,7 +127,7 @@ Tasks are described by XML. The example below is a minimal task; `config/math.xm
   </plugins>
 
   <task id="sample" parser="lean" format="html" output="out/sample" langs="en-US,zh-CN">
-    <input path="../samples/basic.lean"/>
+    <input path="../math/primes-5000-5020/Solution.lean"/>
     <evaluators strategy="sequence">
       <evaluator ref="file_overview"/>
       <parallel policy="all">

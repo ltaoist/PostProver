@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c932"] = {"file": "Nc/Cut/Rows.lean", "line": 78, "text": "/-- The largest column that is used in a row before row `q`. -/\r\nnoncomputable def hiBefore (X : Fin A → Fin A → List Γ) (q : ℕ) : ℕ :=\r\n  open Classical in (univ.filter fun z : Fin A × Fin A => z.1.1 < q ∧ X z.1 z.2 ≠ []).sup fun z => z.2.1"};

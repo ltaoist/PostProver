@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3700"] = {"file": "Nc/Uni/Trace.lean", "line": 126, "text": "theorem bv_cn (r : List Bool × List Unit) : bv (cn1 r) = bv (cn r) + 1 := bv_succ _ _"};

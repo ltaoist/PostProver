@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2180"] = {"file": "Nc/PermValiant.lean", "line": 59, "text": "/-- The permanent of the generic matrix. -/\r\nnoncomputable def genPerm (F : Type*) [Field F] (S : ℕ) : MvPolynomial (Fin S × Fin S) F :=\r\n  (Matrix.of fun i j => X (i, j) : Matrix (Fin S) (Fin S) (MvPolynomial (Fin S × Fin S) F)).permanent"};

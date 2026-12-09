@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3559"] = {"file": "Nc/Uni/Rules.lean", "line": 19, "text": "/-- Kinds of records: nil, cons, garbage, frames. -/\r\ninductive Kd where\r\n  | N | C | G | HT | PE | PA | PB | HD | TL | CO1 | CO2 | IT | RU1 | RU2 | TH\r\n  deriving DecidableEq"};

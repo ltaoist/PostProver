@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2951"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 146, "text": "/-- The matrix b is invertible and upper triangular for the order o: b_ij = 0 whenever o_j <\no_i. -/\ndef IsBorelMatrix (o : n → ℤ) (b : Matrix n n ℂ) := b.BlockTriangular o ∧ b.det ≠ 0"};

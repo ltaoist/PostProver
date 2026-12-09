@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c319"] = {"file": "NS1/Lists.lean", "line": 35, "text": "theorem listT_ofBits (w : List Bool) : listT (w.map bit) = ofBits w := by\r\n  induction w with\r\n  | nil => rfl\r\n  | cons b w ih => simp [listT, ofBits, ih]"};

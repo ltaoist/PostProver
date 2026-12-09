@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1679"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 56, "text": "/-- The valuation subring A ∩ K of K. -/\nabbrev valRingBelow := (A.valuation.comap (algebraMap K Ω)).valuationSubring"};

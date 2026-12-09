@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1910"] = {"file": "Nc/Grp/Seg.lean", "line": 84, "text": "/-- The program. -/\r\ndef segB (sep : List Bool) : Fm := .ite .guess\r\n  (.ite sgF (.ite (.tl sgF) (segClose sep) (.ite sgTk (segClose sep) .fail)) (.ite sgTk .fail (segClose sep)))\r\n  (.ite sgRest (.run (.hd .id) segTake) .fail)"};

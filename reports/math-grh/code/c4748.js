@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4748"] = {"file": "Lib/General/NumberTheory/Valuation.lean", "line": 65, "text": "@[gcongr] lemma normLength_mono : Monotone O.normLength := by simp [Monotone, le_iff_exists_add]"};

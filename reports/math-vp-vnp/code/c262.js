@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c262"] = {"file": "NS1/Guess.lean", "line": 22, "text": "/-- The constants `c, c², c⁴, …` (`n` of them); the names are `0, 10, 110, …`. -/\r\ndef comb (c : R) : ℕ → KT R\r\n  | 0 => none\r\n  | n + 1 => node (leaf c) (comb (c ^ 2) n)"};

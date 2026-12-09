@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c535"] = {"file": "Lib/Adelic/Hecke/HeckeBasic.lean", "line": 25, "text": "lemma heckeFun_sum v : heckeFun π K f v = ∑ q ∈ h.toFinset, f q.out • π q.out v := by\n  rw [heckeFun, finsum_eq_sum_of_support_subset] <;> aesop"};

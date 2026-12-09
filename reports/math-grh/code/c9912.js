@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9912"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 283, "text": "/-- Twice the entry of ς = `Data.rowParameter` at τ numbered by i: the doubled parameter on the\nspaces W_j of signs `Data.signsW` and on Y₀. -/\ndef paramW τ i := 2 * D.rowParameter τ (D.basisNumber i)"};

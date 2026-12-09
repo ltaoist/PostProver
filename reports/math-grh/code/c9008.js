@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9008"] = {"file": "New/Filling/Setup.lean", "line": 270, "text": "/-- The product over infinite places of the constants deg of the local Bessel systems. -/\ndef besselDegree := ∏ v, (S.besselSys v).deg"};

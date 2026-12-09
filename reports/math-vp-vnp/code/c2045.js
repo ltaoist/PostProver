@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2045"] = {"file": "Nc/Grp/Trans.lean", "line": 50, "text": "/-- Element number `k` of a list. -/\r\ndef nthF : ℕ → Fm → Fm\r\n  | 0, b => .hd b\r\n  | k + 1, b => nthF k (.tl b)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1673"] = {"file": "Nc/Grp/BaseProg.lean", "line": 61, "text": "/-- As a tree. -/\r\nnoncomputable def encO (o : Outs S) : Tree := listT (List.ofFn fun j => listT ((o j).map ofBits))"};

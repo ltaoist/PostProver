@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c498"] = {"file": "Lib/Adelic/CuspForms/WeightParameter.lean", "line": 19, "text": "lemma isHCParam_hcParameter n [Fintype n] κ e : IsHCParam κ e fun (w : Φ) i ↦\n  hcParameter κ e (card n) w (equivFin n i) :=\n  by simp [IsHCParam, Function.Injective, hcParameter_strictAnti.injective.eq_iff, Fin.val_inj]"};

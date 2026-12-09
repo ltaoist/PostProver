@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3712"] = {"file": "Lib/General/Algebra/FittingDuality.lean", "line": 111, "text": "lemma length_le_of_le_map S (h : T' ≤ .map f S) : length A T' ≤ length A S := by\n  grw [length_mono h, ← relLength_ker, ← relLength_add_length_inf S f.ker]; simp"};

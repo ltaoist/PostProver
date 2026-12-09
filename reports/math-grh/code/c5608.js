@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5608"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 23, "text": "lemma Witt.p_dvd_iff : ↑p ∣ a ↔ constantCoeff a = 0 := by\n  simp [← Ideal.mem_span_singleton, ← ker_constantCoeff]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4093"] = {"file": "Lib/General/Geometry/ReducedClosure.lean", "line": 29, "text": "lemma LandsIn.comp {U : X.Opens} : LandsIn t U → ∀ a, @LandsIn _ Z (a ≫ t) U := by tauto"};

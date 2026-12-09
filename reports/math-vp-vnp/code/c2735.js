@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2735"] = {"file": "Nc/Tow/Flow.lean", "line": 77, "text": "/-- The same vertex with another kind of law. -/\r\ndef withD (l : LMv T FL) (d : FL.Di) : LMv T FL := ⟨l.1, l.2.1, l.2.2.1, d⟩"};

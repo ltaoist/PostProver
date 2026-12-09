@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c169"] = {"file": "NS1/Comp.lean", "line": 463, "text": "theorem ite_true (hF : Gives θ F x o c) (ho : o ≠ .nil) (hG : Gives θ G x o' d) :\r\n    Gives θ (.ite F G H) x o' (c + d + 1) := Does.ite_true hF ho hG"};

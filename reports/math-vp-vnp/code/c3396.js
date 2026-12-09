@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3396"] = {"file": "Nc/Uni/CmpU.lean", "line": 143, "text": "/-- The word of a record without mark. -/\r\ndef rk (r : Rk K) : List (Sy M K) := rw' r.1 (r.2.map some)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1170"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 24, "text": "theorem size_id : Fm.id.code.size = 5 := by\r\n  simp only [Fm.code, Tree.size, size_num]"};

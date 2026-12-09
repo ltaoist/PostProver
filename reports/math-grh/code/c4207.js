@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4207"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 119, "text": "@[simp] lemma signMatrix_one : @signMatrix n 1 = 1 := by simp [signMatrix]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7350"] = {"file": "Lib/Weil/Fock/FockVacuum.lean", "line": 44, "text": "lemma beta_mul_realVac : (realHeis ε).β y x * realVac (x - y) = realVac x * realVac y * exp\n  (star (holCoord ε y) ⬝ᵥ holCoord ε x) := by simp [posProj, dotProduct]; grind [conj_conj]"};

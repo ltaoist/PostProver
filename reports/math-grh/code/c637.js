@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c637"] = {"file": "Lib/Adelic/Reduction/Defs.lean", "line": 166, "text": "/-- The Petersson product ⟨F, F'⟩ = ∫_{Γ\\G} conj(F) F', taken with the measure\n`Space.quotMeasure`. -/\ndef petersson (F F' : G E s → ℂ) := ∫ g, starRingEnd ℂ (F g) * F' g ∂V.quotMeasure"};

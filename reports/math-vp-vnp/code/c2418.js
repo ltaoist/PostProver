@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2418"] = {"file": "Nc/Sort/Radix.lean", "line": 35, "text": "/-- The keys of length j, in the order of the sort. -/\r\ndef keys (bs : List B) : ℕ → List (List B)\r\n  | 0 => [[]]\r\n  | j + 1 => bs.flatMap fun b => (keys bs j).map fun k => k ++ [b]"};

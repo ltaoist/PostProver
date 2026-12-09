@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c928"] = {"file": "Lib/Adelic/Witt/SpaceOperations.lean", "line": 214, "text": "/-- For a space V with signs s and an index bijection carrying s to t, the space with signs t\nobtained by relabelling its matrix and point. -/\ndef reindex : Space E m t := ⟨V.J.reindex e e, reindexGL e V.x, h ▸ by simp [← submatrix_map]⟩"};

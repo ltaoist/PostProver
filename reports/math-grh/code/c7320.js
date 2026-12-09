@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7320"] = {"file": "Lib/Weil/Fock/FockTensor.lean", "line": 25, "text": "/-- For x in ℂ^ι, the bounded operator on 𝓕 sending c to z ↦ β(x,z)c(z−x). -/\nabbrev realHeisOp (x : ι → ℂ) : fockSpace ε →L[ℂ] fockSpace ε := heisOp x"};

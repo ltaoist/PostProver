@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3176"] = {"file": "Nc/Tower/Grp.lean", "line": 147, "text": "theorem gen_val (h2 : 2 ≤ h) (k : Fin h) : (gen h2 k : G h n).1 = transvection (k - 1) k (tt n k) := rfl"};

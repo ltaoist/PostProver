@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3180"] = {"file": "Nc/Tower/Grp.lean", "line": 167, "text": "theorem sh_ne (i : Fin h) (l : Fin (h - 1)) : sh i l ≠ i := by\r\n  intro e\r\n  have h1 : (hi l : Fin h) = 0 := by simpa [sh] using e\r\n  have := congrArg Fin.val h1\r\n  simp [hi] at this"};

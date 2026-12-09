@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4360"] = {"file": "Paper/Means.lean", "line": 48, "text": "/-- \"For upper bounds [on N it is enough to prove them] for one S.\" -/\r\ntheorem meanNorm_le {S : ℕ} (hS : 0 < S) : meanNorm W g ≤ meanLength W (S • g) / S :=\r\n  (meanNorm_isGLB W g).1 ⟨S, hS, rfl⟩"};

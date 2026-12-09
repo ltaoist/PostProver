@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1756"] = {"file": "Lib/ClassField/Places/Places.lean", "line": 75, "text": "lemma valuation_natCast_eq_one_iff {n : ℕ} : A n = 1 ↔ ↑n ∉ v.1 := by simp [← h n, le_antisymm_iff]"};

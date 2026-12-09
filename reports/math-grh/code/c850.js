@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c850"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 296, "text": "/-- For a space (J, x), the adelic vector x⁻¹y attached to a rational vector y in E^n. -/\ndef vecAtPoint :=\n  V.x⁻¹.1.mulVecLin ∘ₛₗ .mk (σ := toAdele) ⟨(toAdele ∘ ·), by simp⟩ (by simp [funext_iff])"};

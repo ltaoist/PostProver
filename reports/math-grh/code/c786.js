@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c786"] = {"file": "Lib/Adelic/Unitary/SpaceBasic.lean", "line": 70, "text": "lemma sum_ratEmbed γ : (V.sum W).ratEmbed (U.sum rfl γ) = G.sum (V.ratEmbed γ.1, W.ratEmbed γ.2) :=\n  G.ext_mat (by erw [mat_ratEmbed]; simp)"};

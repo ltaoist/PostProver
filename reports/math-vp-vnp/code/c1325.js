@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1325"] = {"file": "Nc/Flag/Block.lean", "line": 20, "text": "/-- The inclusion of the first window. -/\r\nabbrev wl (a b : ℕ) : Matrix (Fin (a + b)) (Fin a) F2 := wi (hl (a := a) (b := b))"};

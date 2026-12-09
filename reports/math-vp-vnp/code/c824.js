@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c824"] = {"file": "Nc/Cross/Ident.lean", "line": 31, "text": "/-- The word of a state. -/\r\ndef word (s : ↥(states μ e)) : Wd μ :=\r\n  (s.1.1.orderEmbOfFin (states_prop s).1, s.1.2.orderEmbOfFin (states_prop s).2.1)"};

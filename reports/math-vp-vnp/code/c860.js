@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c860"] = {"file": "Nc/Cross/Near.lean", "line": 139, "text": "/-- The `T` with `|T₁| = |T₂|` and `E(T) ≤ N`: the terms that contribute to the coefficient of `x^N`. -/\r\ndef goodT (K N : ℕ) : Finset (Finset (Fin K ⊕ Fin K)) :=\r\n  univ.filter fun T => T.toLeft.card = T.toRight.card ∧ enT T ≤ N"};

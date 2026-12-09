@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3234"] = {"file": "Nc/Tower/Inst.lean", "line": 267, "text": "theorem npair_self (ν : NN h) : npair ν.1.1 ν.1.2 = ν := by\r\n  unfold npair\r\n  rw [dif_pos ν.2]"};

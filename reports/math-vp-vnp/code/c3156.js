@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3156"] = {"file": "Nc/Tower/Grp.lean", "line": 31, "text": "/-- The weights of the shift by i: the places that were carried over. -/\r\nnoncomputable def wt (i a : Fin h) : (R (n + 1))ˣ := if a < i then (tu n)⁻¹ else 1"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6859"] = {"file": "Lib/Weil/Construction/FiniteVacuum.lean", "line": 23, "text": "lemma isCompact_stdLattice : IsCompact (stdLattice E ι).carrier := isCompact_pi_infinite fun _ ↦\n  isCompact_Ô"};

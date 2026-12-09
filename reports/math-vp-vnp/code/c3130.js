@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3130"] = {"file": "Nc/Tower/Coord.lean", "line": 108, "text": "theorem evG_gen (h2 : 2 ≤ h) (k : Fin h) : evG (gen h2 k : G h n) = evG (gen h2 k : G h 0) := by\r\n  obtain ⟨i, hi⟩ := exists_other h2 k\r\n  obtain ⟨l, rfl⟩ := exists_sh hi\r\n  rw [← th_x h2 i l, ← th_x h2 i l, evG_th, evG_th]"};

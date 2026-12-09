@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7002"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 58, "text": "lemma _root_.mulVec_finVec {n₁} [Fintype n₁] (m : Matrix n n₁ (𝔸 E)) y : m *ᵥ finVec y = finVec\n    (m.map (·.2) *ᵥ y) := by ext <;> simp [mulVec_eq_sum, Finset.mul_sum, mul_assoc]"};

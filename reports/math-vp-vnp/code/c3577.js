@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3577"] = {"file": "Nc/Uni/SortU.lean", "line": 29, "text": "/-- Letters other than the end of a block. -/\r\nabbrev NB (M K : Type) := {γ : Sy M K // γ ≠ .bar}"};

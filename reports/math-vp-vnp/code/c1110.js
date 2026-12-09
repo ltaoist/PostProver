@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1110"] = {"file": "Nc/Dl/Run.lean", "line": 281, "text": "theorem validRow_iff (ρ : Fin (K + K) → RowData (K + K)) (p : Fin (K + K)) : ValidRow ρ p ↔ vr (prevHi ρ p) (ρ p) :=\r\n  Iff.rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2590"] = {"file": "Nc/Tow/Cards.lean", "line": 76, "text": "/-- The bound for the number of law moves. -/\r\ndef lmN (h J X0 dd : ℕ) : ℕ := J * (h * (X0 * dd))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6174"] = {"file": "Lib/Shimura/IntegralModel/GroupBaseChange.lean", "line": 51, "text": "/-- The index set {0, …, rk − 1} of the entries of vectors in E^rk, where rk is the rank in the\ndata D. -/\nabbrev PEL.Index (D : PEL E) := Fin D.rank"};

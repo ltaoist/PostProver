@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3015"] = {"file": "Nc/Tow/Slp0.lean", "line": 154, "text": "theorem rel {a : ℕ} {f g : Inp → ℕ} (r : ℕ → ℕ → Prop) (hf : CY D H Y a f) (hg : CY D H Y a g) :\r\n    PY D H Y (a + 1) fun x => r (f x) (g x) :=\r\n  CostP.mono (CostP.rel hA.one_lt r hf hg) (by\r\n    have := hA.step a\r\n    have := hA.pow_pos a\r\n    omega)"};

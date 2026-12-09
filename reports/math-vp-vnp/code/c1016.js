@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1016"] = {"file": "Nc/Dl/Cut.lean", "line": 59, "text": "/-- The parts as trees. -/\r\ndef ptT (cb : Option Γ → Fin c → Bool) (x : Fin K → List Γ) (κ : Fin K) : Tree :=\r\n  listT (((x κ).map fun a => ofBits (List.ofFn (cb (some a)))).reverse)"};

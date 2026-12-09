@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4958"] = {"file": "Lib/LocalGL/Shintani/LabelCharacters.lean", "line": 291, "text": "lemma Lift.evalGL_mem_virtualChars [Finite k] (h : Lift Z F G) :\n  F.evalGL ∈ virtualChars Z (GL n k) := have ⟨_, v, e⟩ := h.exists_descendsTo n\n  DescendsTo.iff_comp_inl_eq_evalGL.1 e.1 ▸ comp_mem_virtualChars v _"};

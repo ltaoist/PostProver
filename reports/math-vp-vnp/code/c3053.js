@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3053"] = {"file": "Nc/Tow/Slp3.lean", "line": 22, "text": "theorem ind_eq {X X' : Type} {P : X → Prop} {Q : X' → Prop} {x : X} {y : X'} (hi : P x ↔ Q y) :\r\n    ind P x = ind Q y := by\r\n  by_cases hp : P x\r\n  · rw [ind_true hp, ind_true (hi.1 hp)]\r\n  · rw [ind_false hp, ind_false fun hq => hp (hi.2 hq)]"};

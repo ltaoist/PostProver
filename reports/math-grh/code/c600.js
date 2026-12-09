@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c600"] = {"file": "Lib/Adelic/QuotientMeasure/PeriodicMean.lean", "line": 36, "text": "@[simp] lemma quotMean_const_mul c F : quotMean B₀ (c * F ·) = c * quotMean B₀ F :=\n  integral_const_mul .."};

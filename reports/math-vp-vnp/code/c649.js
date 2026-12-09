@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c649"] = {"file": "Nc/CaseI/Fkl.lean", "line": 32, "text": "theorem asm_lt (x : Pr k → Fin 2 → Fin ℓ → Bool) (e : Pr k) : asm x e.1.1 e.1.2 = x e 0 := by\r\n  rw [asm, dif_pos e.2]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2202"] = {"file": "Nc/Price/BorderFew.lean", "line": 21, "text": "/-- The exponent of a unit tensor is not negative. -/\r\ntheorem few_hexp_nonneg [Nonempty I] (F : Spec K I) (π : A → I) : 0 ≤ hexp F π :=\r\n  Real.logb_nonneg (by norm_num) (F.one_le_unit π (by norm_num))"};

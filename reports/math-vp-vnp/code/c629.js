@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c629"] = {"file": "Nc/Acc/Trie.lean", "line": 66, "text": "theorem ht_full (n : ℕ) (f : List Bool → R) : (full n f).ht = n := by\r\n  induction n generalizing f with\r\n  | zero => rfl\r\n  | succ n ih => rw [full, ht, ih, ih, max_self]"};

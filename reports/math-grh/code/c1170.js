@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1170"] = {"file": "Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean", "line": 24, "text": "/-- The R-linear map from M to functions G → M sending m to g ↦ ρ(g)m − m. -/\nabbrev d0 := LinearMap.pi (ρ · - .id)"};

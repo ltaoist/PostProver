@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c708"] = {"file": "Nc/Cat/Core.lean", "line": 31, "text": "/-- The midpoint. -/\r\nnoncomputable def mid (x v : X) : X := Classical.choose (CN.exists_mid x v)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c441"] = {"file": "NS1/Parts.lean", "line": 27, "text": "/-- The function of a step. -/\r\ndef partFun (m : ℕ) (x σ : Tree) : Tree :=\r\n  .cons (tset x.path (listT (σ.tl.tl.toList.take m).reverse) σ.hd) (.cons σ.tl.hd (listT (σ.tl.tl.toList.drop m)))"};

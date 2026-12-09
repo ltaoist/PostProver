@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3319"] = {"file": "Lib/GLn/SchurModule/Nabla.lean", "line": 51, "text": "lemma map_fockPairing : φ (fockPairing R p q) = fockPairing S (map φ p) (map φ q) := map_jet .."};

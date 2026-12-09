@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6969"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 197, "text": "lemma eq_zero_of_dataInner_self {f} : V.dataInner f f = 0 → f = 0 := eq_zero_of_modelInner_self"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3557"] = {"file": "Nc/Uni/Prog.lean", "line": 314, "text": "theorem emSt_ne (x : P.Rl × List (Fin 9 → Bool)) : ∃ z, emSt P x z ≠ [] := ⟨tp .md true, by simp [emSt]⟩"};

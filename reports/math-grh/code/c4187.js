@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4187"] = {"file": "Lib/General/Groups/RatModInt.lean", "line": 35, "text": "lemma QZ.eq_zero_of_forall_hom_eq_zero : (∀ u : A →+ QZ, u a = 0) → a = 0 :=\n  CharacterModule.eq_zero_of_character_apply"};

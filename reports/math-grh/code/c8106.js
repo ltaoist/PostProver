@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8106"] = {"file": "New/Data/ChosenPlaceLevels.lean", "line": 21, "text": "/-- For each i ∈ {0, 1}, the number of chosen places of E above g_i equals f, the number of\ninfinite places of E. -/\nlemma card_chosenPlace : Fintype.card (D.ChosenPlace i) = D.f :=\n  (Fintype.card_congr (D.chosenEquiv i)).symm"};

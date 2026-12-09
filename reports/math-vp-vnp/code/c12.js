@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c12"] = {"file": "NS1/Accel.lean", "line": 130, "text": "theorem UF_ev {z : Tree} {l : List (Run A)} (h : Ev θ (Fm.ofTree z.hd) z.tl l) :\r\n    Ev θ UF z (l.map (Run.delay 5)) := Ev.run_det (Dt.hd (Dt.id z)) (Dt.tl (Dt.id z)) h"};

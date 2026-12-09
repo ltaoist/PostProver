@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2201"] = {"file": "Nc/Price/Basic.lean", "line": 128, "text": "theorem unit_two_val' {n : ℕ} {β : Type} [DecidableEq β] (ε : Fin n ≃ β) (y : Fin 2 → Fin n) :\r\n    (unit K (Fin 2) n).val y = if ε (y 0) = ε (y 1) then 1 else 0 := by\r\n  rw [unit_two_val]\r\n  simp only [ε.injective.eq_iff]"};

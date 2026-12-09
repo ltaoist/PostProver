@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4335"] = {"file": "Lib/General/LinearAlgebra/BlockMatrices.lean", "line": 48, "text": "lemma eq_inclMatrix_mul_iff : T = inclMatrix R u * T.submatrix u id ↔ ∀ i ∉ range u, ∀ j,\n  T i j = 0 := ext_iff.symm.trans (forall_congr' (by by_cases ∃ x, · = u x <;> aesop))"};

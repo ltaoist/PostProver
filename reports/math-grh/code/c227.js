@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c227"] = {"file": "Lib/Adelic/Adeles/IdeleHilbert90.lean", "line": 107, "text": "lemma adeleMap_injective : (⇑(adeleMap f)).Injective := .of_ker _\n    (by simp [DFunLike.ext_iff, adeleMap_apply, (FinPlace.comap_surjective f).forall])"};

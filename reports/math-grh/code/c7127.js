@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7127"] = {"file": "Lib/Weil/DualPair/Lift.lean", "line": 73, "text": "lemma lift_equivariant (hy : S.IsAutomorphic y) φ k l h : lift K φ y (h * l) =\n  lift K (K.ω (k, l) φ) (y <| · * k) h\n  := by cases hy; simpa using (integral_comp_mul_right k (by grind [theta_rat_mul])).1.symm"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7814"] = {"file": "Lib/Weil/Unramified/HeckeTransfer.lean", "line": 26, "text": "lemma FinPlace.q_eq_sqrt_sq : (w.q : ℂ) = √w.q ^ 2 := mod_cast by simp"};

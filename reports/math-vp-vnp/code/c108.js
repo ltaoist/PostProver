@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c108"] = {"file": "NS1/ApproxRound.lean", "line": 207, "text": "/-- The same, where runs have to stop only if the sum is plain. -/\r\nstructure IsPreA (θ : List Bool → A) (H v t : ℕ) (K : KT E[T;T⁻¹]) (B : ℕ) (D : Tree)"};

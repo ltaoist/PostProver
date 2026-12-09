@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c208"] = {"file": "NS1/DSteps.lean", "line": 462, "text": "/-- Fill in all templates of a list. -/\r\ndef tmsF (ts : List Tm) (w : Fm) : Fm := mapF (tmF (.tl .id) (.hd .id)) w (.quote (listT (ts.map Tm.tree)))"};

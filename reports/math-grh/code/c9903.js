@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9903"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 248, "text": "@[simp] lemma _root_.BlockIndex.card : Fintype.card (BlockIndex S T j) = Fintype.card S + j *\n  Fintype.card T := by simp [Fintype.card_congr (BlockIndex.equivSum (.refl _) j)]"};

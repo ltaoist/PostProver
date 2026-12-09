@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4498"] = {"file": "Paper/Tensors.lean", "line": 54, "text": "/-- The push-forward along the identity does nothing. -/\r\ntheorem tensor_push_id (t : Ten K I) : Equi (Ten.push id t) t := Equi.push_id t"};

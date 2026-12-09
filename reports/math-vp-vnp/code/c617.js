@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c617"] = {"file": "Nc/Acc/Prog.lean", "line": 169, "text": "theorem lamK_ge {N : ℕ} (lam : Fin N × Option Bool → R) {i : ℕ} (h : ¬ i < N) (o : Option (Option Bool)) :\r\n    lamK lam i o = 0 := by\r\n  cases o with\r\n  | none => rfl\r\n  | some γ => exact dif_neg h"};

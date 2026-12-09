@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5665"] = {"file": "Lib/PadicHodge/TateSen/DeRhamFiltration.lean", "line": 55, "text": "lemma smul_tUnit_zpow g (k : ℤ) : g • ↑(tUnit ^ k) = (cyclotomicGp g ^ k).1 • (tUnit ^ k).1 := by\n  cases k <;> cases exists_tPeriod.choose_spec <;> simp_all [tPeriod] <;> ring!"};

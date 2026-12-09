@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2724"] = {"file": "Nc/Tow/Flow.lean", "line": 29, "text": "/-- Every base party has at most `lhat` units at the beginning. -/\r\ndef Valid : Prop := ∀ a, ∑ c, (if c = a then 0 else n a c + n c a) ≤ lhat"};

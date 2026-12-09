@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1237"] = {"file": "Lib/ClassField/GaloisCohomology/SylowReduction.lean", "line": 19, "text": "/-- For a continuous homomorphism φ: H → Γ, the additive map from continuous ℚ/ℤ-valued\ncharacters of Γ to those of H, χ ↦ χ∘φ. -/\nnoncomputable def QZChar.comap : QZChar Γ →+ QZChar H := pairMapZ1 φ .id"};

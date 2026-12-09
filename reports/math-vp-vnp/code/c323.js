@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c323"] = {"file": "NS1/Lists.lean", "line": 97, "text": "/-- The weighted list of a fold. -/\r\ndef foldW (f : Tree → Tree → List (A × Tree)) : List Tree → Tree → List (A × Tree)\r\n  | [], σ => [(1, σ)]\r\n  | x :: xs, σ => bindW (f x σ) (foldW f xs)"};

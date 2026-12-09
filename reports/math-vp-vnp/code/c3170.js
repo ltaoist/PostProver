@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3170"] = {"file": "Nc/Tower/Grp.lean", "line": 116, "text": "/-- The h unitriangular subgroups. -/\r\nnoncomputable def th (i : Fin h) : U h →* G h n := (th0 i).comp (U h).subtype"};

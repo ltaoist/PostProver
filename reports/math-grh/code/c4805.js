@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4805"] = {"file": "Lib/LocalGL/Green/FrobeniusOrbits.lean", "line": 76, "text": "lemma root_pow_card_pow_eq_self_iff {n} : x ^ .card k ^ n = x ↔ P.natDegree ∣ n := by\n  simp [hP.natDegree_dvd_iff_dvd_X_pow_card_pow_sub_X, ← hP.dvd_iff_aeval_eq_zero hx]"};

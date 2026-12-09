@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1662"] = {"file": "Nc/Grp/Base.lean", "line": 159, "text": "/-- Several tapes: argument (items, strings). -/\r\ndef segsF (sep : List Bool) : Fm := foldF (segStepF sep) (.tl .id) (.hd .id)"};

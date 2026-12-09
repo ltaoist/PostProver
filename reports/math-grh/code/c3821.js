@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3821"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 182, "text": "/-- For a family i of fillings, a place τ and a row a, the number of entries of the filling i_τ\nequal to a. -/\ndef tableauWeight {κ} (i : WeylIndexFam n κ) τ a := ∑ h, ∑ j, #{s | (i τ).1 h j s = a}"};

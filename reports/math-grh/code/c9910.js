@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9910"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 272, "text": "/-- The basis index set `Data.RowIndex` of Y₀ has exactly r elements, r the rank parameter of the\ndata. -/\nlemma card_rowIndex : Fintype.card D.RowIndex = D.r := by simp; grind [ϱ, n]"};

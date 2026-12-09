@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2961"] = {"file": "Nc/Tow/PlaceE.lean", "line": 25, "text": "/-- The number of extra parties. -/\r\ndef extra (T : Tower h b D J r) (AA : ℕ) : ℕ := Fintype.card (Nd T) - AA"};

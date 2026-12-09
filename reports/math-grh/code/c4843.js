@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4843"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 49, "text": "/-- The function sending the similarity class of a k-linear endomorphism of k^n to its\ncharacteristic polynomial in k[X]. -/\ndef SimClass.charpoly : SimClass k → Polynomial k :=\n  Quot.lift (·.2.charpoly) fun _ _ ⟨_, h⟩ ↦ by simp [← h]"};

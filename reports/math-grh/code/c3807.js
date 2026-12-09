@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3807"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 125, "text": "/-- The natural number κ_τ(|n_τ|) if |n_τ| < |n'_τ|, and 0 otherwise, as a function of the place\nτ. -/\ndef schurDetExp := ite (rankAt n τ < rankAt n' τ) (κ τ (rankAt n τ)) 0"};

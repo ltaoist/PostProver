@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1236"] = {"file": "Nc/Dl/SizeScript.lean", "line": 105, "text": "theorem rowFlag_le {A : ℕ} (d : RowData A) (b : Fin A) : rowFlag d b ≤ 2 := by\r\n  unfold rowFlag\r\n  split_ifs <;> omega"};

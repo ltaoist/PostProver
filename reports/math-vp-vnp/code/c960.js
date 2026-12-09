@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c960"] = {"file": "Nc/Cut/Units.lean", "line": 24, "text": "/-- The number of units of a string. -/\r\ndef ucount (L : List Bool) : ℕ := L.length / ub + 1"};

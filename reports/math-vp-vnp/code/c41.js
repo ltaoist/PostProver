@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c41"] = {"file": "NS1/ApproxExtract.lean", "line": 85, "text": "/-- Its coefficient; 0 if there is no such term. -/\r\nnoncomputable def termCoef (P : E[T;T⁻¹]) (k : ℕ) : E :=\r\n  if k < P.coeff.support.toList.length then P.coeff (termExp P k) else 0"};

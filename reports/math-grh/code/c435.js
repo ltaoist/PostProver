@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c435"] = {"file": "Lib/Adelic/CuspForms/LevelForms.lean", "line": 83, "text": "lemma LevelForm.algFormRep_eq_self_of_mem {k} (hk : k ∈ levelOf S.placeAt ⊥) :\n  algFormRep κ e k φ.1 = φ.1 := by simp [levelSpace_levelOf_apply φ.2 _ 1 (mem_levelOf.1 hk).2]"};

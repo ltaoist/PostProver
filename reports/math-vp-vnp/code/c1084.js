@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1084"] = {"file": "Nc/Dl/Run.lean", "line": 33, "text": "/-- The flags of a row. -/\r\ndef flagT (d : RowData (K + K)) : Tree := listT ((List.ofFn fun b => Grp.rowFlag d b).reverse.map num)"};

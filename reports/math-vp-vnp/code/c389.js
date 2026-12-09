@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c389"] = {"file": "NS1/Machine.lean", "line": 218, "text": "/-- One run after the other. -/\r\ndef seq (r s : Run A) : Run A := ⟨r.cost + s.cost, r.th * s.th, r.bill ++ s.bill, s.out⟩"};

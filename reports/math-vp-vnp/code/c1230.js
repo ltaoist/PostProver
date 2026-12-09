@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1230"] = {"file": "Nc/Dl/SizeScript.lean", "line": 26, "text": "theorem size_listT (l : List Tree) : (listT l).size = (l.map fun t => t.size + 1).sum + 1 := by\r\n  induction l with\r\n  | nil => rfl\r\n  | cons a l ih =>\r\n    simp only [listT, Tree.size, ih, List.map_cons, List.sum_cons]\r\n    omega"};

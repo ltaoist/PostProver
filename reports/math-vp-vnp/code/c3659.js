@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3659"] = {"file": "Nc/Uni/SpecU2.lean", "line": 106, "text": "theorem recs_last (l : List (Rc n (Bl K))) : recs n (srt (bsl K) l n) = fIn (finL l) := by\r\n  rw [recs, fIn, finL, List.map_map]\r\n  refine List.map_congr_left fun r _ => ?_\r\n  simp only [Function.comp, rot_last]"};

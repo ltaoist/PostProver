@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3628"] = {"file": "Nc/Uni/SpecU.lean", "line": 246, "text": "theorem emFi_other (l : List (Rk K)) {z : Zc K} (h1 : z ≠ lsT) (h2 : ∀ k, z ≠ .tp (.cm k) false) :\r\n    (emFi l z : List (Sy M K)) = [] := by\r\n  simp [emFi, on, h1, h2]"};

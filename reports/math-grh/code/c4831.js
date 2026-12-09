@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4831"] = {"file": "Lib/LocalGL/Green/LabelIdempotents.lean", "line": 106, "text": "/-- For a tuple (c_w) of polynomials over the fields k_w, the tensor product of the label\nidempotents e_{c_w} in the group algebra of ∏ GL_n(k_w). -/\nnoncomputable def tupleIdem := piTensorElem (labelIdem n <| c ·)"};

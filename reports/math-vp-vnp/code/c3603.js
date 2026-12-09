@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3603"] = {"file": "Nc/Uni/SpecU.lean", "line": 91, "text": "theorem encW_inj : Function.Injective (encW : List (Bool × List (Option (Bl K))) → List (Sy M K)) := by\r\n  refine flatMap_inj (fun r => by simp [rw']) ?_\r\n  rintro ⟨f, w⟩ ⟨f', w'⟩ u v h\r\n  obtain ⟨rfl, rfl, -⟩ := rw'_inj h\r\n  rfl"};

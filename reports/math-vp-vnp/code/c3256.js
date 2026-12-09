@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3256"] = {"file": "Nc/Tower/Layer.lean", "line": 33, "text": "theorem det_layMat (A : Matrix (Fin h) (Fin h) (ZMod 2)) :\r\n    (layMat n A).det = 1 + cst (n + 2) A.trace * s (n + 2) ^ (n + 1) := by\r\n  rw [layMat, Matrix.det_one_add_smul, s_sq, mul_zero, add_zero]\r\n  congr 2\r\n  simp [Matrix.trace, map_sum]"};

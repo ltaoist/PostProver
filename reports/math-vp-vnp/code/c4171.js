@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4171"] = {"file": "Paper/Flat.lean", "line": 44, "text": "/-- A value of σ_a: a table with no string for a itself. -/\r\nabbrev Val (k ℓ : ℕ) := {κ : Fin k × Ix k ℓ // κ.2 κ.1 = fun _ => false}"};

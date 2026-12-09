@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c612"] = {"file": "Nc/Acc/Prog.lean", "line": 145, "text": "theorem decL_lc (o : Option (Option Bool)) : decL (lc ((o.map ltr).getD .nil)) = o := by\r\n  rcases o with _ | _ | _ | _ <;> rfl"};

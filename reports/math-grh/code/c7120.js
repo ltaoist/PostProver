@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7120"] = {"file": "Lib/Weil/DualPair/Lift.lean", "line": 35, "text": "lemma lift_mul_right h k : lift K φ y (h * k) = lift K (K.ω (1, k) φ) y h := by simp"};

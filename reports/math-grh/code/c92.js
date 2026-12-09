@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c92"] = {"file": "Lib/Adelic/Adeles/AdelicModulus.lean", "line": 17, "text": "lemma v_uniformizer_inv_mul_le_one_iff {y} : v ((uniformizer w).1⁻¹ * y) ≤ 1 ↔\n  v y < 1 := by simp [← lt_mul_exp_iff_le]"};

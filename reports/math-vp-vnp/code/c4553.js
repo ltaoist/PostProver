@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4553"] = {"file": "Paper/Tree.lean", "line": 340, "text": "/-- The integer of the test for good outcomes: \"the test for good outcomes compare[s] integers, as C₀ is an integer\". -/\r\nnoncomputable def goodBound (C₁ : ℝ) (a₁ : ℕ) : ℕ := ⌊2 * C₁ * (a₁ : ℝ) ^ 2⌋₊"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3192"] = {"file": "Lib/DiscreteSeries/Theta/OscillatorDefs.lean", "line": 57, "text": "/-- The integer l_r − 2γ + |C|; for l = 2λ it is twice the centred parameter λ_r − γ + |C|/2. -/\n@[simp] abbrev centredParam r := l r - 2 * T.γ + card C"};

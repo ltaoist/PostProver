@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c955"] = {"file": "Lib/Analytic/Landau/PolarLandau.lean", "line": 55, "text": "lemma entireL_ne_zero (hs : 1 ≤ s.re) : entireL χ s ≠ 0 := by\n  rw [entireL]; grind [LFunction_ne_zero_of_one_le_re, LFunctionTrivChar₁_apply_one_ne_zero]"};

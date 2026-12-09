@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3057"] = {"file": "Lib/DiscreteSeries/Haar/UnitaryNorm.lean", "line": 50, "text": "lemma U.one_le_norm [Nonempty n] : 1 ≤ ‖g.1.1‖ := by\n  simpa [← pow_two, ↓norm_inv] using norm_mul_le g⁻¹.1.1 g"};

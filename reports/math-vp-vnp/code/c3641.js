@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3641"] = {"file": "Nc/Uni/SpecU2.lean", "line": 29, "text": "theorem rot_cons {j : ℕ} (hj : j < n) (x : Fin n → Bl K) : rot j x = some (x ⟨j, hj⟩) :: rst j x := by\r\n  rw [rot, rst, List.drop_eq_getElem_cons (by simpa using hj)]\r\n  simp"};

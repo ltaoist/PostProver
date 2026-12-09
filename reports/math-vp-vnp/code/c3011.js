@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3011"] = {"file": "Nc/Tow/Slp0.lean", "line": 138, "text": "theorem base {P : Inp → Prop} (hP : ind P ∈ H) (hY : 0 < Y) : PY D H Y 0 P := CY.base hP hY"};

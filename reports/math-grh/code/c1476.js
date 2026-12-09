@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1476"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 37, "text": "/-- The homomorphism sending a finite idele to its component in K_v^×. -/\ndef ideleAt := map (evalAt v).1"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1553"] = {"file": "Nc/G/Defs.lean", "line": 160, "text": "/-- The number of units of the string to which a unit belongs. -/\r\ndef ucnt (n : Fin A → Fin A → Fin (U0 + 1)) (o : N → Fin U1) : Uid A U0 N U1 → ℕ\r\n  | .init a b _ => n a b\r\n  | .new ν _ => (o ν).1 + 1"};

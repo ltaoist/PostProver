@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1249"] = {"file": "Nc/Dl/Tab.lean", "line": 120, "text": "/-- Abbreviation. -/\r\nabbrev NmT (S : Type) (M : Sys A (K + K + A') E) (U0 U1 pS : ℕ) := Nm K E pS S M.N (G.Uid (K + K) U0 M.N U1)"};

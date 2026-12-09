@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6612"] = {"file": "Lib/SiegelWeil/Formula/ZeroTermHeight.lean", "line": 50, "text": "/-- For a complete splitting P of S and an adelic matrix x, the continuous functional φ ↦ φ[x], the\nvalue at x in the Schrödinger model attached to P. -/\nnoncomputable def mixedValue x := θ _ ∘L P.sourceTerm T x"};

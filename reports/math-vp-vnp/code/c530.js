@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c530"] = {"file": "Nc/Acc/CompK.lean", "line": 23, "text": "/-- The value of a formula. -/\r\ndef KV (θ : List Bool → A) (κ : List Bool → R) (S : Set (List Bool)) (F : Fm) (x : Tree) (w : R) (c : ℕ) : Prop :=\r\n  ∃ l, Ev θ F x l ∧ (∀ r ∈ l, r.cost ≤ c ∧ ∀ p ∈ r.bill, p ∈ S) ∧ val κ l = w"};

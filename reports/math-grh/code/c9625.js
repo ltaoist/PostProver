@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9625"] = {"file": "New/Rows/LineCoordinates.lean", "line": 166, "text": "/-- The reduction homomorphism O_E/ϖ²Q → O_E/ϖ², where ϖ is the product of the chosen places\nabove g₀, g₁ and Q that of the places of ϑ. -/\nabbrev forgetTwist : (D.𝔪 ϑ 2).ResRing →+* (D.untwistedModulus 2).ResRing := reduceToR₀"};

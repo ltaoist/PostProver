@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10147"] = {"file": "New/Selmer/FitTwists.lean", "line": 138, "text": "/-- The p-part: forms on V of principal level g on which each Hecke element `Data.heckeOperator` x\nacts by the scalar p(x). -/\nnoncomputable def Data.eigenPart (p : _ → ℂ) := ⨅ x, ((D.heckeOperator x).1 V).eigenspace (p x)"};

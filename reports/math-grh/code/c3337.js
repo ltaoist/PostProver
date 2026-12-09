@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3337"] = {"file": "Lib/GLn/SchurModule/SchurMatrix.lean", "line": 78, "text": "lemma PolyRep.nablaCombination_injective : Injective (nablaCombination (R := R) (n := n) κ) :=\n  linearIndependent_nablaBasis.fintypeLinearCombination_injective"};

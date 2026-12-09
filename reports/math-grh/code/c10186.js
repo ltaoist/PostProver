@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10186"] = {"file": "New/Selmer/LevelPlacesChosen.lean", "line": 27, "text": "/-- The set of finite places of E above one of the two primes g₀, g₁ of the data. -/\ndef placesAboveG := {v : FinPlace D.E | ∃ i, ↑(D.g i) ∈ v.1}"};

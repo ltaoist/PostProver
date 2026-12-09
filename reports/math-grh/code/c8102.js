@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8102"] = {"file": "New/Data/AdmissibleData.lean", "line": 141, "text": "/-- The error budget f·a·(log b)³, with f the number of infinite places of E, b a scale of the\ndata and a = `Data.a`. -/\nabbrev budget := D.f * D.a * D.logB ^ 3"};

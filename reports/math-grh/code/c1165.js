@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1165"] = {"file": "Lib/ClassField/Chebotarev/FrobeniusFilter.lean", "line": 63, "text": "lemma tendsto_mostFrobeniiAt {X g} [TopologicalSpace X] (f : _ → X) (h :\n  Continuous f := by fun_prop) : Tendsto (f ·.frob) (mostFrobeniiAt E g) (𝓝 (f g)) :=\n  (h.tendsto g).comp (by simp [tendsto_iff_comap])"};

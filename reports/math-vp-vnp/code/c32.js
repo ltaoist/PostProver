@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c32"] = {"file": "NS1/ApproxBack.lean", "line": 159, "text": "theorem xcst_def : xcst = combF.code.size + 2 * AZ.code.size + UF.code.size + WF.code.size + 1000 := rfl"};

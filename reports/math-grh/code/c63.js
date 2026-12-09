@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c63"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 66, "text": "lemma isCompact_Ô :\n    IsCompact (Ô E : Set (𝔸f E)) := (Set.ext fun _ ↦ mem_Ô).substr ((range_structureMap ..).subst\n    (isCompact_range (X := ∀ w, LocInt w) isEmbedding_structureMap.continuous))"};

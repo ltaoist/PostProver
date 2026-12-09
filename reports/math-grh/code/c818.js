@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c818"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 140, "text": "lemma evalAt_star_GL h (g : GL n _) : (map (evalAt w) (star g)).1 =\n  ((map (evalAt u) g).1.map (conjLoc h))ᵀ := by ext1; apply adeleMap_apply"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5482"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 92, "text": "/-- The element ξ of A_inf equal to the sum of [ε^{1/p}]^i for 0 ≤ i < p, so that ξτ = μ. -/\ndef xi : Ainf := ∑ i ∈ .range p, teichmuller p epsRoot ^ i"};

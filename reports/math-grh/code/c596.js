@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c596"] = {"file": "Lib/Adelic/QuotientMeasure/PeriodicMean.lean", "line": 15, "text": "/-- The property that a function F on a topological abelian group B is continuous and satisfies\nF(γ+x)=F(x) for all γ in the subgroup B₀ and all x. -/\ndef IsContPeriodic := Continuous F ∧ ∀ᵉ (γ ∈ B₀) (x), F (γ + x) = F x"};

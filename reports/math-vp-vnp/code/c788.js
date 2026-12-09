@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c788"] = {"file": "Nc/Cat/Window.lean", "line": 50, "text": "theorem cl_window {n T : ℕ} {i k : ℤ} (h0 : 0 ≤ i + k + n) (h1 : i + k + n ≤ n ^ 2 * T) :\r\n    ((cl (n ^ 2 * T) (i + k + n) : ℕ) : ℝ) = i + k + n := by\r\n  rw [cl_cast h0 (by exact_mod_cast h1)]\r\n  push_cast\r\n  ring"};

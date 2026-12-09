@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9831"] = {"file": "New/Seesaw/GradingsOfY.lean", "line": 69, "text": "lemma blockNumber_eq_zero {R T} j : ∀ i, @blockNumber R T j i = 0 ↔ i ∈ Set.range\n  (BlockIndex.firstBlock j) := j.rec (by tauto) fun _ _ ↦ show ∀ i, _ ↔ ∃ _, Sum.inl _ = i by simpa!"};

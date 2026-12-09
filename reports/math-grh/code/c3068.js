@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3068"] = {"file": "Lib/DiscreteSeries/Holomorphic/HolomorphicExtension.lean", "line": 76, "text": "lemma IsHolOfWeight.continuous : IsHolOfWeight ε o u F → Continuous F := fun ⟨_, f⟩ ↦ by\n  choose a e using by simpa using (f · 1)\n  exact ((AnalyticOnNhd.continuousOn fun _ ↦ id).comp_continuous (by fun_prop) a).congr e"};

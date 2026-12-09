@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9734"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 216, "text": "lemma liftMod_mem_supportedOn (B : GL n S.chosenModulusSq.ResRing) : ↑(liftMod B) ∈ supportedOn n\n  (Set.range S.chosenPlace) := by grind [places_levelModulus_false, liftMod]"};

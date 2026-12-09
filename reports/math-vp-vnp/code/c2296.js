@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2296"] = {"file": "Nc/RunGood.lean", "line": 70, "text": "/-- The channels whose places start at 0. -/\r\ndef Ch.start : Ch S (Fin n) → Bool\r\n  | .tp _ _ => true\r\n  | .inp j => j.1 = 0"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1995"] = {"file": "Nc/Grp/SumBase.lean", "line": 144, "text": "theorem forall_tapes {p : Option S → Prop} : (∀ i : Fin (nT S), p ((tapes S).get i)) ↔ ∀ s, p s := by\r\n  constructor\r\n  · intro h s\r\n    obtain ⟨i, rfl⟩ := (tapeEquiv S).surjective s\r\n    exact h i\r\n  · intro h i\r\n    exact h _"};

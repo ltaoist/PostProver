@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7812"] = {"file": "Lib/Weil/Unramified/HeckeGL.lean", "line": 195, "text": "lemma heckeGL_zero : heckeGL π 0 v = v := by simp [filter_eq', heckeGL_eq_sum hv,\n  hv ⟨_, mem_intGL_iff_det.2\n  ((transposeGL_mem_basicDoubleCoset.2 (basicCosetRep_spec ⊥).1).imp_right (by simp))⟩]"};

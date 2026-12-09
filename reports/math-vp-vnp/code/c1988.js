@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1988"] = {"file": "Nc/Grp/SumBase.lean", "line": 108, "text": "/-- The words of a base party, with their tapes. -/\r\nabbrev Segs (S Γ : Type) [Fintype Γ] [DecidableEq Γ] (m T : ℕ) := Option S → Fin m → Wt Γ T"};

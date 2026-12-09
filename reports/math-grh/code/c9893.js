@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9893"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 208, "text": "/-- The character μ_j⁰ = μ♭(υ^{−h}χ)^j of U(1)(𝔸), with μ♭ = `Data.muFlat`, χ = `Data.χ`, υ\nthe restricted splitting character and h the gap. -/\ndef μ₀ := D.muFlat * (WeilData.upsilonU1 ^ (-D.h : ℤ) * D.χ) ^ j"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c252"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 67, "text": "@[simp low] lemma Gf.mem_trivialOn : g ∈ trivialOn n S ↔ ∀ w ∈ S, g.atPlace w = 1 := by simp"};

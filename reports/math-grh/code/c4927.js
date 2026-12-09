@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4927"] = {"file": "Lib/LocalGL/Shintani/LabelCharacters.lean", "line": 26, "text": "/-- The number of x in the kernel of π with xtx⁻¹ = s, as a complex number. -/\nnoncomputable def conjCount s t := ∑ x, ite (π x = 1 ∧ x * t * x⁻¹ = s) (1 : ℂ) 0"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1279"] = {"file": "Nc/FinDom.lean", "line": 20, "text": "/-- The bits of a function: one for every point and value. -/\r\ndef hot (g : ∀ d, E d) (p : Σ d, E d) : Bool := decide (g p.1 = p.2)"};

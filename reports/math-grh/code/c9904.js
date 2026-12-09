@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9904"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 251, "text": "/-- The natural number ⌊m/2⌋ − 1 (truncated at zero), where m is the number of lifts. -/\ndef ϱ := D.m / 2 - 1"};

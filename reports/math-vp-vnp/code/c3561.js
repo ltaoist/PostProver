@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3561"] = {"file": "Nc/Uni/Rules.lean", "line": 30, "text": "theorem mem_pre {supp : Finset (List Bool)} {p : List Bool} : p ∈ pre supp ↔ ∃ q ∈ supp, p <+: q := by\r\n  simp [pre]"};

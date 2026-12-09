@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5511"] = {"file": "Lib/PadicHodge/PeriodRings/AmaxStructure.lean", "line": 145, "text": "/-- The period ring B^+ = A[1/p], where A is `Amax`. -/\ndef BPlus := Away (p : Amax) deriving CommRing, Algebra Ainf, Algebra ℤ_"};

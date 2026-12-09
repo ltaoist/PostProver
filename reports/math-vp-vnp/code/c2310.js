@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2310"] = {"file": "Nc/RunMn.lean", "line": 35, "text": "theorem code1_lt {u : List Γ} {p : Fin N} {y : Option Γ} (h : code1 N u (p, y) = true) : p.1 ≤ u.length := by\r\n  have := (List.getElem?_eq_some_iff.1 (code1_le h)).1\r\n  simp at this\r\n  omega"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3378"] = {"file": "Nc/Uni/Bounds.lean", "line": 34, "text": "/-- The number of steps. -/\r\ndef stepsU (supp : Finset (List Bool)) (τ s : ℕ) : ℕ := 3 * s + (40 + 2 * Lm supp) * τ + 10"};

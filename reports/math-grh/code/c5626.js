@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5626"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 111, "text": "lemma theta_surjective : Surjective theta := fontaineTheta_surjective_of_isAIC"};

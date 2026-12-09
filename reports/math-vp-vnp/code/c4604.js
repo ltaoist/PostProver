@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4604"] = {"file": "Solution.lean", "line": 50, "text": "/-- The special case in the main text of the paper: the real numbers and the permanent (Theorem thm:main). -/\r\ntheorem permanent_over_real : ∃ c : ℝ, 0 < c ∧ ∃ m₀ : ℕ, ∀ m ≥ m₀, ∀ s : ℕ,\r\n    Computes (perm ℝ m) s → Beyond c m s :=\r\n  Paper.thm_main"};

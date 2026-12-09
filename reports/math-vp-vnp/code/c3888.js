@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3888"] = {"file": "Ov/Core/Wire.lean", "line": 47, "text": "/-- Distances are not negative. -/\r\ntheorem e_nonneg (p q : I) : 0 ≤ F.e p q := (Paper.lem_exponents_unit_interval F p q).1"};

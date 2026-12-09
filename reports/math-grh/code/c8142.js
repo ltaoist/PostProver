@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8142"] = {"file": "New/Data/Different.lean", "line": 125, "text": "/-- The isomorphism v ↦ σ_v from the group of infinite places of E to Gal(E/K): the place named\nby a goes to the automorphism ζ ↦ ζ^a. -/\ndef galOfPlace : P.Φ s ≃* Gal(P.E s/P.K) := Equiv.mulEquiv _"};

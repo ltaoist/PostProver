@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4531"] = {"file": "Paper/Toolkit.lean", "line": 338, "text": "/-- **Paper: Lemma lem:toolkit (e).** \"Finite L² products of copies of Y are CAT(0).\" -/\r\ntheorem lem_toolkit_e (ι : Type) [Fintype ι] : CN (PiLp 2 fun _ : ι => Y) := lem_toolkit_e_general"};

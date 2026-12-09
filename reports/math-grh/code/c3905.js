@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3905"] = {"file": "Lib/General/Combinatorics/Average.lean", "line": 110, "text": "lemma finMean_conj : finMean (conj <| f ·) = conj (finMean f) := by simp"};

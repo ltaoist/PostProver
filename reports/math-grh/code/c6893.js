@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6893"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 105, "text": "def modelEval : Model H →L[ℂ] ℂ := mkContinuous (by use! (· x) <;> simp) 1 (by simp [coe])"};

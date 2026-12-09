@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1688"] = {"file": "Nc/Grp/Facts.lean", "line": 36, "text": "theorem snd_segsL (sep : List Bool) (items : List Item) (accs : List (List Bool)) :\r\n    (segsL A sep items accs).map Prod.snd = (segsL B' sep items accs).map Prod.snd := by\r\n  refine snd_foldL (fun it s => ?_) items accs\r\n  simp [segOne]"};

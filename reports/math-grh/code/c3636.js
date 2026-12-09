@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3636"] = {"file": "Lib/General/Algebra/AdicRingHomExt.lean", "line": 112, "text": "lemma smodEq_span_pow_iff_dvd : x ≡ y [SMOD (span {π} ^ n • ⊤ : Ideal R)] ↔ π ^ n ∣ x - y := by\n  simp [SModEq.sub_mem, span_singleton_pow, mem_span_singleton]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9680"] = {"file": "New/Rows/SemiInvariantNorm.lean", "line": 9, "text": "/-- F is the polynomial of some coordinate vector ξ of weight κ, and, if p holds, ξ has squared\nnorm at most b. -/\ndef HasWeightNormLe (p : Prop) κ F b := ∃ ξ, toPoly (Φ := Φ) n κ ξ = F ∧ (p → weylNormSq ξ ≤ b)"};

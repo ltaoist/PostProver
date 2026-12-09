@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7230"] = {"file": "Lib/Weil/DualPair/PairSumNegation.lean", "line": 182, "text": "lemma homSigns_sum_target (hs : s ∘ e = s₁ ⊕ᵥ s₂ := by exact signs_comp_refl) :\n  homSigns s' s ∘ (sumProdDistrib ..).symm.trans\n  (e.prodCongr (.refl _)) = homSigns s' s₁ ⊕ᵥ homSigns s' s₂ := by aesop"};

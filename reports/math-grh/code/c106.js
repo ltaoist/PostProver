@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c106"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 27, "text": "/-- E is a CM number field equipped with a CM type: for each infinite place w of E, a chosen\ncomplex embedding of E that induces w. -/\nclass CMType (E : Type*) [Field E] extends NumberField E, IsCMField E, PlaceEmbedding E"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3690"] = {"file": "Lib/General/Algebra/FittingDuality.lean", "line": 37, "text": "/-- For a finitely supported f from Γ to n × n matrices over O, the O-linear map c ↦ Σ_γ\nf(γ)c(γ) from functions Γ → B^n to B^n. -/\n@[simp] def relEval := bilinearCombination (Matrix n n O) O (α := Γ) (M := n → B).flip"};

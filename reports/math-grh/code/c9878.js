@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9878"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 124, "text": "/-- The entry i (from 0) of the row parameter at v: k/2 − 1 − i for i < k − 1, and\n−w⁻_{i+2−k}(v) otherwise, where w⁻_j = `Data.w` j − h₂. -/\ndef rowParameter v i := ite (i + 1 < D.k) (D.k / 2 - 1 - i : ℤ) (D.h₂ - D.w (i + 2 - D.k) v)"};

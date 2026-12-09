@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4759"] = {"file": "Lib/General/Topology/LocalDefs.lean", "line": 63, "text": "/-- `χ⁻¹` on the units of `O`, zero elsewhere. -/\nnoncomputable def invOnUnits x := ite (IsIntegralUnit x) (χ x)⁻¹ 0"};

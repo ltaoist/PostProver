@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c109"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 37, "text": "/-- The ring ℂ^f × 𝔸_f, one copy of ℂ for each infinite place of E times the finite adeles: the\nadele ring of E when E is totally complex. -/\nabbrev 𝔸 (E : Type*) [Field E] [NumberField E] := (InfinitePlace E → ℂ) × 𝔸f E"};

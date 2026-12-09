@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2017"] = {"file": "Lib/Cohomology/Etale/Defs.lean", "line": 188, "text": "/-- ∑ m_i h_i = 0 for every family h_i in an abelian group depending only on v_i; equivalently,\nthe integers m_i sum to zero on every fibre of v. -/\ndef Cancels (m : I → ℤ) (v : I → V) := ∑ i, m i • of (v i) = 0"};

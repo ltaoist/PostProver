@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2478"] = {"file": "Nc/Tape/Hat.lean", "line": 54, "text": "theorem mem_fib {v : Z → List Γ} {o : List (Z × Γ)} : o ∈ fib v ↔ proj o = v := by\r\n  simp [fib]"};

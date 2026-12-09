@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4819"] = {"file": "Lib/LocalGL/Green/InductionMean.lean", "line": 18, "text": "lemma Hall.rankInner_eq_classInner_simClassOf : rankInner (finrank k V) F H =\n  @classInner (End k V)ˣ (F <| simClassOf ·.1) (H <| simClassOf ·.1) :=\n  finMean_equiv (congrLinearEquiv _).1 (by congr! <;> exact (Quot.sound ⟨_, rfl⟩).symm)"};

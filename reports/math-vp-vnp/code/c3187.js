@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3187"] = {"file": "Nc/Tower/Inst.lean", "line": 26, "text": "theorem Gam_le (j : ℕ) : Gam h n j ≤ Gam h n (j + 1) := (exists_chain h n).choose_spec.2.1 j"};

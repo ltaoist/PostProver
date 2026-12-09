@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3702"] = {"file": "Lib/General/Algebra/FittingDuality.lean", "line": 81, "text": "lemma nsmul_quot_eq_zero {ℓ M : ℕ} (h : a ∣ ℓ ^ M := by rfl) : ∀ x : QuotSpan a, ℓ ^ M • x = 0 :=\n  mod_cast smul_quot_eq_zero_of_dvd h"};

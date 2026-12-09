@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c166"] = {"file": "NS1/Comp.lean", "line": 453, "text": "theorem lett (h : Gives θ F x o c) (h' : Gives θ G o o' d) : Gives θ (NS1.lett F G) x o' (c + d + 2) :=\r\n  app (p := G.code) h (by rw [Fm.ofTree_code]; exact h')"};

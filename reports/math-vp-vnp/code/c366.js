@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c366"] = {"file": "NS1/Machine.lean", "line": 46, "text": "/-- The length of a tree as a list. -/\r\ndef len : Tree → ℕ\r\n  | nil => 0\r\n  | cons _ b => b.len + 1"};

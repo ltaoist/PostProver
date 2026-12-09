@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5411"] = {"file": "Lib/PadicHodge/Crystalline/PairingDefs.lean", "line": 43, "text": "lemma InClass.dual : InClass F (K ·⁻¹) (U · |>.image (-· - 1)) Y.tateDual :=\n  (h.1.of_pairing (by simp) 1 1 (by simp)).imp_right (by grind [InClass, jump_tateDual, isPotCrys,\n  inv, inv_inv])"};

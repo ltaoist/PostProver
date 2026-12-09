@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9824"] = {"file": "New/Seesaw/GradingsOfY.lean", "line": 28, "text": "/-- The subgroup of the lattice stabiliser K₀ for Y_j of elements reducing to 1 at every chosen\nplace, those over g and those of the twist ϑ. -/\nabbrev Data.levelY := levelOf (n := D.Y j) (D.levelPlaces ϑ).placeAt ⊥"};

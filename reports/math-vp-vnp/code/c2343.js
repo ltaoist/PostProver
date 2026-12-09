@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2343"] = {"file": "Nc/RunSum.lean", "line": 59, "text": "/-- The bit \"tape `s` holds `x` at place `p`\". -/\r\ndef vCt (s : S) (p : Fin M) (x : Option Γ) : RV Γ S Q n t M N := .inr ⟨.inr (.inr (.inr (s, p))), x⟩"};

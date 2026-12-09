@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4354"] = {"file": "Lib/General/LinearAlgebra/ColumnLattices.lean", "line": 108, "text": "/-- The automorphism g ↦ (gᵀ)⁻¹ of the group GL_n(R). -/\nnoncomputable def invTransposeGL :=\n  (⟨.mk (transposeGL ·⁻¹) (transposeGL ·⁻¹), by simp [← val_inj]⟩ : GL n R ≃* _)"};

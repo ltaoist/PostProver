@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c250"] = {"file": "NS1/EvalThm.lean", "line": 20, "text": "theorem Run.seq_assoc (r s t : Run A) : (r.seq s).seq t = r.seq (s.seq t) := by\r\n  simp [Run.seq, add_assoc, mul_assoc, List.append_assoc]"};

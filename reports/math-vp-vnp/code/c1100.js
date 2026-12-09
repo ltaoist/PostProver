@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1100"] = {"file": "Nc/Dl/Run.lean", "line": 167, "text": "/-- Names of phase 3. -/\r\ndef own3 : NmT S M U0 U1 pS → Option (Fin (K + K) × Fin (K + K))\r\n  | .kR a b => some (a, b)\r\n  | .kC a b => some (a, b)\r\n  | .dn a b => some (a, b)\r\n  | .dg a => some (a, a)\r\n  | _ => none"};

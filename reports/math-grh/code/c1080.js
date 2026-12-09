@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1080"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 177, "text": "/-- The lattice Λ of a CM datum regarded as an 𝒪_K-submodule of ℂ. -/\ndef CMLattice.latticeModule [PrimeSevenModEight d] (C : CMLattice d) :\n  Submodule (𝓞 (QuadField d)) ℂ := ⟨C.Λ.1, (@C.5 _ _ ⟨·, rfl⟩)⟩"};

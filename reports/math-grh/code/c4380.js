@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4380"] = {"file": "Lib/General/LinearAlgebra/ExpSurjective.lean", "line": 23, "text": "lemma weightMinors_transpose : weightMinors w xᵀ = weightMinors w x := by simp [weightMinors]"};

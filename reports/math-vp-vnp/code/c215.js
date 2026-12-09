@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c215"] = {"file": "NS1/Deal.lean", "line": 47, "text": "/-- Assign; `o` gives the list, `w` the trie. -/\r\ndef assignF (o w : Fm) : Fm := foldF (setF (.hd (.hd .id)) (.tl (.hd .id)) (.tl .id)) w o"};

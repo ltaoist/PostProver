@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c184"] = {"file": "NS1/DSteps.lean", "line": 25, "text": "theorem gets_tset (W : Tree) (p : List Bool) (v : Tree) : gets (tset p v W) = Function.update (gets W) p v :=\r\n  funext ((show RepW W (gets W) from fun _ => rfl).set p v)"};

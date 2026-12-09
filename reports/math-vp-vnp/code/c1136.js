@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1136"] = {"file": "Nc/Dl/Run2.lean", "line": 158, "text": "/-- Options for a content. -/\r\ndef optsB (ub : ℕ) (c : Bool) : List (UW ub) := if c then (allBits ub).map (wOf ub) else [none]"};

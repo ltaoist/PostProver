@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4183"] = {"file": "Lib/General/Groups/RatModInt.lean", "line": 18, "text": "lemma QZ.addOrderOf_mk_inv : 0 < n → addOrderOf (mk n⁻¹) = n :=\n  one_div (n : ℚ) ▸ addOrderOf_period_div"};

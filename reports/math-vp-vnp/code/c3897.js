@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3897"] = {"file": "Ov/Duality/Abstract.lean", "line": 41, "text": "/-- The inequality p(tx) ≤ c·p(ty) for all t. -/\r\ndef Keeps (p : M → ℝ) (x y : M) (c : ℝ) : Prop := ∀ t, p (t * x) ≤ c * p (t * y)"};

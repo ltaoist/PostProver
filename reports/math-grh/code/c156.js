@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c156"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 229, "text": "/-- The hypothesis on a CM field E, called stably unramified, that E contains a primitive root\nof unity of order 5040 = 7!. -/\nclass StablyUnram [IsCMField E] where exists_primitive_root : ∃ ζ : E, IsPrimitiveRoot ζ 5040"};

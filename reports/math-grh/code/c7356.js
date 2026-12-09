@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7356"] = {"file": "Lib/Weil/Fock/MixedFockModel.lean", "line": 25, "text": "lemma weightedNorm_zero : weightedNorm 0 v = ‖v‖ₑ := by simpa [weightedNorm] using!\n  v.2.1.enorm_toL1.symm"};

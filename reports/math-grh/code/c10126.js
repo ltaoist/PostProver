@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10126"] = {"file": "New/Selmer/DeterminantBound.lean", "line": 77, "text": "/-- The local loss at l: 10⁶(m/k)(b₁·v_l(g) + lam), with lam = `lambdaLoss` at h₂, b₁ and l. -/\ndef loss (l : ℕ) :\n  NNReal := 10 ^ 6 * (D.m / D.k * (D.b₁ * padicValNat l D.gProd + lambdaLoss D.h₂ D.b₁ l))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4080"] = {"file": "Lib/General/Geometry/ProjectiveSpace.lean", "line": 296, "text": "/-- For s: X → S, some linear system on X with finitely many coordinates satisfies\n`LineBundle.IsProjEmbedding` for s. -/\n@[mk_iff] class inductive HasProjEmbedding (s) : Prop\n  | mk {I P} [Finite I] (h : @IsProjEmbedding X S I P s)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2907"] = {"file": "Nc/Tow/Net.lean", "line": 308, "text": "/-- Slots by their moves. -/\r\nabbrev ZM := Σ mv : Mv T R ch FL, (kindM R ch FL mv).Sl"};

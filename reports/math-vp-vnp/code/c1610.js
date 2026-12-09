@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1610"] = {"file": "Nc/G/PlayThm.lean", "line": 47, "text": "theorem init_mem_seenAt {x : ℕ} {a b : Fin A} {k : Fin U0} :\r\n    (Uid.init a b k : Uid A U0 M.N U1) ∈ seenAt n o x ↔ k.1 < (n a b).1 := by\r\n  rw [mem_seenAt, init_mem_seen0]\r\n  refine or_iff_left ?_\r\n  rintro ⟨x', -, h⟩\r\n  exact init_not_mem_newUnits h"};

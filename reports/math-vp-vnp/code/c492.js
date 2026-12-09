@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c492"] = {"file": "NS1/Scale.lean", "line": 45, "text": "theorem pow_le_pow {u a b : ℕ} (hu : 1 ≤ u) (h : a ≤ b) : u ^ a ≤ u ^ b := Nat.pow_le_pow_right hu h"};

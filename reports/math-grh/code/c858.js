@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c858"] = {"file": "Lib/Adelic/Unitary/SpaceGram.lean", "line": 21, "text": "@[simp] lemma isUnit_stdForm : IsUnit (stdForm E s) := .of_mul_eq_one _ stdForm_mul_self"};

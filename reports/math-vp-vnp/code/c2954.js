@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2954"] = {"file": "Nc/Tow/Path.lean", "line": 121, "text": "/-- The chamber after `s` steps. -/\r\ndef pn (c c' γ : T.X 0) (s : ℕ) : T.X 0 := Tower.nodeAt c (R.path c c' γ) s"};

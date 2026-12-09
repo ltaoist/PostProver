@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5594"] = {"file": "Lib/PadicHodge/PeriodRings/CpIntegers.lean", "line": 79, "text": "/-- The valuation ring of ℚ̄_p. -/\nnoncomputable abbrev intQpBar (p : ℕ) [Fact p.Prime] := (PadicAlgCl.valued p).v.valuationSubring"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8188"] = {"file": "New/Data/Different.lean", "line": 364, "text": "lemma infinitePlace_apply_varpi (v : P.Φ s) : v (P.ϖ s).val = v (P.relDifferentGen s) * √P.d :=\n  mk_Φ v ▸ by simp [ϖ, -sqrtNegDInE, -mk_Φ, by\n  simpa using congr(√‖Φ v $(exists_unit_mul_relDifferentGen_real.choose_spec.1).val‖)]"};

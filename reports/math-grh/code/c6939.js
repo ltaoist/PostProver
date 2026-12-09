@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6939"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 55, "text": "lemma vacuumFn_eq_prod : vacuumFn x = ∏ i, vacuumFn fun _ : Unit ↦ x i := by\n  simp [vacuumFn, Finset.prod_ite_zero, ← exp_sum]\n  congr; erw [← map_prod (coeHom.comp (ψf E).toMonoidHom)]; rfl'"};

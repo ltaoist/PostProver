@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2954"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 157, "text": "/-- The condition on signs ε, integer vector w and natural number γ that w_i + γ ≤ w_j whenever\nε_i = +1 and ε_j = −1. -/\ndef HasHolGap (ε : n → ℤˣ) (w : n → ℤ) (γ : ℕ) := ∀ i j, ε i = 1 → ε j = -1 → w i + γ ≤ w j"};

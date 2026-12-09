@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1008"] = {"file": "Nc/Dl/Cut.lean", "line": 19, "text": "/-- The brackets of a tree, as letters. -/\r\ndef wordG {Γ : Type} (b0 b1 : Γ) : Tree → List Γ\r\n  | .nil => [b0]\r\n  | .cons a b => b1 :: (wordG b0 b1 a ++ wordG b0 b1 b)"};

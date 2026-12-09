@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4189"] = {"file": "Lib/General/Groups/RatModInt.lean", "line": 43, "text": "lemma QZ.ofZMod_apply b : ofZMod n b = mk (b.val / n) := congr(mk $(by aesop))"};

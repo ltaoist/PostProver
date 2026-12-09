@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2032"] = {"file": "Nc/Grp/SumSim.lean", "line": 155, "text": "/-- What a run writes and reads on a tape. -/\r\ndef wr (w : List (Letter S Unit Γ)) : Option S → List Γ\r\n  | none => []\r\n  | some s => emit w (.tp s false)"};

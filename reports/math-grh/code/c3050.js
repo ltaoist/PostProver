@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3050"] = {"file": "Lib/DiscreteSeries/Haar/UnitaryNorm.lean", "line": 22, "text": "lemma IsHermInvolution.det_ne_zero (J : Matrix n n ℂ) [IsHermInvolution J] : J.det ≠ 0 :=\n  Matrix.det_ne_zero_of_left_inverse mul_self"};

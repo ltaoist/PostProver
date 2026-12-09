@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2417"] = {"file": "Nc/Sort/Radix.lean", "line": 30, "text": "/-- The list after the first j passes. -/\r\ndef srt (bs : List B) (l : List (Rc n B)) : ℕ → List (Rc n B)\r\n  | 0 => l\r\n  | j + 1 => if h : j < n then pass bs ⟨j, h⟩ (srt bs l j) else srt bs l j"};

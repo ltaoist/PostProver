@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c452"] = {"file": "Lib/Adelic/CuspForms/LevelForms.lean", "line": 204, "text": "/-- The squared covolume of the family y at σ: the absolute value of the determinant of the\nmatrix of products ⟨y_i, y_l⟩_σ of the σ-conjugated values. -/\ndef covolumeSq σ := ‖(pairingMatrix y fun _ ↦ σ).det‖"};

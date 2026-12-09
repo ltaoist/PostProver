@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2925"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 35, "text": "/-- For an index set of size n and a natural number A, the real number 500n³+A. -/\nabbrev gapThreshold n [Fintype n] (A : ℕ) : ℝ := 500 * card n ^ 3 + A"};

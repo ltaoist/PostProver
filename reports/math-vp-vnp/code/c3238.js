@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3238"] = {"file": "Nc/Tower/Inst.lean", "line": 285, "text": "theorem idx_sh (i : Fin h) (l : Fin (h - 1)) : idx i (sh i l) (sh_ne i l) = l :=\r\n  sh_injective i (sh_idx i _ _)"};

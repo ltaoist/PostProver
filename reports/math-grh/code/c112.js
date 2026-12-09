@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c112"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 56, "text": "/-- The ring of integers of the completion E_w of E at the finite place w. -/\nabbrev LocInt := w.adicCompletionIntegers E"};

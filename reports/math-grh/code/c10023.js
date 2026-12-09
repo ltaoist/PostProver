@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10023"] = {"file": "New/Seesaw/PairTensorData.lean", "line": 90, "text": "/-- The order of the general linear group over the residue ring of `Data.triangleModulus`, of the\nrank of the space at node (0, n) of grid z. -/\nabbrev triangleOrder z ϑ n := Fintype.card (GL (D.GridIndex z 0 n) (D.triangleModulus z ϑ).ResRing)"};

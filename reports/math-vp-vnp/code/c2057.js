@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2057"] = {"file": "Nc/Grp/Trans.lean", "line": 171, "text": "/-- A state as a tree. -/\r\ndef encS (s : TSt nC nI nO Λ) : Tree :=\r\n  .cons (num s.1) (.cons (listT (List.ofFn fun i => ofBits (s.2.1 i)))\r\n    (listT (List.ofFn fun j => listT ((s.2.2 j).map eL))))"};

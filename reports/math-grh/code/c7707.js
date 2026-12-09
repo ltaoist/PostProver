@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7707"] = {"file": "Lib/Weil/Periods/DegreeAndUnipotent.lean", "line": 20, "text": "/-- The Gram matrix of X plus a string of length s: identity on X; string vectors a, b with a +\nb = s − 1 pair to 1, or to −N if a = b. -/\ndef gradedGram (N : R) := gradedBlocks e e 1 (of fun a b ↦ ite (a = b.rev) (ite (a = b) (-N) 1) 0)"};

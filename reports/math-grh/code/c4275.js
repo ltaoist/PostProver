@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4275"] = {"file": "Lib/General/Groups/VirtualCharacters.lean", "line": 73, "text": "lemma comp_mem_virtualChars [Finite H] (p : H →* G) : f ∘ p ∈ virtualChars S H :=\n  mapsTo_span (f := funLeft ..) (fun _ ↦ (·.comp p)) v"};

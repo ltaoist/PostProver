@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10134"] = {"file": "New/Selmer/FitTwists.lean", "line": 33, "text": "/-- The operator by which e₀, in the group algebra of ∏_{w ∈ M} GL_r(k_w), acts on forms on V\nthrough the representation `AuxPair.formAction`. -/\nnoncomputable abbrev AuxPair.groupAlgAction := O.formAction.asAlgebraHom e₀"};

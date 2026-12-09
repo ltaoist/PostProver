@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2193"] = {"file": "Nc/Price/Basic.lean", "line": 73, "text": "/-- A function w on pairs of a set Y is a price if all its pull-backs to finite sets are. -/\r\ndef IsPrice {Y : Type*} (w : Y → Y → ℝ) : Prop :=\r\n  ∀ (n : ℕ) (f : Fin n → Y), (fun i j => w (f i) (f j)) ∈ Prices K (Fin n)"};

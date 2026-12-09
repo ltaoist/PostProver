@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6965"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 182, "text": "/-- The Weil operators intertwine the Heisenberg operators: ω(g)ϱ(x)f = ϱ(gx)ω(g)f for g in G, x\nan adelic vector and f in 𝒮(V). -/\nlemma ω_ϱ : V.ω g (V.ϱ x f) = V.ϱ (g.mat *ᵥ x) (V.ω g f) := weilRep_heisOp .."};

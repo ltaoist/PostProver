@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1247"] = {"file": "Lib/ClassField/GaloisCohomology/SylowReduction.lean", "line": 79, "text": "lemma index_smul_eq_sum_const m : U.index • m = M.sum U fun _ ↦\n  m := by simp [sum, card_eq_nat_card]; rfl"};

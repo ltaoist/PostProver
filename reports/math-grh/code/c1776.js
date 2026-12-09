@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1776"] = {"file": "Lib/ClassField/Places/ProfiniteGalois.lean", "line": 109, "text": "lemma fixedFieldOf_fixingSubgroup L : fixedFieldOf (fixingSubgroup Γ (SetLike.coe L)) = L :=\n  .trans (by\n  ext; simp [(toAlgAut_surjective Γ).forall, mem_fixingSubgroup_iff]) (fixedField_fixingSubgroup L)"};

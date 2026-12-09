@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1413"] = {"file": "Nc/Flag/Para.lean", "line": 36, "text": "/-- The squared distance n_a(M) from `a` to `a + M`. -/\r\ndef nn (w : Mt m → Mt m → ℝ) (a M : Mt m) : ℝ := w a (a + M) ^ 2"};

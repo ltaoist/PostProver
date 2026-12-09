@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1588"] = {"file": "Lib/ClassField/Places/AdeleNorm.lean", "line": 131, "text": "lemma adeleNorm_finAdeleIncl : ∀ a, adeleNorm K' L (finAdeleIncl K' L a) = a ^ finrank K' L :=\n  denseRange_algebraMap_finAdele.eq"};

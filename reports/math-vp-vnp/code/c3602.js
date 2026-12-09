@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3602"] = {"file": "Nc/Uni/SpecU.lean", "line": 88, "text": "/-- Lists of records. -/\r\ndef encW (l : List (Bool × List (Option (Bl K)))) : List (Sy M K) := l.flatMap fun r => rw' r.1 r.2"};

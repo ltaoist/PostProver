@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c678"] = {"file": "Nc/CaseI/Hub.lean", "line": 44, "text": "/-- The sign of a node. -/\r\nnoncomputable def sideSign (A : Finset (Fin k)) (a : Fin k) : ℝ := if a ∈ A then 1 else -1"};

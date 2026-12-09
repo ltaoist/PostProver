@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1156"] = {"file": "Lib/CM/Sigma/SigmaFunction.lean", "line": 161, "text": "@[simp] lemma sigma_apply_zero : L.σ 0 = 0 := by grind [@sigma_neg L 0]"};

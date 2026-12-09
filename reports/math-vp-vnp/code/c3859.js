@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3859"] = {"file": "Ov/Core/Tensor.lean", "line": 83, "text": "/-- The unit tensor ⟨r⟩_J of size r on J. -/\r\ndef unit (K : Type) [Field K] (J : Type) [Fintype J] [DecidableEq J] (r : ℕ) : Ten K J where\r\n  ι := fun _ => Fin r\r\n  val := fun x => if ∀ i j, x i = x j then 1 else 0"};

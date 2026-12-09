@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7008"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 83, "text": "@[simp] lemma projOn_integrated : V.projOn S (V.integrated v f) =\n  V.integrated v (V.projOn S f) := by apply map_integrated; bound"};

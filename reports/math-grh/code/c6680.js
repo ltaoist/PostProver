@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6680"] = {"file": "Lib/SiegelWeil/RallisInner/SharpData.lean", "line": 472, "text": "/-- The sign −1 if w precedes w̄ in a fixed well-ordering, else 1: so 1 if w = w̄, and one of\neach sign on a split pair. -/\ndef realZetaCoeff (w : FinPlace E) : ℂ := ite (WellOrderingRel w (star w)) (-1) 1"};

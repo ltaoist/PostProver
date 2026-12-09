@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1502"] = {"file": "Nc/Flag/Window.lean", "line": 119, "text": "theorem wh_x {j : ℕ} (hj : j < h - 1) : wh h j 2 (x 2 ⟨0, by omega⟩) = x h ⟨j, hj⟩ := by\r\n  rw [wh_eq (by omega), win_x]\r\n  rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7333"] = {"file": "Lib/Weil/Fock/FockTensor.lean", "line": 140, "text": "@[simp] lemma transport_apply v x : transport hβ hφ v x = σ (v (φ x)) := rfl"};

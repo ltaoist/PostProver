@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c424"] = {"file": "NS1/Main.lean", "line": 127, "text": "theorem lt_two_pow_lg (n : ℕ) : n < 2 ^ lg n := Nat.lt_pow_succ_log_self (by norm_num) n"};

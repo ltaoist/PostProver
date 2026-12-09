@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3687"] = {"file": "Nc/Uni/Trace.lean", "line": 36, "text": "theorem unb_proj (L : ℕ) {q : ℕ} (a : Fin q → ℕ) (j : Fin q) : (unb L a).map (fun v => v j) = bin L (a j) := by\r\n  refine List.ext_getElem (by simp [length_unb, length_bin]) fun i h1 h2 => ?_\r\n  simp [unb]"};

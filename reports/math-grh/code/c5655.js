@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5655"] = {"file": "Lib/PadicHodge/TateSen/DeRhamFiltration.lean", "line": 23, "text": "lemma prime_tPeriod : Prime tPeriod := associated_xi_tPeriod.prime prime_xi"};

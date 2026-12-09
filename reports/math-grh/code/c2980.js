@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2980"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean", "line": 61, "text": "lemma eq_unitaryLiePart_add_I_smul X : X =\n  unitaryLiePart ε X + I • unitaryLiePart ε (-I • X) := by ext; simp [unitaryLiePart]; grind [I_sq]"};

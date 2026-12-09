@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5489"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 144, "text": "@[local simp] lemma FrobGal.smul_def (x : A) : (Multiplicative.ofAdd n, g) • x =\n  frobEnd^[n] (g • x) := by erw [smul_iterate_apply, smul_smul]; congr <;> simp"};

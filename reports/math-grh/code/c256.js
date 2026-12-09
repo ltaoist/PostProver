@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c256"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 80, "text": "lemma Gf.supportedOn_compl : supportedOn n S.conjClosureᶜ = trivialOn n S := by grind +extAll"};

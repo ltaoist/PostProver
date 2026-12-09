@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4088"] = {"file": "Lib/General/Geometry/ReducedClosure.lean", "line": 16, "text": "/-- The morphism t: Y → X lands in the open U, that is, t⁻¹U is all of Y. -/\ndef LandsIn (t : Y ⟶ X) (U : X.Opens) := ⊤ ≤ t ⁻¹ᵁ U"};

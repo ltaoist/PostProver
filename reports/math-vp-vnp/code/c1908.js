@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1908"] = {"file": "Nc/Grp/Seg.lean", "line": 77, "text": "/-- Take a letter. -/\r\ndef segTake : Fm := .cons (.hd .id) (.cons sgF (.cons (.quote one) (.cons (appF (.hd sgRest) sgCur)\r\n  (.cons sgFs (.cons sgAs (.cons (.tl sgRest) sgOut))))))"};

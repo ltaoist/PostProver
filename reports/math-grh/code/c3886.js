@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3886"] = {"file": "Lib/General/Analysis/ZpowSum.lean", "line": 41, "text": "lemma abs_discr_eq_rootDiscr_pow : (|discr K| : ℝ) = (rootDiscr K ^ numInfPlaces K) ^ 2 := by\n  simp [← pow_mul', finrank_eq_two_mul_card_infinitePlace, rootDiscr,\n    Real.rpow_inv_natCast_pow, -Nat.cast_mul]"};

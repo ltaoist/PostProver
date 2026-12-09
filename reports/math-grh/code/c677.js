@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c677"] = {"file": "Lib/Adelic/Reduction/MinkowskiSecond.lean", "line": 87, "text": "/-- F on G has rapid decay: |F(g)|·ht(g)^B is bounded on G for every natural number B. -/\ndef Space.IsRapid := ∀ B, ∃ C, ∀ g, ‖F g‖ * V.height g ^ B ≤ C"};

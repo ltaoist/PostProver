@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c972"] = {"file": "Nc/Dl/Bd1.lean", "line": 73, "text": "/-- Values at readable names are short. -/\r\ndef Short (Lc : ℕ) (σ : List Bool → Tree) : Prop := ∀ y : NmT S M U0 U1 pS, Rdb y → (σ (C.nm y)).len ≤ Lc"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2985"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean", "line": 95, "text": "lemma hasDerivAt_rightDeriv_expU f g Y t : let γ (t : ℝ) := g * expU (t • Y)\n  HasDerivAt (f.1 <| γ ·) ((rightDeriv ε E Y f).1 (γ t)) t :=\n  hasDerivAt_curve f (hasDerivAt_expU ..)"};

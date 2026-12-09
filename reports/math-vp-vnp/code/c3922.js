@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3922"] = {"file": "Ov/Duality/Minimal.lean", "line": 69, "text": "theorem cls_kpow (t : Ten K I) (n : ℕ) : cls (Ten.kpow t n) = cls t ^ n := by\r\n  induction n with\r\n  | zero => rw [pow_zero, ← cls_one]; exact cls_eq.2 (Ten.Equi.kpow_zero t)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7192"] = {"file": "Lib/Weil/DualPair/PairSplitting.lean", "line": 233, "text": "lemma zeroTerm_homSource_congr {D' : V.Splitting _ q} (hk : D'.kᴴ * V.J * D.k = 0) (hi : D'.i =\n  D.i) :\n  (D'.homSource T).zeroTerm = (D.homSource T).zeroTerm := by apply zeroTerm_congr <;> simp [*]"};

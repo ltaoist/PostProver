@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c31"] = {"file": "Lib/Adelic/Adeles/AdeleIdempotent.lean", "line": 27, "text": "lemma v_inv (x : (𝔸f E)ˣ) : x⁻¹.1 w = (x.1 w)⁻¹ ∧ x.1 w ≠ 0 := by\n    simp [← evalAt_apply, x.isUnit.map _ |>.ne_zero]"};

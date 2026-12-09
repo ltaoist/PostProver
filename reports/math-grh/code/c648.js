@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c648"] = {"file": "Lib/Adelic/Reduction/Defs.lean", "line": 231, "text": "/-- The representation of G_f on forms of type e by right translation. -/\ndef formRep (V : Space E n s) (e : GInf E s → ℂ) : Representation ℂ (Gf E n) (V.Form e) :=\n  (finRightRep ..).subrepresentation _ fun _ _ ↦ (·.comp_mul_right _)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10192"] = {"file": "New/Selmer/LevelPlacesChosen.lean", "line": 51, "text": "lemma cycInv_eq_of_isFrob (x : FrobeniusDatum D.E) (h : ↑ℓ ∉ x.w.1) :\n  cycInv ℓ _ (PadicAlgCl ℓ) x.frob = x.w.q := by\n  simp_all [cycInv, ← map_inv, x.isFrob.cycChar_eq ℓ, x.isPlaceOver.valuation_natCast_eq_one_iff]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1063"] = {"file": "Nc/Dl/Num0.lean", "line": 16, "text": "/-- The numbers of one cut. `m` bounds all polylogarithmic factors and constants, `X` everything that depends on `K`\r\nonly (and on `U0`). -/\r\nstructure CutNums (v K τ s k T ℓ ub lh X Lc m c ιb bd ev mm : ℕ)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c271"] = {"file": "NS1/Guess.lean", "line": 84, "text": "theorem combVal_pw (c : R) (b : ℕ) : combVal c (pw b) = c ^ 2 ^ b := by\r\n  induction b generalizing c with\r\n  | zero => simp [pw, combVal]\r\n  | succ b ih => rw [pw_succ, combVal, ih, ← pow_mul, pow_succ' 2 b]"};

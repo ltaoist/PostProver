@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2967"] = {"file": "Nc/Tow/Plan.lean", "line": 38, "text": "/-- Alive units. -/\r\ndef AlU : Un R FL Pl U0 U1 → Prop\r\n  | .init a c k => Valid lhat (nn n) ∧ k.1 < (n a c).1\r\n  | .new ν k => k.1 < alv R ch FL lhat (nn n) (oo R FL Pl o) (eN R FL Pl ν)"};

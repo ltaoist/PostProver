@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c414"] = {"file": "NS1/Main.lean", "line": 38, "text": "theorem ht_map (f : R → R') (K : KT R) : (K.map f).ht = K.ht := by\r\n  induction K with\r\n  | none => rfl\r\n  | leaf c => rfl\r\n  | node l r ihl ihr => simp [map, ht, ihl, ihr]"};

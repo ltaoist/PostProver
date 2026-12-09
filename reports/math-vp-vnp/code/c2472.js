@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2472"] = {"file": "Nc/Tape/Hat.lean", "line": 24, "text": "/-- The words on the channels. -/\r\ndef proj (o : List (Z × Γ)) : Z → List Γ := fun z => (o.filter fun a => a.1 = z).map Prod.snd"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c168"] = {"file": "NS1/Comp.lean", "line": 460, "text": "theorem run {p y : Tree} {e : ℕ} (hF : Gives θ F x p c) (hG : Gives θ G x y d) (h : Gives θ (Fm.ofTree p) y o e) :\r\n    Gives θ (.run F G) x o (c + d + e + 1) := Does.run hF hG h"};

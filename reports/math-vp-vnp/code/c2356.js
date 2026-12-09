@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2356"] = {"file": "Nc/RunSum.lean", "line": 119, "text": "@[simp] theorem elim_vCt (s : S) (p : Fin M) (y : Option Γ) :\r\n    Sum.elim x (hot g) (vCt s p y) = decide (gCt g s p = y) := rfl"};

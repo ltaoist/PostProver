@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c509"] = {"file": "NS1/Step.lean", "line": 155, "text": "/-- Form the plain instance: `fp` gives the program, `g` guesses the budgets. -/\r\ndef ZE (fp g : Fm) : Fm := .cons (.quote WF.code) (.cons fp (.cons .id g))"};

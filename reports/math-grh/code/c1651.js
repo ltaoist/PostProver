@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1651"] = {"file": "Lib/ClassField/Places/DecompositionLocal.lean", "line": 63, "text": "lemma IsPadicAt.residueCard_eq (H : IsPadicAt v p A j) : _root_.residueCard (LocField v)\n  (intQpBar p) = v.q := by rw! [_root_.residueCard, H.2]; apply card_ResField"};

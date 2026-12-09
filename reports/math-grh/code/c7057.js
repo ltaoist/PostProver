@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7057"] = {"file": "Lib/Weil/Construction/ThetaFunctional.lean", "line": 192, "text": "/-- A bounded functional ℓ on 𝒮(V) is invariant under the rational Heisenberg operators:\nℓ(ϱ(γ)v) = ℓ(v) for all v and all γ in `Space.ratVectors`. -/\ndef IsRatInvariant := ∀ᵉ (γ ∈ V.ratVectors) (v), ℓ (heisOp γ v) = ℓ v"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9727"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 180, "text": "/-- The complex number q^{1−n+r/2} υ(ϖ_w)^{r−2r₋}, with q the norm of w, ϖ_w the chosen\nuniformiser, r₋ the number of minus signs of W. -/\ndef testValue w := (O.a.frobValue r w * w.q ^ (O.rankDiff - 1))⁻¹"};

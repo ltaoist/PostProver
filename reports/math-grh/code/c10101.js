@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10101"] = {"file": "New/Selmer/Corepresentable.lean", "line": 205, "text": "/-- For finite sets S, J of places of E, the union of S, J and the complex conjugate of J. -/\n@[grind] noncomputable def unionWithConj := S ∪ (J ∪ J.image star)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4315"] = {"file": "Lib/General/LinearAlgebra/Base.lean", "line": 134, "text": "lemma twoBlockTriangular_det₀ p [DecidablePred p] (h : ∀ i, ¬p i → ∀ j, p j → A i j = 0) :\n    A.det = (A.toSquareBlockProp p).det * (A.toSquareBlockProp (¬p ·)).det := by\n  convert A.twoBlockTriangular_det p h"};

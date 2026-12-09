@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3043"] = {"file": "Lib/DiscreteSeries/Haar/SkewCoordinates.lean", "line": 22, "text": "lemma isClosedEmbedding_U : IsClosedEmbedding (·.1.1 : U J → _) := U.isClosedEmbedding_mat isUnit"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10058"] = {"file": "New/Selmer/AptTupleDefs.lean", "line": 26, "text": "/-- The real number cr_ℓ = v_ℓ(Mk) + 2^{−ℓ}, where Mk is the integer `Data.chosenGroupOrder`. -/\ndef crudeUnit (ℓ : ℕ) {P} (D : Data P) : NNReal := padicValNat ℓ D.chosenGroupOrder + (1 / 2) ^ ℓ"};

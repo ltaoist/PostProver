@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c412"] = {"file": "NS1/Main.lean", "line": 26, "text": "/-- The images of the constants. -/\r\ndef map (f : R → R') : KT R → KT R'\r\n  | none => none\r\n  | leaf c => leaf (f c)\r\n  | node l r => node (l.map f) (r.map f)"};

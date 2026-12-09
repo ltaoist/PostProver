@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c907"] = {"file": "Nc/Cut/Facts.lean", "line": 32, "text": "theorem sum_length_cat {A : ℕ} (X : Fin A → List Γ) : ∑ b, (X b).length = (cat X).length := by\r\n  rw [cat, List.length_flatten, List.map_ofFn, List.sum_ofFn]\r\n  rfl"};

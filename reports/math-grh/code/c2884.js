@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2884"] = {"file": "Lib/DiscreteSeries/CuspKernel/SchurOrthogonality.lean", "line": 28, "text": "/-- The function ψ_λ as an element of the module D_λ that it generates. -/\n@[simps] def HCParam.dsGenerator : l.DsModule := ⟨_, self_mem_filtration⟩"};

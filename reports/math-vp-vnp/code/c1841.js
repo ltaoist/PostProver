@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1841"] = {"file": "Nc/Grp/Put.lean", "line": 88, "text": "theorem length_padTake (ub : ℕ) (r : List Bool) : (padTake ub r).length = ub := by\r\n  simp only [padTake, List.length_append, List.length_take, List.length_replicate]\r\n  omega"};

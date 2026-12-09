@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7414"] = {"file": "Lib/Weil/GaussSum/LocalHomUnit.lean", "line": 155, "text": "lemma isUnit_of_mapMatrix {R n} [CommRing R] [Fintype n] {S} [CommRing S] (f : R →+* S)\n    [IsLocalHom f] {M} : IsUnit (f.mapMatrix (m := n) M) → IsUnit M := by\n    simp [↓isUnit_iff_isUnit_det, ↓← f.map_det]"};

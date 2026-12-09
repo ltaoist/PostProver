@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3342"] = {"file": "Nc/Tower/Words.lean", "line": 80, "text": "theorem gen_eq_El (k : Fin h) : (gen h2 k : G h n) = El (k - 1) k (sub_one_ne h2 k) (tt n k) := rfl"};

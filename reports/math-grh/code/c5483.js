@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5483"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 95, "text": "/-- In A_inf one has ξτ = μ, where τ = [ε^{1/p}] − 1 and μ = [ε] − 1. -/\nlemma xi_mul_tau : xi * tau = mu := by erw [geom_sum_mul, mu, map_pow]"};

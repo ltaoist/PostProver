@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c471"] = {"file": "NS1/Postpone.lean", "line": 162, "text": "theorem ok_none (b : List (List Bool)) : ok .none b = true ↔ b = [] := by\r\n  cases b with\r\n  | nil => simp [ok_nil, Bt.zero]\r\n  | cons p b => simp [ok_cons, Bt.dec]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1513"] = {"file": "Nc/Flag/Words.lean", "line": 65, "text": "/-- The sum of the lengths of the generators of types ≥ p. -/\r\nnoncomputable def Len.T (l : Len (U n)) (p : ℕ) : ℝ :=\r\n  ∑ j ∈ univ.filter (fun j : Fin (n - 1) => p ≤ j.1), l.val (x n j)"};

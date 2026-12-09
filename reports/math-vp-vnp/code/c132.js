@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c132"] = {"file": "NS1/Comp.lean", "line": 29, "text": "@[simp] theorem wsum_cons (q : A × Tree) (Q : List (A × Tree)) (φ : Tree → A) :\r\n    wsum (q :: Q) φ = q.1 * φ q.2 + wsum Q φ := by simp [wsum]"};

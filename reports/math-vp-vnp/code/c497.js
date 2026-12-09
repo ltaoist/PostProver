@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c497"] = {"file": "NS1/Step.lean", "line": 33, "text": "theorem wt_det (k : ℕ) (o : Tree) : wt κ (Run.det k o : Run A) = 1 := by simp [wt, Run.det]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7152"] = {"file": "Lib/Weil/DualPair/PairReal.lean", "line": 106, "text": "lemma pairWeil_integrated_right {f} [ha : HasWeight a γ ψ] h v : pairWeil S T a b (1, h, 1)\n  (integrated _ v f) = integrated _ (realPairWeil γ 0 (1, h) v) f := by simp [← Submonoid.one_def]"};

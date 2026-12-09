@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3123"] = {"file": "Nc/Tower/Coord.lean", "line": 66, "text": "theorem coQ_mul (i : Fin h) (u : U h) (q : SL2 h) : coQ i (thQ i u * q) = u * coQ i q :=\r\n  (exists_coord (thQ i) (thQ_injective i)).choose_spec u q"};

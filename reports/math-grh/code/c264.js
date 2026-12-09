@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c264"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 105, "text": "lemma Gf.componentOn_mem_Kf : g ∈ Kf .. →\n  componentOn n S g ∈ Kf .. := by grind [atPlace_componentOn]"};

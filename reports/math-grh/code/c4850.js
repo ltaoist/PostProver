@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4850"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 90, "text": "@[simp] lemma dim_simClassOf : (simClassOf g).dim =\n  finrank k V := by simp [← (exists_equiv_simClassOf_out g).choose.finrank_eq]"};

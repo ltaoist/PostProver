@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1606"] = {"file": "Nc/G/PlayThm.lean", "line": 20, "text": "theorem init_mem_seen0 {N : Type} [Fintype N] [DecidableEq N] {n : Fin A → Fin A → Fin (U0 + 1)} {a b : Fin A}\r\n    {k : Fin U0} : (Uid.init a b k : Uid A U0 N U1) ∈ seen0 n ↔ k.1 < (n a b).1 := by\r\n  simp [seen0]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3270"] = {"file": "Lib/GLn/SchurModule/Gram.lean", "line": 21, "text": "/-- For an array y and enumerations e_τ of the rows, the square matrices with (a,b) entry\ny((τ,a), e_τ(b)): the first |n_τ| columns of block τ. -/\ndef squarePart τ := of (y ⟨⟨τ, ·⟩, e τ ·⟩)"};

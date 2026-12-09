@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9731"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 205, "text": "lemma levelModulus_ideal_le : (S.levelModulus 2).ideal ≤ S.chosenModulusSq.ideal :=\n  mul_mono_right (by simp)"};

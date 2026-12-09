@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2975"] = {"file": "Nc/Tow/Plan.lean", "line": 78, "text": "theorem mem_Al {u : Un R FL Pl U0 U1} : u ∈ Al R FL Pl lhat n o ↔ AlU R FL Pl lhat n o u := by\r\n  classical\r\n  unfold Al\r\n  simp"};

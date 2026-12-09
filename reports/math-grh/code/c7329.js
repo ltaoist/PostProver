@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7329"] = {"file": "Lib/Weil/Fock/FockTensor.lean", "line": 101, "text": "@[simp] lemma polyVector_injective : (⇑(polyVector ε)).Injective :=\n  fun _ _ h ↦ funext (by simpa +contextual [realVac, holCoord_eq] using congr($h <| holCoord ε ·))"};

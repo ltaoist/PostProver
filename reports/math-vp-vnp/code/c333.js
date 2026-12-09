@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c333"] = {"file": "NS1/Lists.lean", "line": 216, "text": "/-- Map: `e` gives the parameter, `l` the list. -/\r\ndef mapF (step e l : Fm) : Fm := app (mapB step).code (.cons (.quote (mapB step).code) (.cons e l))"};

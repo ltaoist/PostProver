@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8184"] = {"file": "New/Data/Different.lean", "line": 344, "text": "/-- The integer ϖ_E = c·P'(ζ)·√−d of E, for a chosen c with c̄c = 1 and c·P'(ζ) real: a purely\nimaginary generator of the different of E. -/\ndef ϖ P s :=\n  (@exists_unit_mul_relDifferentGen_real P s).choose * (P.relDifferentGen s * P.sqrtNegDInE s)"};

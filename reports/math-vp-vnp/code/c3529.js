@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3529"] = {"file": "Nc/Uni/Prog.lean", "line": 65, "text": "theorem flatMap_unit {γ : Type*} (l : List Unit) (a : γ) : (l.flatMap fun _ => [a]) = List.replicate l.length a := by\r\n  induction l with\r\n  | nil => rfl\r\n  | cons x l ih => rw [List.flatMap_cons, ih]; rfl"};

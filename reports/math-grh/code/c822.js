@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c822"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 156, "text": "/-- For a split finite place w (w̄ ≠ w) and g in GL_n(E_w), the element of G_f attached to g by\n`atSplit` has component g at w. -/\n@[simp] lemma atPlace_atSplit (g : GL n _) : (atSplit hw g).atPlace w =\n  g := by simp_all [Gf.atPlace, atSplit]"};

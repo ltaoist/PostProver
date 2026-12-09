@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1667"] = {"file": "Nc/Grp/BaseProg.lean", "line": 36, "text": "/-- The tape and the side of an output list. -/\r\nnoncomputable def outOf (j : Fin (nT S + nT S)) : Option S × Bool :=\r\n  Fin.addCases (motive := fun _ => Option S × Bool) (fun i => ((tapes S).get i, false)) (fun i => ((tapes S).get i, true)) j"};

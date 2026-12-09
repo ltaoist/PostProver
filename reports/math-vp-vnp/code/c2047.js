@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2047"] = {"file": "Nc/Grp/Trans.lean", "line": 67, "text": "/-- A list of given values. -/\r\ndef mkList : List Fm → Fm\r\n  | [] => .quote .nil\r\n  | f :: fs => .cons f (mkList fs)"};

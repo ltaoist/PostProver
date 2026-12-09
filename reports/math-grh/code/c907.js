@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c907"] = {"file": "Lib/Adelic/Witt/SpaceOperations.lean", "line": 114, "text": "lemma signMatrix_sum s t : fromBlocks (signMatrix s) 0 0 (signMatrix t) =\n  signMatrix (n := m ⊕ n) (s ⊕ᵥ t) := by simp"};

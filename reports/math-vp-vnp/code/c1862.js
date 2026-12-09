@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1862"] = {"file": "Nc/Grp/Role.lean", "line": 30, "text": "/-- Step for several streams: argument (keys, (trie, streams)). -/\r\ndef streamsStep : Fm := .cons (.hd (.tl .id))\r\n  (.cons (lett (.cons (.hd (.tl .id)) (.hd .id)) streamF) (.tl (.tl .id)))"};

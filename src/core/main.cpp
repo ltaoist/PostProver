@@ -64,7 +64,7 @@ Usage:
 
 Options:
   -c, --config <file>       XML configuration file (default: postprover.xml
-                            or config/postprover.xml)
+                            or config/math.xml)
   -t, --task <id>           Run only the given task (may be repeated)
   -p, --plugin-dir <dir>    Additional directory to search for plugin libraries
                             (may be repeated)
@@ -96,7 +96,7 @@ Configuration sketch:
       <plugin id="file_overview" type="evaluator" library="file_overview_evaluator"/>
     </plugins>
     <task id="sample" parser="lean" output="out/sample.json">
-      <input path="samples/basic.lean"/>
+      <input path="../math/primes-5000-5020/Solution.lean"/>
       <evaluators strategy="sequence">
         <evaluator ref="file_overview"/>
         <parallel policy="all">
@@ -119,10 +119,10 @@ Evaluator behaviour tree nodes:
 
 Input forms:
   <input path="file.lean"/>
-  <input path="samples"/>                          (parser default extensions)
-  <input path="samples" extensions=".lean,.txt"/>
-  <input path="samples" include="src/**/*.lean" exclude="**/generated/**"/>
-  <input path="samples" recursive="false"/>
+  <input path="math/primes-5000-5020"/>                     (parser default extensions)
+  <input path="math/primes-5000-5020" extensions=".lean,.txt"/>
+  <input path="math" include="src/**/*.lean" exclude="**/generated/**"/>
+  <input path="math/primes-5000-5020" recursive="false"/>
   Directories and glob patterns can be mixed across multiple <input> elements.
 
 Report model:
@@ -235,7 +235,7 @@ bool ConvertFrom_CommandLine(const std::vector<std::string>& args, CommandLine& 
 
 std::string Get_DefaultConfig() {
   if (fs::exists("postprover.xml")) return "postprover.xml";
-  if (fs::exists("config/postprover.xml")) return "config/postprover.xml";
+  if (fs::exists("config/math.xml")) return "config/math.xml";
   return "postprover.xml";
 }
 
@@ -260,7 +260,10 @@ void Show_EvaluatorNode(const postprover::EvaluatorNode& node, int depth) {
 }
 
 void Show_Config(const postprover::Config& config) {
-  std::cout << "Configuration: " << config.path << "\n\nPlugins:\n";
+  std::string displayPath = config.path;
+  const fs::path relative = fs::u8path(config.path).lexically_relative(fs::current_path());
+  if (!relative.empty()) displayPath = relative.generic_u8string();
+  std::cout << "Configuration: " << displayPath << "\n\nPlugins:\n";
   for (const auto& plugin : config.plugins) {
     std::cout << "  " << plugin.id << " (" << plugin.kind << ") -> " << plugin.library << '\n';
   }

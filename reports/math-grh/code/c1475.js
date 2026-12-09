@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1475"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 33, "text": "/-- For a finite place v of K, the homomorphism from K_v^× to the ideles of K placing x at v and\n1 at all other places, finite and infinite. -/\ndef locFullIdele := finIdeleIncl.comp (unitsMapNonUnital (singleAdele v))"};

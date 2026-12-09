@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2927"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 42, "text": "/-- The integer vector μ with entries (l_i + 2ρ_i)/2 rounded down, ρ the half sum of roots\npositive for l; it is λ+ρ for a parameter l = 2λ. -/\ndef paramAddRho i := (l i + twoRho l ⊤ i) / 2"};

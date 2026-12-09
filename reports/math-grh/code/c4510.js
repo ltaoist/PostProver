@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4510"] = {"file": "Lib/General/LinearAlgebra/HuaIntegral.lean", "line": 36, "text": "/-- For signs ε and x in ℂ^ι, the vector whose i-th coordinate is the conjugate of xᵢ if εᵢ = 1\nand xᵢ otherwise. -/\ndef holCoord := (1 + (posProj ε).mulVecBilin ℝ ℝ * ((starL' ℝ).1.1 - 1)).toContinuousLinearMap"};

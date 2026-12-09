@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8138"] = {"file": "New/Data/Different.lean", "line": 85, "text": "/-- The real number Ω = exp(γ − Re L′/L(1, χ_K))·2π/rd_E, with γ Euler's constant and rd_E the\nroot discriminant of E. -/\ndef bigOmega := (chowlaSelbergConst P.d).exp * (2 * .pi / rootDiscr (P.E s))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6889"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 77, "text": "@[fun_prop] lemma continuous : Continuous v := v.2.elim (continuous_of_dominated (he.rec\n  (by fun_prop)) (by simp [he.norm_le_one]) ·.norm (.of_forall (he.rec (by fun_prop))) |>.congr)"};

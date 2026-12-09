@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1489"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 73, "text": "lemma principalIdele_mem_idelesUnitOff {x} : principalIdele x ∈ idelesUnitOff S ↔\n  x ∈ S.unit K := by aesop"};

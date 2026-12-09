@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2955"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 161, "text": "/-- The algebra of complex matrices commuting with diag(ε), that is the block diagonal matrices\nfor the signs ε. -/\ndef blockDiagAlg (ε : n → ℤˣ) := Subalgebra.centralizer ℂ {signMatrix ε}"};

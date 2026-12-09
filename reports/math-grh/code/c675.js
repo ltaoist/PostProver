@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c675"] = {"file": "Lib/Adelic/Reduction/MinkowskiSecond.lean", "line": 79, "text": "/-- The height ht(g) = 1/λ(g), with λ(g) the first minimum of V moved by g, cut off at 1\n(`Space.firstMinimum`). -/\nnoncomputable def Space.height g := (V.move g).firstMinimum⁻¹"};

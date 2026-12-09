@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5344"] = {"file": "Lib/PadicHodge/Crystalline/Defs.lean", "line": 75, "text": "/-- D_pcris(T): the Z_p-submodule of B⊗T of elements fixed by j(g)⊗ρ(g) for all g with j(g) in\nsome neighbourhood of 1 in G_p. -/\nabbrev Dpcris := fixedPeriods ρ Bcris (nearOne Γ)"};

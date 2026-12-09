@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c679"] = {"file": "Lib/Adelic/Reduction/MinkowskiSecond.lean", "line": 101, "text": "lemma G.ext_mat {g g' : G E s} : g.mat = g'.mat → g = g' := (isClosedEmbedding_mat.1.2 ·)"};

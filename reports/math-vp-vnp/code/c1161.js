@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1161"] = {"file": "Nc/Dl/Scr.lean", "line": 140, "text": "theorem expand_gN (y : NmT S M U0 U1 pS) : (gN C y).expand (byPath C.nm st) = st y := byPath_nm C.nm_inj st y"};

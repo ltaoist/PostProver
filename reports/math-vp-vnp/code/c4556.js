@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4556"] = {"file": "Paper/Tree.lean", "line": 392, "text": "/-- The stage of a node of the tree. -/\r\ndef ndStage : Nd T → ℕ\r\n  | none => J + 1\r\n  | some s => s.1.1"};

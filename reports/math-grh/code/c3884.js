@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3884"] = {"file": "Lib/General/Analysis/ZpowSum.lean", "line": 34, "text": "/-- The degree over ℚ of a totally complex number field is twice its number of infinite places. -/\nlemma finrank_eq_two_mul_card_infinitePlace :\n  finrank ℚ K = 2 * numInfPlaces K := by simp +arith [← InfinitePlace.sum_mult_eq]"};

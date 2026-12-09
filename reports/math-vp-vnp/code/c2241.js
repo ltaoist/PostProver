@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2241"] = {"file": "Nc/Price/Hyper.lean", "line": 52, "text": "/-- If all legs are at one party, the exponent of the unit tensor is at most 0. -/\r\ntheorem hexp_const_le (F : Spec K I) (q : I) : hexp F (fun _ : A => q) ≤ 0 :=\r\n  Real.logb_nonpos (by norm_num) (F.nonneg _) (F.push_const_le q _)"};

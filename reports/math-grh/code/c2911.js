@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2911"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/PsiBasic.lean", "line": 16, "text": "lemma weightMinors_unitary_inv w : weightMinors w g.1.1⁻¹ = conj (weightMinors w\n  g) := by simp [↓conj_weightMinors, weightMinors, ← principalMinor_of_forall (p := ⊤)]"};

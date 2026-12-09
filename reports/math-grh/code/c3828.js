@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3828"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 216, "text": "/-- The integer Gram matrix `weylGram` of Weyl's lattice for the ranks n and column counts κ,\nwith its entries mapped to the ring R. -/\nabbrev weylGramOver {κ} := (weylGram n κ).map (@Int.cast R _)"};

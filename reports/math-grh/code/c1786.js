@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1786"] = {"file": "Lib/ClassField/Places/SelmerDefs.lean", "line": 42, "text": "@[simp] lemma cmConj_cmConj x : cmConj (cmConj x) = x := congr($isComplexConj_cmConj.mul_self x)"};

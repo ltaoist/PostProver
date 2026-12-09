@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c749"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 240, "text": "lemma isOpen_proIwahori : (proIwahori : Subgroup (GL n F)).IsOpen := (residuePreimage ..).2"};

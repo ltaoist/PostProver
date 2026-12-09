@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3772"] = {"file": "Ov/Core/Basic.lean", "line": 62, "text": "theorem app_eq_appG {s t : Ten K I} (L : Loc s t) (x : ∀ p, s.ι p) : app L x = appG L t.val x := rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c62"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 50, "text": "lemma isCompact_LocInt : IsCompact (LocInt w : Set (LocField w)) :=\n  isCompact_iff_compactSpace.2 (compactSpace_LocInt w)"};

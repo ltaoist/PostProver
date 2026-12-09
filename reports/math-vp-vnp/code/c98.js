@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c98"] = {"file": "NS1/ApproxOrd.lean", "line": 240, "text": "theorem exists_span (P : E[T;T⁻¹]) : ∃ n, Span n P :=\r\n  ⟨P.coeff.support.sup Int.natAbs, fun _ hi => Finset.le_sup (Finsupp.mem_support_iff.2 hi)⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3542"] = {"file": "Nc/Uni/Prog.lean", "line": 181, "text": "/-- After the columns. -/\r\ndef st2 : Zc K → List (Sy M K)\r\n  | .tp (.rg _) _ => [.semi]\r\n  | .tp .fr s => if s then [.semi] else []\r\n  | .tp .lk s => if s then [] else [.mark, .dot]\r\n  | .tp .ls s => if s then [] else [.mark, .dot]\r\n  | _ => []"};

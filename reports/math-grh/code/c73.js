@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c73"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 103, "text": "@[simp] lemma finAdele_mul_apply y w : (x * y) w = x w * y w := rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5619"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 71, "text": "@[simp] lemma theta_smul : theta (g • a) = g • theta a :=\n  (fontaineTheta_map_tiltMap (toRingHom ..) a).subst (by congr with; apply pow_one)"};

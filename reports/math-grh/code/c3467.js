@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3467"] = {"file": "Lib/GaloisRep/BaseChange/UnitaryRoots.lean", "line": 133, "text": "lemma U.isRootQuotient_map {f : R →+* S} hf (h : IsRootQuotient γ z a) : IsRootQuotient ((map f hf)\n  γ) (z.map f) ((map f hf) a : U 1) := by simpa [conjTranspose_map _ hf] using! congr(($h).map f)"};

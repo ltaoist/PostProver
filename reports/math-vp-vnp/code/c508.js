@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c508"] = {"file": "NS1/Step.lean", "line": 152, "text": "/-- The plain instance for a program `p`, an argument `z` and budgets `t`. -/\r\ndef zq (p z : Tree) (t : Bt) : Tree := .cons WF.code (.cons p (.cons z t.enc))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6681"] = {"file": "Lib/SiegelWeil/RallisInner/SharpData.lean", "line": 477, "text": "lemma realZetaCoeff_factor_mul (hw : w.IsSplit) x :\n  (1 - realZetaCoeff (star w) * x) * (1 - realZetaCoeff w * x) = 1 - x ^ 2 := by\n  grind [realZetaCoeff, star_star, trichotomous_of WellOrderingRel, @asymm _ WellOrderingRel]"};

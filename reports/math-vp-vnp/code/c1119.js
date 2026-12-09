@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1119"] = {"file": "Nc/Dl/Run2.lean", "line": 26, "text": "/-- Indices of phase 7. -/\r\nabbrev Ix7 (M : Sys A (K + K + A') E) (U0 U1 : ℕ) := Fin E ⊕ Option (Fin E) ⊕ G.Uid (K + K) U0 M.N U1"};

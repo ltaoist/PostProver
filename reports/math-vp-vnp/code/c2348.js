@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2348"] = {"file": "Nc/RunSum.lean", "line": 93, "text": "/-- The rules that are in force. -/\r\ndef active : RH Γ S n t M → Bool\r\n  | .inr (.inl z) => z.start\r\n  | .inr (.inr (.inr (.inl (j, j', _)))) => j'.1 = j.1 + 1\r\n  | .inr (.inr (.inr (.inr (.inr (.inl (_, _, m, p)))))) => m ≤ p\r\n  | _ => true"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2622"] = {"file": "Nc/Tow/Defs.lean", "line": 90, "text": "/-- The other end of an edge. -/\r\ndef step {j : ℕ} (e : T.Ed j) (c : T.X j) : T.X j := if T.e0 e = c then T.e1 e else T.e0 e"};

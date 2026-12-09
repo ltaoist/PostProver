@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1302"] = {"file": "Nc/Final/CClasses.lean", "line": 202, "text": "theorem bits_rename {m : ℕ} (p : MvPolynomial X F) (e : Fin m → Bool) :\r\n    bits (MvPolynomial.rename (Sum.inl : X → X ⊕ Fin m) p) e = p := by\r\n  rw [bits, MvPolynomial.aeval_rename]\r\n  exact MvPolynomial.aeval_X_left_apply p"};

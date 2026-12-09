@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c380"] = {"file": "Lib/Adelic/CuspForms/ClassReps.lean", "line": 56, "text": "/-- The valuation ring O_ι ⊂ ℂ of complex numbers whose image under ι : ℂ → ℂ_p has absolute\nvalue at most 1. -/\nnoncomputable abbrev embValRing := (valuation.comap ιₚ).valuationSubring"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c66"] = {"file": "NS1/ApproxOrd.lean", "line": 25, "text": "/-- All exponents that occur lie between `-n` and `n`. -/\r\ndef Span (n : ℕ) (P : E[T;T⁻¹]) : Prop := ∀ i, P.coeff i ≠ 0 → i.natAbs ≤ n"};

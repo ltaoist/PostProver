@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1675"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 30, "text": "/-- The multiplicative group Ω^×, written additively; it is given the discrete topology. -/\nabbrev DiscreteUnits := Additive Ωˣ"};

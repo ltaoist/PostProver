@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1250"] = {"file": "Lib/ClassField/GaloisCohomology/SylowReduction.lean", "line": 96, "text": "lemma index_smul_eq_zero_of_resH2 {x} : M.resH2 U x = 0 → U.index • x = 0 :=\n  (mapH2_sum_eq_index_smul U 0 _ · ▸ by simp)"};

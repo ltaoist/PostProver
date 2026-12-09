@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c119"] = {"file": "NS1/Budget.lean", "line": 56, "text": "/-- Subtract 1 at all names of a bill. -/\r\ndef decAll : List (List Bool) → Bt → Option Bt\r\n  | [], t => some t\r\n  | p :: b, t => (dec p t).bind (decAll b)"};

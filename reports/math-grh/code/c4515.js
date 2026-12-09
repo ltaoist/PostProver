@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4515"] = {"file": "Lib/General/LinearAlgebra/HuaIntegral.lean", "line": 55, "text": "/-- For signs ε, the complex-linear map from ι×ι matrices to operators on polynomials, u ↦\nΣ_{a,b} u_{ab} A_a B_b. -/\ndef weilDeriv := ∑ a, ∑ b, (entryLinearMap ℂ ℂ a b).smulRight (glOp ε a b)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3479"] = {"file": "Nc/Uni/Exist.lean", "line": 21, "text": "theorem bin_of {L : ℕ} {w : List Bool} (hl : w.length = L) : w = bin L (bv w) := by\r\n  have := bin_bv w\r\n  rw [hl] at this\r\n  exact this.symm"};

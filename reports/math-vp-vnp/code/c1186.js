@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1186"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 93, "text": "theorem size_ifeq (p : List Bool) (t : Tree) (a b : Tm) :\r\n    (Tm.ifeq p t a b).tree.size = (ofBits p).size + t.size + a.tree.size + b.tree.size + 11 := by\r\n  simp only [Tm.tree, Tree.size, size_num]; ring"};

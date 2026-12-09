@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7185"] = {"file": "Lib/Weil/DualPair/PairSplitting.lean", "line": 179, "text": "lemma pairTheta_mul f p q : pairTheta S T a b f (p * q) =\n  pairTheta S T a b (pairWeil S T a b q f) p := by simp [pairTheta]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c139"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 162, "text": "@[simp] lemma locMap_algebraMap : locMap f h (algebraMap K _ x) = algebraMap L _ (f x) := by\n  simp [locMap, -mapRingHom_apply]; erw [mapRingHom_coe]; rfl"};

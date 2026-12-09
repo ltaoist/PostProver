@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8088"] = {"file": "New/Data/AdmissibleData.lean", "line": 90, "text": "/-- The natural number h₂ = r⁸, with r the rank in the data; it is half of the gap between\nsuccessive weights. -/\ndef h₂ := D.r ^ 8"};

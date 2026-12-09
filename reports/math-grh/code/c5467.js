@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5467"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 26, "text": "/-- The ring O^♭, the inverse limit of O_C/p along x ↦ x^p, where O_C is the ring of integers of\nC_p. -/\n@[instance_reducible] def OFlat := PreTilt OC p\nderiving CommRing, CharP _ p, PerfectRing _ p, IsDomain, ValuationRing"};

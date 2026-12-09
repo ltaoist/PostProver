@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1734"] = {"file": "Nc/Grp/GroupProg.lean", "line": 424, "text": "/-- What a script does with a trie. -/\r\nnoncomputable def scriptSem (T ub : ℕ) (l : List Ins) (t : Tree) : List (A × Tree) :=\r\n  foldL (insSem (S := S) θ mu cb kinds T ub) l t"};

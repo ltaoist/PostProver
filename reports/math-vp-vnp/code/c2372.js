@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2372"] = {"file": "Nc/RunWord.lean", "line": 92, "text": "theorem wordOf_cons (l : List Γ) (v : List (List Γ)) : wordOf (l :: v) = l.map some ++ none :: wordOf v := by\r\n  simp [wordOf]"};

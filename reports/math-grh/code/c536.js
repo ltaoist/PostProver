@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c536"] = {"file": "Lib/Adelic/Hecke/HeckeBasic.lean", "line": 31, "text": "lemma map_heckeFun : (∀ g, L (π g v) = π' g (L v)) →\n    L (heckeFun π K f v) = heckeFun π' K f (L v) := by aesop"};

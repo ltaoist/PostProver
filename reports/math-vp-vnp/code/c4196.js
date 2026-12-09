@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4196"] = {"file": "Paper/Flat.lean", "line": 316, "text": "/-- The hub of an end for the set S. -/\r\ndef hubOf {I : Type} {k : ℕ} (hub : Finset (Fin k) → Bool → I) (S : Finset (Fin k)) (a : End k) : I :=\r\n  hub S (decide (endNode a.1 a.2 ∈ S))"};

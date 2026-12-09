@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9847"] = {"file": "New/Seesaw/GradingsOfY.lean", "line": 179, "text": "lemma LevelPlaces.card_levelModulus_resRing e : Fintype.card (X.levelModulus e).ResRing =\n  (∏ i, (X.chosenPlace i).q) ^ e * ∏ i, (X.twistPlace i).q :=\n  Fintype.card_eq_nat_card.trans (by simp [levelModulus] : Ideal.absNorm _ = _)"};

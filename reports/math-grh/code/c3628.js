@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3628"] = {"file": "Lib/General/Algebra/AdicRingHomExt.lean", "line": 74, "text": "/-- The statement that p is prime, as a class that fixes the prime p in scope. -/\nclass ThePrime (p : outParam ℕ) extends Fact p.Prime"};

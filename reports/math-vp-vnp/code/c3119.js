@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3119"] = {"file": "Nc/Tower/Coord.lean", "line": 49, "text": "/-- The image of the i-th unitriangular subgroup in SL_h(F₂). -/\r\nnoncomputable def thQ (i : Fin h) : U h →* SL2 h := (evG : G h 0 →* SL2 h).comp (th i)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3585"] = {"file": "Lib/GaloisRep/Pseudocharacter/SemisimpleReps.lean", "line": 32, "text": "lemma sum_piMatrixUnit : ∑ i, ∑ a, (piMatrixUnit i a a : PiMat k d) = 1 :=\n  funext (by simp_all [sum_eq_single ·, sum_single_one])"};

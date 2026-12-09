@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8116"] = {"file": "New/Data/ChosenPlaceLevels.lean", "line": 62, "text": "lemma principalLevel_le_chosenLevel {a} (h : D.piGBar ∣ a) : principalLevel n a ≤ D.chosenLevel :=\n  principalLevel_le_levelOf (Ideal.mem_of_dvd _ h ·.2.2.1)"};

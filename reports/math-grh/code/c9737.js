@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9737"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 234, "text": "/-- The chosen integral idele generating the product M of the places `O.chosenPlace`, equal to 1 at\nthe places not dividing M. -/\ndef AuxPair.genIdele := (O.levelModulus 1 false).generator"};

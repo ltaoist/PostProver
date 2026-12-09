@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c651"] = {"file": "Lib/Adelic/Reduction/FirstMinimum.lean", "line": 24, "text": "lemma move_vecAtPoint g ξ : (V.move g).vecAtPoint ξ = g⁻¹.mat *ᵥ V.vecAtPoint ξ :=\n  (mulVec_mulVec ..).symm"};

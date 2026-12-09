@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4231"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 212, "text": "lemma gram_invariant {a b} (A : Matrix n a R) (B : Matrix n b R) : (g.1.1 * A)ᴴ * J * (g.1.1 * B) =\n  Aᴴ * J * B := by simp [Matrix.mul_assoc, ← form_mul_inv_eq]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3232"] = {"file": "Lib/GLn/Dual/ClassSum.lean", "line": 20, "text": "lemma map_intCast_mul_mulVec (A : Matrix n m ℤ) (B : Matrix m N ℤ) (v : N → R) :\n    (A * B).map (↑) *ᵥ v = A.map (↑) *ᵥ B.map (↑) *ᵥ v := by simp [← Int.coe_castRingHom]"};

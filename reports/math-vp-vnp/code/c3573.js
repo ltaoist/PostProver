@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3573"] = {"file": "Nc/Uni/Rules.lean", "line": 148, "text": "theorem la_eq (r : Ru supp) : (rule θ supp r).la = laM (rule θ supp r).src := by\r\n  rcases r with r | u | p | p | x\r\n  · cases r <;> first | rfl | (rename_i b; cases b <;> rfl)\r\n  all_goals rfl"};

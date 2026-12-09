@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3568"] = {"file": "Nc/Uni/Rules.lean", "line": 69, "text": "/-- A rule without input and weight. -/\r\ndef rl {N : Type} (src dst : Md N) (lk : Kd) (la : Fin 5) (ak : Kd) (f0 f1 f2 : Fin 9) (d1 d2 d3 d4 : Fin 9) : RD A N :=\r\n  ⟨src, dst, none, lk, la, ak, ![f0, f1, f2], ![0, d1, d2, d3, d4], 1⟩"};

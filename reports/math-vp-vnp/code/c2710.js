@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2710"] = {"file": "Nc/Tow/Ever4.lean", "line": 120, "text": "/-- The number of ends of channels at a party. -/\r\nnoncomputable def chanN (p : Fin (AA + A')) : ℕ := ∑ ν : (sys R FL Pl).N, ∑ d : Bool,\r\n  if (sys R FL Pl).np ν d = p then 1 else 0"};

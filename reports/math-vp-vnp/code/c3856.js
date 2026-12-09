@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3856"] = {"file": "Ov/Core/Tensor.lean", "line": 67, "text": "/-- The k-th power: indices are k-tuples. -/\r\ndef kpow (t : Ten K I) (k : ℕ) : Ten K I where\r\n  ι := fun p => Fin k → t.ι p\r\n  val := fun x => ∏ i, t.val (fun p => x p i)"};

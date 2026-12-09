@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c36"] = {"file": "NS1/ApproxExtract.lean", "line": 28, "text": "/-- Guess a word of length `n`; go on with the formula of this word. -/\r\ndef chT : ℕ → (List Bool → Fm) → Fm\r\n  | 0, f => f []\r\n  | n + 1, f => .ite .guess (chT n fun w => f (true :: w)) (chT n fun w => f (false :: w))"};

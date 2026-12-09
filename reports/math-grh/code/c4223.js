@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4223"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 181, "text": "lemma gram_mul_of_gram_eq {J J' J''} {x y : GL n R} (h : x.1ᴴ * J * x = J') (k : y.1ᴴ * J' * y =\n  J'') : (x * y).1ᴴ * J * (x * y).1 = J'' := k ▸ h ▸ gram_mul .."};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5561"] = {"file": "Lib/PadicHodge/PeriodRings/BdRPlus.lean", "line": 25, "text": "lemma tau_dvd_xi_sub_p : tau ∣ xi - p :=\n  tau_dvd_of_theta_frobEnd (by simpa [iterate_fixed] using theta_iterate_frobEnd_xi)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c743"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 195, "text": "@[local simp] lemma residue_eq_one_iff_lt {a} : residue 𝒪[F] a = 1 ↔ v (a.1 - 1) < 1 :=\n  residue_eq_iff_valuation_sub_lt_one"};

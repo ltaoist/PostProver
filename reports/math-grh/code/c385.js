@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c385"] = {"file": "Lib/Adelic/CuspForms/ClassReps.lean", "line": 84, "text": "lemma sqrt_weylNormSq_sum_le {α} s (f : α → WeylIndex n κ → ℂ) : √(weylNormSq (σ ∘ ∑ a ∈ s, f a)) ≤\n    ∑ a ∈ s, √(weylNormSq (σ ∘ f a)) :=\n  sqrt_weylNormSq_le_of_dual σ (by simp_all [dotProduct_sum, norm_sum_le_of_le])"};

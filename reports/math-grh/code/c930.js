@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c930"] = {"file": "Lib/Adelic/Witt/SpaceOperations.lean", "line": 224, "text": "/-- For a space (J, x) and g in G, the space (J, xg): the same matrix with the point moved by g. -/\ndef move (g : G E s) : Space E n s := ⟨_, _, gram_mul_of_gram_eq V.3 g.toUnitary.2⟩"};

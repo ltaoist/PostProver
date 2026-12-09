@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8521"] = {"file": "New/Exchange/GridParameters.lean", "line": 58, "text": "/-- The weight at τ of the character `Data.gridChar`: ⌊|n|/2⌋ − w_{l+1}(τ) if c is true, ⌈|n|/2⌉ −\nw_{l+1}(τ) if c is false. -/\ndef gridWeight c l (n : Type) [Fintype n] τ := (((card n + (!c).toNat) / 2 :) - D.w (l + 1) τ : ℤ)"};

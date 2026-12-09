@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8305"] = {"file": "New/Endgame/PrimeError.lean", "line": 41, "text": "lemma lambdaClass_nonneg_and_abs_le ν : 0 ≤ lambdaClass d M ν ∧ |lambdaClass d M ν| ≤ 2 * ν := by\n  simp [lambdaClass, chiK, Set.indicator, quadraticCharFun, sub_ite]\n  grind [vonMangoldt_nonneg, vonMangoldt_le_log, Real.log_le_self]"};

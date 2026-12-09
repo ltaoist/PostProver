@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9822"] = {"file": "New/Seesaw/GradingsOfY.lean", "line": 22, "text": "/-- The inclusion of the basis index set of Y_j in that of Y_{j+1} as the first summand. -/\nabbrev Data.inclY (j : ℕ) : D.Y j ↪ D.Y (j + 1) := .inl"};

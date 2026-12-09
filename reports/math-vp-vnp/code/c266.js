@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c266"] = {"file": "NS1/Guess.lean", "line": 48, "text": "/-- The name of the power `2 ^ b`. -/\r\ndef pw (b : ℕ) : List Bool := List.replicate b true ++ [false]"};

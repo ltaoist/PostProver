@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c380"] = {"file": "NS1/Machine.lean", "line": 93, "text": "theorem size_tl_le (x : Tree) : x.tl.size ≤ x.size := by\r\n  cases x with\r\n  | nil => exact le_rfl\r\n  | cons a b => simp only [tl, size]; omega"};

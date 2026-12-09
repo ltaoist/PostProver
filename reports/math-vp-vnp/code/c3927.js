@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3927"] = {"file": "Ov/Duality/Minimal.lean", "line": 98, "text": "@[simp] theorem onCls_cls (P : PreSpec K I) (t : Ten K I) : onCls P (cls t) = P.p t :=\r\n  P.congr (rep_cls t)"};

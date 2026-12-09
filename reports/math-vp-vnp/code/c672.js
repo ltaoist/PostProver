@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c672"] = {"file": "Nc/CaseI/Hub.lean", "line": 22, "text": "/-- The position of an end. -/\r\nnoncomputable def endPos (e : Pr k) (i : Fin 2) : EuclideanSpace ℝ (Fin k) :=\r\n  (if decide (i = 0) then (1 / 2 : ℝ) else -(1 / 2)) • EuclideanSpace.single e.1.1 1"};

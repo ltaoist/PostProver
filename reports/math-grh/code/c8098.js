@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8098"] = {"file": "New/Data/AdmissibleData.lean", "line": 126, "text": "/-- The tops: the infinite places of E whose class in (ℤ/N₁)^× is congruent to 1 modulo N₀. -/\ndef tops : Finset D.Φ := {τ | P.placeClass (P.N₀.dvd_mul_right _) τ = 1}"};

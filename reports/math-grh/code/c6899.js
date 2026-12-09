@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6899"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 134, "text": "lemma integrable_norm_sq : Integrable (‖v ·‖ ^ 2) μ :=\n  (v.2.1.smul ‖v‖).mono (by fun_prop) (by simp [sq])"};

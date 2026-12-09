@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3729"] = {"file": "Lib/General/Algebra/GeneralisedIndex.lean", "line": 13, "text": "lemma IsIntMatrix.adjugate (h : IsIntMatrix R M) :\n    IsIntMatrix R M.adjugate := R.subtype.map_adjugate (⟨_, h · ·⟩) ▸ by aesop_cat"};

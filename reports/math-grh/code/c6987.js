@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6987"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 285, "text": "/-- For a character a of [U(1)] and a finite index set of size n, the character a·υ^⌊n/2⌋ of\n[U(1)], υ restricted to norm-one ideles. -/\ndef rankTwist n [Fintype n] := a * WeilData.upsilonU1 ^ (Fintype.card n / 2)"};

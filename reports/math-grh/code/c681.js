@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c681"] = {"file": "Lib/Adelic/Reduction/MinkowskiSecond.lean", "line": 117, "text": "/-- The idele of E that is 2 at all infinite places and 1 at the finite places. -/\nnoncomputable def twoAtInfinity : (𝔸 E)ˣ :=\n  .map ⟨⟨(fun _ ↦ ·, 1), rfl⟩, by aesop⟩ (.mk0 2 (by simp))"};

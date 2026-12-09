@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4291"] = {"file": "Paper/Heavy.lean", "line": 202, "text": "theorem hd_spec (p : Fin P) : T.Head giv u M Y k (T.hd giv u M Y k p) ∧ T.Below p (T.hd giv u M Y k p) ∧\r\n    (T.hd giv u M Y k p = p ∨ ¬ T.Heavy giv u M Y k (T.hd giv u M Y k p)) :=\r\n  top_spec _ p (by have := T.stage_le p; omega)"};

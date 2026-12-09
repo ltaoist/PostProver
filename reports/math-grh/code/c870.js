@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c870"] = {"file": "Lib/Adelic/Witt/FrameAction.lean", "line": 34, "text": "lemma star_form (hJ : Jᴴ = J) u v : star (star u ⬝ᵥ J *ᵥ v) = star v ⬝ᵥ J *ᵥ u := by\n  grind [star_dotProduct, star_mulVec_dotProduct]"};

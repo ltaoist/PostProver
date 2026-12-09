@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1907"] = {"file": "Nc/Grp/Seg.lean", "line": 72, "text": "/-- The next partner. -/\r\ndef segNext (sep : List Bool) : Fm := .cons (.hd .id) (.cons (.hd sgFs) (.cons (.quote .nil)\r\n  (.cons (appF (.quote (ofBits sep)) (.hd sgAs)) (.cons (.tl sgFs) (.cons (.tl sgAs) (.cons sgRest\r\n  (.cons sgCur sgOut)))))))"};

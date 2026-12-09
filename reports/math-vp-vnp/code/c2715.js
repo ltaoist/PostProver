@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2715"] = {"file": "Nc/Tow/Ever6.lean", "line": 45, "text": "/-- The loads. -/\r\nnoncomputable abbrev LfO : ∀ j, T.Ed j → ℕ := ldL R ch FL lhat (nn n) (oo R FL Pl o)"};

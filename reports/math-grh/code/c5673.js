@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5673"] = {"file": "Lib/PadicHodge/TateSen/NearOne.lean", "line": 121, "text": "/-- The local field cut out by `toGp`. -/ noncomputable abbrev localFieldOf := fixedFieldOf 𝒥.toGp.range"};

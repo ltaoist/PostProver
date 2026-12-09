@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8115"] = {"file": "New/Data/ChosenPlaceLevels.lean", "line": 59, "text": "lemma range_chosen : .range D.chosen =\n  {w | D.IsChosen w} := by ext; rw [Set.mem_ofPred, isChosen_iff]; aesop"};

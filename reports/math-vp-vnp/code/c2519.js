@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2519"] = {"file": "Nc/Tape/Refine.lean", "line": 20, "text": "/-- Concatenation. -/\r\ndef cat (A : Fin K → List Γ) : List Γ := (List.ofFn A).flatten"};

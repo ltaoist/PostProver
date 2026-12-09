@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4876"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 220, "text": "/-- For n and complex functions F, H on similarity classes, the average over GL_n(k) of the\nconjugate of F times H. -/\ndef Hall.rankInner :=\n  @finMean (End k (Fin n → k))ˣ fun g ↦ conj (F (simClassOf g.1)) * H (simClassOf g.1)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2065"] = {"file": "Nc/Grp/Trans.lean", "line": 266, "text": "/-- A run of `k` steps. -/\r\ndef runL (tab : Fin nC → (Fin nI → Bool) → List (Opt nC nO Λ)) (k : ℕ) (s : TSt nC nI nO Λ) :\r\n    List (A × TSt nC nI nO Λ) :=\r\n  foldL (fun (_ : Unit) s => stepL θ tab s) (List.replicate k ()) s"};

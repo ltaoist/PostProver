@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3253"] = {"file": "Nc/Tower/Layer.lean", "line": 23, "text": "theorem redG_apply (g : G h (n + 1)) (a b : Fin h) : (redG g).1 a b = red (n + 1) (g.1 a b) := rfl"};

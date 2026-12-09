@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2558"] = {"file": "Nc/Tape/Task.lean", "line": 26, "text": "/-- Channels: the two sides of the tapes, and the inputs. -/\r\ninductive Ch (S J : Type*) where\r\n  /-- a side of a tape -/\r\n  | tp (s : S) (b : Bool)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4136"] = {"file": "Lib/General/Groups/ArtinDefs.lean", "line": 27, "text": "@[fun_prop] lemma continuous_abelianLift : Continuous (abelianLift χ) := χ.2.1.quotient_lift _"};

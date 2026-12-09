@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c739"] = {"file": "Nc/Cat/Mean.lean", "line": 20, "text": "/-- Functions on two sheets of `ℤ²`, one for every `n`. -/\r\nabbrev Fn := ℕ → Bool → ℤ → ℤ → ℝ"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c395"] = {"file": "NS1/Machine.lean", "line": 286, "text": "/-- The accepting runs (if all runs stop). -/\r\nnoncomputable def evl (F : Fm) (x : Tree) : List (Run A) := if h : Hl θ F x then h.choose else []"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3195"] = {"file": "Lib/DiscreteSeries/Theta/OscillatorDefs.lean", "line": 78, "text": "/-- The polarisation Σ X_ac ∂Φ/∂X_bc of the polynomial Φ, summed over the columns c where X_bc\nhas sign s. -/\ndef polarisation a b s := ∑ c with T.varSign (b, c) = s,\n  X (T.varEquiv (a, c)) * Φ.pderiv (T.varEquiv (b, c))"};

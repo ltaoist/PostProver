@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1098"] = {"file": "Nc/Dl/Run.lean", "line": 141, "text": "/-- Phase 2: row data. -/\r\nnoncomputable def steps2 : List DStep := (univ : Finset (Option S × Fin (K + K))).toList.map fun a =>\r\n  pickS C (univ : Finset (RowData (K + K))).toList fun d => [(.flag a.1 a.2, flagT d), (.rd a.1 a.2, ofBits (C.rc d))]"};

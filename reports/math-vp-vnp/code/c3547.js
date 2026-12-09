@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3547"] = {"file": "Nc/Uni/Prog.lean", "line": 223, "text": "/-- Dimension of a step. -/\r\ndef dimSt : ℕ := ∑ r : P.Rl, (2 * ∑ z, (st0 P r z).length + 1 +\r\n  ((∑ v : Fin 9 → Bool, (2 * ∑ z, (st1 P r v z).length + 1)) + 1 + (2 * ∑ z, ((st2 z : List (Sy M K))).length + 1)))"};

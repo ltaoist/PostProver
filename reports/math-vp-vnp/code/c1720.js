@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1720"] = {"file": "Nc/Grp/GroupProg.lean", "line": 92, "text": "/-- Costs of the body of an instruction. -/\r\ndef bodyCost (ub : ℕ) (B : Body) : ℕ := flen B.flags + B.kR.length + putCost ub B.kR + putCost ub B.kC + 1"};

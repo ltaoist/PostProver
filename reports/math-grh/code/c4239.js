@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4239"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 252, "text": "lemma isClosed_U [T2Space R] : IsClosed (SetLike.coe (U J)) := by apply isClosed_eq <;> fun_prop"};

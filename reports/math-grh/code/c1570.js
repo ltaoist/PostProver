@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1570"] = {"file": "Lib/ClassField/LocalDuality/RealPlaceSymbols.lean", "line": 265, "text": "lemma exists_isComplexConj [NumberField K] {w : InfinitePlace K} (h : w.IsReal) : ∃ c : Γ,\n  IsComplexConj c :=\n  (exists_smul_emb_eq Γ (ComplexEmbedding.lift Ω w.embedding) (star _) (by aesop)).rec (⟨·, _, ·⟩)"};

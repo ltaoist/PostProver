@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2004"] = {"file": "Lib/Cohomology/Etale/Defs.lean", "line": 133, "text": "/-- The second projection W ×_Y E → E from the fibre product of u: W → Y and p: E → Y. -/\ndef fibreProd.snd : fibreProd u p ⟶ E where app _ := ↾(·.1.2)"};

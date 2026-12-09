@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9858"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 39, "text": "/-- The finite place w of E is chosen: it divides the complex conjugate of the element piG ∈ 𝓞_K of\nnorm g₀g₁. -/\ndef IsChosen (w : FinPlace D.E) := D.piGBar ∈ w.1"};

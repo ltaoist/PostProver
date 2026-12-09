@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4154"] = {"file": "Paper/Fields.lean", "line": 21, "text": "theorem map_genHC {R S : Type*} [CommRing R] [CommRing S] (φ : R →+* S) (m : ℕ) :\r\n    MvPolynomial.map φ (genHC R m) = genHC S m := by\r\n  simp only [genHC, map_sum, map_prod, map_X]"};

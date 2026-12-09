@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3805"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 117, "text": "/-- The generic n_τ × n_τ matrix at the place τ: its (a, b) entry is the variable X_{τ,a,b} of\nthe polynomial ring over R in the entries at all places. -/\ndef PolyRep.genericMatrixAt := of (@X R (Σ τ, n τ × n τ) _ ⟨τ, ·, ·⟩)"};

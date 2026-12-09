@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2956"] = {"file": "Nc/Tow/Path.lean", "line": 126, "text": "theorem pn_ne (c c' γ : T.X 0) {s : ℕ} (hs : s < R.pl c c' γ) : R.pn c c' γ s ≠ c' :=\r\n  Nat.find_min (R.exists_end c c' γ) hs"};

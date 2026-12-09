@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6925"] = {"file": "Lib/Weil/Construction/OrthogonalSum.lean", "line": 88, "text": "lemma OrthogonalSum.integral_eq_integral_prod [LocallyCompactSpace W]\n    (f : W → X) : ∫ x, f x ∂μ = ∫ x, f\n  (S.equiv x) ∂μ₁.prod μ₂ := S.measurePreserving_equiv.2 ▸ S.equiv.isClosedEmbedding.integral_map f"};

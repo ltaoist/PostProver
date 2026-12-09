@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7610"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 48, "text": "lemma Space.gram_at_point_eq_map {a b} (A : Matrix n a E) (B : Matrix n b E) :\n  (V.x⁻¹.1 * A.map toAdele)ᴴ *\n  stdForm E s * (V.x⁻¹.1 * B.map toAdele) = (Aᴴ * V.J * B).map toAdele := by simp [map_J]"};

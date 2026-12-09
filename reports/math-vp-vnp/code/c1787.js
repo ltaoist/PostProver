@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1787"] = {"file": "Nc/Grp/GrpTime.lean", "line": 358, "text": "theorem length_roleList_le : (roleList grp g M).length ≤ Fintype.card M.R := by\r\n  have hnd : (roleList grp g M).Nodup := pairwise_roleList.imp fun h => h.1\r\n  rw [← List.toFinset_card_of_nodup hnd]\r\n  exact Finset.card_le_univ _"};

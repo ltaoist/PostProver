@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3500"] = {"file": "Nc/Uni/PM.lean", "line": 96, "text": "/-- A step is possible. -/\r\nstructure Fire (σ : State (M := M) (K := K)) (st : P.Step)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c196"] = {"file": "NS1/DSteps.lean", "line": 247, "text": "/-- All steps: `w` gives the trie. -/\r\ndef dstepsF (n : List Bool) (sts : List DStep) (w : Fm) : Fm :=\r\n  foldF (dstepF n) w (.quote (listT (sts.map DStep.tree)))"};

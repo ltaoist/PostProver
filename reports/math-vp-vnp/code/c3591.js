@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3591"] = {"file": "Nc/Uni/SortU.lean", "line": 117, "text": "theorem card_barSet : (barSet : Finset (Zc K)).card ≤ Fintype.card (Bl K) + 1 := by\r\n  unfold barSet\r\n  refine (Finset.card_insert_le _ _).trans (Nat.add_le_add_right ?_ 1)\r\n  exact Finset.card_image_le"};

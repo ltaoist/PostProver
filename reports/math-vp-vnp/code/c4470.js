@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4470"] = {"file": "Paper/Rate.lean", "line": 456, "text": "theorem genPerm_eq.{u} (F : Type u) [Field F] (m : ℕ) :\r\n    genPerm F m = ∑ σ : Equiv.Perm (Fin m), ∏ i, MvPolynomial.X (σ i, i) := by\r\n  simp [genPerm, Matrix.permanent]"};

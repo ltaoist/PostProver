@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3329"] = {"file": "Nc/Tower/UT.lean", "line": 141, "text": "/-- The order of U h. -/\r\ntheorem card_U (h : ℕ) : Fintype.card (U h) = 2 ^ (h * (h - 1) / 2) := by\r\n  rw [Fintype.card_congr (equivU h), Fintype.card_fun, ZMod.card, card_pairs]"};

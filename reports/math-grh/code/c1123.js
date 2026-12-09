@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1123"] = {"file": "Lib/CM/Sigma/PadicSeriesDefs.lean", "line": 87, "text": "@[simp] lemma coeff_taylorAtZero n : coeff n (taylorAtZero f) = iteratedDeriv n f 0 / n ! :=\n  coeff_mk .."};

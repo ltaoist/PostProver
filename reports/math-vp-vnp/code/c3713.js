@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3713"] = {"file": "Nc/Uni/Trace.lean", "line": 221, "text": "/-- The list that is sorted. -/\r\ndef lsN (L : ℕ) (tr : List P.Step) : List (Sort.Rc (L + 1) (Bl K)) :=\r\n  ((dfN tr).map (kyN L)).map (fun k => (false, k)) ++ ((tr.map Mach.ld).map (kyN L)).map fun k => (true, k)"};

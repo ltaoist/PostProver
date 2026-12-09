@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7547"] = {"file": "Lib/Weil/MixedModel/NameModulus.lean", "line": 38, "text": "/-- The set of finite places of E that divide 𝔪. -/\ndef places (𝔪 : Modulus E) := {w : FinPlace E | 𝔪.ideal ≤ w}"};

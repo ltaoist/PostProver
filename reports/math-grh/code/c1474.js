@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1474"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 29, "text": "/-- The homomorphism from the finite ideles of K to the units of `𝔸` K sending a to (1, a),\nwith component 1 at every infinite place. -/\nabbrev finIdeleIncl : (𝔸f K)ˣ →* (𝔸 K)ˣ := map (.inr ..)"};

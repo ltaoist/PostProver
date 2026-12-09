@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c517"] = {"file": "Lib/Adelic/Hecke/ClassMean.lean", "line": 91, "text": "lemma apply_doubleCoset_out g : f (mk Γ K g).out = f g := by grind [mk_out_eq_mul Γ K g, hK _ _]"};

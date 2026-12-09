@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4940"] = {"file": "Lib/LocalGL/Shintani/LabelCharacters.lean", "line": 171, "text": "lemma simClassOf_submatrix (e : m ≃ n) (M : Matrix n n k) : simClassOf (M.submatrix e e).toLin' =\n  simClassOf M.toLin' := simClassOf_eq_of_equiv (.piCongrLeft' _ _ e)"};

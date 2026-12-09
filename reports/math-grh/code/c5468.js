@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5468"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 31, "text": "/-- The ring A_inf of p-typical Witt vectors over the tilt O^♭ of the ring of integers of C_p. -/\nabbrev Ainf := WittVector p OFlat"};

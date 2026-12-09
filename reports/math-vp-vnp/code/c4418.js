@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4418"] = {"file": "Paper/Pieces.lean", "line": 412, "text": "theorem ind_eq_one {X : Type} {P : X → Prop} {x : X} : ind P x = 1 ↔ P x := by\r\n  by_cases hp : P x\r\n  · simp [ind_true hp, hp]\r\n  · simp [ind_false hp, hp]"};

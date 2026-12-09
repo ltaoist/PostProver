@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1656"] = {"file": "Nc/Grp/Base.lean", "line": 37, "text": "/-- One tape. -/\r\ndef segOne (sep : List Bool) (it : Item) (accs : List (List Bool)) : List (A × List (List Bool)) :=\r\n  (segRow sep it.1 accs it.2).map fun out => ((1 : A), out.reverse)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3799"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 92, "text": "/-- The type of families choosing, for each place τ, a filling in the chosen standard set with\nrows n_τ, heights below |n_τ| and multiplicities κ_τ. -/\nabbrev WeylIndexFam := ∀ τ, StdTableau (n τ) (rankAt n τ) (κ τ)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c813"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 113, "text": "/-- The archimedean unitary group G_∞ for signs s: one copy of the complex unitary group U(diag\ns) for each infinite place of E. -/\nabbrev GInf := InfinitePlace E → USign s"};

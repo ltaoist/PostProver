@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3296"] = {"file": "Lib/GLn/SchurModule/Hook.lean", "line": 18, "text": "lemma tableau_col_injective τ h j : ((i τ).1 h j).Injective := fun _ _ _ ↦\n  by_contra ((@linearIndependent_nablaBasis _ ℤ).ne_zero i <| by simpa [nablaBasis,\n  prod_eq_zero_iff] using ⟨τ, h, j, det_zero_of_row_eq · (by aesop)⟩)"};

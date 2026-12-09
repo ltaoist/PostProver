@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3254"] = {"file": "Nc/Tower/Layer.lean", "line": 25, "text": "theorem s_sq (n : ℕ) : (s (n + 2) ^ (n + 1)) ^ 2 = 0 := by\r\n  rw [← pow_mul]\r\n  exact s_pow_ge (by omega)"};

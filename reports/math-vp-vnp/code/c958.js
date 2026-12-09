@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c958"] = {"file": "Nc/Cut/StartB.lean", "line": 27, "text": "theorem ite_ite_zero {M : Type*} [Zero M] (c d : Prop) [Decidable c] [Decidable d] (a : M) :\r\n    (if c then (if d then a else 0) else 0) = if c ∧ d then a else 0 := by\r\n  by_cases hc : c <;> simp [hc]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3154"] = {"file": "Nc/Tower/Grp.lean", "line": 24, "text": "/-- The unit t. -/\r\nnoncomputable def tu : (R (n + 1))ˣ := (isUnit_t (n + 1)).unit"};

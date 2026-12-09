@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8055"] = {"file": "New/Curve/PeriodDefs.lean", "line": 32, "text": "/-- A chosen CM datum whose lattice is a complex multiple Ω₀𝓞_K of 𝓞_K: the curve 𝓔 = ℂ/Ω₀𝓞_K. -/\nnoncomputable def Parameters.cmCurve (P : Parameters) :=\n  (@QuadField.exists_latticeModule_eq_scaledIdeal P.d _ 1).choose"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1219"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 561, "text": "theorem size_basesTm (p : Fin (K + K)) : (basesTm C p).tree.size ≤ 140 * (X * Lc) := by\r\n  obtain ⟨f1, f2, f3, f4, f5⟩ := H.facts\r\n  have h1 := size_baseTm H p\r\n  have h2 := size_gN H (.dg p)\r\n  rw [basesTm, size_tmCons]\r\n  omega"};

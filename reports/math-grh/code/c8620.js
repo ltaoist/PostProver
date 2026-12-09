@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8620"] = {"file": "New/Exchange/TriangleNorms.lean", "line": 29, "text": "/-- The composite F(i,0) → F(i,n) of the first n arrows a in row i, the k-th multiplied by its\nweight w(t,k). -/\nnoncomputable abbrev weightedChain t i := compUpTo fun n ↦ (w t n : ℂ) • a t i n"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c574"] = {"file": "Nc/Acc/LowDeg.lean", "line": 89, "text": "theorem W_nil (E : ℕ → PowerSeries F) (b : ℕ) : W E b [] = 1 := by\r\n  simp [W, PowerSeries.coeff_one]"};

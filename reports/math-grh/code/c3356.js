@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3356"] = {"file": "Lib/GLn/SchurModule/SchurMatrix.lean", "line": 179, "text": "lemma schur_smul : (schur κ fun τ ↦ t τ • z τ) = (∏ τ, t τ ^ ∑ i ∈ range (rankAt n' τ), i * κ τ i) •\n    schur κ z := by simp [smul_eq_diagonal_mul, schur_mul_left h, sum_range]"};

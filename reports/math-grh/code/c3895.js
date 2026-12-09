@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3895"] = {"file": "Lib/General/Combinatorics/Average.lean", "line": 72, "text": "/-- The average of a complex function f on a finite set G: the sum of its values divided by the\ncardinality of G. -/\nnoncomputable def finMean := finsum f / Nat.card G"};

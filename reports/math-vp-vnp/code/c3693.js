@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3693"] = {"file": "Nc/Uni/Trace.lean", "line": 97, "text": "/-- The first state. -/\r\ndef σi (bits : List Bool) : Mach.State (M := M) (K := K) := ⟨P.m0, fun _ => 0, [(P.kN, ![0, 0, 0, 0])], 0, bits⟩"};

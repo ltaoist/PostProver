@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2919"] = {"file": "Nc/Tow/Ok.lean", "line": 120, "text": "theorem su_inj {d : FL.Di} {e e' : (FL.L d).Sl} (hp : pr FL d e = pr FL d e') (hs : su FL d e = su FL d e') : e = e' :=\r\n  rk_inj (fun a b hab => (Fintype.equivFin (FL.L d).Sl).injective (Fin.ext hab)) (mem_univ _) (mem_univ _) hp hs"};

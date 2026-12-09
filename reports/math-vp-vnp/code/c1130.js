@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1130"] = {"file": "Nc/Dl/Run2.lean", "line": 105, "text": "theorem length_allBits {n : ℕ} {u : List Bool} (h : u ∈ allBits n) : u.length = n := by\r\n  induction n generalizing u with\r\n  | zero => simp [allBits] at h; simp [h]"};

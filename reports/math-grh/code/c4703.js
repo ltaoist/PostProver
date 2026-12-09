@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4703"] = {"file": "Lib/General/NumberTheory/QuadFieldSplitting.lean", "line": 36, "text": "lemma QuadField.map_sqrtNegDInt_sq :\n  φ (sqrtNegDInt d) ^ 2 = -d := by simp [↓← map_pow, sqrtNegDInt_sq]"};

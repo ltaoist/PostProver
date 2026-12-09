@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3550"] = {"file": "Nc/Uni/Prog.lean", "line": 250, "text": "/-- Emissions at the end, the registers. -/\r\ndef ed1 (v : Fin 5 → Bool) : Zc K → List (Sy M K)\r\n  | .tp (.rg i) s => if s then [.bit (v i)] else []\r\n  | _ => []"};

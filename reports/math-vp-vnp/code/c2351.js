@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2351"] = {"file": "Nc/RunSum.lean", "line": 108, "text": "/-- The places. -/\r\ndef gPl (z : Ch S (Fin n)) (τ : Fin (t + 1)) : Fin M := g (.inr (.inr (.inl (z, τ))))"};

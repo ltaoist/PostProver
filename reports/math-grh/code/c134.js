@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c134"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 138, "text": "/-- For f: K → L and a finite place w of L, the finite place of K below w: the preimage under f\nof the prime ideal w. -/\ndef FinPlace.comap (w : FinPlace L) : FinPlace K := let := f.toAlgebra; w.under _"};

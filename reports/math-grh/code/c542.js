@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c542"] = {"file": "Lib/Adelic/Hecke/HeckeBasic.lean", "line": 78, "text": "lemma apply_heckeFun x : HasFiniteCosets K (f <| x⁻¹ * ·) ∧ heckeFun π K (f <| x⁻¹ * ·) v = π x\n  (heckeFun π K f v) := by simp_all [heckeFun_eq_sum_pullback _ h1 h.toFinset (x * ·) (fun _ ↦\n  ⟨x⁻¹ * ·, _⟩)]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1737"] = {"file": "Lib/ClassField/Places/PadicDecomposition.lean", "line": 75, "text": "lemma residueCard_padic : residueCard ℚ_[p] (intQpBar p) = p :=\n  (Nat.card_congr ((IsLocalRing.ResidueField.mapEquiv\n  (.subringCongr (t := subring p) (by aesop))).trans residueField).1).trans (by simp)"};

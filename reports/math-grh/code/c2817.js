@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2817"] = {"file": "Lib/DiscreteSeries/Character/LaurentAlternants.lean", "line": 24, "text": "/-- The finite set of pairs of indices (a,b) with ε_a = +1 and ε_b = −1. -/\ndef oppositePairs := univ.filter (ε · = 1) ×ˢ univ.filter (ε · ≠ 1)"};

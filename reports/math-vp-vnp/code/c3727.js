@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3727"] = {"file": "Nc/Uni/Vals.lean", "line": 37, "text": "theorem bws_inj : Function.Injective (bws : List (List Bool) → List (Sy M K)) := by\r\n  refine flatMap_inj (fun w => by simp [bw]) ?_\r\n  intro w w' u v h\r\n  exact (bw_inj h).1"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3788"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 35, "text": "/-- The type of fillings assigning, for each height h<N, to each of k(h) columns an h-tuple of\nelements of m, with no ordering condition. -/\nabbrev Tableau N (k : ℕ → ℕ) := ∀ h : Fin N, Fin (k h) → Fin h → m"};

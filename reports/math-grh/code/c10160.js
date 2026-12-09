@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10160"] = {"file": "New/Selmer/FitTwists.lean", "line": 229, "text": "/-- An index set for U(2z): blocks of 12, 4, 4 and 2z − 20 indices, so of 2z elements when z ≥\n10. -/\nabbrev Data.RankOneIndex z := (Fin 12 ⊕ Fin 4 ⊕ Fin 4) ⊕ Fin (2 * z - 20)"};

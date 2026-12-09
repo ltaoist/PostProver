@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1056"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 53, "text": "lemma derivWeierstrassP_eq_zero_iff : ℘'[L] z = 0 ↔ z + z ∈ L.lattice := by\n  grind [sigma_eq_zero_iff, → sigma_two_mul]"};

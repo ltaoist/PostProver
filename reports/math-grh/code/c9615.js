@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9615"] = {"file": "New/Rows/LineCoordinates.lean", "line": 117, "text": "lemma carrierChar_hasWeight : (carrierChar j).HasWeight (↑(D.m + bigCharExp j) - D.w j ·) 1 := by\n  convert! D.muFlat_hasWeight.mul (hasWeight_upsilonU1_zpow _) <;> grind [Pi.add_def]"};

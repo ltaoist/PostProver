@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1649"] = {"file": "Nc/G/Start.lean", "line": 86, "text": "theorem mem_sides {K T : ℕ} {R : Fin (K + K) → Option S → Fin (K + K) → List Γ} :\r\n    R ∈ sides Γ S K T ↔ ∀ p s b, (R p s b).length ≤ T := by\r\n  simp [sides, mem_wordsLe]"};

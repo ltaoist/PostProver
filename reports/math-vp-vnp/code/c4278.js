@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4278"] = {"file": "Paper/Heavy.lean", "line": 72, "text": "/-- The number of a head. -/\r\nnoncomputable def rank (p : Fin P) : ℕ := (univ.filter fun q => T.Head giv u M Y k q ∧ q < p).card"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1052"] = {"file": "Nc/Dl/Names.lean", "line": 51, "text": "/-- Assign. -/\r\ndef upds (st : ν → Tree) (o : List (ν × Tree)) : ν → Tree := o.foldl (fun st a => Function.update st a.1 a.2) st"};

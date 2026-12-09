@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3639"] = {"file": "Nc/Uni/SpecU2.lean", "line": 21, "text": "/-- The letters of a key after j rotations, without the first one. -/\r\ndef rst (j : ℕ) (x : Fin n → Bl K) : List (Option (Bl K)) :=\r\n  ((List.ofFn x).drop (j + 1)).map some ++ none :: ((List.ofFn x).take j).map some"};

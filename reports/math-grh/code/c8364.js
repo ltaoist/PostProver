@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8364"] = {"file": "New/Exchange/BlockPartners.lean", "line": 44, "text": "lemma mul_firstCols (g k : GL n F) : g.1 * firstCols e k = firstCols e (g * k) := rfl"};

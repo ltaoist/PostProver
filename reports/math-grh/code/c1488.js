@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1488"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 70, "text": "lemma isCompact_idelesUnitOff_empty : IsCompact (SetLike.coe (@idelesUnitOff K _ _ ∅)) :=\n  coe_idelesUnitOff_empty.substr ((Ô K).units_isCompact isCompact_Ô)"};

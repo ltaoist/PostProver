@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c257"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 82, "text": "lemma Gf.commute_supportedOn_trivialOn (hg : g ∈ supportedOn n S) (hk : k ∈ trivialOn n S) :\n  Commute g k := ext (by grind)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c714"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 56, "text": "@[simp] lemma Kf.map_apply g i j : map n f g i j = f ⟨_, mem_Kf.1 g.2 i j⟩ := rfl"};

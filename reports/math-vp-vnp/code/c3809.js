@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3809"] = {"file": "Ov/Core/Equi.lean", "line": 82, "text": "/-- The product of the empty family. -/\r\ntheorem Equi.prod_empty [IsEmpty κ] (b : κ → Ten K I) : Equi (Ten.prod b) 1 :=\r\n  Equi.of_equiv (fun p => show (∀ k, (b k).ι p) ≃ Unit from Equiv.equivPUnit _)\r\n    fun x => by rw [prod_val]; simp"};

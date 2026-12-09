@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4037"] = {"file": "Paper/CircuitPhi.lean", "line": 122, "text": "/-- The weights: constants, and the variables of the code. -/\r\nnoncomputable def inputWeights (w : κ → R) : κ ⊕ ι → MvPolynomial ι R := Sum.elim (fun k => C (w k)) X"};

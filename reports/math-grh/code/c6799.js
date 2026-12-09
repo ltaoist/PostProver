@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6799"] = {"file": "Lib/Weil/Construction/FiniteHeisenberg.lean", "line": 20, "text": "/-- The complex-valued additive character u ↦ ψ_f(ȷαᾱu) of the finite adeles of E, with ȷ and α\nfrom the Weil data. -/\ndef psi₀ := coeHom.compAddChar ((ψf E).mulShift (algebraMap E _ j * α.1 * star α.1))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4507"] = {"file": "Paper/Tensors.lean", "line": 158, "text": "/-- The case of a wire: φ(⟨q⟩_uv) = q ^ d_φ(u,v). -/\r\ntheorem lem_exponents_wire (φ : Spec K I) (u v : I) {q : ℕ} (hq : 1 ≤ q) :\r\n    φ.F (Ten.wire K q u v) = (q : ℝ) ^ φ.e u v :=\r\n  have : Nonempty I := ⟨u⟩\r\n  (lem_exponents_power φ ![u, v]).2 q hq"};

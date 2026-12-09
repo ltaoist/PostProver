@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5632"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 127, "text": "lemma toWittResidue_tau : toWittResidue tau = 0 := (by simp_all [← isUnit_map_iff (residue _)] :\n  ¬IsUnit tau → _) (by simpa [-tau, -epsTilt] using ·.map (theta.comp frobEnd))"};

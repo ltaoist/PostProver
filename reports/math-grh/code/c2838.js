@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2838"] = {"file": "Lib/DiscreteSeries/Character/SectorBound.lean", "line": 14, "text": "/-- The set of matrices gb with g in U(diag ε) and b invertible and upper triangular for the\norder o. -/\ndef openOrbit o := {y | ∃ g : USign ε, ∃ b, IsBorelMatrix o b ∧ y = g.1.1 * b}"};

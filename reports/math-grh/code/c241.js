@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c241"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 32, "text": "lemma isCompact_Kw : IsCompact (SetLike.coe (Kw n w)) := isCompact_intGL (isCompact_LocInt w)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1800"] = {"file": "Nc/Grp/Lang.lean", "line": 40, "text": "theorem sumL_map_mul (c : A) (l : List (A × α)) (G : α → A) :\r\n    sumL (l.map fun r => (c * r.1, r.2)) G = c * sumL l G := by\r\n  induction l with\r\n  | nil => simp\r\n  | cons p l ih => simp only [List.map_cons, sumL_cons, ih]; ring"};

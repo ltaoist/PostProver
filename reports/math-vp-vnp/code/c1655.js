@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1655"] = {"file": "Nc/Grp/Base.lean", "line": 33, "text": "/-- Strings as a tree. -/\r\ndef encA (l : List (List Bool)) : Tree := listT (l.map ofBits)"};

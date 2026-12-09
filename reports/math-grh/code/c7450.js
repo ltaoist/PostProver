@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7450"] = {"file": "Lib/Weil/Lift/Edge.lean", "line": 45, "text": "/-- The parameters l (signs s) and l' (signs t) correspond: at each infinite place w, l'_w and\n−l_w match for signs t, s and weights γ_w, −γ'_w (`IsMatch`). -/\ndef ParamsCorrespond s t := ∀ w, IsMatch (.std t s (γ w) (-γ' w)) (l' w) (-l w)"};

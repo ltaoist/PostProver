@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8155"] = {"file": "New/Data/Different.lean", "line": 189, "text": "lemma Parameters.galOfPlace_zeta v : P.galOfPlace s v (P.ζ s) =\n  P.ζ s ^ (P.placeClass dvd_rfl v).1.val := by simp [placeClass, placeMulEquiv, ζ]"};

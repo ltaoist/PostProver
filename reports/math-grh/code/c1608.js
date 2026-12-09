@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1608"] = {"file": "Lib/ClassField/Places/Conjugation.lean", "line": 66, "text": "lemma cycChar_eq_one_of_mem_inertiaAbove : g ∈ inertiaAbove (placesDividing E ℓ)ᶜ →\n  cycChar Ω ℓ g = 1 := by grind [inertiaAbove, cycChar_of_mem_inertiaGroup,\n  IsPlaceOver.valuation_natCast_eq_one_iff, placesDividing]"};

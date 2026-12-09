@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1002"] = {"file": "Lib/CM/LocalHeight/IntegralParameter.lean", "line": 77, "text": "lemma taylorAtZero_congr {f g} (h : ∀ z, z + C.t ∉ C.Λ → f z = g z) : taylorAtZero f =\n  taylorAtZero g := congr(.mk ($(Set.EqOn.iteratedDeriv_of_isOpen h\n  C.isClosed_lattice.1.preimage_of_continuous · (C.t_notMem ∘ by simp)) / _))"};

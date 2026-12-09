@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6329"] = {"file": "Lib/Shimura/ThetaModuli/ThetaTorus.lean", "line": 123, "text": "lemma intAction_mem_periodLattice bicharacter : ∀ l ∈ x.periodLattice, x.intAction bicharacter l ∈\n  x.periodLattice := forall_mem_image.2 (by simp_all [intAction, ← toRealVectors_smul])"};

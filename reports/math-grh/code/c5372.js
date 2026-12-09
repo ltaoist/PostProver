@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5372"] = {"file": "Lib/PadicHodge/Crystalline/HodgeTateFrame.lean", "line": 104, "text": "lemma IsCrystalline.isPotCrys : IsCrystalline ρ → IsPotCrys ρ := (·.mono le_top)"};

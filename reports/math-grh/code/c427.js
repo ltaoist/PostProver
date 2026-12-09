@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c427"] = {"file": "Lib/Adelic/CuspForms/LevelForms.lean", "line": 29, "text": "lemma maxCompactAt_le_levelOf {ι} {u : ι → FinPlace E} {w H} (h : w ∉ (Set.range u).conjClosure) :\n  maxCompactAt n w ≤ levelOf u H :=\n  .trans (by simp_all [LE.le]; grind [star_star]) inf_trivialOn_le_levelOf"};

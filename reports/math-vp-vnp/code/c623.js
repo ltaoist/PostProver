@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c623"] = {"file": "Nc/Acc/Prog.lean", "line": 232, "text": "theorem ht_accK : (accK M m N γ k lam).ht ≤ 3 * M + m + 4 := by\r\n  rw [accK, KT.ht, KT.ht, KT.ht, KT.ht_full, KT.ht_full]\r\n  omega"};

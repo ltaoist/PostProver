@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c33"] = {"file": "Lib/Adelic/Adeles/AdeleIdempotent.lean", "line": 33, "text": "@[simp] lemma reduceAt_algebraMap x : reduceAt w (algebraMap (𝓞 E) _ x) = algebraMap _ _ x := rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6997"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 40, "text": "lemma ϱ_swap : V.ϱ x (V.ϱ y f) = (adelicHeis E s).β x y ^ 2 • V.ϱ y (V.ϱ x f) := by\n  simp [add_comm, sq, mul_assoc]"};

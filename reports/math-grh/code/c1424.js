@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1424"] = {"file": "Lib/ClassField/HeckeCharacter/LineParabolic.lean", "line": 83, "text": "/-- The datum in 𝒮(Hom(S,T)) with real part v, the function Ψ of the components at A, read\nthrough π, and the vacuum at the other finite places. -/\nabbrev localDatum (r : ReadsAt A π) := integrated _ v (delta% namedVector S T Ψ r)"};

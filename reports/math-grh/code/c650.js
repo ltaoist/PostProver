@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c650"] = {"file": "Lib/Adelic/Reduction/FirstMinimum.lean", "line": 21, "text": "lemma eq_zero_of_vecAtPoint_fst {a w} (h : (V.vecAtPoint a · |>.1 w) = 0) : a = 0 := by\n  simpa [vecAtPoint] using (by simp_all [mulVec] : ((V.x.1 *ᵥ V.vecAtPoint a) · |>.1 w) = 0)"};

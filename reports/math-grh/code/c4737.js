@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4737"] = {"file": "Lib/General/NumberTheory/Valuation.lean", "line": 26, "text": "lemma ellVal_le_iff : ellVal x ≤ c ↔\n  ℓ ^ (-c.toReal) ≤ ‖x‖ := by simpa using ellVal_le_add_iff norm_one.le"};

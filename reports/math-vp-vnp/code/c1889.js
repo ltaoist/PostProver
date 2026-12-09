@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1889"] = {"file": "Nc/Grp/Script.lean", "line": 76, "text": "/-- The value of a binary number, most significant bit first. -/\r\ndef bval (w : List Bool) : ℕ := w.foldl (fun a b => 2 * a + b.toNat) 0"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3025"] = {"file": "Nc/Tow/Slp0.lean", "line": 211, "text": "/-- The set of functions is computed in `p + c * Y ^ 12` steps. -/\r\ndef SY (inp : ι → Inp → Fin D) (Y p c : ℕ) (H : Set (Inp → ℕ)) : Prop := SlpN inp (p + c * Y ^ 12) H"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6498"] = {"file": "Lib/Shimura/Uniformisation/LieExponential.lean", "line": 128, "text": "lemma isPosRiemann_of_re_pos (h : ∀ u ≠ 0, 0 < (B u u).re) : IsPosRiemann B := by\n  have := (h <| I • ·); simp_all; grind"};

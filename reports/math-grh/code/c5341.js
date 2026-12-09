@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5341"] = {"file": "Lib/PadicHodge/Crystalline/Defs.lean", "line": 58, "text": "/-- (s, m) is a Weil pair: s in G_p acts on the residue field of the integers of Q̄_p as x ↦\nx^(1/p^m); m = 0 means inertia. -/\ndef IsWeilPair (s : Gp p) m := IsFrob (intQpBar p) (p ^ m) s⁻¹"};

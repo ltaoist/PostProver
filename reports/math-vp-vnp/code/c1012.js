@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1012"] = {"file": "Nc/Dl/Cut.lean", "line": 43, "text": "/-- The instances. -/\r\nnoncomputable def instTm (g : Fin mm) : Tm := .cons (.c gp) (scriptTm C tab tg bT bub gt d1 g)"};

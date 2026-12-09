@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3153"] = {"file": "Nc/Tower/Grp.lean", "line": 21, "text": "/-- The group. -/\r\nabbrev G : Type := Matrix.SpecialLinearGroup (Fin h) (R (n + 1))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3401"] = {"file": "Nc/Uni/CmpU.lean", "line": 166, "text": "/-- Emissions of a round. -/\r\ndef emRd (d : RdG (List (Bl K))) : Zc K → List (Sy M K) := fun z => on {cP} (rk d.snd) z ++ on {cQ} (rk d.fst) z"};

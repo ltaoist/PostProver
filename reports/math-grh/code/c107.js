@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c107"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 31, "text": "/-- The set of finite places of E, that is, nonzero prime ideals of its ring of integers. -/\nabbrev FinPlace (E : Type*) [Field E] := HeightOneSpectrum (𝓞 E)"};

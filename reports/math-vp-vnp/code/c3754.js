@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3754"] = {"file": "Nc/Vp/Gen.lean", "line": 72, "text": "theorem mat_colEl (A : U h) (c : Fin h) : mat (colEl A c) =\r\n    1 + Matrix.vecMulVec (fun i => if i < c then mat A i c else 0) (Pi.single c 1) := rfl"};

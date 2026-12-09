@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8166"] = {"file": "New/Data/Different.lean", "line": 258, "text": "/-- The chosen primitive N₁-th root of unity of E, regarded as an element of the ring of\nintegers of E. -/\nabbrev zetaInt P s := (@isPrimitiveRoot_zeta P s).toInteger"};

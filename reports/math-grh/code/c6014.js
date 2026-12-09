@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6014"] = {"file": "Lib/Shimura/ComplexTheta/CanonicalMultiplier.lean", "line": 20, "text": "/-- Normalised translation: the twisted translation by x, divided by the canonical multiplier\nexp(πi E(bx, x)). -/\ndef normalizedShift x := (canonicalMultiplier B b x)⁻¹ • B.thetaShift x"};

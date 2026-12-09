@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3729"] = {"file": "Nc/Uni/Vals.lean", "line": 45, "text": "theorem encW_append (l l' : List (Bool × List (Option (Bl K)))) : (encW (l ++ l') : List (Sy M K)) = encW l ++ encW l' := by\r\n  simp [encW]"};

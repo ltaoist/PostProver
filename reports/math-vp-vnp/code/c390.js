@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c390"] = {"file": "NS1/Machine.lean", "line": 221, "text": "/-- One more step, with value `o`. -/\r\ndef tick (r : Run A) (o : Tree) : Run A := ⟨r.cost + 1, r.th, r.bill, o⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2190"] = {"file": "Nc/Price/Basic.lean", "line": 48, "text": "theorem specCone_smul {d : V → V → ℝ} (h : d ∈ specCone K V) {c : ℝ} (hc : 0 ≤ c) :\r\n    (fun a b => c * d a b) ∈ specCone K V := by\r\n  obtain ⟨F, c', hc', rfl⟩ := h\r\n  exact ⟨F, c * c', mul_nonneg hc hc', by funext a b; ring⟩"};

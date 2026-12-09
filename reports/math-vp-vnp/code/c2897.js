@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2897"] = {"file": "Nc/Tow/Net.lean", "line": 251, "text": "theorem atv_eq {j : ℕ} (hj : j ≤ J) (i : Fin h) (c : T.X j) : atv hj i (T.vx i c) (T.co i c) = c :=\r\n  (Equiv.ofBijective _ (T.vx_co hj i)).symm_apply_apply c"};

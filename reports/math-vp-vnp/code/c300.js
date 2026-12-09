@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c300"] = {"file": "NS1/Interp.lean", "line": 28, "text": "theorem Dt.run {a b : Fm} {x p d o : Tree} {k j i : ℕ} (ha : Dt θ a x p k) (hb : Dt θ b x d j)\r\n    (h : Dt θ (Fm.ofTree p) d o i) : Dt θ (.run a b) x o (k + j + 1 + i) := Ev.run_det ha hb h"};

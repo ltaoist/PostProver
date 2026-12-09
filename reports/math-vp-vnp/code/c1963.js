@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1963"] = {"file": "Nc/Grp/StepRole.lean", "line": 39, "text": "theorem length_kNew (r : M.R) (ν : (M.kind r.1).CnAt r.2) : (kNew o key r ν).length = (o ⟨r.1, ν.1⟩).1 + 1 := by\r\n  rw [kNew_eq, List.length_map, filter_finRange (by have := (o ⟨r.1, ν.1⟩).2; omega), List.length_ofFn]"};

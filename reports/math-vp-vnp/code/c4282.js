@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4282"] = {"file": "Paper/Heavy.lean", "line": 85, "text": "theorem below_up {q p : Fin P} (h : T.Below q p) (hp : p ≠ T.root) : T.Below q (T.par p) := by\r\n  refine ⟨by rw [T.stage_par p hp]; exact Nat.le_succ_of_le h.1, ?_⟩\r\n  rw [T.stage_par p hp, Nat.succ_sub h.1, Function.iterate_succ_apply', h.2, nxt, if_neg hp]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4534"] = {"file": "Lib/General/LinearAlgebra/HuaIntegral.lean", "line": 162, "text": "lemma principalMinor_submatrix (e : m ≃ n) : principalMinor (x.submatrix e e) (p <| e ·) =\n  principalMinor x p := .symm (det_submatrix_equiv_self e.subtypeEquivOfSubtype _).symm"};

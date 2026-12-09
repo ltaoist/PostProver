@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8768"] = {"file": "New/Filling/EichlerFlag.lean", "line": 155, "text": "lemma frameImage_mulVec γ x : @frameImage A 𝔰 γ *ᵥ x =\n  γ *ᵥ frameImage 1 *ᵥ x := by simp [← mul_inclMatrix]"};

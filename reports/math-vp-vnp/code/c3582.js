@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3582"] = {"file": "Nc/Uni/SortU.lean", "line": 66, "text": "/-- Runs of a pass. -/\r\nabbrev Ps (M K : Type) := List (Dr K) × (Bl K → List (NB M K))"};

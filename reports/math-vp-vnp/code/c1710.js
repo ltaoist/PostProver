@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1710"] = {"file": "Nc/Grp/Group.lean", "line": 111, "text": "theorem rep_nil : Rep ub key .nil (fun _ : Cell M U0 U1 => none) :=\r\n  ⟨tOk_nil ub, fun c => by rw [tget_nil]; rfl⟩"};

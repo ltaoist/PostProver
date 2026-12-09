@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c954"] = {"file": "Lib/Analytic/Landau/PolarLandau.lean", "line": 52, "text": "@[fun_prop] lemma analyticAt_entireL s : AnalyticAt ℂ (entireL χ) s := Differentiable.analyticAt (by\n  grind [entireL, differentiable_LFunctionTrivChar₁, differentiable_LFunction]) s"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c29"] = {"file": "NS1/ApproxBack.lean", "line": 127, "text": "/-- The program of the extraction: guess with `g`, then check the counter and run the plain instance. -/\r\ndef extF (P : Tree) (g : Fm) : Fm := app (finF P).code (.cons .id g)"};

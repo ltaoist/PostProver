@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3466"] = {"file": "Lib/GaloisRep/BaseChange/UnitaryRoots.lean", "line": 129, "text": "lemma U.isRootQuotient_conj (h : γ * c = c * γ') : IsRootQuotient γ' z a → IsRootQuotient γ z\n  ↑(c * a * c⁻¹) := by simp [← c.1.mul_inv_eq_iff_eq_mul.2 (aeval_semiconj congr($h.1.1).symm _),\n  ← inv_val_eq_conjTranspose]; grind"};

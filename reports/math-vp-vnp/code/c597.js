@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c597"] = {"file": "Nc/Acc/Prog.lean", "line": 52, "text": "theorem length_pairL_le (l : List Tree) : (pairL l).length ≤ l.length := by\r\n  rw [length_pairL]\r\n  omega"};

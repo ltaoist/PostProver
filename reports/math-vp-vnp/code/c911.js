@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c911"] = {"file": "Nc/Cut/Groups.lean", "line": 33, "text": "/-- The copies of current units agree if both holders are in the group `g`, and they are `b` if one is. -/\r\nstructure GAgree (h0 h1 : U → A) (grp : A → G) (g : G) (Cur : Finset U) (b : U → W) (y : A → U → W)"};

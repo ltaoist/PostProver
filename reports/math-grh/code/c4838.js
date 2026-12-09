@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4838"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 35, "text": "@[simp] lemma simClassOf_out : simClassOf c.out.2 = c := (Quot.sound ⟨_, rfl⟩).symm.trans c.out_eq"};

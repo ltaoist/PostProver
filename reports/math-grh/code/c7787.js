@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7787"] = {"file": "Lib/Weil/Unramified/HeckeGL.lean", "line": 34, "text": "lemma isOpen_localCongruence {m} : (localCongruence n w m).IsOpen := isOpen_congruenceGL\n  (isOpen_integer _) ((ext fun _ ↦ lt_mul_exp_iff_le (by simp)).subst (isOpen_v_lt ..))"};

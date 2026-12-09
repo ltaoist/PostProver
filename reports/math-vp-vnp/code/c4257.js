@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4257"] = {"file": "Paper/Groups.lean", "line": 703, "text": "theorem window_le {u L : ℕ} (hh : (L + 1) * u = h) (a : Fin L) : a.1 * u + 2 * u ≤ h := by\r\n  rw [← hh]\r\n  calc a.1 * u + 2 * u = (a.1 + 2) * u := by ring\r\n    _ ≤ (L + 1) * u := Nat.mul_le_mul_right u (by omega)"};

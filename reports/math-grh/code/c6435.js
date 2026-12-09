@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6435"] = {"file": "Lib/Shimura/Uniformisation/Frames.lean", "line": 70, "text": "/-- The O_E-linear map sending a vector of finite adeles to its class in (𝔸_f / Ô)ⁿ. -/\ndef torsionClass {E : Type} [Field.{0} E] [NumberField E] {n : Type} :\n    (n → 𝔸f E) →ₗ[𝓞 E] AdelicTorsion E n := Submodule.mkQ _"};

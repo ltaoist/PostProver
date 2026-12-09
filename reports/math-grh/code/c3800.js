@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3800"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 96, "text": "/-- The type of families of chosen standard fillings over the places, in the case where the row\ntype is the same finite type n at every place. -/\nabbrev WeylIndex n [Fintype n] κ := @WeylIndexFam Φ n _ κ"};

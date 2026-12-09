@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1518"] = {"file": "Nc/Flag/Words.lean", "line": 207, "text": "/-- Reflection in the antidiagonal. -/\r\ndef refl (A : U n) : U n :=\r\n  mk (Matrix.of fun i j => mat A (Fin.rev j) (Fin.rev i))\r\n    (fun i j hij => mat_lt A (Fin.rev_lt_rev.2 hij)) (fun i => mat_diag A _)"};

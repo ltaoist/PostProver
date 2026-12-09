@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3902"] = {"file": "Ov/Duality/Abstract.lean", "line": 130, "text": "/-- The numbers a > 0 for which there is a C with p(t^m) ≤ C·a^m for all m. Their infimum is the\r\nspectral radius of p at t. -/\r\ndef rad (p : M → ℝ) (t : M) : Set ℝ := {a | 0 < a ∧ ∃ C : ℝ, ∀ m : ℕ, p (t ^ m) ≤ C * a ^ m}"};

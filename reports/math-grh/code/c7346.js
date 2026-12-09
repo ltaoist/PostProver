@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7346"] = {"file": "Lib/Weil/Fock/FockVacuum.lean", "line": 21, "text": "lemma signMatrix_eq_posProj_sub : signMatrix ε = posProj ε - (1 - posProj ε) := by aesop"};

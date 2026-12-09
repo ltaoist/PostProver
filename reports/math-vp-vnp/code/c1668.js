@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1668"] = {"file": "Nc/Grp/BaseProg.lean", "line": 40, "text": "/-- The code of a letter. -/\r\ndef code (a : Γ) : List Bool := List.ofFn (cb (some a))"};

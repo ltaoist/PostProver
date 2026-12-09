@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4169"] = {"file": "Lib/General/Groups/CompactMean.lean", "line": 66, "text": "@[simp] lemma compactMean_eq_self x (h : x ∈ levelSpace ρ H 1) : compactMean ρ H x = x :=\n  map_compactMean_of_const .id (by aesop)"};

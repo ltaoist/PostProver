@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1148"] = {"file": "Nc/Dl/Scr.lean", "line": 41, "text": "/-- A list if a condition holds, else the empty list. -/\r\ndef ifTm (p : List Bool) (t : Tree) (a : Tm) : Tm := .ifeq p t a (.c .nil)"};

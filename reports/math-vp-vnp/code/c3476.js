@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3476"] = {"file": "Nc/Uni/EvalU.lean", "line": 183, "text": "theorem length_pre {p : List Bool} (hp : p ∈ pre supp) : p.length ≤ Lm supp := by\r\n  obtain ⟨q, hq, h⟩ := mem_pre.1 hp\r\n  exact h.length_le.trans (Finset.le_sup (f := List.length) hq)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1807"] = {"file": "Nc/Grp/Lang.lean", "line": 80, "text": "theorem bindL_single (a : α) (f : α → List (A × β)) : bindL [((1 : A), a)] f = f a := by\r\n  simp [bindL]"};

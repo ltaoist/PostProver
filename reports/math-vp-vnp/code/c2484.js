@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2484"] = {"file": "Nc/Tape/Hat.lean", "line": 84, "text": "theorem hat_sum {ι : Type*} (s : Finset ι) (f : ι → Series F (Z × Γ)) (v : Z → List Γ) :\r\n    hat (∑ i ∈ s, f i) v = ∑ i ∈ s, hat (f i) v := by\r\n  simp only [hat, Finset.sum_apply]\r\n  rw [Finset.sum_comm]"};

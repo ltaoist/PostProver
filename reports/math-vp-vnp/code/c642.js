@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c642"] = {"file": "Nc/CaseI/Cube.lean", "line": 18, "text": "/-- The sign 1 or -1 of a bit. -/\r\ndef bsign (b : Bool) : SignType := if b then 1 else -1"};

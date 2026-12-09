@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2734"] = {"file": "Nc/Tow/Flow.lean", "line": 73, "text": "/-- The end segments fit into `t` units at every slot. -/\r\ndef Fits (L : Tg T m AA → ℕ) (l : LMv T FL) (t : ℕ) : Prop :=\r\n  ∀ q : Sym2 T.Fl, ¬ q.IsDiag → L (.seg l.1 l.2.1 l.2.2.1 q) ≤ slo FL l.2.2.2 q * t"};

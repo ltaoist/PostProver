@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4948"] = {"file": "Lib/LocalGL/Shintani/LabelCharacters.lean", "line": 236, "text": "/-- F lifts to F' over Z: for every m, one Z-combination Φ of characters of GL_m(k')⋊Gal(k'/k)\nsatisfies `DescendsTo` for both F (over k) and F' (over k'). -/\ndef Lift := ∀ m, HasCommonLift Z F F' (Fin m)"};

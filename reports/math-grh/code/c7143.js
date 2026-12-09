@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7143"] = {"file": "Lib/Weil/DualPair/PairReal.lean", "line": 23, "text": "/-- The Fock space for the signs s′_i s_j of Hom(S,T), repeated at every infinite place. -/\nabbrev PairFock := fockSpace (realSigns E (homSigns s s'))"};

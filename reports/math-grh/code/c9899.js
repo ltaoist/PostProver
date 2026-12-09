@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9899"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 230, "text": "/-- The disjoint union of S and j copies of T, the index type of Y_j. -/\n@[instance_reducible] def _root_.BlockIndex (S T : Type) | 0 => S | j + 1 => BlockIndex S T j ⊕ T"};

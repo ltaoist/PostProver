@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2731"] = {"file": "Nc/Tow/Flow.lean", "line": 61, "text": "/-- The relay is active. -/\r\ndef ActR (L : Tg T m AA → ℕ) : RM T m AA → Prop\r\n  | .inn j i _ => IsMin L j.castSucc i\r\n  | .mid j e s => s = 0 → IsMin L j.castSucc (T.ty e)\r\n  | _ => True"};

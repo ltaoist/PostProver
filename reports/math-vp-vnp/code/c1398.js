@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1398"] = {"file": "Nc/Flag/Len.lean", "line": 70, "text": "/-- The sum of `f(PMQ)²` over invertible `P`, `Q`. -/\r\nnoncomputable def DM (f : Matrix ι ι F2 → ℝ) (M : Matrix ι ι F2) : ℝ :=\r\n  ∑ p : GLM ι, ∑ q : GLM ι, f ((p : Matrix ι ι F2) * M * (q : Matrix ι ι F2)) ^ 2"};

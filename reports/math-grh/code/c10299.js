@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10299"] = {"file": "New/Trace/GoodIdempotent.lean", "line": 120, "text": "/-- The complex dimension of the space of rows (`Data.rows`), the good forms on Y₀. -/\nabbrev rowDim := Module.finrank ℂ D.rows"};

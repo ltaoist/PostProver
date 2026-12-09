@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4599"] = {"file": "Lib/General/LinearAlgebra/ValuedMatrix.lean", "line": 24, "text": "lemma aeval_semiconj {y : Matrix m m R} (h : c * x = y * c) (q : R[X]) : c * aeval x q = aeval y q *\n    c := by induction q using recOnHorner with simp_all [algebraMap_eq_smul_one, ← c.mul_assoc]"};

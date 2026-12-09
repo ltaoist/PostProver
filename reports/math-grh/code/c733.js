@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c733"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 138, "text": "lemma isOpen_levelOf : (levelOf w H).IsOpen :=\n  isOpen_mono (principalLevel_le_levelOf (mem_iInf.1 (absNorm_mem _))) (isOpen_principalLevel\n  (mod_cast (Finite.of_injective _ (quotientInfToPiQuotient_inj _)).card_pos.ne'))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c648"] = {"file": "Nc/CaseI/Fkl.lean", "line": 28, "text": "/-- Every end of a pair has a string; the strings at the tables. -/\r\ndef asm (x : Pr k → Fin 2 → Fin ℓ → Bool) (a : Fin k) : Ix k ℓ := fun b =>\r\n  if h : a < b then x ⟨(a, b), h⟩ 0 else if h : b < a then x ⟨(b, a), h⟩ 1 else fun _ => false"};

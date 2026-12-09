@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6871"] = {"file": "Lib/Weil/Construction/FockThetaFunctions.lean", "line": 17, "text": "/-- The archimedean image of γ in E^n in Fock's coordinates: the complex vector with entry √(2π\nIm τ(ȷ))·τ(γ_i) at (τ, i). -/\nnoncomputable def realImage p := realCoord (toAdele ∘ γ) p"};

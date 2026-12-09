@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9607"] = {"file": "New/Rows/LineCoordinates.lean", "line": 79, "text": "/-- The signs of the padded space W_j ⊕ I_j⁻ ⊕ I_{3m−j}: those of W_j, then −1 on j indices and\n+1 on 2m + (m − j) indices. -/\nabbrev padSigns := (D.signsW j ⊕ᵥ (-1 ⊕ᵥ 1) : _ ⊕ PadIndex j → _)"};

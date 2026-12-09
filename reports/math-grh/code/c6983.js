@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6983"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 264, "text": "/-- For g in the finite adelic unitary group, the determinant of the element (1, g) of G, as an\nadele of norm one. -/\n@[simp] abbrev detFin s (g : Gf E n) := G.det (s := s) (1, g)"};

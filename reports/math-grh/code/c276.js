@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c276"] = {"file": "Lib/Adelic/Adeles/MatrixApprox.lean", "line": 15, "text": "/-- The idempotent adele with component 1 at the finite places in S, and 0 at the other finite\nplaces and at all infinite places. -/\nnoncomputable abbrev idemAdele S := ((0, idem S) : 𝔸 E)"};

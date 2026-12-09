@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2689"] = {"file": "Nc/Tow/Ever3.lean", "line": 46, "text": "/-- Quadruples of the start. -/\r\nabbrev Q4 (T : Tower h b D J r) (m AA : ℕ) := Fin AA × Fin AA × T.X 0 × Fin (2 * m)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3800"] = {"file": "Ov/Core/Equi.lean", "line": 31, "text": "/-- Equivalence is transitive. -/\r\ntheorem Equi.trans {s t u : Ten K I} (h : Equi s t) (h' : Equi t u) : Equi s u :=\r\n  ⟨h.1.trans h'.1, h'.2.trans h.2⟩"};

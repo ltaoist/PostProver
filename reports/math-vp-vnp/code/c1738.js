@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1738"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 25, "text": "/-- Is it an initial unit? -/\r\ndef isInit {A U0 : ℕ} {N : Type} {U1 : ℕ} : G.Uid A U0 N U1 → Bool\r\n  | .init _ _ _ => true\r\n  | .new _ _ => false"};

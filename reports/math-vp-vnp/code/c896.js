@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c896"] = {"file": "Nc/Cut/Defs.lean", "line": 40, "text": "/-- The string from one party to another. -/\r\nnoncomputable def strOf (X : Option S → List Γ) : List Bool := bitsOf cb (joinSeg X)"};

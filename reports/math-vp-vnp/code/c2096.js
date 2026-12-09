@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2096"] = {"file": "Nc/Hc/Segments.lean", "line": 91, "text": "/-- The vertex that follows a side of a gadget on its option. -/\r\nnoncomputable def after (p : G × Bool) : Vtx I G := T.place (T.slot p).1 (((T.slot p).2 : ℕ) + 1)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c151"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 209, "text": "@[simp, norm_cast] lemma coe_star_ringOfIntegers (x : 𝓞 E) : star x = star x.val := rfl"};

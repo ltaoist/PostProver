@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5580"] = {"file": "Lib/PadicHodge/PeriodRings/BdRPlus.lean", "line": 150, "text": "/-- The localisation map B^+ → B = B^+[1/μ] is injective. -/\nlemma injective_BPlus_Bcris : Injective ((↑) : BPlus → Bcris) :=\n  IsLocalization.injective _ (powers_le_nonZeroDivisors_of_noZeroDivisors mu_ne_zero)"};

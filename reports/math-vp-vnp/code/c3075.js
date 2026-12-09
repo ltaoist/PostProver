@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3075"] = {"file": "Nc/Tow/Slp4.lean", "line": 113, "text": "/-- The numbers of initial units. -/\r\ndef nX (nI : Inp → Fin AA → Fin AA → Fin (U0 + 1)) (x : Inp) : Fin AA → Fin AA → ℕ := nn (nI x)"};

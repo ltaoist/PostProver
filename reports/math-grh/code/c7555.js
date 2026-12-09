@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7555"] = {"file": "Lib/Weil/MixedModel/NameModulus.lean", "line": 90, "text": "lemma reduction_surjective : Surjective 𝔪.reduction := Quot.ind (⟨_, reduction_algebraMap _ ·⟩)"};

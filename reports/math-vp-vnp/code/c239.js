@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c239"] = {"file": "NS1/Eval.lean", "line": 152, "text": "/-- The environment of the interpreter. -/\r\ndef env (f x : Tree) (t : Bt) : Tree := .cons IF.code (.cons f (.cons x t.enc))"};

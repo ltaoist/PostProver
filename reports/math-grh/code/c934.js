@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c934"] = {"file": "Lib/Analytic/DirichletTheta/MellinTheta.lean", "line": 25, "text": "/-- The gamma factor Γ_j(s) = ∫_0^∞ g(t) t^{s−1} dt, the Mellin transform of g(t) = t^j\ne^{−πt²}. -/\nnoncomputable def gaussianMellin (j : Fin 2) : ℂ → ℂ := mellin (gaussianMonomial j ·)"};

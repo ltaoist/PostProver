@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1664"] = {"file": "Nc/Grp/BaseProg.lean", "line": 25, "text": "/-- The tapes, and the input. -/\r\nnoncomputable def tapes (S : Type) [Fintype S] [DecidableEq S] : List (Option S) := (univ : Finset (Option S)).toList"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4516"] = {"file": "Lib/General/LinearAlgebra/HuaIntegral.lean", "line": 59, "text": "/-- With ζ = `holCoord` ε, for x in ℂ^ι the operator Σᵢ (conj(ζᵢ(x))·Xᵢ − ζᵢ(x)·∂/∂Xᵢ) on complex\npolynomials. -/\ndef heisDeriv := ∑ i, (x i • raiseOp ε i - star (x i * ε i) • lowerOp ε i)"};

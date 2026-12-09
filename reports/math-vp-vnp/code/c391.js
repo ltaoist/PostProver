@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c391"] = {"file": "NS1/Machine.lean", "line": 224, "text": "/-- A run without guesses and weights. -/\r\ndef det (k : ℕ) (o : Tree) : Run A := ⟨k, 1, [], o⟩"};

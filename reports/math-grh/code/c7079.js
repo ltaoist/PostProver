@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7079"] = {"file": "Lib/Weil/Construction/WeilOperators.lean", "line": 70, "text": "lemma modelInner_weilRep : modelInner (weilRep A g v) (weilRep A g w) =\n  modelInner v w := by simp [weilRep]"};

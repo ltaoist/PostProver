@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c832"] = {"file": "Nc/Cross/Inv.lean", "line": 46, "text": "/-- The multipliers on the other side: `1 − y` at the new site `d`. -/\r\ndef scal' (x : R) : (Fin μ ⊕ Fin ν) ⊕ (Fin μ ⊕ Fin ν) → R :=\r\n  Sum.elim (Sum.elim (fun _ => 1) fun _ => 1) (Sum.elim (fun _ => 1) fun _ => 1 - x ^ 2)"};

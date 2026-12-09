@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8285"] = {"file": "New/DiscreteSeries/TwoFactorSetup.lean", "line": 31, "text": "/-- For a homomorphism j : S → U(diag ε) × U(diag η) and s in S, the pair of matrices (g − 1, g'\n− 1), where j(s) = (g, g'). -/\nabbrev subOnePair s := ((j s).1.1.1 - 1, (j s).2.1.1 - 1)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6013"] = {"file": "Lib/Shimura/ComplexTheta/CanonicalMultiplier.lean", "line": 16, "text": "/-- The canonical multiplier x ↦ exp(πi E(bx, x)) attached to a complex-linear endomorphism b of\nV, where E is the Riemann form of B. -/\ndef canonicalMultiplier x := (Real.pi * I * B.riemannForm (b x) x).exp"};

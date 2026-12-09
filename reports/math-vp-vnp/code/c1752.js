@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1752"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 112, "text": "/-- The steps of a group. -/\r\nnoncomputable def steps (ub : ℕ) : List (WStep F (Cell M U0 U1) (UW ub)) :=\r\n  (baseList grp g).map (baseStep mu T cb q x ρ n o grp g ub) ++ (roleList grp g M).map (roleStep P n o grp g ub)"};

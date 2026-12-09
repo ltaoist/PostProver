@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3849"] = {"file": "Ov/Core/Tensor.lean", "line": 35, "text": "/-- Linear maps on the legs, as matrices: from the legs of t to the legs of s. -/\r\nabbrev Loc (s t : Ten K I) : Type := ∀ p, s.ι p → t.ι p → K"};

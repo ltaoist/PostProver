@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3470"] = {"file": "Nc/Uni/EvalU.lean", "line": 78, "text": "theorem inpA (σ : St supp) (r : Ra) (h : r ≠ .pr0) (h' : r ≠ .pr1) (p q s : ℕ) : (nx θ σ (.inl r) p q s).inp = σ.inp := by\r\n  rw [inp_nx, rdA r h h']\r\n  rfl"};

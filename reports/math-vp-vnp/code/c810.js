@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c810"] = {"file": "Nc/Cross/Count.lean", "line": 100, "text": "theorem pairs_pos (E : ℕ) : 0 < (pairs E).card :=\r\n  Finset.card_pos.2 ⟨(∅, ∅), mem_pairs.2 ⟨rfl, by simp [en]⟩⟩"};

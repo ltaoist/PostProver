@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c748"] = {"file": "Nc/Cat/Mean.lean", "line": 57, "text": "theorem avg_smul (n : ℕ) (c : ℝ) (f : Bool → ℤ → ℤ → ℝ) : avg n (c • f) = c * avg n f := by\r\n  simp only [avg, Pi.smul_apply, smul_eq_mul, ← Finset.mul_sum, mul_div_assoc]"};

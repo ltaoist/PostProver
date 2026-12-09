@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c895"] = {"file": "Nc/Cut/Defs.lean", "line": 36, "text": "/-- The segments on all tapes (the tape `none` is the input) as one word with separators. -/\r\nnoncomputable def joinSeg (X : Option S → List Γ) : List (Option Γ) :=\r\n  (univ : Finset (Option S)).toList.flatMap fun s => (X s).map some ++ [none]"};

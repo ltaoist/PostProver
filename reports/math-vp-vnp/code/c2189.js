@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2189"] = {"file": "Nc/Price/Basic.lean", "line": 44, "text": "theorem prices_comp (f : U → V) {d : V → V → ℝ} (h : d ∈ Prices K V) :\r\n    (fun a b => d (f a) (f b)) ∈ Prices K U :=\r\n  map_mem_closure (continuous_comp f) h fun _ hd => specCone_comp f hd"};

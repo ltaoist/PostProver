@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7424"] = {"file": "Lib/Weil/GaussSum/ShearInvariance.lean", "line": 69, "text": "lemma invOnUnits_eq_mul_of_unit {t x} (h : IsIntegralUnit t) : invOnUnits χ x = χ t * invOnUnits χ\n  (x * t) := by grind [invOnUnits_mul, invOnUnits, χ.map_one, → mul_mem h.2.choose_spec.1]"};

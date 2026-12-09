@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c213"] = {"file": "NS1/Deal.lean", "line": 36, "text": "/-- Assign, for values. -/\r\ndef assignS (σ : List Bool → Tree) (o : Tree) : List Bool → Tree :=\r\n  o.toList.foldl (fun σ x => Function.update σ x.hd.path x.tl) σ"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7358"] = {"file": "Lib/Weil/Fock/MixedFockModel.lean", "line": 31, "text": "lemma weightedNorm_eq : weightedNorm N v = ∫⁻ y, .ofReal ((1 + ‖y‖) ^ N * ‖v y‖) ∂realMeasure\n  ι := by simp (disch := bound) [weightedNorm, ofReal_add]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3426"] = {"file": "Nc/Uni/EvThm.lean", "line": 52, "text": "theorem inv_tl {c : Tree} {a0 : Fm} (h : Fm.ofTree c = .tl a0) :\r\n    ∃ o a, c = .cons o a ∧ o.len = 3 ∧ Fm.ofTree a = a0 := by\r\n  cases c with\r\n  | nil => rw [Fm.ofTree] at h; cases h"};

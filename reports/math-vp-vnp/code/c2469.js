@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2469"] = {"file": "Nc/Sort/Words.lean", "line": 75, "text": "theorem sum_on (zs : Finset Z) (w : List Γ) : ∑ z, (on zs w z).length = zs.card * w.length := by\r\n  unfold on\r\n  simp only [apply_ite List.length, List.length_nil]\r\n  rw [Finset.sum_ite_mem, Finset.univ_inter, Finset.sum_const, smul_eq_mul]"};

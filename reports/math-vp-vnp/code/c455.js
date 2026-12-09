@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c455"] = {"file": "NS1/Postpone.lean", "line": 35, "text": "/-- The number of nodes. -/\r\ndef nds : KT R → ℕ\r\n  | none => 1\r\n  | leaf _ => 1\r\n  | node l r => l.nds + r.nds + 1"};

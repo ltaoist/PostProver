@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6667"] = {"file": "Lib/SiegelWeil/RallisInner/SharpData.lean", "line": 355, "text": "/-- The pair formed by the kernels `typeKernel` of the parameter l (at false) and of −l (at\ntrue). -/\ndef kernelPair d := typeKernel (negIf d l) s"};

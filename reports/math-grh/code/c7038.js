@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7038"] = {"file": "Lib/Weil/Construction/SubmoduleNormedSpace.lean", "line": 32, "text": "@[simp] lemma conj_β : starRingEnd ℂ (H.β x y) = H.β y x := by simp [← Complex.inv_eq_conj, field]"};

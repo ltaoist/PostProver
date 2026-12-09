@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8080"] = {"file": "New/Data/AdmissibleData.lean", "line": 64, "text": "/-- The set of infinite places of the field E of the data; it is a group, identified with\n(ℤ/N₁)^× and with Gal(E/K). -/\nprotected abbrev Φ := InfinitePlace D.E"};

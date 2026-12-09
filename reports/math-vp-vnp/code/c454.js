@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c454"] = {"file": "NS1/Postpone.lean", "line": 24, "text": "/-- A trie with constants of `R` at its leaves. -/\r\ninductive KT (R : Type) where\r\n  /-- no constant -/\r\n  | none"};

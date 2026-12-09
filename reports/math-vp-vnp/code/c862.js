@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c862"] = {"file": "Nc/Cross/Psi.lean", "line": 21, "text": "/-- Words: rows and columns at a site. -/\r\nabbrev Wd (μ : ℕ) := (Fin μ → ℕ) × (Fin μ → ℕ)"};

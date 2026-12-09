@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1785"] = {"file": "Lib/ClassField/Places/SelmerDefs.lean", "line": 35, "text": "/-- For a natural number N, the set of finite places of E whose prime ideal contains N. -/\ndef placesDividing (N : ℕ) := {v : FinPlace E | ↑N ∈ v.1}"};

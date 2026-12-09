@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3629"] = {"file": "Nc/Uni/SpecU.lean", "line": 250, "text": "theorem rk_flatMap (l : List (Rk K)) : (l.flatMap rk : List (Sy M K)) = encW (fOut l) := by\r\n  rw [encW, fOut, List.flatMap_map]; rfl"};

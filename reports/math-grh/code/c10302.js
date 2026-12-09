@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10302"] = {"file": "New/Trace/GoodIdempotent.lean", "line": 145, "text": "instance hasGap_signsY_paramW : (@toHCParam D.RowIndex (D.signsY 0) (D.paramW v)).HasGap D.h :=\n  D.hasGap_gridParam v false 0 0"};

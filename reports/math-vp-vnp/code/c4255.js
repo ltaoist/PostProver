@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4255"] = {"file": "Paper/Groups.lean", "line": 698, "text": "/-- F(z) = ∑_i r_i², r_i = |z Q_iz|, Q_i the projection for the window [iu, iu+2u), i < L. -/\r\nnoncomputable def windowSum (u L : ℕ) (z : Z) : ℝ := ∑ i : Fin L, dist z ((A.W (i.1 * u) (2 * u)).P z) ^ 2"};

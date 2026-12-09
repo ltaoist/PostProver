@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6776"] = {"file": "Lib/Weil/Construction/ConjugateJetDefs.lean", "line": 15, "text": "/-- The finite image of γ in E^n: the finite adelic vector α⁻¹γ, with α the idele of the Weil\ndata. -/\nnoncomputable def finiteImage := (‹WeilData E›.α⁻¹.1 • Algebra.linearMap E (𝔸f E)).compLeft I"};

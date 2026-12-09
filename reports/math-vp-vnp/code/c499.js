@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c499"] = {"file": "NS1/Step.lean", "line": 38, "text": "theorem val_eq_sumF (l : List (Run A)) : val κ l = sumF κ l fun _ => 1 := by simp [val, sumF]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3563"] = {"file": "Nc/Uni/Rules.lean", "line": 36, "text": "/-- Modes. -/\r\ninductive Md (N : Type) where\r\n  | S0 | S1 | S2 | P | PR | E | D (j : Fin 11) | K4 | K5 | K6 | R | H | T | I | I1 | I2 | TH (p : N) | TB (p : N) | Z\r\n  deriving DecidableEq, Fintype"};

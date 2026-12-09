@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9859"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 43, "text": "/-- The chosen places above the prime g_i: the finite places of E dividing both g_i and the complex\nconjugate of the element piG ∈ 𝓞_K of norm g₀g₁. -/\nprotected abbrev ChosenPlace i := {w : FinPlace _ // D.piGBar ∈ w.1 ∧ ↑(D.g i) ∈ w.1}"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c922"] = {"file": "Nc/Cut/Play.lean", "line": 47, "text": "/-- Write common contents of the new units into the copies of their holders. -/\r\ndef ext (h0 h1 : U → A) (New : Finset U) (y : A → U → W) (z : U → W) : A → U → W := fun a id =>\r\n  if id ∈ New ∧ Holds h0 h1 a id then z id else y a id"};

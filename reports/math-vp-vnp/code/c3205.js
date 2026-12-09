@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3205"] = {"file": "Nc/Tower/Inst.lean", "line": 88, "text": "/-- The vertex of a chamber. -/\r\nnoncomputable def vert {j : ℕ} (i : Fin h) (c : XX h n j) : VV h n j i :=\r\n  ⟨(th i (cor i c)⁻¹ : G h n) • c, by rw [cor_th, inv_mul_cancel]⟩"};

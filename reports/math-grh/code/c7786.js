@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7786"] = {"file": "Lib/Weil/Unramified/HeckeGL.lean", "line": 26, "text": "/-- The subgroup of GL_n(O_w) of matrices congruent to 1 modulo 𝔭^(m+1), 𝔭 the maximal ideal of\nO_w. -/\ndef localCongruence (m : ℕ) : Subgroup (GL n (LocField w)) :=\n  congruenceGL (v.leSubmodule (exp (-m.succ))) id"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2227"] = {"file": "Nc/Price/Cover.lean", "line": 133, "text": "theorem cls_mon [DecidableEq B] (A : B → Ten K I) (v : B → ℕ) :\r\n    mon (fun β => cls (A β)) v = cls (Ten.prod fun β => Ten.kpow (A β) (v β)) := by\r\n  rw [cls_prod]\r\n  exact Finset.prod_congr rfl fun β _ => (cls_kpow _ _).symm"};

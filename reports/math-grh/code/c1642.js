@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1642"] = {"file": "Lib/ClassField/Places/CyclotomicCharacter.lean", "line": 158, "text": "lemma cycCharMod_surjective : Surjective (cycCharMod (Γ := Gal(_root_.Ω/ℚ)) _root_.Ω N) := by\n  simp [← range_eq_top, eq_top_of_card_eq, ↓← index_ker, ← finrank_fixedFieldOf, Rat.finrank N]"};

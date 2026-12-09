@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1319"] = {"file": "Nc/Flag/Act.lean", "line": 68, "text": "theorem P_spec (z : Z) : IsBary (fun _ : G => (1 : ℝ)) (fun g => A.act g z) (A.P z) :=\r\n  Classical.choose_spec (A.exists_proj z)"};

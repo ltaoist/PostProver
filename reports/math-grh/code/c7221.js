@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7221"] = {"file": "Lib/Weil/DualPair/PairSumNegation.lean", "line": 81, "text": "lemma projOn_pairWeil (hf : projOn _ A f = f) p (h : ∀ w ∈ A, (onHom p).2.atPlace w ∈ Kw .. := by\n  aesop) : projOn _ A (pairWeil S T a b p f) = pairWeil S T a b p f := by simp_all [← ω_projOn]"};

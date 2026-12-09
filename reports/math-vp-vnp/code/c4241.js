@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4241"] = {"file": "Paper/Groups.lean", "line": 255, "text": "theorem windowConst_nonneg (μ : ℕ) (s : ℝ) (n : ℕ) : 0 ≤ windowConst μ s n :=\r\n  mul_nonneg (sq_nonneg _) (Nat.cast_nonneg _)"};

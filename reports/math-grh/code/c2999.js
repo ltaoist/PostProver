@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2999"] = {"file": "Lib/DiscreteSeries/Haar/CompactDualMeasure.lean", "line": 50, "text": "instance measureSpaceU : MeasureSpace (U J) := ⟨haarU J⟩"};

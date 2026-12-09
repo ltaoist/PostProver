@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c954"] = {"file": "Nc/Cut/StartA.lean", "line": 134, "text": "theorem mem_segs {K T : ℕ} {X : Option S → Fin (K + K) → Fin (K + K) → List Γ} :\r\n    X ∈ segs Γ S K T ↔ ∀ s a b, (X s a b).length ≤ T := by\r\n  simp [segs, mem_wordsLe]"};

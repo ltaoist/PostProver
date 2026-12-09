@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c909"] = {"file": "Nc/Cut/Groups.lean", "line": 24, "text": "/-- The current units whose holders are in different groups. -/\r\ndef cutUnits (h0 h1 : U → A) (grp : A → G) (Cur : Finset U) : Finset U :=\r\n  Cur.filter fun id => grp (h0 id) ≠ grp (h1 id)"};

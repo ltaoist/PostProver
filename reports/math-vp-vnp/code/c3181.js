@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3181"] = {"file": "Nc/Tower/Grp.lean", "line": 173, "text": "theorem sh_injective (i : Fin h) : Function.Injective (sh i) := by\r\n  intro l l' e\r\n  have h1 : (hi l : Fin h) = hi l' := by simpa [sh] using e\r\n  have := congrArg Fin.val h1\r\n  simp only [hi] at this\r\n  exact Fin.ext (by omega)"};

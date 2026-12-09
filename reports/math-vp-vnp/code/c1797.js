@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1797"] = {"file": "Nc/Grp/Lang.lean", "line": 32, "text": "@[simp] theorem sumL_cons (p : A × α) (l : List (A × α)) (G : α → A) :\r\n    sumL (p :: l) G = p.1 * G p.2 + sumL l G := by simp [sumL]"};

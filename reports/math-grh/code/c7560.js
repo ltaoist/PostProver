@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7560"] = {"file": "Lib/Weil/MixedModel/NameModulus.lean", "line": 111, "text": "lemma reduction_congr {x y} (h : ∀ w ∈ 𝔪.places, x.1 w = y.1 w) : 𝔪.reduction x =\n  𝔪.reduction y := by rw [← sub_eq_zero, ← map_sub, 𝔪.generator_spec.2.2,\n  𝔪.generator.inv_mul_eq_iff_eq_mul (c := idem 𝔪.placesᶜ * (x - y)).2] <;> aesop"};

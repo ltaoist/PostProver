@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1049"] = {"file": "Lib/CM/Reciprocity/SemilinearWeilLaw.lean", "line": 20, "text": "lemma map_finMultiplier_mul_conj : σ (finMultiplier g) * σ (conj (finMultiplier g)) = finMultiplier\n  g * conj (finMultiplier g) := by simp [← map_mul, mul_conj', ← ofReal_pow, norm_finMultiplier_sq]"};

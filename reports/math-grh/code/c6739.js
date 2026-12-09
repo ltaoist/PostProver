@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6739"] = {"file": "Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean", "line": 23, "text": "/-- The number (∏_{w ∈ S} Nw)^(e²) · ∏_{z=1}^{e} |L^S(z, ν)|², for a natural number e. -/\nnoncomputable def lValueProd S (ν : AutChar E) (e : ℕ) :=\n  (∏ᶠ w ∈ S, FinPlace.q w : ℕ) ^ e ^ 2 * ∏ z ∈ .Icc 1 e, ‖ν.L S z‖ ^ 2"};

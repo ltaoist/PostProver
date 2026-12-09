@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3372"] = {"file": "Nc/Uni/Bin.lean", "line": 79, "text": "theorem bv_false (k : ℕ) : bv (List.replicate k false) = 0 := by\r\n  induction k with\r\n  | zero => rfl\r\n  | succ k ih => simp [List.replicate_succ, bv, ih]"};

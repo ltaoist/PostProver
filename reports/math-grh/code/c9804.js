@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9804"] = {"file": "New/Seesaw/EqualLinesOrbit.lean", "line": 16, "text": "/-- The numbering of the basis indices used for triangularity: 4i + 1 on the i-th string vector\n(0 ≤ i < s) and 2s on the indices of X. -/\ndef flagOrder i := (e.symm i).elim (fun _ ↦ 2 * s) (4 * ·.1 + 1)"};

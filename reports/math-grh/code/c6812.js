@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6812"] = {"file": "Lib/Weil/Construction/FiniteHeisenberg.lean", "line": 66, "text": "lemma psi₀_congr {a b o} t : o ∈ Ô E → a = b + (t + star t) + o → psi₀ E a = psi₀ E b := by\n  simp_all [map_add_eq_mul, psi₀_star, ← map_add_eq_mul _, psi₀_eq_one_of_mem]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4682"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 61, "text": "lemma isIntegral_sqrtNegD : IsIntegral ℚ (I * √d) := .of_pow two_pos (by simp [isIntegral_natCast])"};

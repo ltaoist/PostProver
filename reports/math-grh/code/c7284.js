@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7284"] = {"file": "Lib/Weil/DualPair/TwoLineTerms.lean", "line": 57, "text": "@[simp] lemma modKernelBilin_apply g h Ψ P : modKernelBilin S T a b 𝔪 g h Ψ P =\n  modKernel S T a b 𝔪 Ψ P g h := rfl"};

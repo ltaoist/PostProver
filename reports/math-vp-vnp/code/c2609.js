@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2609"] = {"file": "Nc/Tow/Cst.lean", "line": 68, "text": "/-- The bound for the numbers of units of moves. -/\r\ndef capB (c m X lh U0 : ℕ) : ℕ := U0 + 2 + 3 * c * kapB c m X lh"};

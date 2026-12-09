@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2861"] = {"file": "Nc/Tow/Load4.lean", "line": 137, "text": "/-- The bound for the norms. -/\r\nnoncomputable def kbar (FL : FlagLaws F T) (Uu AA lhat : ℕ) : ℝ :=\r\n  √h * (r * Fintype.card (T.X 0) / 2) * nhat T Uu AA lhat + √FL.C₁ * FL.a₁ / b * Fintype.card (T.X 0)"};

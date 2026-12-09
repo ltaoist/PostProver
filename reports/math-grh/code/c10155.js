@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10155"] = {"file": "New/Selmer/FitTwists.lean", "line": 187, "text": "lemma Data.finite_eigenPart N : {p | N ⊓ D.eigenPart V p ≠ ⊥}.Finite := finite_ne_bot_of_iSupIndep\n    (.mono (.iInf _ fun _ ↦ End.eigenspaces_iSupIndep _) inf_le_right)"};

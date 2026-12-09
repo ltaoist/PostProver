@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c760"] = {"file": "Nc/Cat/Mean.lean", "line": 129, "text": "theorem mean_le {f g : Fn} (hf : Bd f) (hg : Bd g) (h : ∀ n b i k, f n b i k ≤ g n b i k) :\r\n    mean f ≤ mean g :=\r\n  mean_mono hf hg (Eventually.of_forall fun _ _ _ _ _ _ => h _ _ _ _)"};

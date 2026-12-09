@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1814"] = {"file": "Nc/Grp/Lang.lean", "line": 138, "text": "theorem bindL_map (l : List (A × α)) (f : α → List (A × β)) (e : β → γ) :\r\n    bindL l (fun a => (f a).map (Prod.map id e)) = (bindL l f).map (Prod.map id e) := by\r\n  simp only [bindL, List.map_flatMap, List.map_map]\r\n  rfl"};

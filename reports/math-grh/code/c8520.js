@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8520"] = {"file": "New/Exchange/GridParameters.lean", "line": 52, "text": "/-- Doubled parameter of Y_j at τ: 2ς on block R, t − 1 − 2w_l − 2b (0 ≤ b < t) on block l, all\nlowered by 1 when j is odd. -/\ndef paramY j : D.Φ → D.Y j → ℤ := D.gridParam false 0 0 j"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9606"] = {"file": "New/Rows/LineCoordinates.lean", "line": 76, "text": "/-- The index set of V″: the r indices of W_j, the padding `Data.PadIndex` and the indices of I♭. -/\nabbrev BigIndex := (D.RowIndex ⊕ PadIndex j) ⊕ D.FlatIndex"};

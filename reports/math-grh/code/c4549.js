@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4549"] = {"file": "Lib/General/LinearAlgebra/PartialDerivComm.lean", "line": 105, "text": "/-- The subgroup Γ ∩ gKg⁻¹, the stabiliser in Γ of the coset gK. -/\ndef classAut g := Γ ⊓ K'.comap (MulAut.conj g⁻¹).toMonoidHom"};

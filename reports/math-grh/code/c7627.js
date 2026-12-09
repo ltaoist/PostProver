@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7627"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 155, "text": "lemma sum_frame_mul_coord_eq_one : D.kAdelic * D.kCoord + D.iAdelic * D.iCoord + D.lAdelic *\n  D.lCoord = 1 := by simp +arith [D.card_eq,\n  ← fromCols_mul_fromRows, ↓fromRows_mul_fromCols, mul_eq_one_comm_of_card_eq]"};

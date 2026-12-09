@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2357"] = {"file": "Nc/RunSum.lean", "line": 122, "text": "/-- No rule in force is violated. -/\r\ndef Hard : Prop := ∀ r : RH Γ S n t M, active r = true → ¬ ∀ l ∈ hLits i e r, Sum.elim x (hot g) l.1 = l.2"};

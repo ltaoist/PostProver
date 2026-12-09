@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c690"] = {"file": "Nc/CaseI/Multi.lean", "line": 46, "text": "theorem mono_congr {S : Finset (Fin k)} {x y : Fin k → T} (h : ∀ a ∈ S, x a = y a) :\r\n    mono S x = mono S y :=\r\n  Finset.sum_congr rfl fun a ha => by rw [h a ha]"};

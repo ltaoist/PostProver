@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4810"] = {"file": "Lib/LocalGL/Green/GreenTau.lean", "line": 16, "text": "@[simp] lemma labelChar_eq_greenTau (T : MulChar K ℂ) (hP : Irreducible P) (hm : P.Monic) :\n  labelChar T P = greenTau T P\n  := by simp [labelChar, normalizedFactors_irreducible hP, hm.normalize_eq_self, hP.ne_zero]"};

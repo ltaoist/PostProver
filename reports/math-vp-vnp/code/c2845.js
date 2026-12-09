@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2845"] = {"file": "Nc/Tow/Load3.lean", "line": 133, "text": "theorem num_inr_le (l : LMv T FL) : num R ch FL lhat n o (.inr l) ≤ tmin FL (load R ch FL lhat n o) l := by\r\n  classical\r\n  rw [num_eq hr hb, numF]\r\n  split_ifs\r\n  · exact le_rfl\r\n  · exact Nat.zero_le _"};

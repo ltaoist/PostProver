@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c193"] = {"file": "NS1/DSteps.lean", "line": 230, "text": "/-- The states after a list of steps. -/\r\ndef execAll (m : ℕ) : List DStep → (List Bool → Tree) → List (List Bool → Tree)\r\n  | [], σ => [σ]\r\n  | st :: sts, σ => (st.exec m σ).flatMap (execAll m sts)"};

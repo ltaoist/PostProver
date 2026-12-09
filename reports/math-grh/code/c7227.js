@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7227"] = {"file": "Lib/Weil/DualPair/PairSumNegation.lean", "line": 144, "text": "lemma Space.vacElem_apply_eq_prod_lineTheta (h : ∀ y, V.vecAtPoint y =\n  (signedSpace E s).vecAtPoint y) x : V.vacElem x = ∏ i,\n  lineTheta (s i) (x i) := by simp_all [← V.theta_vacElem_eq_prod_lineTheta (g := 1), ratVectors]"};

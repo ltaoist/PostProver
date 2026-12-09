@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10104"] = {"file": "New/Selmer/Corepresentable.lean", "line": 218, "text": "/-- The reduction modulo l^M of a matrix representation ρ over O. -/\nnoncomputable def reduceModPow (ρ : G →* Matrix n n O) :=\n  (algebraMap O (QuotSpan (l ^ M : O))).mapMatrix.1.comp ρ"};

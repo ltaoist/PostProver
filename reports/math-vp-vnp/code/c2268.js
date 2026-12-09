@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2268"] = {"file": "Nc/Price/Norm.lean", "line": 94, "text": "/-- Natural loads of bounded norm: a finite set. -/\r\ndef Loads {N : Type} [Fintype N] (β : N → ℝ) (r : ℝ) : Type :=\r\n  {x : N → ℕ // nrm β (fun ν => (x ν : ℝ)) ≤ r}"};

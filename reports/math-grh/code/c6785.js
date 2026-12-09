@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6785"] = {"file": "Lib/Weil/Construction/DataProduct.lean", "line": 41, "text": "/-- The number ∑_τ ∑_{h<N} h·κ_τ(h) of boxes in columns of height below N, where κ_τ(h) counts\nthe columns of height h at τ. -/\nabbrev boxes {Φ : Type} [Fintype Φ] (κ : Φ → ℕ → ℕ) N := ∑ τ, ∑ h ∈ .range N, h * κ τ h"};

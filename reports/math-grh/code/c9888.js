@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9888"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 180, "text": "/-- The chosen integer π of E satisfies ππ̄ = N, where N is the level and the bar is complex\nconjugation. -/\nlemma π_mul_star : D.π * star D.π = D.N := by grind [π]"};

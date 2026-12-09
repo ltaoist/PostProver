@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1097"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 296, "text": "lemma g₃_eq : C.g₃ = 4 * ℘[C.1] C.t ^ 3 - C.g₂ * ℘[C.1] C.t := by\n  grind [→ derivWeierstrassP_sq, CMLattice, derivWeierstrassP_eq_zero_iff]"};

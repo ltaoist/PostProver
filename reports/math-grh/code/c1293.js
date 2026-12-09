@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1293"] = {"file": "Lib/ClassField/Global/Avatars.lean", "line": 19, "text": "/-- The group of finite ideles of K whose component at every place v in S is an n-th power in\nK_v^×. -/\nnoncomputable abbrev idelesPowAt := ⨅ v : S, (powMonoidHom n').range.comap (ideleAt v.1)"};

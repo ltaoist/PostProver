@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7825"] = {"file": "Lib/Weil/Unramified/SphericalHecke.lean", "line": 24, "text": "/-- The Hecke operator T_{w,j} at a split place w: the operator of the double coset of diag(ϖ\n1_j, 1), GL_n(E_w) acting through `atSplit`. -/\nnoncomputable def heckeSplit := heckeGL (π.comp (atSplit hw)) j"};

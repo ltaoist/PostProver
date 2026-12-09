@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1987"] = {"file": "Lib/Cohomology/Etale/Defs.lean", "line": 63, "text": "/-- A functor from C to small abelian groups, regarded as taking values in abelian groups of the\nnext universe. -/\ndef liftCoeff (F : C ⥤ Ab.{0}) : AbFunctor C := F ⋙ uliftFunctor"};

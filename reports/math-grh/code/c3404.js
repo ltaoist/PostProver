@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3404"] = {"file": "Lib/GaloisRep/BaseChange/BaseChangeLevel.lean", "line": 23, "text": "/-- The ring homomorphism between the integral finite adeles of E and of E' induced by an\nembedding f: E → E'. -/\nnoncomputable def intAdeleMap (f : E →+* E') := (adeleMap f).restrict _ _ fun _ ↦\n  (adeleMap_mem_Ohat f).2"};

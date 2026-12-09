@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1389"] = {"file": "Lib/ClassField/HeckeCharacter/CharacterLevels.lean", "line": 16, "text": "/-- The subgroup of rational points of U(1)(𝔸): the adeles u with uū = 1 that come from E. -/\ndef rationalU1 :=\n  mk (.comap (unitary (𝔸 E)).subtype toAdele.range.1.1) (.imp' star (star_toAdele · ▸ congrArg _))"};

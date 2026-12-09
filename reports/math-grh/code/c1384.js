@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1384"] = {"file": "Lib/ClassField/HeckeCharacter/CharacterDefs.lean", "line": 37, "text": "/-- The value of the Hecke character χ at the local idele given by the chosen uniformiser at the\nfinite place w. -/\ndef HeckeChar.atUnif (χ : HeckeChar E) w := (χ.finPart (locIdele w (uniformizer w))).1"};

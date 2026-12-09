@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4500"] = {"file": "Lib/General/LinearAlgebra/HaarUnique.lean", "line": 71, "text": "lemma norm_det_le_norm_det_of_posSemidef (hP : P.PosSemidef) (h : (Q - P).PosSemidef) :\n    ‖P.det‖ ≤ ‖Q.det‖ := by simpa [← two_smul ℂ] using (ostrowski_taussky (hP.add\n  hP) (le_iff.1 (add_le_add h (hP.1 ▸ star_le_star_iff.2 h))))"};

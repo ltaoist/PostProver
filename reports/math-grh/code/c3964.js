@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3964"] = {"file": "Lib/General/Geometry/LocalTerms.lean", "line": 61, "text": "/-- The k-algebra homomorphism k ⊕ M → k from the trivial square-zero extension, sending (a, m)\nto a. -/\ndef SqZeroExt.fst := ofHom (fstHom k k M)"};

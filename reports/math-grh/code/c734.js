@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c734"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 144, "text": "@[simp] lemma relIndex_ne_zero_of_isLevel K [h : IsLevel K] : K.relIndex (Kf E n) ≠ 0 :=\n  isCompact_Kf.relIndex_ne_zero h.2"};

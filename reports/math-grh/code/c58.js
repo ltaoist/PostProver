@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c58"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 34, "text": "lemma algebraMap_ResField_surjective : (⇑(algebraMap (𝓞 E) (ResField w))).Surjective := Quot.ind\n    (exists_int_approx w · 0 |>.imp fun _ ↦ residue_eq_iff_valuation_sub_lt_one.2)"};

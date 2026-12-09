@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9865"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 60, "text": "/-- If a finite place w of E lies above the prime g_i of the data, then its absolute norm equals\ng_i; that is, w has residue degree one. -/\nlemma q_eq_g {i} {w : FinPlace D.E} : ↑(D.g i) ∈ w.1 → w.q = D.g i :=\n  q_eq_of_modEq_one (g_modEq_one ..)"};

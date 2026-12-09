@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7680"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 570, "text": "/-- The mixed model: for x in 𝔸^p, the bounded map f ↦ f[x] = ev(ϱ(lx)f) from 𝒮(V) to 𝒮(V₀). -/\ndef mixedTerm := D.zeroTerm ∘L V.ϱ (D.lAdelic *ᵥ x)"};

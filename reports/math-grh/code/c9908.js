@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9908"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 265, "text": "/-- The basis index set of Y₀: e₁, …, e_ϱ, the indices of X₀, the middle vector z, and e*₁, …,\ne*_ϱ. -/\n@[reducible] def RowIndex := D.shape.BesselIndex deriving DecidableEq, Fintype"};

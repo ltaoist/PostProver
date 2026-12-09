@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5549"] = {"file": "Lib/PadicHodge/PeriodRings/BdR.lean", "line": 109, "text": "/-- The period t: the image in B_dR^+ of a chosen element t of A, a unit multiple of pμ, with\nφ(t) = pt and g(t) = χ(g)t on G_p. -/\ndef tPeriod {p} [ThePrime p] : BdRPlus := exists_tPeriod.choose"};

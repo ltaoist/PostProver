@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c35"] = {"file": "NS1/ApproxBack.lean", "line": 219, "text": "theorem size_extF (P : Tree) (g : Fm) : (extF P g).code.size ≤ P.size + g.code.size + xcst := by\r\n  rw [xcst_def, extF, finF]\r\n  simp only [size_quote, size_cons, size_hd, size_tl, size_id, size_run, size_app, Tree.size]\r\n  omega"};

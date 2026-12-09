@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c683"] = {"file": "Nc/CaseI/Lower.lean", "line": 27, "text": "/-- The node of an end. -/\r\ndef endNode (e : Pr k) (i : Fin 2) : Fin k := if i = 0 then e.1.1 else e.1.2"};

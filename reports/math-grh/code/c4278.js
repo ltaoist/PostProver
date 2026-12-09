@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4278"] = {"file": "Lib/General/LinearAlgebra/AdelicRingDefs.lean", "line": 24, "text": "lemma Filling.exists_mul_eq_of_col_mem_range {y} (h : ∀ b, y.col b ∈ x.mulVecLin.range) : ∃ s :\n    Matrix n l k, x * s = y := ⟨_, ext_col (h · |>.choose_spec)⟩"};

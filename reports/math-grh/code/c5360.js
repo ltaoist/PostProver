@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5360"] = {"file": "Lib/PadicHodge/Crystalline/HodgeTateFrame.lean", "line": 37, "text": "/-- A representation of Γ on a module T over a Z_p-algebra R, regarded as a Z_p-linear\nrepresentation. -/\nnoncomputable abbrev overZp (ρ : Representation R Γ T) := actionRep ℤ_[p] T ρ"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1853"] = {"file": "Nc/Grp/PutDef.lean", "line": 24, "text": "/-- Write contents at keys. -/\r\ndef putAll : List (List Bool) → (ℕ → List Bool) → Tree → Tree\r\n  | [], _, t => t\r\n  | k :: ks, u, t => putAll ks (fun i => u (i + 1)) (tset k (ofBits (u 0)) t)"};

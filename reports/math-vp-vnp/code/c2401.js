@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2401"] = {"file": "Nc/SlpCalc.lean", "line": 219, "text": "/-- A property is decided in at most `c` steps. -/\r\ndef CostP (D : ℕ) (A : Set (Inp → ℕ)) (c : ℕ) (P : Inp → Prop) : Prop := Cost D A c (ind P)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4355"] = {"file": "Lib/General/LinearAlgebra/ColumnLattices.lean", "line": 112, "text": "@[simp] lemma invTransposeGL_mem_intGL k : invTransposeGL k ∈ intGL n O ↔\n  k ∈ intGL n O := by simp_rw [mem_intGL]; tauto"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3171"] = {"file": "Nc/Tower/Grp.lean", "line": 119, "text": "theorem th_injective (i : Fin h) : Function.Injective (th i : U h →* G h n) := by\r\n  intro A B e\r\n  exact Subtype.ext (evG_th0_injective (n := n) i (congrArg evG e))"};

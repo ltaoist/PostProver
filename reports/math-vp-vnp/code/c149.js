@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c149"] = {"file": "NS1/Comp.lean", "line": 182, "text": "/-- `let`. -/\r\ntheorem lett {R : Tree → List (A × Tree)} (hF : Does θ F x Q c) (hG : ∀ q ∈ Q, Does θ G q.2 (R q.2) d) :\r\n    Does θ (lett F G) x (bindW Q R) (c + d + 2) :=\r\n  app (p := G.code) hF (by rw [Fm.ofTree_code]; exact hG)"};

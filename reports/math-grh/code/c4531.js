@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4531"] = {"file": "Lib/General/LinearAlgebra/HuaIntegral.lean", "line": 151, "text": "@[simp] lemma principalMinor_transpose : principalMinor xᵀ p = principalMinor x p := det_transpose _"};

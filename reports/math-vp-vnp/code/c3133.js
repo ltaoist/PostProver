@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3133"] = {"file": "Nc/Tower/Coord.lean", "line": 122, "text": "/-- The first elements of the pairs {u, x_l u}. -/\r\ndef FU (l : Fin (h - 1)) : U h → Prop := (exists_firstU l).choose"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2507"] = {"file": "Nc/Tape/Rat.lean", "line": 20, "text": "/-- The series has a linear representation of dimension at most `n`. -/\r\ndef RatLe (n : ℕ) (f : Series F Ω) : Prop :=\r\n  ∃ (Q : Type) (_ : Fintype Q) (r : Rep F Ω Q), Fintype.card Q ≤ n ∧ r.series = f"};

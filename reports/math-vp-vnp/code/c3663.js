@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3663"] = {"file": "Nc/Uni/SpecU2.lean", "line": 203, "text": "/-- The run of the sort is matched on its tapes; w is the block that is on the list before. -/\r\nstructure IMU (x : XU M K) (w : List (Sy M K))"};

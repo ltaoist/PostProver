@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3536"] = {"file": "Nc/Uni/Prog.lean", "line": 142, "text": "/-- The columns of the record that is loaded. -/\r\ndef ldc (r : P.Rl) (w : List (Fin 9 → Bool)) : List (Fin 4 → Bool) := w.map fun v => ![v (rv (P.la r)), v 5, v 6, v 7]"};

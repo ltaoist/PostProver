@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3324"] = {"file": "Lib/GLn/SchurModule/Nabla.lean", "line": 83, "text": "@[simp] lemma map_nablaBasis i : map φ (nablaBasis R n κ i) = nablaBasis S n κ i := by simp"};

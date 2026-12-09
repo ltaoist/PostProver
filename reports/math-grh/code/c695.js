@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c695"] = {"file": "Lib/Adelic/Transference/MassBasic.lean", "line": 71, "text": "/-- The natural number 6N(fn)², f the number of infinite places of E and n the rank: the\nconstant in the bound for short bases. -/\nnoncomputable abbrev shortBasisConst N := 6 * N * (numInfPlaces E * card n) ^ 2"};

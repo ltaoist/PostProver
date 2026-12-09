@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6563"] = {"file": "Lib/Shimura/Uniformisation/PeriodLattice.lean", "line": 45, "text": "lemma mem_classLattice {x} : x ∈ classLattice g S Q ↔ ∃ y, frameTorsionClass g y ∈ S ∧\n  Q (toRealVectors y) = x := .rfl"};

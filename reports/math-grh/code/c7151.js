@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7151"] = {"file": "Lib/Weil/DualPair/PairReal.lean", "line": 101, "text": "@[simp] lemma pairWeil_integrated_fin k k' v f : pairWeil S T a b ((1, k), 1, k') (integrated _ v\n  f) = integrated _ v (pairWeil S T a b ((1, k), 1, k') f) := by simp [← Pi.one_def]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2475"] = {"file": "Nc/Tape/Hat.lean", "line": 32, "text": "theorem proj_cons (a : Z × Γ) (o : List (Z × Γ)) (z : Z) :\r\n    proj (a :: o) z = if a.1 = z then a.2 :: proj o z else proj o z := by\r\n  by_cases h : a.1 = z <;> simp [proj, h]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1147"] = {"file": "Nc/Dl/Scr.lean", "line": 35, "text": "theorem expand_catTm (σ : List Bool → Tree) (ts : List Tm) :\r\n    (catTm ts).expand σ = listT (ts.flatMap fun t => (t.expand σ).toList) := by\r\n  induction ts with\r\n  | nil => rfl\r\n  | cons t ts ih => rw [catTm, Tm.expand, ih, toList_listT, List.flatMap_cons]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3766"] = {"file": "Ov/Core/Basic.lean", "line": 38, "text": "theorem push_val (π : J → I) (t : Ten K J) (x : ∀ q, (push π t).ι q) :\r\n    (push π t).val x = t.val (fun j => x (π j) ⟨j, rfl⟩) := rfl"};

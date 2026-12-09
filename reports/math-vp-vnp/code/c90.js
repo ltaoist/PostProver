@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c90"] = {"file": "NS1/ApproxOrd.lean", "line": 178, "text": "/-- The powers of `c` have few terms, as few as those of a polynomial of span `Δ`. -/\r\ndef Thin (Δ : ℕ) (c : E[T;T⁻¹]) : Prop := ∀ n, (c ^ n).coeff.support.card ≤ 2 * (n * Δ) + 1"};

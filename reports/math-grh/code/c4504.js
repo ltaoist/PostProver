@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4504"] = {"file": "Lib/General/LinearAlgebra/HaarUnique.lean", "line": 105, "text": "lemma measurePreserving_curry :\n    MeasurePreserving (MeasurableEquiv.curry ι Y α) := measurePreserving_sigma (.sigmaEquivProd ..)"};

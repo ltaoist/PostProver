@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3077"] = {"file": "Nc/Tow/Slp4.lean", "line": 119, "text": "theorem rng : Rng (nX nI) (oX oI : Inp → NM R FL (ch := ch) → ℕ) U0 U1 where\r\n  n x a c := Nat.le_of_lt_succ (nI x a c).2\r\n  o x _ := (oI x _).2.le"};

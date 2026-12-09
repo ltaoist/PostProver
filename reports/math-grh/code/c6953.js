@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6953"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 139, "text": "/-- For a finite adelic vector x, the operator ψ(½c₀ȷαᾱ x*x) ϱ(αx) on 𝒮(V). -/\ndef finHeisOp x := stdLattice.semichar x • V.ϱ (finVec x)"};

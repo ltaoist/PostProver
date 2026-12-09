@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5559"] = {"file": "Lib/PadicHodge/PeriodRings/BdRPlus.lean", "line": 19, "text": "lemma injective_Amax_BPlus : Injective ((↑) : Amax → BPlus) :=\n  IsLocalization.injective _ (Submonoid.powers_le.2 p_mem_nonZeroDivisors)"};

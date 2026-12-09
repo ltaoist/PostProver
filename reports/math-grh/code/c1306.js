@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1306"] = {"file": "Lib/ClassField/Global/Avatars.lean", "line": 258, "text": "@[fun_prop] lemma AlgHeckeChar.continuous_avatar : Continuous (avatar θ) := by grind [avatar]"};

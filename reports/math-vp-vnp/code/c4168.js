@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4168"] = {"file": "Paper/Flat.lean", "line": 28, "text": "/-- The other end of a pair. -/\r\ndef pairOf {k : ℕ} (a b : Fin k) (h : b ≠ a) : Pr k :=\r\n  if hab : a < b then ⟨(a, b), hab⟩ else ⟨(b, a), lt_of_le_of_ne (not_lt.1 hab) h⟩"};

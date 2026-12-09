@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4957"] = {"file": "Lib/LocalGL/Shintani/LabelCharacters.lean", "line": 289, "text": "@[simp] lemma Lift.one : Lift (k := k) (k' := k') Z 1 1 := rankPart_of_descendsTo (lift_constOne 0)"};

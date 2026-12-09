@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3321"] = {"file": "Nc/Tower/UT.lean", "line": 71, "text": "/-- The index j as a row. -/\r\ndef lo {h : ℕ} (j : Fin (h - 1)) : Fin h := ⟨j.1, by omega⟩"};

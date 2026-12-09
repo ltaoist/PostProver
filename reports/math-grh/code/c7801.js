@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7801"] = {"file": "Lib/Weil/Unramified/HeckeGL.lean", "line": 117, "text": "lemma mul_inv_mem_Kw_iff (hg' : g' ∈ basicDoubleCoset n w i) : g * g'⁻¹ ∈ Kw .. ↔ residueKer g.1 =\n  residueKer g'.1 := by erw [mem_intGL, (v_mul_inv_le_one_iff hg').and\n  (v_mul_inv_le_one_iff hg)]; simp_all [basicDoubleCoset, ge_antisymm_iff]"};

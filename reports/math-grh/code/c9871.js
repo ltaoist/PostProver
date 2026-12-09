@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9871"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 84, "text": "lemma omega_zpow_mul_pow_eq_one {ψ} (n : ℤ) (h : ψ w = 1) : (D.ω ^ n * ψ) w ^ P.Mω D.s = 1 := by\n  by_cases D.IsChosen w <;> simp_all [← @orderOf_ω _ _ w]"};

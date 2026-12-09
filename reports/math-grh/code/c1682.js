@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1682"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 74, "text": "/-- σ stabilises A and σx ≡ x^q modulo the maximal ideal for all x in A; for q the residue order\nof the base, an arithmetic Frobenius. -/\ndef IsFrob q σ := σ ∈ decompGroup Γ A ∧ ∀ x, A.valuation x ≤ 1 → A.valuation (σ • x - x ^ q) < 1"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9604"] = {"file": "New/Rows/LineCoordinates.lean", "line": 69, "text": "lemma twistedChi_hasWeight : (twistedChi ϑ j).HasWeight 0 (D.liftTamePart ϑ j) :=\n  (D.chi_hasWeight.zpow j).mul ϑ.hasWeight"};

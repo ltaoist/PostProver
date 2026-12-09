@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3337"] = {"file": "Nc/Tower/Words.lean", "line": 47, "text": "theorem El_val (i j : Fin h) (hij : i ≠ j) (y : R (n + 1)) : (El i j hij y).1 = transvection i j y := rfl"};

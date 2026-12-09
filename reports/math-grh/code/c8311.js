@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8311"] = {"file": "New/Endgame/ShortAndEnough.lean", "line": 30, "text": "/-- The main term h_main = m·k·𝖴 of the height, with 𝖴 = `Data.dirCost` the cost of one\ndirection. -/\nnoncomputable def Data.mainHeight := D.m * D.k * D.dirCost"};

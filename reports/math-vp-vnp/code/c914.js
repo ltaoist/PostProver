@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c914"] = {"file": "Nc/Cut/Groups.lean", "line": 46, "text": "theorem mem_gcontents_iff {h0 h1 : U → A} {e : W} {Seen : Finset U} {grp : A → G} {g : G} {y : A → U → W} :\r\n    y ∈ GContents h0 h1 e Seen grp g ↔\r\n      ∀ a id, ¬ (grp a = g ∧ id ∈ Seen ∧ Holds h0 h1 a id) → y a id = e := by\r\n  simp [GContents]"};

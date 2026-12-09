@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8147"] = {"file": "New/Data/Different.lean", "line": 148, "text": "@[simp] lemma phi_algebraMap v x : Φ v (algebraMap P.K (P.E s) x) = x := by simp [Φ]"};

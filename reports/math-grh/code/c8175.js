@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8175"] = {"file": "New/Data/Different.lean", "line": 288, "text": "lemma c₀InE_mul_one_sub P s : c₀InE P s * (1 - P.c₀InE s) = ↑((P.d + 1) / 4) := by\n  simpa using congr(algebraMap _ (𝓞 _) $(c₀_mul_one_sub P.d))"};

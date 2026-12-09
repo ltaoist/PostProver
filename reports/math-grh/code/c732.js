@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c732"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 133, "text": "lemma principalLevel_le_levelOf (h : ∀ i, a ∈ (w i).1) : principalLevel n a ≤ levelOf w H :=\n  fun _ k ↦ ⟨_, H.ker_le_comap _ (funext fun _ ↦ map_eq_one_of_principalLevel k (by aesop)), rfl⟩"};

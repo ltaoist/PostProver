@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7"] = {"file": "Lib/Adelic/Adeles/AdditiveCharBasic.lean", "line": 48, "text": "lemma abs_norm_eq_prod_norm_sq (x : E) : |↑(norm ℚ x)| = ∏ v, ‖Φ v x‖ ^ 2 :=\n  mod_cast prod_eq_abs_norm x ▸ by simp [← apply]"};

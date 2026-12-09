@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7985"] = {"file": "New/Curve/ConjugateGenerator.lean", "line": 13, "text": "/-- The real number Ω = `Parameters.bigOmega` attached to the parameters P and the exponent s is\npositive. -/\nlemma bigOmega_pos {P s} : 0 < bigOmega P s := by simp [bigOmega, rootDiscr_pos, pi_pos, exp_pos]"};

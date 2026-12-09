@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9898"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 227, "text": "/-- The natural numbers j with 1 ≤ j ≤ m, m the number of lifts; they index the lifts. -/\nabbrev LiftIndex := Set.Icc 1 D.m"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c771"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 376, "text": "lemma dvd_iff_Ô : (a : Ô E) ∣ b ↔ a ∣ b := ⟨fun ⟨_, _⟩ ↦ ⟨⟨_, algebraMap_mem_Ô.1 (by simp_all\n  [← mul_assoc, ← map_mul _ _⁻¹])⟩, ext (mul_inv_cancel_left₀ (h <| ext ·) _).symm⟩, map_dvd _⟩"};

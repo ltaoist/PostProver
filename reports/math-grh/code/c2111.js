@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2111"] = {"file": "Lib/Cohomology/Etale/TestCohomology.lean", "line": 26, "text": "/-- The inclusion functor from the category of test rings into the category of commutative\nrings. -/\nabbrev testIncl : TestRing ⥤ CommRingCat := ObjectProperty.ι _"};

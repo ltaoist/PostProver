@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2361"] = {"file": "Nc/RunSum.lean", "line": 213, "text": "/-- The weights of all rules. -/\r\ndef rWt (mu : Letter S (Fin n) Γ → Matrix Q Q F) : RS Γ S Q n t ⊕ RH Γ S n t M → F :=\r\n  Sum.elim (fun r => mu r.2.1 r.2.2.1 r.2.2.2) fun r => if active r then 0 else 1"};

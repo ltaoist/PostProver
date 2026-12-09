@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c621"] = {"file": "Nc/Acc/Prog.lean", "line": 218, "text": "theorem accK_c : (accK M m N γ k lam).lk [true, false] = γ ∧ (accK M m N γ k lam).InB 1 [true, false] :=\r\n  ⟨rfl, ⟨0, zero_lt_one, rfl⟩⟩"};

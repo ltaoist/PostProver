@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4405"] = {"file": "Lib/General/LinearAlgebra/ExpSurjective.lean", "line": 145, "text": "lemma blockDiagPart_mem x : blockDiagPart ε x ∈ blockDiagAlg ε := by simp_all [blockDiagPart]"};

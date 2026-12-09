@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3239"] = {"file": "Nc/Tower/Inst.lean", "line": 288, "text": "theorem gen_idx (h2 : 2 ≤ h) (i k : Fin h) (hk : k ≠ i) : (gen h2 k : G h n) = th i (x h (idx i k hk)) := by\r\n  rw [th_x h2, sh_idx]"};

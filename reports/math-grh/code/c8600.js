@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8600"] = {"file": "New/Exchange/TriangleArrows.lean", "line": 71, "text": "lemma triNegEquiv_formRep k y : ∀ i, D.triNegEquiv z i (formRep _ _ k y) =\n  formRep _ _ k (D.triNegEquiv z i y) := Nat.rec rfl fun _ ↦ congrArg (formNegEquiv ..)"};

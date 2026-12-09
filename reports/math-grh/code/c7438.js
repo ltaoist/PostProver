@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7438"] = {"file": "Lib/Weil/Lift/Arrow.lean", "line": 29, "text": "/-- Complex conjugation F ↦ conj(F), as a conjugate-linear map from forms of type e to forms of\ntype e', when e' is the conjugate of e. -/\ndef conjForm (h : e' = star e) : S.Form e →ₗ⋆[ℂ] S.Form e' :=\n  (starLinearEquiv _).1.restrict fun _ ↦ h ▸ .conj"};

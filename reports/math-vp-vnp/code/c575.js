@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c575"] = {"file": "Nc/Acc/LowDeg.lean", "line": 92, "text": "/-- The contribution of the product gates. -/\r\nnoncomputable def Wi (E : ℕ → PowerSeries F) (n : ℕ) (κ : ℕ → ℕ → F) (gs : List ℕ) : ℕ → F\r\n  | 0 => 0\r\n  | b + 1 => ∑ l ∈ range n, ∑ r ∈ range n, κ l r * W E b (l :: r :: gs)"};

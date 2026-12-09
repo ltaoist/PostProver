@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1015"] = {"file": "Nc/Dl/Cut.lean", "line": 54, "text": "/-- The dealing program. -/\r\nnoncomputable def dealProg : Fm :=\r\n  dealF (lT cb b0) (lT cb b1) ((List.finRange K).map fun κ => C.nm (.part κ)) nl nub (steps18 C tab qn i e hU0 hU1)\r\n    (steps9 C) ((List.finRange mm).map (instTm C tab tg bT bub gt d1 gp))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3872"] = {"file": "Lib/General/Analysis/OstrowskiTaussky.lean", "line": 55, "text": "lemma Ideal.mk_span_eq_iff_dvd_sub {R} [CommRing R] {a x y : R} :\n    Quotient.mk (span {a}) x = Quotient.mk _ y ↔ a ∣ x - y := Quotient.eq.trans mem_span_singleton"};

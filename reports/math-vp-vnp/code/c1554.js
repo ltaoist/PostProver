@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1554"] = {"file": "Nc/G/Defs.lean", "line": 165, "text": "/-- The units at the beginning. -/\r\ndef seen0 (n : Fin A → Fin A → Fin (U0 + 1)) : Finset (Uid A U0 N U1) :=\r\n  univ.filter fun id => (match id with\r\n    | .init a b k => decide (k.1 < (n a b).1)\r\n    | .new _ _ => false) = true"};

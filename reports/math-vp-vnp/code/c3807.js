@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3807"] = {"file": "Ov/Core/Equi.lean", "line": 64, "text": "/-- 1 is neutral. -/\r\ntheorem Equi.mul_one (t : Ten K I) : Equi (t * 1) t :=\r\n  Equi.of_equiv (fun p => Equiv.prodPUnit (t.ι p)) fun _ => _root_.mul_one _"};

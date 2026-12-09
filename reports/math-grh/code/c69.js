@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c69"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 83, "text": "lemma isUnit_natCast_finAdele {d : ℕ} (hd : d ≠ 0) :\n    IsUnit (d : 𝔸f E) := mod_cast (cast_ne_zero.2 hd).isUnit.map (algebraMap E _)"};

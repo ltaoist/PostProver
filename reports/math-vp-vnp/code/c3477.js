@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3477"] = {"file": "Nc/Uni/EvalU.lean", "line": 187, "text": "theorem not_pre {p : List Bool} (hp : p ∉ pre supp) (hθ : ∀ q, q ∉ supp → θ q = 0) (w : List Bool) : θ (p ++ w) = 0 := by\r\n  refine hθ _ fun h => hp (mem_pre.2 ⟨_, h, List.prefix_append _ _⟩)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5461"] = {"file": "Lib/PadicHodge/Limit/LimitDefs.lean", "line": 18, "text": "/-- The representation is crystalline and all its Hodge–Tate jumps, at every γ: R → C_p, lie in\n[0, h]. -/\ndef IsCrystallineUpTo (h : ℕ) (ρ : Representation R Γ T) := IsCrystalline ρ ∧ ∀ γ k,\n  jump ρ γ k ≠ 0 → 0 ≤ k ∧ k ≤ h"};

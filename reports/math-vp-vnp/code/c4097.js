@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4097"] = {"file": "Paper/Fan.lean", "line": 134, "text": "/-- The point γ_i on the sheet b. -/\r\ndef γ (b : Bool) (i : ℕ) : FanPts Y := Sum.inl (Sum.inr (b, i))"};

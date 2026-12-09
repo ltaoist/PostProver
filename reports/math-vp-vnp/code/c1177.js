@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1177"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 45, "text": "theorem size_lett (e b : Fm) : (lett e b).code.size = b.code.size + e.code.size + 17 := by\r\n  rw [lett, size_run, size_quote]; ring"};

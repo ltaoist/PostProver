@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7319"] = {"file": "Lib/Weil/Fock/FockTensor.lean", "line": 21, "text": "/-- The Weil representation of U(ε) on the Fock space 𝓕: ω₀(u)c = conj(det d) ∫ c(y) ϱ(uy)e dy,\nd the negative block of u, e the Gaussian. -/\nabbrev realWeil : USign ε →* fockSpace ε →L[ℂ] fockSpace ε := weilRep (realAction ε)"};

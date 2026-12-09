@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7824"] = {"file": "Lib/Weil/Unramified/SphericalHecke.lean", "line": 21, "text": "/-- The subgroup of K₀ of elements whose components away from w and w̄ are 1. -/\nnoncomputable abbrev maxCompactAt := Kf .. ⊓ supportedOn n {w}"};

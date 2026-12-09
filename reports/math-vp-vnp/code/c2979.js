@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2979"] = {"file": "Nc/Tow/Rank.lean", "line": 18, "text": "/-- The rank of an element among those with the same key. -/\r\ndef rk (F : Finset U) (u : U) : ℕ := (F.filter fun v => key v = key u ∧ idx v < idx u).card"};

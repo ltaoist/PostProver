@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6622"] = {"file": "Lib/SiegelWeil/Formula/ZeroTermHeight.lean", "line": 112, "text": "lemma mixedValue_splitWeil h x f : mixedValue T P x (splitWeil S T (1, h) f) =\n  mixedValue T P (h⁻¹.mat * x) f := by\n  simpa [P.card_eq, pairWeil, eq_one (G.onHom _)] using! congr($(P.sourceTerm_levi T 1 1 1 1 ..) 0)"};

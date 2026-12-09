@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3850"] = {"file": "Ov/Core/Tensor.lean", "line": 38, "text": "/-- The array obtained from t by the local maps L. -/\r\ndef app {s t : Ten K I} (L : Loc s t) (x : ∀ p, s.ι p) : K :=\r\n  ∑ y : ∀ p, t.ι p, (∏ p, L p (x p) (y p)) * t.val y"};

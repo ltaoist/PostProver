@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4013"] = {"file": "Lib/General/Geometry/PointFunctions.lean", "line": 48, "text": "lemma le_of_cover {U W} (h : ∀ i A t, @LandsIn Y (Spec A) t (M.opens i) → LandsIn t U →\n  LandsIn t W) : U ≤ W := fun\n  x ↦ (M.exists_landsIn (fromSpecStalk ..)).rec (by simpa [landsIn_iff_mem] using h · _ _ ·)"};

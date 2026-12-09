@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2559"] = {"file": "Nc/Tape/Task.lean", "line": 34, "text": "/-- The words on the channels for given contents of the tapes and given inputs. -/\r\ndef tup (W : S → List Γ) (u : J → List Γ) : Ch S J → List Γ\r\n  | .tp s _ => W s\r\n  | .inp j => u j"};

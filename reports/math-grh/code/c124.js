@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c124"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 95, "text": "/-- The subring Ô of finite adeles of E that are integral at every finite place. -/\ndef Ô (E : Type*) [Field E] [NumberField E] := ⨅ w : FinPlace E, (LocInt w).1.comap (evalAt w)"};

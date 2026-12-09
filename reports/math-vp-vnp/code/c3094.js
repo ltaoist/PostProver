@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3094"] = {"file": "Nc/Tow/Tree.lean", "line": 39, "text": "/-- Loads by levels. -/\r\ndef lev (L : Tg T m AA → ℕ) (j : ℕ) : T.Ed j → ℕ := fun e => if hj : j < J + 1 then L (.edge ⟨j, hj⟩ e) else 0"};

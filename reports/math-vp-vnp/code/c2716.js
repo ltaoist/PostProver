@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2716"] = {"file": "Nc/Tow/Ever6.lean", "line": 50, "text": "/-- Is the node a base party? -/\r\nnoncomputable def isB (P : Nd T) : ℕ := if ∃ a, P = nd T 0 (Nat.zero_le _) (ch a) then 1 else 0"};

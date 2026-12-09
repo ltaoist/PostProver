@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c116"] = {"file": "NS1/Budget.lean", "line": 25, "text": "/-- Subtract 1. -/\r\ndef decw : List Bool → Option (List Bool)\r\n  | [] => Option.none\r\n  | true :: w => some (false :: w)\r\n  | false :: w => (decw w).map (true :: ·)"};

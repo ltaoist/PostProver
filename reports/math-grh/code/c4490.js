@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4490"] = {"file": "Lib/General/LinearAlgebra/HaarUnique.lean", "line": 17, "text": "/-- The complex matrix A is accretive: its hermitian part is positive definite, A + A* > 0. -/\ndef Matrix.IsAccretive (A : Matrix ι ι ℂ) := (A + Aᴴ).PosDef"};

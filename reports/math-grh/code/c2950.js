@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2950"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 142, "text": "/-- For an integer vector w and a complex square matrix b, the product over i of the diagonal\nentries b_ii raised to the power w_i. -/\ndef diagChar (w : n → ℤ) (b : Matrix n n ℂ) := ∏ i, b i i ^ w i"};

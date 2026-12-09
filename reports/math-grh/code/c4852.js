@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4852"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 95, "text": "@[ext] lemma Hall.ext (H : ∀ n (g : End _ (Fin n → k)), f (simClassOf g) = h (simClassOf g)) :\n    f = h := funext (simClassOf_out · ▸ H ..)"};

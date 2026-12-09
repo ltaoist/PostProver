@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c828"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 187, "text": "lemma mem_localLevel {K g} : g ∈ localLevel n S K ↔ ∀ w ∈ S, g.atPlace w ∈ K w := .rfl"};

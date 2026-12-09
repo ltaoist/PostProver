@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3173"] = {"file": "Nc/Tower/Grp.lean", "line": 131, "text": "/-- The entry of the generators. -/\r\nnoncomputable def tt (k : Fin h) : R (n + 1) := if k = 0 then t (n + 1) else 1"};

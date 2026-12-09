@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c899"] = {"file": "Nc/Cut/Defs.lean", "line": 58, "text": "/-- The row data of a party on a tape: whether it writes nothing on the tape, the first and the last party that\r\nreads what it writes (if it writes nothing: twice the last party of the rows before). -/\r\nabbrev RowData (A : ℕ) := Bool × Fin A × Fin A"};

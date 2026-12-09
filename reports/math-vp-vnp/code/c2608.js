@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2608"] = {"file": "Nc/Tow/Cst.lean", "line": 65, "text": "/-- The bound for the norms, a natural number. -/\r\ndef kapB (c m X lh : ℕ) : ℕ := c * (m * X * (lh + 2 * X ^ 2))"};

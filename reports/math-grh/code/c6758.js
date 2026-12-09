@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6758"] = {"file": "Lib/Weil/CompactLift/BranchingPeriod.lean", "line": 102, "text": "lemma eval_schurCoeffPoly z (A : WeylIndex n' κ → ℂ) (ξ : WeylIndex n κ → ℂ) :\n  eval z (schurCoeffPoly A ξ) = A ⬝ᵥ schur κ (fun τ ↦\n  of (z ⟨τ, ·, ·⟩)) *ᵥ ξ := by simp [schurCoeffPoly, entrywise, map_schur hκ.1]"};

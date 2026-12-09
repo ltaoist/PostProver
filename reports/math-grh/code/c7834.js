@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7834"] = {"file": "Lib/Weil/Unramified/SphericalHecke.lean", "line": 68, "text": "lemma heckeSplit_dual {ϖ} : Valued.v ϖ.1 = .exp (-1) → Fintype.card n = i + j →\n  π (atSplit hw (.scalar n ϖ)) (heckeSplit π hw.star i v) = heckeSplit π hw j v :=\n  heckeSplit_star hw _ hv ▸ heckeGL_dual ((mem_sphericalAt_iff _).1 hv)"};

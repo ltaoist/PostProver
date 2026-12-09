@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1458"] = {"file": "Nc/Flag/Uni.lean", "line": 52, "text": "theorem we_inj {i j : Fin n} : we hp i = we hp j ↔ i = j := by\r\n  simp only [we, Fin.ext_iff]\r\n  omega"};

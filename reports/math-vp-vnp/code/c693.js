@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c693"] = {"file": "Nc/CaseI/Multi.lean", "line": 58, "text": "theorem cf_congr {S : Finset (Fin k)} (P : MvPolynomial (Fin k × T) F) {x y : Fin k → T}\r\n    (h : ∀ a ∈ S, x a = y a) : cf S P x = cf S P y := by\r\n  rw [cf, cf, mono_congr h]"};

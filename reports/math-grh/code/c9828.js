@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9828"] = {"file": "New/Seesaw/GradingsOfY.lean", "line": 45, "text": "/-- The tame part of the character μ⁰_{j+1}ϑ^{j+1} of lift j + 1, a family of characters of the\nresidue fields. -/\nabbrev Data.liftTame := D.liftTamePart (.pow ϑ (j + 1)) (j + 1)"};

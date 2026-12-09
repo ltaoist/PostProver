@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c244"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 42, "text": "/-- The set S of finite places is disjoint from its complex conjugate: its places are not\nself-conjugate, and it holds at most one place of each conjugate pair. -/\nabbrev Set.IsConjDisjoint := Disjoint S (star ⁻¹' S)"};

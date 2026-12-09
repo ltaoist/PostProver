@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3796"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 78, "text": "/-- The finite type of fillings belonging to the chosen standard set for rows m and column data\nN,k. -/\ndef StdTableau m N k := {T // T ∈ epsilon (@IsStdTableauSet m N k)} deriving Fintype"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1756"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 136, "text": "theorem mem_roleList {r : M.R} : r ∈ roleList grp g M ↔ grp (M.rp r) = g := by\r\n  simp [roleList, mem_allRoles]"};

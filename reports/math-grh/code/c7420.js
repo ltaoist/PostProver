@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7420"] = {"file": "Lib/Weil/GaussSum/ShearInvariance.lean", "line": 48, "text": "/-- The function x ↦ χ⁻¹(det) of the square matrix with rows those of s and x, ordered by e, if\nit lies in GL_n(O); 0 otherwise. -/\ndef stdRowDatum x := stdColDatum χ 1 ((s.fromRows x).submatrix e.symm id)"};

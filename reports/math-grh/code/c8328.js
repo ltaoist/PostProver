@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8328"] = {"file": "New/Exchange/AlgebraicPartDefs.lean", "line": 42, "text": "lemma Data.card_filter_basisNumber {q} [DecidablePred q] a b (hq : ∀ x, q x ↔\n  ↑(D.basisNumber x) ∈ Ico a b) (h : b ≤ D.r) :\n  #{x | q x} = b - a := by rw [← Nat.card_Ico, card_equiv D.basisNumber _, card_attachFin] <;> grind"};

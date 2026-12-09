@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6618"] = {"file": "Lib/SiegelWeil/Formula/ZeroTermHeight.lean", "line": 84, "text": "/-- For a rational isometry γ of S, the splitting of S with no hyperbolic planes whose\ncomplement is S itself, mapped in by γ. -/\ndef isometrySplitting : S.Splitting S Empty := by use 0, 0, γ <;> simp [↓← mem_U]"};

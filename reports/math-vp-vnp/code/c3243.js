@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3243"] = {"file": "Nc/Tower/Inst.lean", "line": 348, "text": "/-- The covering on vertices. -/\r\nnoncomputable def prV {j : ℕ} {i : Fin h} (v : VV h n j i) : VV h n (j + 1) i := ⟨pr v.1, by rw [cor_pr, v.2]⟩"};

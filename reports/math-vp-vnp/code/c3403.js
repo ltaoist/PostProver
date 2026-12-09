@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3403"] = {"file": "Nc/Uni/CmpU.lean", "line": 201, "text": "/-- Emissions of the comparison. -/\r\ndef emCm (y : XG (List (Bl K))) : Zc K → List (Sy M K) := fun z =>\r\n  on {cP} ((PlG y).flatMap rk) z ++ on {cQ} ((QlG y).flatMap rk) z"};

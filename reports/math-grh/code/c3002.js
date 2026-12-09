@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3002"] = {"file": "Lib/DiscreteSeries/Haar/CompactDualMeasure.lean", "line": 64, "text": "@[fun_prop] lemma measurable_cayleyChart : Measurable (cayleyChart J) := by\n  simp [measurable_comap_iff, Matrix.inv_def, val_cayleyChart_coe]; fun_prop"};

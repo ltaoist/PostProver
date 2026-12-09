@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1779"] = {"file": "Nc/Grp/GrpTime.lean", "line": 176, "text": "theorem length_uwBits' {ub : ℕ} (w : UW ub) : (uwBits w).length ≤ ub := by\r\n  cases w <;> simp [uwBits]"};

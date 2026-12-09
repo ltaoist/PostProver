@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3767"] = {"file": "Ov/Core/Basic.lean", "line": 41, "text": "theorem unit_val (r : ℕ) (x : J → Fin r) :\r\n    (unit K J r).val x = if ∀ i j, x i = x j then 1 else 0 := rfl"};

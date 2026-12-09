@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5656"] = {"file": "Lib/PadicHodge/TateSen/DeRhamFiltration.lean", "line": 25, "text": "/-- The image in B_dR of Fontaine's period t (`tPeriod`), regarded as a unit of the field\nB_dR. -/\nnoncomputable def tUnit : BdRˣ := .mk0 tPeriod (mod_cast prime_tPeriod.1)"};

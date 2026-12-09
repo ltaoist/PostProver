@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3798"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 88, "text": "/-- The fixed numbering of the rows at the place τ: a chosen bijection from n_τ to {0, …, |n_τ|\n− 1}. -/\nabbrev PolyRep.rowPos := equivFin (n τ)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7188"] = {"file": "Lib/Weil/DualPair/PairSplitting.lean", "line": 202, "text": "lemma Space.varrho_pairWeil (T : Space E n₀ s₀) (a b : AutChar E) q x f :\n  ϱ _ x (pairWeil V T a b q f) = pairWeil V T a b q\n  (ϱ _ (matToVec (q.2⁻¹.mat * vecToMat x * q.1.mat)) f) := by simp [pairWeil, ω_ϱ, ↓mat_onHom, mat]"};

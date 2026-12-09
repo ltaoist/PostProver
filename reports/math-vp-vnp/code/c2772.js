@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2772"] = {"file": "Nc/Tow/Flow.lean", "line": 359, "text": "theorem numS_congr (hr : 0 < r) (hb : 0 < b) {t : ℕ} (ho : ∀ mv : Mv T R ch FL, timeM R ch FL mv < t → ∀ c, o ⟨mv, c⟩ = o' ⟨mv, c⟩) :\r\n    numS R ch FL lhat n o t = numS R ch FL lhat n o' t := by\r\n  induction t with\r\n  | zero => funext mv; rfl"};

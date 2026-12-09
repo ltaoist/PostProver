@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1439"] = {"file": "Lib/ClassField/HeckeCharacter/LineParabolic.lean", "line": 171, "text": "lemma gram_map_real v : (atRealPlace x v)ᴴ * signMatrix s * atRealPlace x v = atRealPlace\n  (xᴴ * stdForm E s * x) v := by simp [atRealPlace, ← funext (evalInf_apply _), stdForm]; rfl"};

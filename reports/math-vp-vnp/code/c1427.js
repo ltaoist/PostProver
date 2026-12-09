@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1427"] = {"file": "Nc/Flag/Rank.lean", "line": 18, "text": "/-- The growth allowed by the contraction. -/\r\nnoncomputable def grow (m : ℕ) (s : ℝ) (r : ℕ) : ℝ :=\r\n  m * (Nat.log m r + 1) * s ^ Nat.log m r"};

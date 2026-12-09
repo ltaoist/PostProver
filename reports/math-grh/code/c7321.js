@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7321"] = {"file": "Lib/Weil/Fock/FockTensor.lean", "line": 28, "text": "/-- The Gaussian exp(−|x|²/2) regarded as an element of the space 𝓕. -/\nabbrev vacVector : fockSpace ε := vacElem"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3834"] = {"file": "Ov/Core/Spec.lean", "line": 79, "text": "/-- F is monotone for restriction. -/\r\ntheorem mono {s t : Ten K I} (h : Restr s t) : F.F s ≤ F.F t := by\r\n  simpa using F.le_sum s _ h.sumRestr"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1412"] = {"file": "Lib/ClassField/HeckeCharacter/LevelModulus.lean", "line": 134, "text": "lemma prod_places_le_iff {ι} [Fintype ι] {u : ι → FinPlace E} {w} : ∏ i, (u i).1 ≤ w.1 ↔ ∃ i, u i =\n  w := by simp [prod_le, IsMaximal.eq_iff_le, ne_top, (u _).ext_iff]"};

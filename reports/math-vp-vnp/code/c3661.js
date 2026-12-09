@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3661"] = {"file": "Nc/Uni/SpecU2.lean", "line": 117, "text": "theorem bar_cOut (m : Bl K → List (NB M K)) : (Sy.bar : Sy M K) ∉ cOut m := by\r\n  rw [cOut, List.mem_map]\r\n  rintro ⟨γ, -, h⟩\r\n  exact γ.2 h"};

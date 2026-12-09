@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3839"] = {"file": "Ov/Core/Spec.lean", "line": 103, "text": "/-- F is 0 at a tensor whose array is 0. -/\r\ntheorem zero {t : Ten K I} (h : ∀ x, t.val x = 0) : F.F t = 0 := by\r\n  refine le_antisymm ?_ (F.nonneg t)\r\n  simpa using F.le_sum t (fun k : Empty => k.elim) (SumRestr.of_zero h _)"};

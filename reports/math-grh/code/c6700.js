@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6700"] = {"file": "Lib/SiegelWeil/SingularForms/AdaptedHom.lean", "line": 168, "text": "lemma frameAt_homSource : (A.homSource T).frameAt 1 (adaptedHomBasis p T) =\n  ((1 ⊗ₖ A.kCoordᵀ).fromCols (stdForm E t ⊗ₖ A.lCoordᵀ)).fromCols\n  (1 ⊗ₖ A.iCoordᵀ) := by simp [Splitting.frameAt, homSource_iAdelic, mul_assoc, dualFrame]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3567"] = {"file": "Nc/Uni/Rules.lean", "line": 55, "text": "/-- The data of a rule. -/\r\nstructure RD (A N : Type) where\r\n  src : Md N\r\n  dst : Md N\r\n  rd : Option Bool\r\n  lk : Kd\r\n  la : Fin 5\r\n  ak : Kd\r\n  af : Fin 3 → Fin 9\r\n  dr : Fin 5 → Fin 9\r\n  wt : A"};

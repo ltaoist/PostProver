@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3397"] = {"file": "Nc/Uni/CmpU.lean", "line": 146, "text": "theorem rk_eq (r : Rk K) : (rk r : List (Sy M K)) = .flag r.1 :: (r.2.map be ++ [.dot]) := by\r\n  rw [rk, rw', List.map_map]; rfl"};

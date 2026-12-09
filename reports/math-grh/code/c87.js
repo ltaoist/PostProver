@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c87"] = {"file": "Lib/Adelic/Adeles/AdelicAbs.lean", "line": 25, "text": "lemma ideleAbs_eq_prod_of_v_eq_one : (∀ w, Valued.v (x.1.2 w) = 1) → ideleAbs x =\n  ∏ w, ‖x.1.1 w‖ ^ 2 := by simp_all [ideleAbs, norm_def]"};

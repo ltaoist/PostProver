@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3167"] = {"file": "Nc/Tower/Grp.lean", "line": 99, "text": "theorem ev_wt_inv (i a : Fin h) : ev n (((wt i a)⁻¹ : (R (n + 1))ˣ) : R (n + 1)) = 1 := by\r\n  have h2 := congrArg (ev n) (Units.mul_inv (wt i a : (R (n + 1))ˣ))\r\n  rw [map_mul, ev_wt, one_mul, map_one] at h2\r\n  exact h2"};

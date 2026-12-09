@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1813"] = {"file": "Lib/ClassField/Places/UnramifiedCharacters.lean", "line": 51, "text": "/-- The rational prime p lies in the prime of E induced by an embedding σ of E into an\nultrametric normed field F over ℚ_p. -/\n@[simp high] lemma natCast_mem_placeOfEmb : ↑p ∈ (placeOfEmb σ).1 := by simp [norm_p_lt_one]"};

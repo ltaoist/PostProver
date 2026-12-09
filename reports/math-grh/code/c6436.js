@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6436"] = {"file": "Lib/Shimura/Uniformisation/Frames.lean", "line": 76, "text": "/-- The diagonal embedding of GL_n(E) in GL_n of the finite adeles of E. -/\nabbrev toFinGL {E : Type} [Field.{0} E] [NumberField E] {n : Type} [Fintype.{0} n] :\n    GL n E →* GL n (𝔸f E) := map (algebraMap ..)"};

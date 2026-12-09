@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2377"] = {"file": "Nc/RunWord.lean", "line": 113, "text": "theorem base_succ (u : Fin n → List Γ) (k : Fin n) : base u (k + 1) = base u k + (u k).length + 1 := by\r\n  unfold base\r\n  rw [List.take_add_one, wordOf_append, List.length_append]\r\n  simp [wordOf]\r\n  omega"};

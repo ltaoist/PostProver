@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c500"] = {"file": "NS1/Step.lean", "line": 40, "text": "theorem sumF_delay (k : ℕ) (l : List (Run A)) (f : Tree → R) : sumF κ (l.map (Run.delay k)) f = sumF κ l f := by\r\n  simp only [sumF, List.map_map]\r\n  rfl"};

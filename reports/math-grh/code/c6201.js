@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6201"] = {"file": "Lib/Shimura/IntegralModel/NeatLevel.lean", "line": 102, "text": "/-- The homomorphism sending a finite idele x of K₀ to the scalar matrix x̄·1 in GL_n of the\nfinite adeles of E. -/\nabbrev centralScalar :=\n  (scalar n).comp (Units.map ((starRingEnd _).comp (finAdeleIncl (QuadField d₀) E)).1)"};

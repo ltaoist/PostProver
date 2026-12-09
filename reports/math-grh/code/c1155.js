@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1155"] = {"file": "Lib/CM/Sigma/SigmaFunction.lean", "line": 158, "text": "/-- The sigma function of a period pair L is odd: σ(−z) = −σ(z) for all complex z. -/\n@[simp] lemma sigma_neg z : L.σ (-z) = -L.σ z := exists_sigma.choose_spec.2.1 z"};

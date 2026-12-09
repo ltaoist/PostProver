@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1595"] = {"file": "Lib/ClassField/Places/AdeleNorm.lean", "line": 166, "text": "lemma units_map_adeleNorm_star w : Units.map (adeleNorm K L) (star w) =\n  star (w.map (adeleNorm ..)) := by aesop"};

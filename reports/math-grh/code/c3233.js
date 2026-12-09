@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3233"] = {"file": "Lib/GLn/Dual/ClassSum.lean", "line": 23, "text": "lemma leftInv_mulVec_mixedCartan {η} : (mixedCartan ..).2.choose.map (@Int.cast R _) *ᵥ (mixedCartan\n  n kp km).1.map (↑) *ᵥ η = η := by simp [↓← map_intCast_mul_mulVec, (mixedCartan ..).2.choose_spec]"};

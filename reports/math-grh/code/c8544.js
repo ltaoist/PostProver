@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8544"] = {"file": "New/Exchange/LValueRatio.lean", "line": 38, "text": "/-- For an m-fold twist ϑ and 1 ≤ n ≤ m, the power ϑⁿ as a twist. -/\nnoncomputable def Data.MFoldTwist.powTwist ϑ (n : LiftIndex D) :=\n  Twist.mk (ϑ.pow n) (@pow_ne_one P D ϑ n n.2)"};

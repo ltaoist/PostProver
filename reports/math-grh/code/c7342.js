@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7342"] = {"file": "Lib/Weil/Fock/FockTensor.lean", "line": 190, "text": "lemma realMultiplier_blockU : realMultiplier (blockU u) = ∏ τ, realMultiplier (u τ) := by simp"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c294"] = {"file": "NS1/Guess.lean", "line": 412, "text": "theorem size_num (k : ℕ) : (num k).size = 2 * k + 1 := by\r\n  induction k with\r\n  | zero => rfl\r\n  | succ k ih => simp only [num, Tree.size, ih]; omega"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2833"] = {"file": "Nc/Tow/Load2.lean", "line": 435, "text": "/-- The channel of an end segment. -/\r\nnoncomputable def segS (j : Fin J) (s : Fin 4) (e : T.Ed j) : Finset (NM R FL (ch := ch)) :=\r\n  if hx : okR T R ch (.mid j e s) then {⟨.inl ⟨.mid j e s, hx⟩, false⟩} else ∅"};

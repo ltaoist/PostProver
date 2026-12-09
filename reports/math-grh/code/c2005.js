@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2005"] = {"file": "Lib/Cohomology/Etale/Defs.lean", "line": 136, "text": "/-- The map h_A → Y corresponding to a point y of Y(A) by the Yoneda lemma. -/\ndef pointMap {A} (y : Y A) : reprBy A ⟶ Y := uliftCoyonedaEquiv.symm y"};

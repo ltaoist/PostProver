@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1746"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 77, "text": "/-- The string of a channel. -/\r\ndef chS (L : Law F) (p : L.Ro) {B : ℕ} (f : Fin B → Bk L p) (ν : L.CnAt p) : List Bool :=\r\n  chString L.lab (fun j => L.len j ν) (fun k => (f k).1) (fun k => (f k).2 ν)"};

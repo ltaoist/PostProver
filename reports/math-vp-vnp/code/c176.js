@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c176"] = {"file": "NS1/Compose.lean", "line": 49, "text": "/-- One more cut for every element: the argument is (element, list of pieces so far). -/\r\ndef stepC (G : Tree) : Fm := lett (.cons (app G (.hd .id)) (.tl .id)) (appF (.hd .id) (.tl .id))"};

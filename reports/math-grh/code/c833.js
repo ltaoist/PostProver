@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c833"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 206, "text": "/-- For a subgroup K of G_f, the index [K₀ : K ∩ K₀], where K₀ = `Kf`; it is 0 if the index\nis infinite. -/\nabbrev stdLevelIndex K := Subgroup.relIndex K (Kf E n)"};

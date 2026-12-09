@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7493"] = {"file": "Lib/Weil/MixedModel/AdelicSum.lean", "line": 64, "text": "lemma isOpen_integralBox : (integralBox n S).IsOpen := isOpen_stdLattice.preimage (by continuity)"};

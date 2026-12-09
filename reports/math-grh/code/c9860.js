@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9860"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 47, "text": "lemma piGBar_mul_star : D.piGBar * star D.piGBar = D.gProd := by\n  ext; simpa [gProd, map_star_CM, mul_comm] using! congr(algebraMap P.K D.E $D.norm_piG)"};

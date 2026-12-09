@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4342"] = {"file": "Paper/Lengths.lean", "line": 21, "text": "/-- The mean of f² over the matrices of rank r. -/\r\nnoncomputable def rankMean {k : ℕ} (f : Mt k → ℝ) (r : ℕ) : ℝ :=\r\n  (∑ W ∈ (univ : Finset (Mt k)).filter (fun W => W.rank = r), f W ^ 2) /\r\n    ((univ : Finset (Mt k)).filter (fun W => W.rank = r)).card"};

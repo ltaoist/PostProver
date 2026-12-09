@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c66"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 74, "text": "@[fun_prop] lemma continuous_singleAdele : Continuous (singleAdele w) := by\n  exact (continuous_dom.1 (@continuous_id (𝔸f E) _) {w}ᶜ (by simp)).comp (f := (⟨singleAdele w ·,\n    by aesop⟩)) (continuous_rng_of_principal.2 (continuous_single w))"};

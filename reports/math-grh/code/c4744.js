@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4744"] = {"file": "Lib/General/NumberTheory/Valuation.lean", "line": 49, "text": "lemma isUnit_iff_norm_eq_one :\n  IsUnit x ↔ ‖x.1‖ = 1 := by simp [isUnit_iff_dvd_one, dvd_iff_norm_le, le_antisymm_iff]"};

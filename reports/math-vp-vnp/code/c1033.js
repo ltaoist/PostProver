@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1033"] = {"file": "Nc/Dl/GrpCost.lean", "line": 43, "text": "theorem bval_append (l : List Bool) (b : Bool) : Grp.bval (l ++ [b]) = 2 * Grp.bval l + b.toNat := by\r\n  simp [Grp.bval]"};

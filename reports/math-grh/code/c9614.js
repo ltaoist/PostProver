@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9614"] = {"file": "New/Rows/LineCoordinates.lean", "line": 113, "text": "/-- The character μ♭·υ^{m + j + ⌊(t+k−1)/2⌋ − j𝗁} of [U(1)], with μ♭ = `Data.muFlat` and 𝗁 the\ngap. -/\ndef carrierChar := D.muFlat * upsilonU1 ^ (↑(D.m + bigCharExp j) - j * D.h : ℤ)"};

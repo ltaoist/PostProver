@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3518"] = {"file": "Nc/Uni/Prog.lean", "line": 25, "text": "/-- The content of a record: kind and columns. -/\r\ndef cont (κ : K) (cs : List (Fin 4 → Bool)) : List (Bl K) := .inl κ :: cs.map .inr"};

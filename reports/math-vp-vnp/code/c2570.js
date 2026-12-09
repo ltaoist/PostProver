@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2570"] = {"file": "Nc/Tow/Cap.lean", "line": 149, "text": "/-! ### Numbers -/\r\n\r\n/-- The bound for all units of the tree. -/\r\nnoncomputable def YhN (FL : FlagLaws F T) (Uu AA lhat : ℕ) (ρ : ℝ) : ℕ := ⌈2 * √h * kbar FL Uu AA lhat / (1 - ρ)⌉₊"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6555"] = {"file": "Lib/Shimura/Uniformisation/ModuliPoint.lean", "line": 93, "text": "/-- Q carries the real endomorphism of (E ⊗ ℝ)ⁿ given by iℓ (ℓ a matrix) at v₀ and by i at the\nother places to multiplication by i. -/\ndef IsPeriodMap := ∀ w, Q (Complex.I • fun i v ↦ (ite (v = v₀) ℓ 1 *ᵥ (w · v)) i) = Complex.I • Q w"};

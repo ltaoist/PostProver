@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3914"] = {"file": "Ov/Duality/Minimal.lean", "line": 31, "text": "/-- The classes of tensors over I under equivalence. -/\r\ndef Cls (K : Type) [Field K] (I : Type) [Fintype I] [DecidableEq I] : Type 1 :=\r\n  Quotient (tenSetoid K I)"};

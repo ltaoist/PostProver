@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4677"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 39, "text": "/-- The natural number d is a prime congruent to 7 modulo 8. -/\nclass PrimeSevenModEight extends Fact d.Prime where mod_eight : d % 8 = 7"};

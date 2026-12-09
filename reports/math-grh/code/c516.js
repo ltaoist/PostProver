@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c516"] = {"file": "Lib/Adelic/Hecke/ClassMean.lean", "line": 86, "text": "lemma classIntegral_eq_classSum : classIntegral Γ K f =\n  classSum Γ K f := by simp [relIndex_eq_one.2 hK, inf_eq_right.2 hK]"};

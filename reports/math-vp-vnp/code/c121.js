@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c121"] = {"file": "NS1/Budget.lean", "line": 67, "text": "/-- A bound for the time to subtract 1. -/\r\ndef ht : Bt → ℕ\r\n  | none => 0\r\n  | leaf w => w.length + 1\r\n  | node l r => max l.ht r.ht + 1"};

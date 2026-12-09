@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1341"] = {"file": "Nc/Flag/Blow.lean", "line": 52, "text": "/-- The blow-up of a matrix along an embedding. -/\r\ndef blow (e : μ × κ ↪ ι) (N : Matrix μ μ F2) : Matrix ι ι F2 :=\r\n  inc e * (Matrix.kroneckerMap (· * ·) N (1 : Matrix κ κ F2)) * (inc e)ᵀ"};

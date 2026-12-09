@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1591"] = {"file": "Lib/ClassField/Places/AdeleNorm.lean", "line": 145, "text": "lemma adeleNorm_mem_Ohat {y} (h : y ∈ Ô L) : adeleNorm K L y ∈ Ô K :=\n  Set.MapsTo.closure_left (by simpa using\n  (isIntegral_norm K ·.2)) (by fun_prop) isCompact_Ô.isClosed (Subtype.dense_iff.1 dense_Ô h)"};

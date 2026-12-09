@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1034"] = {"file": "Nc/Dl/GrpCost.lean", "line": 46, "text": "theorem bval_reverse (w : List Bool) : Grp.bval w.reverse = KT.val w := by\r\n  induction w with\r\n  | nil => rfl\r\n  | cons b w ih =>\r\n    rw [List.reverse_cons, bval_append, ih, KT.val]\r\n    cases b <;> simp <;> omega"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3226"] = {"file": "Nc/Tower/Inst.lean", "line": 230, "text": "/-- Near pairs of the unitriangular group. -/\r\nabbrev NN (h : ℕ) [NeZero h] : Type := {p : Fin (h - 1) × U h // FU p.1 p.2}"};

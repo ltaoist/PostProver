@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1751"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 109, "text": "/-- The roles of the group. -/\r\nnoncomputable def roleList (M : Sys F (K + K + A') E) : List M.R := (allRoles M).filter fun r => grp (M.rp r) = g"};

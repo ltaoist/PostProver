@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2371"] = {"file": "Nc/RunWord.lean", "line": 89, "text": "/-- The words one after the other, each followed by a separator. -/\r\ndef wordOf (v : List (List Γ)) : List (Option Γ) := v.flatMap fun l => l.map some ++ [none]"};

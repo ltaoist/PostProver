@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c938"] = {"file": "Nc/Cut/Rows.lean", "line": 241, "text": "theorem joinSeg_inj {X X' : Option S → List Γ} (h : joinSeg X = joinSeg X') : X = X' :=\r\n  funext fun s => flatMap_sep_inj _ h s (Finset.mem_toList.2 (Finset.mem_univ s))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2091"] = {"file": "Nc/Hc/Segments.lean", "line": 73, "text": "/-- The number of gadgets on an option. -/\r\ndef len (o : Σ i, O i) : ℕ := Fintype.card {p // T.port p = o}"};

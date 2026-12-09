@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3370"] = {"file": "Nc/Uni/Bin.lean", "line": 69, "text": "theorem bin_bv (w : List Bool) : bin w.length (bv w) = w :=\r\n  bv_inj (length_bin _ _) (bv_bin (bv_lt w))"};

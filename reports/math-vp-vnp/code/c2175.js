@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2175"] = {"file": "Nc/PermValiant.lean", "line": 23, "text": "/-- Constant, or affine in one variable. -/\r\ndef IsAffine (p : MvPolynomial ι F) : Prop := (∃ b, p = C b) ∨ ∃ i a b, p = C a * X i + C b"};

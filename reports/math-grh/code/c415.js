@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c415"] = {"file": "Lib/Adelic/CuspForms/DeltaForms.lean", "line": 77, "text": "lemma levelSpace_smoothFormRep_apply {φ} (h : φ ∈ levelSpace (smoothFormRep e ρ) K χ) γ g (k : K) :\n    φ.1 (e γ * g * k) = χ k • ρ γ (φ.1 g) := φ.2.2 .. ▸ congr($(h k).1 _)"};

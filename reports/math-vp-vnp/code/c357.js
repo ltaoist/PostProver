@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c357"] = {"file": "NS1/Lists.lean", "line": 491, "text": "/-- The value. -/\r\ndef WE.val (θ : List Bool → A) : WE → A\r\n  | zero => 0\r\n  | one => 1\r\n  | nm p => θ p\r\n  | add a b => a.val θ + b.val θ\r\n  | mul a b => a.val θ * b.val θ"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2603"] = {"file": "Nc/Tow/Cards.lean", "line": 230, "text": "theorem lmN_le {X0 dd : ℕ} (hh : h ≤ V) (hJ : J ≤ V) (hX : X0 ≤ V) (hdd : dd ≤ V) : lmN h J X0 dd ≤ V ^ 4 := by\r\n  have h1 : lmN h J X0 dd ≤ V * (V * (V * V)) := by\r\n    unfold lmN\r\n    gcongr\r\n  exact h1.trans (le_of_eq (by ring))"};

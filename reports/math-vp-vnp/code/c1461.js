@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1461"] = {"file": "Nc/Flag/Uni.lean", "line": 63, "text": "theorem wi_t_mul : (wi hp)ᵀ * wi hp = 1 := by\r\n  ext a b\r\n  simp [Matrix.mul_apply, wi, Matrix.one_apply, we_inj, eq_comm]"};

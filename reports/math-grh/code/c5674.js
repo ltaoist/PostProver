@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5674"] = {"file": "Lib/PadicHodge/TateSen/NearOne.lean", "line": 123, "text": "lemma mem_localFieldOf {x} : x ∈ localFieldOf Γ ↔ ∀ g, 𝒥.toGp g x = x := by simp"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3059"] = {"file": "Lib/DiscreteSeries/Holomorphic/HolomorphicExtension.lean", "line": 21, "text": "/-- The complex-linear map on matrices keeping the entries (i,j) with o_j < o_i and ε_i = ε_j\nand replacing all other entries by zero. -/\n@[simp] noncomputable abbrev lowerMask := entryMask fun i j ↦ o j < o i ∧ ε i = ε j"};

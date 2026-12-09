@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5592"] = {"file": "Lib/PadicHodge/PeriodRings/CpIntegers.lean", "line": 73, "text": "/-- The absolute Galois group G_p = Gal(Q̄_p over Q_p). -/\nabbrev Gp (p : ℕ) [Fact p.Prime] := Gal(PadicAlgCl p/ℚ_[p])"};

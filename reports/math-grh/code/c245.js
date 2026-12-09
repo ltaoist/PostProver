@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c245"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 46, "text": "@[fun_prop] lemma Gf.continuous_atPlace :\n  Continuous (atPlace (n := n) w) := by simp [atPlace]; fun_prop"};

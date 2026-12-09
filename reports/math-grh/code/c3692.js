@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3692"] = {"file": "Lib/General/Algebra/FittingDuality.lean", "line": 45, "text": "/-- The matrix-valued finitely supported function obtained from f by applying the ring\nhomomorphism e: O → O' to every matrix entry. -/\ndef mapRel (f : Γ →₀ Matrix n n O) := f.mapRange e.mapMatrix (by simp)"};

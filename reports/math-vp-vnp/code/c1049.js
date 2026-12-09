@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1049"] = {"file": "Nc/Dl/Names.lean", "line": 31, "text": "theorem byPath_nm (st : ν → Tree) (x : ν) : byPath nm st (nm x) = st x := by\r\n  have h : ∃ y, nm y = nm x := ⟨x, rfl⟩\r\n  rw [byPath, dif_pos h, hnm h.choose_spec]"};

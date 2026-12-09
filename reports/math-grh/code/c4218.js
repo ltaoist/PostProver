@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4218"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 160, "text": "lemma intGL.map_eq_one : map f k = 1 ↔ ∀ i j, f (⟨_, (mem_intGL.1 k.2).1 i j⟩ - ⟨_, (mem_intGL.1\n  (one_mem _)).1 i j⟩) = 0 := by simp [GeneralLinearGroup.ext_iff, ← (map f).map_one, -map_one]"};

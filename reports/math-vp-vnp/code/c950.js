@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c950"] = {"file": "Nc/Cut/StartA.lean", "line": 85, "text": "theorem partyW_input (κ : Fin K) : partyW mu T q x (Fin.natAdd K κ) R C =\r\n    if (∀ s b, R (some s) b = []) ∧ (∀ s b, C s b = []) ∧ cat (R none) = x κ then 1 else 0 := by\r\n  rw [partyW, Fin.addCases_right]"};

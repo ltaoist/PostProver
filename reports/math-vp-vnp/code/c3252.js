@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3252"] = {"file": "Nc/Tower/Layer.lean", "line": 20, "text": "/-- Reduction of the groups. -/\r\nnoncomputable def redG : G h (n + 1) →* G h n := Matrix.SpecialLinearGroup.map (red (n + 1))"};

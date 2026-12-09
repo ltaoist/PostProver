@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6438"] = {"file": "Lib/Shimura/Uniformisation/Frames.lean", "line": 84, "text": "/-- x is a frame for β (`IsFrameFor`), Φ_w(β) is positive definite for every infinite place w ≠ v₀,\nand Φ_{v₀}(β)·J is positive definite. -/\nabbrev IsSignedFrameFor β := IsFrameFor β x ∧ ∀ w, (β.map (Φ w) * ite (w = v₀) J 1).PosDef"};

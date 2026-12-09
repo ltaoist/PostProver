@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c337"] = {"file": "NS1/Lists.lean", "line": 259, "text": "/-- Equality of two values. -/\r\ndef eqF (a b : Fm) : Fm := app eqB.code (.cons (.quote eqB.code) (.cons a b))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3216"] = {"file": "Lib/GLn/Branching/BranchingVector.lean", "line": 36, "text": "lemma analyticOnNhd_evalMat {P} : AnalyticOnNhd ℂ (@evalMat Φ ℂ _ n · P) ⊤ :=\n  .eval_linearMap ⟨⟨_, by tauto⟩, by tauto⟩ P"};

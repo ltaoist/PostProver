@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c965"] = {"file": "Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean", "line": 19, "text": "lemma norm_mul_moebius_le_one (n : ℕ) : ‖ξ n * μ n‖ ≤ 1 := by by_cases Squarefree n <;> simp [*]"};

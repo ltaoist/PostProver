@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c687"] = {"file": "Lib/Adelic/Reduction/MinkowskiSecond.lean", "line": 145, "text": "lemma ideleAbs_det_dyadicDiag : @ideleAbs E _ _ (dyadicDiag x).det = (2 ^ (2 * numInfPlaces E)) ^\n  ∑ i, x i := by simp [dyadicDiag, ideleAbs, ← zpow_sum_of_ne_zero]; group"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1065"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 98, "text": "/-- The twisted translation by y for the form mH: (U^m_y F)(z) = exp(−mπ(zȳ + |y|²/2)/A)·F(z +\ny), A the area of Λ. -/\nabbrev CMLattice.twistedTranslate y f := (m • C.hermitianForm).thetaShift y f"};

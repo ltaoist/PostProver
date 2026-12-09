@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2153"] = {"file": "Nc/PermCoeff.lean", "line": 137, "text": "theorem mk_X_sq (c : C) : Ideal.Quotient.mk (sqIdeal R C) (X c) ^ 2 = 0 := by\r\n  rw [sq, ← map_mul]\r\n  exact Ideal.Quotient.eq_zero_iff_mem.2 (Ideal.subset_span ⟨c, rfl⟩)"};

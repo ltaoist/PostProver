@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1558"] = {"file": "Nc/G/Defs.lean", "line": 190, "text": "/-- The copies of the new units of the channel `ν` are the `J + 1` units of the string. -/\r\ndef ChOk (ν : N) (J : ℕ) (str : List Bool) (y : Uid A U0 N U1 → UW ub) : Prop :=\r\n  ucount ub str = J + 1 ∧ ∀ k : Fin U1, y (.new ν k) = unitsOf ub str k"};

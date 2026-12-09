@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4844"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 57, "text": "/-- The function 𝟙 on similarity classes of square matrices over k that takes the value 1 on\nevery class, in every size. -/\n@[simp] def Hall.constOne : Hall k := fun _ ↦ 1"};

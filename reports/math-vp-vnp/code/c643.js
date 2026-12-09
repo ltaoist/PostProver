@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c643"] = {"file": "Nc/CaseI/Cube.lean", "line": 21, "text": "/-- The place of u in {-1,0,1}^k: the point u/2 of ℝ^k. -/\r\nnoncomputable def half (u : Fin k → SignType) : EuclideanSpace ℝ (Fin k) :=\r\n  WithLp.toLp 2 fun x => ((u x : SignType) : ℝ) / 2"};

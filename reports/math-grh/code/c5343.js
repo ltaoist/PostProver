@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5343"] = {"file": "Lib/PadicHodge/Crystalline/Defs.lean", "line": 67, "text": "/-- The p-adic cyclotomic character of Γ: the cyclotomic character of G_p composed with j. -/\nabbrev χ := cyclotomicGp.comp 𝒥.toGp"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1977"] = {"file": "Nc/Grp/Steps.lean", "line": 54, "text": "/-- The sum over all executions. -/\r\ndef exec : List (WStep F Ce W) → ((Ce → W) → F) → (Ce → W) → F\r\n  | [], G, σ => G σ\r\n  | s :: l, G, σ => ∑ ω ∈ s.Om, s.w ω σ * exec l G (ovr s.wr (s.v ω σ) σ)"};

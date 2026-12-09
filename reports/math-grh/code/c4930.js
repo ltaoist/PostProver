@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4930"] = {"file": "Lib/LocalGL/Shintani/LabelCharacters.lean", "line": 47, "text": "lemma conjCount_conj {u y} (e : π u = π y) s t : conjCount π (y * s * y⁻¹) (u * t * u⁻¹) =\n  conjCount π s t := .symm\n  (sum_equiv (.mulLeft y * .mulRight u⁻¹) (by simp) (by simp [e, ← mul_assoc]; simp [mul_assoc]))"};

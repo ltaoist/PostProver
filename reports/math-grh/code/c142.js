@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c142"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 174, "text": "lemma isEquiv_comap_locMap : (v.comap (locMap f h)).IsEquiv v :=\n  Valuation.isEquiv_of_val_le_one (by simp)"};

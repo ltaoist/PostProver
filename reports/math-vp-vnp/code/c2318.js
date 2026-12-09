@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2318"] = {"file": "Nc/RunMn.lean", "line": 126, "text": "/-- The rules on the input bits. -/\r\nabbrev RC (Γ : Type) (N : ℕ) : Type := (Fin N × Option Γ × Option Γ) ⊕ Fin N"};

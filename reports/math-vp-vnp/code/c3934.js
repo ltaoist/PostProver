@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3934"] = {"file": "Paper/Alternative.lean", "line": 31, "text": "/-- The paper's D(r). -/\r\nnoncomputable def distAtRank (w : Mt μ → Mt μ → ℝ) (r : ℕ) : ℝ := √(meanSq w r)"};

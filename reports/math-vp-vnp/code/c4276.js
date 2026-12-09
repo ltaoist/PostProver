@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4276"] = {"file": "Paper/Heavy.lean", "line": 63, "text": "/-- The head above a node, at most d steps up. -/\r\nnoncomputable def top : ℕ → Fin P → Fin P\r\n  | 0, p => p\r\n  | d + 1, p => if T.Head giv u M Y k p then p else top d (T.par p)"};

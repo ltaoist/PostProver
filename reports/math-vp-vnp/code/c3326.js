@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3326"] = {"file": "Nc/Tower/UT.lean", "line": 96, "text": "theorem x_val (h : ℕ) (j : Fin (h - 1)) :\r\n    ((x h j : SL2 h) : Matrix (Fin h) (Fin h) (ZMod 2)) = 1 + Matrix.single (lo j) (hi j) 1 := rfl"};

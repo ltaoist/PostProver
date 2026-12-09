@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7348"] = {"file": "Lib/Weil/Fock/FockVacuum.lean", "line": 28, "text": "/-- For u in the unitary group U(ε), the complex conjugate of the determinant of the\nnegative–negative block d of u. -/\nnoncomputable def realMultiplier := starRingEnd _ (principalMinor u (ε · = -1))"};

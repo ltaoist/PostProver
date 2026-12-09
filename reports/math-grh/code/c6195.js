@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6195"] = {"file": "Lib/Shimura/IntegralModel/NeatLevel.lean", "line": 66, "text": "/-- Triples (xK, y, z) of a coset of K in GL_n of the finite adeles, an element y of GL_n(E) and\nan element z of a type Z, by default ℂ. -/\ndef MarkedTriple (Z := ℂ) := (_ ⧸ K) × GL n E × Z"};

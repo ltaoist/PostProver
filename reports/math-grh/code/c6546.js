@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6546"] = {"file": "Lib/Shimura/Uniformisation/ModuliPoint.lean", "line": 43, "text": "/-- The space (E ⊗ ℝ)ⁿ, written as n-tuples of elements of the product of copies of ℂ over the\ninfinite places of E. -/\nabbrev RealVectors E (n : Type) [Field.{0} E] := n → InfinitePlace E → ℂ"};

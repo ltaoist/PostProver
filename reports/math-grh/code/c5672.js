@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5672"] = {"file": "Lib/PadicHodge/TateSen/NearOne.lean", "line": 117, "text": "lemma nearOne_eq_nhds_one [TopologicalSpace Γ] (hj : IsOpenEmbedding 𝒥.toGp) : nearOne Γ = 𝓝 1 := by\n  simp [nearOne, hj.nhds_eq_comap]"};

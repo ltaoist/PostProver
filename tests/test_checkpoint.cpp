@@ -53,7 +53,7 @@ postprover::Config Build_Config() {
   task.parser = "lean";
   Add_EvaluatorLeaf(task, "file_overview");
   postprover::InputSpec input;
-  input.path = "samples/basic.lean";
+  input.path = "math/primes-5000-5020/Solution.lean";
   task.inputs.push_back(input);
   config.tasks.push_back(task);
   return config;
@@ -67,7 +67,7 @@ postprover::Config Build_DirectoryConfig() {
   task.parser = "lean";
   Add_EvaluatorLeaf(task, "file_overview");
   postprover::InputSpec input;
-  input.path = "samples";
+  input.path = "math/primes-5000-5020";
   input.recursive = true;
   task.inputs.push_back(input);
   config.tasks.push_back(task);

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c827"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 183, "text": "/-- Reduction modulo w: the homomorphism from K_0 = G_f ∩ GL_n(Ô) to GL_n of the residue field\nat w. -/\ndef Kf.reduceAt := map n (_root_.reduceAt w)"};

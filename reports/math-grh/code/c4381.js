@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4381"] = {"file": "Lib/General/LinearAlgebra/ExpSurjective.lean", "line": 25, "text": "lemma conj_weightMinors : conj (weightMinors w x) = weightMinors w xᴴ :=\n  conjAe.map_finprod _ ▸ by simp [weightMinors, apply_ite]"};

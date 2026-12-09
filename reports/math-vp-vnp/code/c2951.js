@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2951"] = {"file": "Nc/Tow/Path.lean", "line": 109, "text": "theorem length_path (c c' γ : T.X 0) : (R.path c c' γ).length ≤ 2 * m := by\r\n  rw [path, List.length_append, List.length_reverse]\r\n  have := R.len c γ\r\n  have := R.len c' γ\r\n  omega"};

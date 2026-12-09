@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c852"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 309, "text": "/-- The definite space I_n with J = 1 and x = 1: the sum of n norms with its standard lattice. -/\n@[simps] def stdSpace : Space E n 1 := ⟨1, 1, by simp [stdForm]; rfl⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3874"] = {"file": "Lib/General/Analysis/OstrowskiTaussky.lean", "line": 65, "text": "/-- For a monoid homomorphism ρ from G to the bounded operators on X, ρ(g)(ρ(h)v) = ρ(gh)v. -/\nlemma rep_apply_apply {G} [Monoid G] (ρ : G →* X →L[ℂ] X) g h v : ρ g (ρ h v) =\n  ρ (g * h) v := by simp"};

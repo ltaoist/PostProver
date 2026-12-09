@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2819"] = {"file": "Lib/DiscreteSeries/Character/LaurentAlternants.lean", "line": 31, "text": "/-- The function t on ℤⁿ is antisymmetric under the Weyl group of K: t(γ∘w) = sgn(w) t(γ) for\npermutations w preserving ε. -/\ndef IsWeylAntisymm (t : (n → ℤ) → ℂ) := ∀ w : Perm n, ε ∘ w = ε → ∀ γ, t (γ ∘ w) = w.sign * t γ"};

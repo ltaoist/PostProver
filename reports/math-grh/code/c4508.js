@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4508"] = {"file": "Lib/General/LinearAlgebra/HuaIntegral.lean", "line": 29, "text": "/-- The function on ℂ^ι sending x to exp(−|x|²/2). -/\ndef realVac := (-(star x ⬝ᵥ x) / 2).exp"};

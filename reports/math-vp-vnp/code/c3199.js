@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3199"] = {"file": "Nc/Tower/Inst.lean", "line": 72, "text": "/-- The coordinate at the vertex of type i. -/\r\nnoncomputable def cor {j : ℕ} (i : Fin h) (c : XX h n j) : U h := coQ i (evX c)"};

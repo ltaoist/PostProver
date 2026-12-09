@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2530"] = {"file": "Nc/Tape/Refine.lean", "line": 106, "text": "theorem upd_col_ne (X : Fin K → Fin K → List Γ) (a b : Fin K) (l : List Γ) {b' : Fin K} (h : b' ≠ b) :\r\n    (fun a' => upd X a b l a' b') = fun a' => X a' b' := by\r\n  funext a'; simp [upd, h]"};

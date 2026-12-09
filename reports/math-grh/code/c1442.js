@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1442"] = {"file": "Lib/ClassField/HeckeCharacter/LocalCharacters.lean", "line": 13, "text": "@[simp] lemma upsilonU1_det_of_mem_Kf [WeilData E] : k ∈ Kf .. → upsilonU1.1 (detFin s k) = 1 :=\n  upsilonU1_hasWeight.apply_det_eq_one"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4328"] = {"file": "Lib/General/LinearAlgebra/BlockMatrices.lean", "line": 24, "text": "lemma inclMatrix_transpose_mul : (inclMatrix R u)ᵀ * T = T.submatrix u id := by aesop"};

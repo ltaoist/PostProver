@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c376"] = {"file": "Lib/Adelic/CuspForms/ClassReps.lean", "line": 41, "text": "lemma weylGauge_smul : weylGauge κ e g (c • ξ) = ‖ιₚ c‖ * weylGauge κ e g ξ := by\n  simp [weylGauge, ← norm_smul, ← mulVec_smul, comp_def]; rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c118"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 77, "text": "@[simp] lemma v_uniformizer : v (uniformizer w).1 = exp (-1) := by grind [uniformizer, Units.mk0]"};

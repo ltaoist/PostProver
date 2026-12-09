@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9896"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 220, "text": "/-- The family of residue field characters ω_w^j ϑ_w, with ϑ_w the tame part of ϑ; it is the\ntame part of μ_j⁰ϑ. -/\ndef liftTamePart ϑ (j : ℕ) := D.ω ^ (j : ℤ) * TameChar.ψ ϑ"};

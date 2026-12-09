@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c509"] = {"file": "Lib/Adelic/Hecke/ClassMean.lean", "line": 30, "text": "/-- The integral of f over Γ\\G with vol K = 1: the class sum at the level K' of elements of K\nfixing f, divided by [K : K']. -/\ndef classIntegral := ((rightStab f).relIndex K : ℚ)⁻¹ • classSum Γ (rightStab f ⊓ K) f"};

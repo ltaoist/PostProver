@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8639"] = {"file": "New/Filling/BesselSystem.lean", "line": 22, "text": "/-- The constant Θ = π^((2ϱ+1)k)·vol U(k)/vol U(r), with k the rank of X₀ and r the rank of the\nwhole space. -/\ndef Shape.bandConst := volU 𝔰.k / volU 𝔰.r * π ^ ((2 * 𝔰.ϱ + 1) * 𝔰.k)"};

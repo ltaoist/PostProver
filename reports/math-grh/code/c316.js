@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c316"] = {"file": "Lib/Adelic/Adeles/RationalPoints.lean", "line": 198, "text": "lemma ratEmbed_injective : Function.Injective V.ratEmbed :=\n  .of_comp (f := Prod.snd) V.fact_embFin_injective.1"};

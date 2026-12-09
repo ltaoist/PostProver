@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1619"] = {"file": "Lib/ClassField/Places/CyclotomicCharacter.lean", "line": 56, "text": "lemma cycCharMod_eq_iff : (cycCharMod Ω N g).1 = a ↔ ∀ ζ : Ω, ζ ^ N = 1 → g • ζ = ζ ^ a := by\n  grind [→ cycCharMod_spec g, pow_eq_pow_mod, val_natCast, @prim Ω,\n    cycCharMod_eq_of_isPrimitiveRoot, IsPrimitiveRoot]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3583"] = {"file": "Nc/Uni/SortU.lean", "line": 69, "text": "/-- The letters of records, in some order. -/\r\nnoncomputable def bsl (K : Type) [Fintype K] [DecidableEq K] : List (Bl K) := List.ofFn (Fintype.equivFin (Bl K)).symm"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c56"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 26, "text": "lemma isOpen_v_lt γ : IsOpen {x : LocField w | v x < γ} := isOpen_lt continuous_v (by fun_prop)"};

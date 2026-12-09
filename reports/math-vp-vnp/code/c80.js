@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c80"] = {"file": "NS1/ApproxOrd.lean", "line": 111, "text": "theorem Span.one (n : ℕ) : Span n (1 : E[T;T⁻¹]) := by\r\n  have := Span.of_algebraMap (E := E) (1 : E) n\r\n  rwa [map_one] at this"};

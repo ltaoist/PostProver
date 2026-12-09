@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1909"] = {"file": "Nc/Grp/Seg.lean", "line": 81, "text": "/-- Close a segment. -/\r\ndef segClose (sep : List Bool) : Fm := .ite sgFs (.run (.hd .id) (segNext sep)) (.ite sgRest .fail (.cons sgCur sgOut))"};

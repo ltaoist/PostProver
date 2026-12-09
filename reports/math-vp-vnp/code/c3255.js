@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3255"] = {"file": "Nc/Tower/Layer.lean", "line": 29, "text": "/-- The matrix 1 + s^{n+1} A. -/\r\nnoncomputable def layMat (n : ℕ) (A : Matrix (Fin h) (Fin h) (ZMod 2)) : Matrix (Fin h) (Fin h) (R (n + 2)) :=\r\n  1 + s (n + 2) ^ (n + 1) • A.map (cst (n + 2))"};

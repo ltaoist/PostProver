@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1497"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 118, "text": "/-- The function on finite places sending v outside S to the value of ψ at the local idele of\nthe chosen uniformiser at v, and v in S to 0. -/\ndef heckeCoeff S := indicator Sᶜ fun v ↦ (ψ (locIdele v (uniformizer v))).1"};

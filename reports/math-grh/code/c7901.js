@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7901"] = {"file": "New/Columns/ChainValuation.lean", "line": 337, "text": "lemma norm_star_piG_le_one :\n    ‖ιₚ (star D.piG)‖ ≤ 1 := norm_le_one_of_isIntegral (ιₚ.comp (starRingEnd _)) D.piG.2.algebraMap"};

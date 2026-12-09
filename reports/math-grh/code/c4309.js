@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4309"] = {"file": "Lib/General/LinearAlgebra/Base.lean", "line": 122, "text": "@[simp] lemma det_fromBlocks_zero₂₁' B : (fromBlocks A B 0 D).det = A.det * D.det := by\n  convert A.det_fromBlocks_zero₂₁ .."};

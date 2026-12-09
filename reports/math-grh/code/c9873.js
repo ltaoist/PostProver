@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9873"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 99, "text": "/-- A fixed character of U(1)(𝔸), trivial on rational points, of weight −w₀ (`Data.w` at j =\n0) and trivial tame part. -/\ndef muFlat := (D.exists_char_hasWeight 1 0).choose"};

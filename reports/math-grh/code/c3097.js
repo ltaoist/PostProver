@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3097"] = {"file": "Lib/DiscreteSeries/Rigidity/CasimirBound.lean", "line": 51, "text": "lemma map_single_mul_single c d : ρ (single a b 1 * single c d 1) =\n  ite (b = c) (ρ.E a d) 0 := by aesop"};

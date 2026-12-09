@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7643"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 227, "text": "lemma levi_conj_radicalElt a g : D.levi (a, g) * D.radicalElt c b = D.radicalElt (g.mat * c * a.1ᴴ)\n  (a.1 * b * a.1ᴴ) * D.levi (a, g) := ext_mat (by simp [mat, ofMat, ← U.form_mul_inv_eq]; abel)"};

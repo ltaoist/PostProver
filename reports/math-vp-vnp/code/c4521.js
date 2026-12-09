@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4521"] = {"file": "Paper/Toolkit.lean", "line": 160, "text": "/-- Part (a) in the words of the library. -/\r\ntheorem lem_toolkit_a_isPt (x v : Y) {t : ℝ} (h0 : 0 ≤ t) (h1 : t ≤ 1) : ∃ b, IsPt x v t b := by\r\n  obtain ⟨γ, -, -, h⟩ := lem_toolkit_a x v t h0 h1\r\n  exact ⟨γ, h⟩"};

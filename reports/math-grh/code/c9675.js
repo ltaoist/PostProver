@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9675"] = {"file": "New/Rows/RowVolume.lean", "line": 29, "text": "/-- The volume 𝔷(ϑ) = det(u*u) of u = ι_ϑ (`Data.iotaAtLevel`) restricted to the space of rows. -/\nnoncomputable def Data.𝔷 ϑ := ((D.Θ ϑ).normDet : ℂ) ^ 2"};

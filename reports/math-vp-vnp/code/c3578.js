@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3578"] = {"file": "Nc/Uni/SortU.lean", "line": 32, "text": "/-- Rounds of the distribution: flag, first letter, the others. -/\r\nabbrev Dr (K : Type) := Bool × Bl K × List (Option (Bl K))"};

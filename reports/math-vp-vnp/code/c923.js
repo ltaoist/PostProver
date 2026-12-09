@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c923"] = {"file": "Nc/Cut/Play.lean", "line": 51, "text": "/-- Common contents of units: empty outside `New`. -/\r\ndef Common (e : W) (New : Finset U) : Finset (U → W) := univ.filter fun z => ∀ id, id ∉ New → z id = e"};

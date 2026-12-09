@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3008"] = {"file": "Nc/Tow/Slp0.lean", "line": 114, "text": "theorem op1 {a : ℕ} {f : Inp → ℕ} (φ : ℕ → ℕ) (hf : CY D H Y a f) (hb : ∀ x, φ (f x) < D) :\r\n    CY D H Y (a + 1) fun x => φ (f x) :=\r\n  Cost.mono (Cost.op1 hA.zero_lt φ hf hb) (by\r\n    have := hA.step a\r\n    have := hA.pow_pos a\r\n    omega)"};

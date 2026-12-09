@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2790"] = {"file": "Nc/Tow/Load.lean", "line": 46, "text": "theorem card_V {j : ℕ} (hj : j ≤ J) (i : Fin h) : Fintype.card (T.V j i) * b = Fintype.card (T.X j) := by\r\n  rw [Fintype.card_of_bijective (T.vx_co hj i), Fintype.card_prod, T.card_fl]"};

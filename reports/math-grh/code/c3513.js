@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3513"] = {"file": "Lib/GaloisRep/LocalGlobal/LocalTranslates.lean", "line": 85, "text": "lemma isUnitary_localFormRep : IsUnitary (localFormRep V κ hw).ρ (V.exists_isUnitary_formTranslation\n  κ).choose := (V.exists_isUnitary_formTranslation κ).choose_spec.imp id (by tauto)"};

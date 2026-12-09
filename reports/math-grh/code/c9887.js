@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9887"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 177, "text": "/-- A chosen integer π of E with ππ̄ = N, the level. -/\ndef π := D.exists_pi_mul_star.choose"};

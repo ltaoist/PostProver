@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4771"] = {"file": "Lib/LocalGL/Green/CuspidalFunction.lean", "line": 41, "text": "lemma Hall.skew_mul : skew d c (F * H) = skew d c F * H + F * skew d c H := by\n  ext; simp [mul_simClassOf]\n  simp [blockAverage_mul, finMean_sum, @id (finMean _ = _) (rankInner_mul_of_isCuspidal hc hd)]"};

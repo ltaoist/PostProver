@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3443"] = {"file": "Lib/GaloisRep/BaseChange/OrbitClassSum.lean", "line": 45, "text": "/-- Every s in K of twisted norm 1 admits t in K with (1−u)t = (1−u)·1 and u·t⁻¹sτ(t) = u·1. -/\ndef CocyclesSplit τ := ∀ s ∈ K, twistedNorm τ q s = 1 →\n  ∃ t ∈ K, (1 - u) • t.1.1 = (1 - u) • 1 ∧ u • (t⁻¹ * s * τ t).1.1 = u • 1"};

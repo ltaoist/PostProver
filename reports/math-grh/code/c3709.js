@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3709"] = {"file": "Lib/General/Algebra/FittingDuality.lean", "line": 104, "text": "lemma relLength_mono {S' T'} : S ≤ S' → T' ≤ T → relLength S T ≤ relLength S' T' :=\n  (relLength_le_of_inj id · ∘ by tauto)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6287"] = {"file": "Lib/Shimura/ThetaGroup/SectionLifts.lean", "line": 185, "text": "lemma IsSectionLift.injective [IsSchemeTheoreticallyDominant f] [QuasiCompact f] :\n  IsSectionLift _ L f Φ → Φ.Injective\n  | ⟨_, _⟩, _, _, _ => H0_ext (·.ext_of_dominant f · L' (by simp_all [isUnit_iff_exists]; grind))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3263"] = {"file": "Lib/GLn/SchurModule/Bordering.lean", "line": 56, "text": "/-- For finitely many columns j with colour τ_j and height h_j, the weight whose value at (τ,i)\ncounts the columns of colour τ with height exceeding i. -/\ndef columnWeight := ∑ j, ∑ i ∈ range (h j), single ((τ j : Φ), i) 1"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c701"] = {"file": "Nc/CaseI/Multi.lean", "line": 153, "text": "theorem Dec.zero (S : Finset (Fin k)) : Dec l s S fun _ => 0 :=\r\n  ⟨fun _ _ _ => 0, fun _ _ _ _ _ => rfl, fun x => by simp⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c514"] = {"file": "NS1/Util.lean", "line": 27, "text": "theorem length_wordT (t0 t1 z : Tree) : (wordT t0 t1 z).length = z.size := by\r\n  induction z with\r\n  | nil => rfl\r\n  | cons a b iha ihb =>\r\n    simp only [wordT, List.length_cons, List.length_append, iha, ihb, Tree.size]"};

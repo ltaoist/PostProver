@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c281"] = {"file": "NS1/Guess.lean", "line": 179, "text": "theorem length_words {J : ℕ} {w : List Bool} (h : w ∈ words J) : w.length = J := by\r\n  induction J generalizing w with\r\n  | zero => simp [words] at h; simp [h]"};

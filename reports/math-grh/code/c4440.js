@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4440"] = {"file": "Lib/General/LinearAlgebra/ExtendColumns.lean", "line": 75, "text": "/-- The natural-number level of a basis index: i for index i of the first block, ϱ on the middle\nblock, 2ϱ−i for index i of the last block. -/\ndef FI.level {ϱ μ} : SplitIndex ϱ μ → ℕ := (↑) ⊕ᵥ ((fun _ ↦ ϱ) ⊕ᵥ (2 * ϱ - ·))"};

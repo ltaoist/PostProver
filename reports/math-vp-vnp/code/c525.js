@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c525"] = {"file": "Nc/Acc/ApproxMain.lean", "line": 37, "text": "theorem polyOrdGE_C {r : ℤ} {a : E[T;T⁻¹]} (h : OrdGE r a) : PolyOrdGE r (Polynomial.C a) := by\r\n  intro i\r\n  rw [Polynomial.coeff_C]\r\n  split_ifs\r\n  · exact h\r\n  · exact OrdGE.zero r"};

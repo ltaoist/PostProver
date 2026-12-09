@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3626"] = {"file": "Nc/Uni/SpecU.lean", "line": 240, "text": "theorem emFi_lsT (l : List (Rk K)) : (emFi l lsT : List (Sy M K)) = encW (fIn l) ++ [Sy.bar] := by\r\n  simp [emFi, on, encW, fIn, List.flatMap_map]"};

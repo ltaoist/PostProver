@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7648"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 258, "text": "/-- For g in G and t in GL_p(𝔸), the adelic matrix g⁻¹(l t*⁻¹, kt, ι) with three column blocks. -/\ndef frameAt := g⁻¹.mat * ((D.lAdelic * t⁻¹.1ᴴ).fromCols (D.kAdelic * t.1)).fromCols D.iAdelic"};

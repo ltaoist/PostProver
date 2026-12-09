@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3896"] = {"file": "Lib/General/Combinatorics/Average.lean", "line": 76, "text": "/-- The inner product ⟨f, h⟩ of complex functions on a finite set: the average over g of conj\nf(g) · h(g). -/\nnoncomputable def classInner := finMean fun g ↦ starRingEnd ℂ (f g) * h g"};

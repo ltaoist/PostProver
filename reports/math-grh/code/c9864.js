@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9864"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 57, "text": "lemma isChosen_iff : D.IsChosen w ↔ ∃ i, D.IsChosen w ∧ ↑(D.g i) ∈ w.1 := by\n  simpa using (w.2.2 <| mod_cast D.piGBar_mul_star ▸ mul_mem_right _ _ ·)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7049"] = {"file": "Lib/Weil/Construction/ThetaFunctional.lean", "line": 127, "text": "/-- The multiplier Δ(g) = Δ_f(g_f) ∏_τ conj(det d_τ) for g in G, d_τ the block of g_τ on the\nnegative coordinates. -/\ndef weilMultiplier := (∏ w, realMultiplier (g.1 w)) * finMultiplier g.2"};

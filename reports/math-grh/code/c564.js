@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c564"] = {"file": "Lib/Adelic/Poincare/BesselSubgroup.lean", "line": 62, "text": "lemma simpleRootSum_eq_zero_of_mem_besselH (hh : h ∈ besselH) : simpleRootSum h = 0 :=\n  Finset.sum_eq_zero (by grind [Matrix.one_apply_ne])"};

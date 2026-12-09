@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3037"] = {"file": "Nc/Tow/Slp1.lean", "line": 118, "text": "theorem fits_mono {L : Tg T m AA → ℕ} {l : LMv T FL} {s t : ℕ} (hst : s ≤ t) (hs : Fits FL L l s) :\r\n    Fits FL L l t := fun q hq => (hs q hq).trans (Nat.mul_le_mul_left _ hst)"};

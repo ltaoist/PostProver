@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5662"] = {"file": "Lib/PadicHodge/TateSen/DeRhamFiltration.lean", "line": 44, "text": "lemma algebraMap_mem_hodgeFil_iff_xi_pow_dvd {M : ℕ} : ↑y ∈ hodgeFil M ↔\n  (xi : BdRPlus) ^ M ∣ y := by\n  simp [associated_xi_tPeriod.pow_pow.dvd_iff_dvd_left, dvd_def, eq_comm, mul_comm]; norm_cast"};

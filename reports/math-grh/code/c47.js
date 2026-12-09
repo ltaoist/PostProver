@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c47"] = {"file": "Lib/Adelic/Adeles/AdeleIdempotent.lean", "line": 71, "text": "@[simp] lemma q_star : (star w).q = w.q :=\n  Nat.card_congr (quotientEquiv _ _ _ (comap_symm starRingAut)).1.symm"};

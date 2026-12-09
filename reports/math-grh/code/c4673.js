@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4673"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 22, "text": "lemma chiK_eq_legendreSym (n : ℕ) : chiK d n = legendreSym d n := by simp [chiK, legendreSym]"};

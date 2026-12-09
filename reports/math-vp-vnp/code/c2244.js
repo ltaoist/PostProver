@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2244"] = {"file": "Nc/Price/Hyper.lean", "line": 97, "text": "/-- The exponents of unit tensors for a pull-back of a spectral point. -/\r\ntheorem hexp_pull (F : Spec K I) (f : J → I) (π : A → J) : hexp (F.pull f) π = hexp F (f ∘ π) := by\r\n  rw [hexp, hexp, Spec.pull_F, F.congr (Ten.Equi.push_push f π _)]"};

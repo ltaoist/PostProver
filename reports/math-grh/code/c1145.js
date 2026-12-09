@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1145"] = {"file": "Lib/CM/Sigma/SigmaFunction.lean", "line": 67, "text": "lemma exists_riemannForm_periods_eq_sign : ∃ k ∈ [1, -1], L.hermitianForm.riemannForm L.ω₁ L.ω₂ =\n  (k : ℤ) := by simp; grind [riemannForm_hermitianForm, area, area_pos]"};

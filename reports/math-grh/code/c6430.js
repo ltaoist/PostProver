@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6430"] = {"file": "Lib/Shimura/Uniformisation/Frames.lean", "line": 37, "text": "/-- The rational number c is positive and x is a frame for the scalar matrix c·1: c·xᴴx = ε·1\nfor some unit ε of Ẑ. -/\n@[simp] abbrev IsScalarFrame (c : ℚ) := 0 < c ∧ IsFrameFor ((c : E) • 1) x"};

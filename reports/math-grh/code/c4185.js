@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4185"] = {"file": "Lib/General/Groups/RatModInt.lean", "line": 26, "text": "lemma QZ.expUnit_eq_one_iff {a} : expUnit a = 1 ↔ a = 1 := a.ind' fun _ ↦ by\n  erw [Units.ext_iff, Complex.exp_eq_one_iff, coe_eq_zero_iff]; simp [field, @eq_comm ℂ]; norm_cast"};

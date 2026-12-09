@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2344"] = {"file": "Nc/RunSum.lean", "line": 62, "text": "/-- The rules that carry weights. -/\r\nabbrev RS (Γ S Q : Type) (n t : ℕ) : Type := Fin t × Letter S (Fin n) Γ × Q × Q"};

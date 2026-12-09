@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4036"] = {"file": "Paper/CircuitPhi.lean", "line": 118, "text": "/-- One more clause for every variable of the code: if its bit is 1 its weight is the variable. -/\r\ndef withInputs (lits : κ → List ((ι ⊕ α) × Bool)) : κ ⊕ ι → List ((ι ⊕ α) × Bool) :=\r\n  Sum.elim lits fun b => [(Sum.inl b, true)]"};

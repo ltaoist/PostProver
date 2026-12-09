@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3022"] = {"file": "Nc/Tow/Slp0.lean", "line": 195, "text": "theorem forall_univ {κ : Type*} [Fintype κ] {a : ℕ} {P : κ → Inp → Prop} (hs : Fintype.card κ ≤ Y)\r\n    (hP : ∀ i, PY D H Y a (P i)) : PY D H Y (a + 2) fun x => ∀ i, P i x :=\r\n  (forall_mem hA univ hs fun i _ => hP i).congr fun x => by simp"};

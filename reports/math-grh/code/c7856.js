@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7856"] = {"file": "Lib/Weil/Unramified/SphericalHecke.lean", "line": 220, "text": "lemma isSphericalWith_of_heckeSplit (hy : y ∈ sphericalAt π w) {t} (h : ∀ i, heckeSplit π hw i y =\n  t i • y) : IsSphericalWith π hw (heckePolyEval n w t) y := by simp_all [sum_smul]"};

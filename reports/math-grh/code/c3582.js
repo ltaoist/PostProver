@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3582"] = {"file": "Lib/GaloisRep/Pseudocharacter/SemisimpleReps.lean", "line": 18, "text": "/-- The product ∏_i M_{d_i}(k) of the matrix rings of sizes d_i over k, for a finite family of\nnatural numbers d_i. -/\nabbrev PiMat k (d : Fin m → ℕ) := ∀ i, Matrix (Fin (d i)) (Fin (d i)) k"};

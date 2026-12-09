@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c185"] = {"file": "NS1/DSteps.lean", "line": 28, "text": "theorem gets_assign (W o : Tree) : gets (assignT W o) = assignS (gets W) o :=\r\n  funext ((show RepW W (gets W) from fun _ => rfl).assign o)"};

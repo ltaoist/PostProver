@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4128"] = {"file": "Paper/Fan.lean", "line": 523, "text": "/-- W on each sheet. -/\r\ndef fanWs (d : ℕ → FanPts Y → FanPts Y → ℝ) (T n : ℕ) (b : Bool) (P P' : ℤ × ℤ) : ℝ := fanW d T n (b, P) (b, P')"};

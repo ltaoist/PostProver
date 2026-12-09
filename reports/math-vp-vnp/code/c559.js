@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c559"] = {"file": "Nc/Acc/Loop.lean", "line": 101, "text": "/-- The gate on top of the stack; the argument is (argument of the loop, anything). -/\r\ndef topF : Fm := .hd (.hd (.tl (.tl (.hd .id))))"};

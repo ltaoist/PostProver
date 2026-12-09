@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9750"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 325, "text": "/-- The product over τ and k of the determinants of M_{τk} stacked over the variable matrix x_τ\n(`stackedDet`), columns ordered by e. -/\ndef stackedDetProd := ∏ τ, ∏ k, stackedDet τ (M τ k) e"};

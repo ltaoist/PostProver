@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c143"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 177, "text": "lemma v_locMap_eq_of_isUnit_log (s : ∃ z, IsUnit (v (locMap f h z)).log) x : v (locMap f h x) =\n  v x := by cases exists_v_locMap_eq_pow f h; simp_all [Int.isUnit_iff]"};

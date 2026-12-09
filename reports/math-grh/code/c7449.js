@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7449"] = {"file": "Lib/Weil/Lift/Edge.lean", "line": 42, "text": "/-- The element −l if the Boolean d is true, and l otherwise. -/\nabbrev negIf {α} [Neg α] d (l : α) := cond d (-l) l"};

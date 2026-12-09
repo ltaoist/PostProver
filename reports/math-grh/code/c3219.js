@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3219"] = {"file": "Lib/GLn/Branching/BranchingVector.lean", "line": 54, "text": "lemma coe_weylNormSq : weylNormSq ξ = star ξ ⬝ᵥ weylGramOver *ᵥ ξ :=\n  Complex.ext rfl (weylGram_posDef.posSemidef.dotProduct_mulVec_nonneg ξ).2"};

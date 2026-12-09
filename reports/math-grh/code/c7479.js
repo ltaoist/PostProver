@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7479"] = {"file": "Lib/Weil/MixedModel/AdaptedSplitting.lean", "line": 30, "text": "lemma Space.map_mulVec_mem_ratVectors [Fintype p] [WeilData E] c : ∀ b ∈ _root_.ratVectors E p,\n  .map c toAdele *ᵥ b ∈ _root_.ratVectors E q | _, ⟨a, rfl⟩ => ⟨_, funext (toAdele.map_mulVec c a)⟩"};

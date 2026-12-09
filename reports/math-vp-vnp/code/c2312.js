@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2312"] = {"file": "Nc/RunMn.lean", "line": 48, "text": "theorem code1_exists (u : List Γ) {p : Fin N} (h : p.1 ≤ u.length) : ∃ y, code1 N u (p, y) = true := by\r\n  have hlt : p.1 < (u.map some ++ [none]).length := by simp; omega\r\n  refine ⟨(u.map some ++ [none])[p.1], ?_⟩\r\n  simp [code1, List.getElem?_eq_getElem hlt]"};

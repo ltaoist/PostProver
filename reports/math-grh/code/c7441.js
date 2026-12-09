@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7441"] = {"file": "Lib/Weil/Lift/Arrow.lean", "line": 55, "text": "lemma eq_formLift_of_coe_eq {y} z (a : z.1 = lift K φ' y.1) : z = formLift K e e' φ' y :=\n  have l := @leftInverse_apply_of_inj; l (ker_subtype _) z ▸\n  congrArg _ (a.trans congr(K.liftBilin φ' $(l (by simp) ⟨_, (h y).1⟩)).symm)"};

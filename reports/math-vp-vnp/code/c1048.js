@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1048"] = {"file": "Nc/Dl/Names.lean", "line": 23, "text": "/-- Values by path from values by name. -/\r\nnoncomputable def byPath (st : ν → Tree) : List Bool → Tree := fun p =>\r\n  if h : ∃ x, nm x = p then st h.choose else .nil"};

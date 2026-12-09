@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4692"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 116, "text": "/-- For d ≡ 3 mod 4, the algebraic integer (1 + √−d)/2 of K = ℚ(√−d). -/\ndef c₀ : 𝓞 (QuadField d) := ⟨(1 + sqrtNegD d) / 2, X ^ 2 - X + (d.succ / 4).cast, by monicity!,\n  by simp; grind [sqrtNegD_sq]⟩"};

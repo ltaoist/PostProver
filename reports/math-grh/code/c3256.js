@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3256"] = {"file": "Lib/GLn/SchurModule/Bordering.lean", "line": 26, "text": "/-- No monomial of F exceeds x^γ in the order `PolyRep.columnOrder`, and the coefficient of x^γ in F\nis G (G = 0 is allowed). -/\nabbrev HasLeadingTerm F γ (G : R) := columnOrder.degree F ≼[columnOrder] γ ∧ F.coeff γ = G"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4758"] = {"file": "Lib/General/Topology/LocalDefs.lean", "line": 60, "text": "/-- x is a unit of the subring O. -/\n@[simp] abbrev IsIntegralUnit (x : F) := x ∈ SemilocalField.O ∧ ∃ s ∈ SemilocalField.O, s * x = 1"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5554"] = {"file": "Lib/PadicHodge/PeriodRings/BdR.lean", "line": 184, "text": "/-- In B_dR^+ the period t equals ξ times a unit. -/\nlemma BdRPlus.associated_xi_tPeriod : Associated ↑xi tPeriod :=\n  .trans (by simp [associated_mul_isUnit_right_iff, ne]) (.map _ exists_tPeriod.choose_spec.1)"};

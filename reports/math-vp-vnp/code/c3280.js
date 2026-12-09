@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3280"] = {"file": "Nc/Tower/Ring.lean", "line": 51, "text": "/-- The constants. -/\r\nnoncomputable def cst (m : ℕ) : ZMod 2 →+* R m := (mkR m).comp C"};

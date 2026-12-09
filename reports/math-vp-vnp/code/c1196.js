@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1196"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 135, "text": "theorem size_op (p q d : List Bool) (φ : Tree) : (DStep.op p q d φ).tree.size =\r\n    (ofBits p).size + (ofBits q).size + (ofBits d).size + φ.size + 7 := by\r\n  simp only [DStep.tree, Tree.size, size_num]; ring"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2949"] = {"file": "Nc/Tow/Path.lean", "line": 103, "text": "/-- The path from `c` to `c'` by way of `γ`. -/\r\ndef path (c c' γ : T.X 0) : List (T.Ed 0) := R.rt c γ ++ (R.rt c' γ).reverse"};

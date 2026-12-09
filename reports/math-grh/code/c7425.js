@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7425"] = {"file": "Lib/Weil/GaussSum/ShearInvariance.lean", "line": 72, "text": "lemma isIntMatrix_of_stdColDatum_ne_zero (hs : IsIntMatrix O s) {y} : stdColDatum χ s y ≠ 0 →\n  IsIntMatrix O y ∧ IsPrimitiveMatrix O (s * y) := by\n  grind [stdColDatum, invOnUnits, isPrimitiveMatrix_iff_isIntegralUnit_det, hs.mul]"};

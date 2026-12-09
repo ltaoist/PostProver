@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c429"] = {"file": "NS1/Main.lean", "line": 150, "text": "theorem two_pow_lg_le {n : ℕ} (hn : n ≠ 0) : 2 ^ (lg n - 1) ≤ n := by\r\n  unfold lg\r\n  rw [Nat.add_sub_cancel]\r\n  exact Nat.pow_log_le_self 2 hn"};

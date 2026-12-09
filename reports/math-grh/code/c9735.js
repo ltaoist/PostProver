@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9735"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 224, "text": "lemma atPlace_twistPlace_eq_one {k} (h : k ∈ supportedOn n (Set.range S.chosenPlace)) i :\n  k.atPlace (S.twistPlace i) = 1 := S.7.rec (by simp_all [eq_comm])"};

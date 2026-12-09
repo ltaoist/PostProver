@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c940"] = {"file": "Nc/Cut/Rows.lean", "line": 261, "text": "theorem strOf_inj (hcb : Function.Injective cb) (hc : 0 < c) {X X' : Option S → List Γ}\r\n    (h : strOf cb X = strOf cb X') : X = X' :=\r\n  joinSeg_inj (bitsOf_inj hcb hc h)"};

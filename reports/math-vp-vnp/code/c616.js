@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c616"] = {"file": "Nc/Acc/Prog.lean", "line": 163, "text": "/-- The weight of a letter at a place. -/\r\ndef lamK {N : ℕ} (lam : Fin N × Option Bool → R) (i : ℕ) (o : Option (Option Bool)) : R :=\r\n  match o with\r\n  | none => 0\r\n  | some γ => if h : i < N then lam (⟨i, h⟩, γ) else 0"};

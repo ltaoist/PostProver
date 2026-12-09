@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1741"] = {"file": "Lib/ClassField/Places/PadicDecomposition.lean", "line": 98, "text": "/-- The homomorphism j : Γ → Gal(Q̄_p over ℚ_p) is an open embedding whose image consists of the\nelements fixing e(K) pointwise. -/\ndef IsCompletionGroup := IsOpenEmbedding j ∧ ∀ g, g ∈ j.range ↔ ∀ x, g (e x) = e x"};

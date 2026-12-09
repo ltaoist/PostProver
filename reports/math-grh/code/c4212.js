@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4212"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 135, "text": "/-- The transpose of g, as an element of GL_n(R). -/\n@[simps] def transposeGL (g : GL n R) : GL n R := by use gᵀ, g⁻¹.1ᵀ <;> simp [← transpose_mul]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7034"] = {"file": "Lib/Weil/Construction/SubmoduleNormedSpace.lean", "line": 24, "text": "@[simp] lemma β_mul_β : H.β x y * H.β y x = 1 := by simpa [↓H.2, H.3] using H.4 (x + y)"};

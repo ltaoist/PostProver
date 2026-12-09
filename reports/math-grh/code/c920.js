@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c920"] = {"file": "Lib/Adelic/Witt/SpaceOperations.lean", "line": 170, "text": "@[simp] lemma G.mat_neg : (neg g).mat = g.mat := by ext <;> rfl"};

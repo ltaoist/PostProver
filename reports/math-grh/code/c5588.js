@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5588"] = {"file": "Lib/PadicHodge/PeriodRings/CpIntegers.lean", "line": 43, "text": "lemma fontaineTheta_map_tiltMap x : WittVector.fontaineTheta _ p (.map (tiltMap f) x) =\n  f (WittVector.fontaineTheta\n  R p x) := by simp_rw [← RingHom.comp_apply]; congrm $(witt_hom_ext (by simp)) _"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2952"] = {"file": "Nc/Tow/Path.lean", "line": 115, "text": "theorem exists_end (c c' γ : T.X 0) : ∃ s, Tower.nodeAt c (R.path c c' γ) s = c' :=\r\n  ⟨_, Tower.walk_end (R.path_walk c c' γ)⟩"};

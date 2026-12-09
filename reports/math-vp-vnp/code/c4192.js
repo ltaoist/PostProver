@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4192"] = {"file": "Paper/Flat.lean", "line": 286, "text": "/-- The tensor of f_{k,ℓ} on the ends: the product of the wires of dimension 2^ℓ on the pairs. -/\r\nnoncomputable def fklTen (K : Type) [Field K] (k ℓ : ℕ) : Ten K (End k) :=\r\n  Ten.outer fun _ : Pr k => Ten.unit K (Fin 2) (2 ^ ℓ)"};

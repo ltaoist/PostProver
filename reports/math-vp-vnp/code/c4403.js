@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4403"] = {"file": "Paper/Pieces.lean", "line": 231, "text": "/-- The bound Ŷ for the total of Theorem thm:tree(b). -/\r\ndef yhat (N M C : ℕ) : ℕ := lg M ^ C * M * (N + M ^ 2)"};

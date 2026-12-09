@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2924"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 31, "text": "/-- The function m_l(g): the product over t ∈ ℤ of the principal minor of g on {i : l_i ≥ t},\neach factor with t ≤ 0 divided by det g. -/\ndef weightMinors g := ∏ᶠ t, principalMinor g (t ≤ l ·) / ite (t ≤ 0) g.det 1"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2953"] = {"file": "Nc/Tow/Path.lean", "line": 118, "text": "/-- The number of steps until the end is reached for the first time. -/\r\ndef pl (c c' γ : T.X 0) : ℕ := Nat.find (R.exists_end c c' γ)"};

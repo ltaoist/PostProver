@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8329"] = {"file": "New/Exchange/AlgebraicPartDefs.lean", "line": 46, "text": "lemma Data.varsigma_strictAnti τ :\n  StrictAnti (D.rowParameter τ) := by grind [strictAnti_nat_of_succ_lt, rowParameter]"};

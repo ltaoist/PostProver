@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6741"] = {"file": "Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean", "line": 31, "text": "lemma lValueProdInt_pos : 0 < lValueProdInt 𝔠\n  e := by apply_rules [div_pos, mul_pos] <;> simp +contextual [sq_pos_iff,\n  ↓finprod_mem_coe_finset, (𝔠.weight_pos _).ne', 𝔠.hasWeight.L_ne_zero, funext_iff, Finset.prod_pos]"};

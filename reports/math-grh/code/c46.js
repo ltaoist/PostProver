@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c46"] = {"file": "Lib/Adelic/Adeles/AdeleIdempotent.lean", "line": 69, "text": "@[simp] lemma v_star_apply : v (star x w) = v (x (star w)) := by simp"};

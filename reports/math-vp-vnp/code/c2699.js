@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2699"] = {"file": "Nc/Tow/Ever3.lean", "line": 328, "text": "theorem NL_none : NL R ch FL lhat n o none = 0 := by\r\n  unfold NL\r\n  exact Finset.sum_eq_zero fun l _ => Finset.sum_eq_zero fun f _ => if_neg nd_ne_none"};

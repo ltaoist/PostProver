@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6946"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 102, "text": "/-- The bounded sesquilinear form ⟨c, c′⟩ = ∫ c̄ c′ over 𝔸^n on 𝒮(V), conjugate-linear in the\nfirst variable. -/\ndef dataInner : 𝒮 V →L⋆[ℂ] 𝒮 V →L[ℂ] ℂ := modelInner"};

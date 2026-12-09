@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c817"] = {"file": "Nc/Cross/Count.lean", "line": 150, "text": "theorem lp_mono {E E' : ℕ} (h : E ≤ E') : lp E ≤ lp E' :=\r\n  Real.log_le_log (by exact_mod_cast pairs_pos E) (by exact_mod_cast card_le_card (pairs_mono h))"};

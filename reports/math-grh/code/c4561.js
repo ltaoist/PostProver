@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4561"] = {"file": "Lib/General/LinearAlgebra/PartialDerivComm.lean", "line": 167, "text": "@[to_additive measure_inter_eq_inv_relIndex_add] lemma measure_inter_eq_inv_relIndex (h : μ K = 1) :\n  μ (H ∩ K) = (↑(H.relIndex K))⁻¹ := by\n  simp [ENNReal.eq_inv_of_mul_eq_one_left (h ▸ relIndex_mul_measure_inf hK hH μ)]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2346"] = {"file": "Nc/RunSum.lean", "line": 70, "text": "/-- The literals of a rule with a weight. -/\r\ndef sLits : RS Γ S Q n t → List (RV Γ S Q n t M N × Bool)\r\n  | (τ, a, q, q') => [(vEm τ a, true), (vSt τ.castSucc q, true), (vSt τ.succ q', true)]"};

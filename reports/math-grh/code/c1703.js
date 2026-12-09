@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1703"] = {"file": "Lib/ClassField/Places/LocalDefs.lean", "line": 24, "text": "/-- The element π of K is a uniformiser for A: an x in K has A-valuation below 1 exactly when\nits valuation is at most that of π. -/\ndef IsUniformiser π := ∀ x, valuationVia K A x < 1 ↔ valuationVia K A x ≤ valuationVia K A π"};

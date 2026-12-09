@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1669"] = {"file": "Lib/ClassField/Places/FrobeniusOnRoots.lean", "line": 14, "text": "lemma valuation_natCast_eq_one : ¬ℓ ∣ M → intQpBar ℓ M = 1 := by\n  erw [eq_iff_le_not_lt, valuation_intQpBar_lt_one_iff, PadicAlgCl.norm_extends _ M]; simp"};

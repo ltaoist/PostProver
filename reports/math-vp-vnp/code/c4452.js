@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4452"] = {"file": "Paper/Rate.lean", "line": 105, "text": "/-- The place of an end: (a, b), a < b, at ½e_a and (b, a) at −½e_a. -/\r\nnoncomputable def ratePos {k : ℕ} (a : End k) : EuclideanSpace ℝ (Fin k) := endPos a.1 a.2"};

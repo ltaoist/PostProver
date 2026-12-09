@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8094"] = {"file": "New/Data/AdmissibleData.lean", "line": 111, "text": "/-- The infinite place of E named by the class of the integer ν modulo N₁ if ν is prime to N₁,\nand the identity place otherwise. -/\nabbrev placeOfInt : D.Φ := P.placeOfInt _ j"};

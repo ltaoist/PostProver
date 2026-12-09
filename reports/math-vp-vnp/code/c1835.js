@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1835"] = {"file": "Nc/Grp/Put.lean", "line": 31, "text": "/-- Take the bits of a unit: argument (rest, accumulator), yardstick `num ub`. -/\r\ndef unitStep : Fm := .cons (.tl (.hd (.tl .id))) (.cons (.hd (.hd (.tl .id))) (.tl (.tl .id)))"};

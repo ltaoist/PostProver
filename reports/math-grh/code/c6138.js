@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6138"] = {"file": "Lib/Shimura/HeckeTower/GroupRingOperators.lean", "line": 16, "text": "/-- The submodule of the group ring k[G] spanned by the elements of the subset D. -/\ndef spanOn D := span k (of k G '' D)"};

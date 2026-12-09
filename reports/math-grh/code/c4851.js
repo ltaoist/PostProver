@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4851"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 93, "text": "@[simp] lemma charpoly_simClassOf : (simClassOf g).charpoly = g.charpoly := charpoly_conj .."};

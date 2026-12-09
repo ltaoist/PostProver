@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7074"] = {"file": "Lib/Weil/Construction/WeilOperators.lean", "line": 45, "text": "lemma weilOp_one : weilOp B 1 = 1 := hom_ext (by simp [weilOp, he.2])"};

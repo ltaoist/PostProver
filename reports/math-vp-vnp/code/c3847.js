@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3847"] = {"file": "Ov/Core/Spec.lean", "line": 144, "text": "@[simp] theorem pull_F (π : J → I) (t : Ten K J) : (F.pull π).F t = F.F (Ten.push π t) := rfl"};

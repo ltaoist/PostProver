@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9863"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 54, "text": "lemma exists_cofactor {i} : ∃ c : ℕ, D.piGBar * star D.piGBar = D.g i * c ∧ (D.g i).Coprime c :=\n    ⟨D.g i.rev, by rw [piGBar_mul_star, gProd]; grind [coprime_primes, g_prime, g_injective]⟩"};

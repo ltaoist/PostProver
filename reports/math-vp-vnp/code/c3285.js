@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3285"] = {"file": "Nc/Tower/Ring.lean", "line": 63, "text": "theorem s_pow_ge {m n : ℕ} (h : m ≤ n) : s m ^ n = 0 := by\r\n  obtain ⟨k, rfl⟩ := Nat.exists_eq_add_of_le h\r\n  rw [pow_add, s_pow_self, zero_mul]"};

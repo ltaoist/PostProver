@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6"] = {"file": "NS1/Accel.lean", "line": 56, "text": "/-- The same, where runs have to stop only if the sum is plain. -/\r\nstructure IsPre (θ : List Bool → A) (H v t : ℕ) (K : KT R) (B : ℕ) (D : Tree)"};

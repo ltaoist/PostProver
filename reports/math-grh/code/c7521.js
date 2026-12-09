@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7521"] = {"file": "Lib/Weil/MixedModel/EquivariantCoefficients.lean", "line": 70, "text": "/-- The additive character y ↦ ψ_f(ȷαᾱσ(y)) of F, σ a chosen section of π onto the adeles\nsupported on S. -/\nnoncomputable def ReadsAt.ψ (h : ReadsAt S π) := (psi₀ E).compAddMonoidHom h.3.2.choose"};

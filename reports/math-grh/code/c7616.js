@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7616"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 91, "text": "/-- For a splitting of V over V₀, the adelic matrix ι = x⁻¹ i x₀, with x, x₀ the adelic frames:\nthe embedding i in standard coordinates. -/\ndef iAdelic := V.ratMap V₀ D.i"};

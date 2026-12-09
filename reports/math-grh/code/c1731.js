@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1731"] = {"file": "Lib/ClassField/Places/PadicDecomposition.lean", "line": 17, "text": "lemma norm_pow_sub_one_le_norm_sub_one (h : ‖ζ‖ ≤ 1) a : ‖ζ ^ a - 1‖ ≤ ‖ζ - 1‖ :=\n    (Valuation.integer.integers NormedField.valuation).le_of_dvd (sub_one_dvd_pow_sub_one ⟨ζ, h⟩ a)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9823"] = {"file": "New/Seesaw/GradingsOfY.lean", "line": 25, "text": "lemma Data.liftTamePart_eq_of_mem_Q (w : ϑ.Q) : D.liftTamePart ϑ j w =\n  ϑ.ψ w := by simp [liftTamePart, IsChosen, D.levelNorm_mem_and_notMem_of_mem_Q ϑ]"};

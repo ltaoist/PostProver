@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7073"] = {"file": "Lib/Weil/Construction/WeilOperators.lean", "line": 42, "text": "@[simp] lemma modelInner_vacElem : he.modelInner vacElem v =\n  v 0 := by simp [← modelInner_heisOp_vacElem]"};

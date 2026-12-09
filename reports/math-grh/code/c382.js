@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c382"] = {"file": "Lib/Adelic/CuspForms/ClassReps.lean", "line": 66, "text": "lemma Kf_le_localLevel {S} : Kf E n ≤ localLevel n S := fun _ h w _ ↦ mem_Kf_iff.1 h w"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c13"] = {"file": "Lib/Adelic/Adeles/AdditiveCharBasic.lean", "line": 79, "text": "lemma eq_zero_of_forall_stdAddChar_eq_one {x} (h : ∀ u, stdAddChar E (u * x) = 1) : x = 0 :=\n  (mem_ratAdeles_of_psi (h ∘' _)).rec\n  ((by aesop : x.2 = 0 → _) (eq_of_ψf (by simpa using h ⟨0, ·⟩)))"};

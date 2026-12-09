@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3622"] = {"file": "Lib/General/Algebra/AdicRingHomExt.lean", "line": 38, "text": "lemma exists_pow_eq n [q : NeZero n] a : ∃ x : A, x ^ n = a := by\n  nontriviality A; simpa [q.pos] using h.1 _ (monic_X_pow_sub_C a q.1)"};

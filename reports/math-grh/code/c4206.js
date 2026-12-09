@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4206"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 116, "text": "/-- The complex diagonal matrix whose diagonal entries are the signs s_i = ±1. -/\ndef signMatrix (s : n → ℤˣ) := diagonal (s · : n → ℂ)"};

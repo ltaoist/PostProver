@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3292"] = {"file": "Nc/Tower/Ring.lean", "line": 89, "text": "theorem red_surjective (m : ℕ) : Function.Surjective (red m) := by\r\n  intro x\r\n  obtain ⟨p, rfl⟩ := mkR_surjective m x\r\n  exact ⟨mkR (m + 1) p, red_mk m p⟩"};

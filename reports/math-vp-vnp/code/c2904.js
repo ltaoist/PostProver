@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2904"] = {"file": "Nc/Tow/Net.lean", "line": 296, "text": "theorem eE_lt {x y : Mv T R ch FL} (hxy : timeM R ch FL x < timeM R ch FL y) :\r\n    (eE R FL).symm x < (eE R FL).symm y := (exists_mono_equiv (timeM R ch FL)).choose_spec x y hxy"};

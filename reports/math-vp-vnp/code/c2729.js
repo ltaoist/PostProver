@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2729"] = {"file": "Nc/Tow/Flow.lean", "line": 53, "text": "/-- The squares of the loads of a type. -/\r\ndef sqs (L : Tg T m AA → ℕ) (j : Fin (J + 1)) (i : Fin h) : ℕ :=\r\n  ∑ e : T.Ed j, if T.ty e = i then L (.edge j e) ^ 2 else 0"};

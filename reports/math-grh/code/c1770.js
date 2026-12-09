@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1770"] = {"file": "Lib/ClassField/Places/ProfiniteGalois.lean", "line": 63, "text": "lemma toAlgAut_surjective : Surjective (toAlgAut Γ K Ω) := forall_imp (fixingSubgroup_fixedField\n  ⟨MonoidHom.range _, (isCompact_range (continuous_of_equivariant_emb 1)).isClosed⟩).le\n  (by aesop (add 1% forward (G.1.3.1)))"};

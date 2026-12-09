@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3417"] = {"file": "Nc/Uni/Det.lean", "line": 171, "text": "theorem heap_nx (σ : St supp) (r : Ru supp) (p q s : ℕ) : σ.heap ⊆ (nx θ σ r p q s).heap :=\r\n  fun _ hc => List.mem_append_left _ hc"};

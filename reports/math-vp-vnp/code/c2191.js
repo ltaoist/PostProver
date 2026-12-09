@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2191"] = {"file": "Nc/Price/Basic.lean", "line": 53, "text": "theorem prices_smul {d : V → V → ℝ} (h : d ∈ Prices K V) {c : ℝ} (hc : 0 ≤ c) :\r\n    (fun a b => c * d a b) ∈ Prices K V :=\r\n  map_mem_closure (f := fun (d : V → V → ℝ) a b => c * d a b) (by fun_prop) h\r\n    fun _ hd => specCone_smul hd hc"};

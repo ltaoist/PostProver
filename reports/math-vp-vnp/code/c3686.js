@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3686"] = {"file": "Nc/Uni/Trace.lean", "line": 34, "text": "theorem length_unb (L : ℕ) {q : ℕ} (a : Fin q → ℕ) : (unb L a).length = L := by simp [unb]"};

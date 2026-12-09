@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9721"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 149, "text": "/-- The datum v_{P_ξ} ⊗ Υ in 𝒮(Hom(W, V)): the Fock vector of the polynomial P_ξ =\n`AuxPair.harmonicPoly` ξ tensored with the finite datum `AuxPair.auxDatum`. -/\n@[simp] abbrev fockDatum ξ := integrated _ (O.harmonicPoly ξ) O.auxDatum.1"};

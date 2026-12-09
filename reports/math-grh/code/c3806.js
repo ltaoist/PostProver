@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3806"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 121, "text": "/-- The hook number: the integer ⟨f,f⟩ = f(∂)f(0), where f is the product of the leading\nprincipal h×h minors raised to κ_τ(h), h<N_τ. -/\ndef hookNumber N := fockPairing ℤ (highestPoly ℤ κ N) (highestPoly ℤ κ N)"};

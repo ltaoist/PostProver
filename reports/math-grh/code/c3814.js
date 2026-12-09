@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3814"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 159, "text": "@[local simp↓ low] lemma jet_eq_sum : jet R f F = ∑ m ∈ f.support, f.coeff m * (m.prod\n    fun _ ↦ (↑·!)) * F.coeff m := by simp [jet, Basis.constr_apply]; ac_rfl"};

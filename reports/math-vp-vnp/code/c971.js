@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c971"] = {"file": "Nc/Dl/Bd1.lean", "line": 64, "text": "/-- The names that are read by steps. -/\r\ndef Rdb : NmT S M U0 U1 pS → Prop\r\n  | .zero => True\r\n  | .rd _ _ => True\r\n  | .dn _ _ => True\r\n  | .dO _ => True\r\n  | .slp _ => True\r\n  | _ => False"};

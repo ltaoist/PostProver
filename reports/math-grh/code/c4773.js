@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4773"] = {"file": "Lib/LocalGL/Green/CuspidalFunction.lean", "line": 63, "text": "lemma mu_mul_constOne : moebius * constOne = (1 : Hall k) := by grind [isUnit_constOne]"};

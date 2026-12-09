@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3571"] = {"file": "Lib/GaloisRep/Pseudocharacter/FibreSum.lean", "line": 84, "text": "/-- For a set S of functions ι → K, K a normed field, the closure of the K-span of S in the topology\nof uniform convergence. -/\ndef uniformClosure : Submodule K (ι → K) := (topologicalClosure (M := UniformFun ..) (span K S) :)"};

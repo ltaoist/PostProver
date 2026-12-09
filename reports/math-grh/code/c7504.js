@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7504"] = {"file": "Lib/Weil/MixedModel/AdelicSum.lean", "line": 124, "text": "instance comp_mulVec (g : GL n _) :\n  IsSchwartzBruhat S (Ψ <| g.1 *ᵥ ·) := by simpa using comp g.2 (by simp) 0"};

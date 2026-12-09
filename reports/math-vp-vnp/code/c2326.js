@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2326"] = {"file": "Nc/RunOne.lean", "line": 34, "text": "/-- Renaming the inputs in letters. -/\r\ndef letterEquiv (S Γ : Type) (φ : J ≃ J') : Letter S J Γ ≃ Letter S J' Γ :=\r\n  Equiv.optionCongr (Equiv.prodCongr (chEquiv S φ) (Equiv.refl Γ))"};

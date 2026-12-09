@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1082"] = {"file": "Nc/Dl/Run.lean", "line": 27, "text": "/-- A number of units as a digit. -/\r\ndef digN (n : Fin (U0 + 1)) : Fin D := ⟨n, lt_of_le_of_lt (Nat.le_of_lt_succ n.2) hU0⟩"};

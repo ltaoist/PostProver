@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2010"] = {"file": "Nc/Grp/SumRole.lean", "line": 27, "text": "theorem headD_getD (w : List Bool) : w.headD false = w.getD 0 false := by cases w <;> rfl"};

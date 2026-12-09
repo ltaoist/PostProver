@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c502"] = {"file": "NS1/Step.lean", "line": 57, "text": "/-- Apply a fixed program. -/\r\ndef app (p : Tree) (e : Fm) : Fm := .run (.quote p) e"};

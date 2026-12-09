@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c903"] = {"file": "Nc/Cut/Defs.lean", "line": 75, "text": "/-- The parts of a word: `ℓ` letters each. -/\r\ndef parts (ℓ : ℕ) (u : List Γ) (κ : Fin K) : List Γ := (u.drop (κ.1 * ℓ)).take ℓ"};

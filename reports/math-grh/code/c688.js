@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c688"] = {"file": "Lib/Adelic/Reduction/MinkowskiSecond.lean", "line": 148, "text": "lemma ideleAbs_det_dyadicDiag_natCast (x : n → ℕ) : @ideleAbs E _ _ (dyadicDiag (x ·)).det =\n  ((2 ^ numInfPlaces E) ^ ∑ i, x i) ^ 2 := (ideleAbs_det_dyadicDiag _).trans (mod_cast by ring)"};

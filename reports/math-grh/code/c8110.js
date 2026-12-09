@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8110"] = {"file": "New/Data/ChosenPlaceLevels.lean", "line": 38, "text": "lemma prod_q_chosenPlace : ∏ x, (D.chosen x).q = D.gProd ^ D.f := by simp [chosen,\n  Fintype.prod_sigma, D.q_eq_g (_ : D.ChosenPlace _).2.2, card_chosenPlace, gProd, mul_pow]"};

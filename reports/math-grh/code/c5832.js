@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5832"] = {"file": "Lib/PadicHodge/WachKisin/HodgeFrame.lean", "line": 101, "text": "/-- The ring Λ = W(k) of p-typical Witt vectors over the field k of elements x of O^♭ with\nx^{p^f} = x. -/\n@[reducible] def WittFq := WittVector p (flatFq f) deriving CommRing"};

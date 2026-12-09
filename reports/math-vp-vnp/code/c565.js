@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c565"] = {"file": "Nc/Acc/Loop.lean", "line": 124, "text": "/-- Guess a product gate. -/\r\ndef intF (M : ℕ) : Fm := .ite (.hd (.tl .id)) (lett (.cons .id (.cons (gwd M) (gwd M))) intB) .fail"};

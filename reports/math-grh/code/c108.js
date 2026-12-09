@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c108"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 34, "text": "/-- The ring of finite adeles of the number field E. -/\nabbrev 𝔸f (E : Type*) [Field E] [NumberField E] := FiniteAdeleRing (𝓞 E) E"};

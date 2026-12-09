@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1141"] = {"file": "Nc/Dl/Run2.lean", "line": 190, "text": "theorem ov9_some (id : G.Uid (K + K) U0 M.N U1) (v : Fin ub → Bool) (st : NmT S M U0 U1 pS → Tree) :\r\n    ov9 id (some v : UW ub) st = Function.update st (.cont id) (ofBits (List.ofFn v)) := rfl"};

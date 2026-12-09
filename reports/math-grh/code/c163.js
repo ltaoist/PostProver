@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c163"] = {"file": "Lib/Adelic/Adeles/ExtensionByZero.lean", "line": 15, "text": "/-- The ring homomorphism sending a finite adele to its components at the places of the finite\nset P. -/\n@[simps!] noncomputable def evalPlaces : 𝔸f E →+* LocProd P := .pi (evalAt ·.1)"};

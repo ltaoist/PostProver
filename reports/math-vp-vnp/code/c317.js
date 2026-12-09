@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c317"] = {"file": "NS1/Lists.lean", "line": 25, "text": "@[simp] theorem toList_listT (xs : List Tree) : (listT xs).toList = xs := by\r\n  induction xs with\r\n  | nil => rfl\r\n  | cons x xs ih => simp [listT, toList, ih]"};

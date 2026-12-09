@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4026"] = {"file": "Paper/Circuit.lean", "line": 31, "text": "theorem wordG_bits {Γ : Type} (f : Bool → Γ) (z : Tree) :\r\n    Nc.Dl.wordG (f false) (f true) z = (tbits z).map f := by\r\n  induction z with\r\n  | nil => rfl\r\n  | cons x y ihx ihy => simp only [tbits, Nc.Dl.wordG, List.map_cons, List.map_append, ihx, ihy]"};

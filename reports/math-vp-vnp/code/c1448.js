@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1448"] = {"file": "Nc/Flag/Uni.lean", "line": 19, "text": "/-- The matrix of an element. -/\r\nabbrev mat {h : ℕ} (A : U h) : Matrix (Fin h) (Fin h) F2 := A.1.1"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1964"] = {"file": "Lib/Cohomology/Etale/ConnectedComponents.lean", "line": 133, "text": "lemma IsRelAffine.preimage (h : IsRelAffine U.ι) (f : X ⟶ Y) : IsRelAffine (U.preimage f).ι :=\n  h.baseChange (v :=\n  fromPreimage ..) (isPullback_iff.2 (by aesop (add simp [ExistsUnique, toFunctor])))"};

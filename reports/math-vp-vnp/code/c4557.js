@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4557"] = {"file": "Paper/Tree.lean", "line": 397, "text": "/-- The parent of a node of the tree. -/\r\nnoncomputable def ndPar (hh : 0 < h) (Lf : ∀ j, T.Ed j → ℕ) : Nd T → Nd T\r\n  | none => none\r\n  | some s => parN hh Lf s.1.1 s.2"};

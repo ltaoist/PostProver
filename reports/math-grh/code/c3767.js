@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3767"] = {"file": "Lib/General/Algebra/RingActions.lean", "line": 69, "text": "lemma pow_dvd_iff {n} {y : R} : (π : type_of% x) ^ n ∣ y ↔ π ^ n ∣ y := by\n  simp [Quotient.eq_zero_iff_mem]"};

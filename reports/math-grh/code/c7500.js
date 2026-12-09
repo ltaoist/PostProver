@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7500"] = {"file": "Lib/Weil/MixedModel/AdelicSum.lean", "line": 107, "text": "lemma isLocallyConstant_psi₀ [WeilData E] :\n    IsLocallyConstant (psi₀ E) := isLocallyConstant_of_eventually_add\n  ((isOpen_Ô.eventually_mem (by simp)).mono (by simp_all [map_add_eq_mul, psi₀_eq_one_of_mem]))"};

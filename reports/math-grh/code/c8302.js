@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8302"] = {"file": "New/Endgame/PrimeError.lean", "line": 27, "text": "/-- The sum y^{−r} ∑_{1≤ν≤y} λ(ν) ν^{r−1}, with λ = `lambdaClass`: for r = 0 it is ∑ λ(ν)/ν, for r\n= 1 it is y⁻¹ ∑ λ(ν). -/\ndef lambdaSum r y := (∑ k ∈ Icc 1 ⌊y⌋₊, lambdaClass d M k / k * k ^ r) / y ^ r"};

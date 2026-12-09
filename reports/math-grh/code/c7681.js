@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7681"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 573, "text": "lemma mixedTerm_zero : D.mixedTerm 0 = D.zeroTerm := by ext; simp [mixedTerm]"};

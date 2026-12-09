@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8228"] = {"file": "New/Data/WeilDataOfE.lean", "line": 22, "text": "/-- The ring endomorphism of 𝓞_E given by the element σ_v of Gal(E/K) attached to the infinite\nplace v. -/\nnoncomputable def galOfPlaceInt v := MulSemiringAction.toRingHom _ (𝓞 (P.E s)) (P.galOfPlace s v)"};

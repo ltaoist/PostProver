@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2342"] = {"file": "Nc/RunSum.lean", "line": 57, "text": "/-- The bit \"the place of `z` before step `τ` is `m`\". -/\r\ndef vPl (z : Ch S (Fin n)) (τ : Fin (t + 1)) (m : Fin M) : RV Γ S Q n t M N := .inr ⟨.inr (.inr (.inl (z, τ))), m⟩"};

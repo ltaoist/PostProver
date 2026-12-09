@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2620"] = {"file": "Nc/Tow/Cst.lean", "line": 216, "text": "theorem m_le {c m J K : ℕ} (hm : m ≤ c * (J + 1) ^ 7) (hJ : J + 1 ≤ (2 * c + 1) * lg K) : m ≤ c * ((2 * c + 1) ^ 7 * lg K ^ 7) := by\r\n  refine hm.trans (Nat.mul_le_mul_left _ ?_)\r\n  rw [← mul_pow]\r\n  exact Nat.pow_le_pow_left hJ 7"};

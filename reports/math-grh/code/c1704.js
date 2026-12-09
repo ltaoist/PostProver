@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1704"] = {"file": "Lib/ClassField/Places/LocalDefs.lean", "line": 28, "text": "/-- For a subgroup H of Γ, the intermediate field of Ω/K consisting of the elements fixed by H. -/\nabbrev fixedFieldOf [IsProGalois Γ K Ω] (H : Subgroup Γ) : IntermediateField K Ω :=\n  FixedPoints.intermediateField H"};

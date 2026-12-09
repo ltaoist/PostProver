@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1168"] = {"file": "Lib/ClassField/Chebotarev/FrobeniusFilter.lean", "line": 78, "text": "lemma dense_of_mostFrobenii {p} (h : ∀ᶠ x in mostFrobenii E, p x.frob) : Dense (Set.ofPred p) :=\n  dense_iff_inter_open.2\n  (let ⟨_, _, o, n, d⟩ := h · · ·; (chebotarev o.inv n.inv d).elim (by simp; tauto))"};

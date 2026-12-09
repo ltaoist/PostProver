@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3712"] = {"file": "Nc/Uni/Trace.lean", "line": 218, "text": "/-- The records of numbers that are defined. -/\r\ndef dfN (tr : List P.Step) : List (Rec K) := (P.kN, ![0, 0, 0, 0]) :: tr.map Mach.al"};

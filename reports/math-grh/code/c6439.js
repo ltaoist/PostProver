@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6439"] = {"file": "Lib/Shimura/Uniformisation/Frames.lean", "line": 88, "text": "/-- Some matrix β over E has x as a frame, Φ_w(β) positive definite for w ≠ v₀ and Φ_{v₀}(β)·J\npositive definite (`IsSignedFrameFor`). -/\ndef IsSignedFrame := ∃ β, IsSignedFrameFor x J β"};

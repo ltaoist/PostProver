@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6192"] = {"file": "Lib/Shimura/IntegralModel/NeatLevel.lean", "line": 41, "text": "/-- The finite places w of the CM field E that are split over the maximal real subfield, that\nis, differ from their complex conjugate. -/\nabbrev SplitFinPlace := {w : FinPlace E // w.IsSplit}"};

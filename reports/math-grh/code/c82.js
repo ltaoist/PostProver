@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c82"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 159, "text": "@[simp] lemma star_toAdele [PlaceEmbedding E] : star (toAdele x) = star x := by aesop"};

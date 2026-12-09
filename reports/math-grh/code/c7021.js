@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7021"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 142, "text": "lemma dataInner_omega_left : V.dataInner (V.ω g f) f' =\n  V.dataInner f (V.ω g⁻¹ f') := by simp [← V.dataInner_omega g f]"};

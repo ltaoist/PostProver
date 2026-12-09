@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7679"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 567, "text": "lemma zeroTerm_rho_iAdelic : D.zeroTerm (V.ϱ (D.iAdelic *ᵥ x) f) = V₀.ϱ x (D.zeroTerm f) := by\n  ext; simp [zeroTerm_apply, D.beta_eq_coords, add_right_comm]"};

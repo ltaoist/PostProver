@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1426"] = {"file": "Lib/ClassField/HeckeCharacter/LineParabolic.lean", "line": 92, "text": "lemma evalPlaces_mem_O : ∀ x ∈ Ô E, evalPlaces P x ∈ O := by aesop"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c804"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 82, "text": "/-- The finite adelic unitary group G_f: matrices g in GL_n(𝔸_f) with gᴴg = 1. -/\n@[instance_reducible] def Gf := ↥(U (1 : Matrix n n (𝔸f E)))\n  deriving Group, TopologicalSpace, MeasurableSpace, DistribMulAction _"};

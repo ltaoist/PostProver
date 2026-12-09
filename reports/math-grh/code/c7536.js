@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7536"] = {"file": "Lib/Weil/MixedModel/HyperbolicSpace.lean", "line": 38, "text": "lemma isOrthoIntegral_hypSpace : IsOrthoIntegral (hypSpace E p).x.1 ∧ IsOrthoIntegral (hypSpace E\n  p).x⁻¹.1 := by simp [hypSpace, ← map_inv, ite_mem, star_mem_Ô, traceOneAdele_mem]; grind"};

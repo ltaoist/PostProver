@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1861"] = {"file": "Lib/Cohomology/Duality/Contraction.lean", "line": 301, "text": "/-- For a functor g from C to tests over A, the functor sending c to the commutative ring\nunderlying g(c). -/\nabbrev ringOf := g ⋙ TestOver.toTest A ⋙ testIncl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4465"] = {"file": "Lib/General/LinearAlgebra/FramedCoefficient.lean", "line": 14, "text": "/-- The complex diagonal matrix diag(w) of an integer vector w. -/\n@[simp] abbrev intDiagonal (w : n → ℤ) := diagonal (w · : n → ℂ)"};

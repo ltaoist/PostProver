@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3957"] = {"file": "Lib/General/Geometry/LocalTerms.lean", "line": 25, "text": "/-- For k-algebras A and T, a ring homomorphism f: A → T compatible with the structure maps from\nk, viewed as a morphism of k-algebras. -/\nabbrev CommAlg.homOfRingHom {A T : CommAlg k} f e := (ConcreteCategory.ofHom ⟨f, e⟩ : A ⟶ T)"};

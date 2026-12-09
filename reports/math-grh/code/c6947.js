@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6947"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 106, "text": "/-- The vacuum: the function e (Gaussian times twisted lattice indicator) as an element of 𝒮(V). -/\ndef vacElem : 𝒮 V := IsVacuum.vacElem"};

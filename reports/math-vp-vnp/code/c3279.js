@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3279"] = {"file": "Nc/Tower/Ring.lean", "line": 48, "text": "theorem liftR_mk {m : ℕ} {S : Type*} [CommRing S] (f : (ZMod 2)[X] →+* S) (hf : f (X ^ m) = 0) (p : (ZMod 2)[X]) :\r\n    liftR f hf (mkR m p) = f p := Ideal.Quotient.lift_mk _ _ _"};

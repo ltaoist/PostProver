@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2885"] = {"file": "Nc/Tow/Net.lean", "line": 176, "text": "/-- An edge of stage 0, if there is one. -/\r\ndef edgeO : Option (T.Ed 0) → Tg T m AA\r\n  | some e => .edge 0 e\r\n  | none => .done"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5493"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 157, "text": "lemma wittVector_map_algebraMap [CharP S p] (f : R →+* S) (a : ℤ_[p]) : map (p := p) f a =\n  algebraMap _ _ a := congr(map $((f.comp _).ext_zmod _) _)"};

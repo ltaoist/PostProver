@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1476"] = {"file": "Nc/Flag/Uni.lean", "line": 197, "text": "theorem wi_rl : (wi (hr (a := a) (b := b)))ᵀ * wi (hl (a := a) (b := b)) = 0 := by\r\n  rw [← Matrix.transpose_transpose (wi (hl (a := a) (b := b))), ← Matrix.transpose_mul, wi_lr,\r\n    Matrix.transpose_zero]"};

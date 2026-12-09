@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3006"] = {"file": "Lib/DiscreteSeries/Haar/CompactDualMeasure.lean", "line": 86, "text": "lemma cayleyChart_injOn : {y | (cayleyDenom J y).det ≠ 0}.InjOn (cayleyChart J) :=\n  .of_comp (g := cayleyChartInv) (by simp_all [cayleyChartInv, val_cayleyChart_coe])"};

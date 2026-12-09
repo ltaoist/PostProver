@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c881"] = {"file": "Lib/Adelic/Witt/FrameAction.lean", "line": 110, "text": "lemma HasLeftInv.of_isUnit_gram : IsUnit (Xᴴ * J * X) → HasLeftInv X :=\n  (⟨_, (Matrix.mul_assoc ..).trans ·.unit.4⟩)"};

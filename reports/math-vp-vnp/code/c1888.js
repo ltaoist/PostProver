@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1888"] = {"file": "Nc/Grp/Script.lean", "line": 72, "text": "/-- The argument of GROUP: `T` and `ub` in binary (most significant bit first), and the instructions. -/\r\ndef scriptT (bT bub : List Bool) (l : List Ins) : Tree :=\r\n  .cons (.cons (ofBits bT) (ofBits bub)) (listT (l.map Ins.tree))"};

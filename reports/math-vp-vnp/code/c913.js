@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c913"] = {"file": "Nc/Cut/Groups.lean", "line": 43, "text": "theorem mem_common_iff {e : W} {New : Finset U} {z : U → W} :\r\n    z ∈ Common e New ↔ ∀ id, id ∉ New → z id = e := by simp [Common]"};

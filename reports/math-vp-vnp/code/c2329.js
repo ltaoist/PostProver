@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2329"] = {"file": "Nc/RunOne.lean", "line": 90, "text": "/-- The one-hot code of a word with an end marker. -/\r\ndef code1 (N : ℕ) (u : List Γ) (p : Fin N × Option Γ) : Bool := (u.map some ++ [none])[p.1.1]? = some p.2"};

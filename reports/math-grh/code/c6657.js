@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6657"] = {"file": "Lib/SiegelWeil/RallisInner/SharpData.lean", "line": 198, "text": "lemma isOpen_localLevel A : IsOpen {g : G E s | g.2 ∈ localLevel n A} :=\n    (Subgroup.isOpen_mono (by simp_all [LE.le]) isOpen_Kf).preimage_of_continuous"};

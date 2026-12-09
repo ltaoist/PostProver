@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2555"] = {"file": "Nc/Tape/Run.lean", "line": 24, "text": "/-- What a run emits. -/\r\ndef emit (o : List (Letter S J Γ)) : Ch S J → List Γ := proj o.reduceOption"};

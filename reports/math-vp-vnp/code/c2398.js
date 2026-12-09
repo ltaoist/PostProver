@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2398"] = {"file": "Nc/SlpCalc.lean", "line": 210, "text": "lemma ind_true {P : Inp → Prop} {x : Inp} (h : P x) : ind P x = 1 := by unfold ind; simp [h]"};

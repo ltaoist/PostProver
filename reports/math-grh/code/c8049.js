@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8049"] = {"file": "New/Curve/LiveSum.lean", "line": 83, "text": "/-- The determinant exponent of the weight at stage j and place τ: 0 for j = 0, else ⌊𝗇_{j−1}/2⌋\n− w_j(τ). -/\ndef lastEntry j τ := ite (j = 0) 0 (D.n (j - 1) / 2 - D.w j τ : ℤ)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1203"] = {"file": "Lib/ClassField/GaloisCohomology/DiscreteUnits.lean", "line": 57, "text": "/-- The inclusion of a subgroup U in G, as a continuous homomorphism. -/\ndef subgroupIncl [TopologicalSpace G] (U : Subgroup G) := ContinuousMonoidHom.mk U.subtype"};

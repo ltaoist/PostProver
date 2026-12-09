@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3003"] = {"file": "Nc/Tow/Slp0.lean", "line": 92, "text": "theorem const (c : ℕ) (hc : c < D) : CY D H Y 0 fun _ => c := by\r\n  unfold CY\r\n  rw [pow_zero]\r\n  exact Cost.const c hc"};

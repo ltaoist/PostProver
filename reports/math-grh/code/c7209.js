@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7209"] = {"file": "Lib/Weil/DualPair/PairSumNegation.lean", "line": 28, "text": "lemma detOn_star : detOn (star ⁻¹' A) g.1 = star (detOn A g.1)⁻¹ := by\n  ext <;> simp [detOn, cutGL, star_idem, ← det_conjTranspose, inv_eq_left_inv g.2]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7232"] = {"file": "Lib/Weil/DualPair/PairSumNegation.lean", "line": 190, "text": "lemma normNegOne_inv : normNegOne⁻¹.1.1 = -star (normNegOne.1.1 : 𝔸f E) := rfl"};

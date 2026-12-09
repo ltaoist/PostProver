@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2832"] = {"file": "Lib/DiscreteSeries/Character/LaurentAlternants.lean", "line": 95, "text": "lemma isWeylAntisymm_alternant : IsWeylAntisymm ε (alternant ε ν).1 := by simp_all\n  [↓torusEval_alternant, ← torusEval_comp_eq_mul_iff, ← det_permute, submatrix]"};

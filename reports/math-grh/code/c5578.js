@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5578"] = {"file": "Lib/PadicHodge/PeriodRings/BdRPlus.lean", "line": 125, "text": "lemma BdRPlus.exists_associated_xi_pow (h : x ≠ 0) : ∃ n, Associated (xi ^ n : BdRPlus) x :=\n  (exists_eq_pow_mul_of_not_forall_dvd\n  ↑xi x (h <| _root_.eq_zero_of_forall_pow_dvd ·)).imp (by simp_all [associated_mul_unit_right])"};

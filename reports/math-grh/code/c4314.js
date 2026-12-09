@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4314"] = {"file": "Lib/General/LinearAlgebra/Base.lean", "line": 132, "text": "lemma det_kronecker' : (A ⊗ₖ D).det = A.det ^ Fintype.card n * D.det ^ Fintype.card m := by\n  convert A.det_kronecker D"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3660"] = {"file": "Nc/Uni/SpecU2.lean", "line": 111, "text": "theorem srt_ne_nil {l : List (Rc n (Bl K))} (hl : l ≠ []) (j : ℕ) : srt (bsl K) l j ≠ [] := by\r\n  intro h\r\n  have h1 := length_srt (B := Bl K) mem_bsl bsl_nodup l j\r\n  rw [h] at h1\r\n  exact hl (List.length_eq_zero_iff.1 h1.symm)"};

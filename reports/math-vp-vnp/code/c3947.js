@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3947"] = {"file": "Paper/Alternative.lean", "line": 119, "text": "theorem rank_dg (S : Finset (Fin μ)) : (dg S : Mt μ).rank = S.card := by\r\n  rw [dg, Matrix.rank_diagonal, Fintype.card_subtype]\r\n  congr 1\r\n  ext i\r\n  simp"};

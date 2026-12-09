@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1335"] = {"file": "Nc/Flag/Block.lean", "line": 158, "text": "theorem two_mul_tri (n : ℕ) : 2 * (n * (n - 1) / 2) = n * (n - 1) :=\r\n  Nat.mul_div_cancel' (Nat.even_mul_pred_self n).two_dvd"};

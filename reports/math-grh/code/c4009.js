@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4009"] = {"file": "Lib/General/Geometry/PointFunctions.lean", "line": 28, "text": "lemma landsIn_comp_incl {t} : @LandsIn X Y (t ≫ U.ι) U := by aesop_cat"};

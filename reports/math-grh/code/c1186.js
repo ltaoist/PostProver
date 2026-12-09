@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1186"] = {"file": "Lib/ClassField/GaloisCohomology/CyclicClass.lean", "line": 11, "text": "/-- The group ℚ/ℤ; it is given the discrete topology. -/\ndef QZ := AddCircle (1 : ℚ) deriving AddCommGroup, DivisibleBy _ ℤ"};

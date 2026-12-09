@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3201"] = {"file": "Nc/Tower/Inst.lean", "line": 78, "text": "theorem cor_pr {j : ℕ} (i : Fin h) (c : XX h n j) : cor i (pr c) = cor i c := by rw [cor, cor, evX_pr]"};

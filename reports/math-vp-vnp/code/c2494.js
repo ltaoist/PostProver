@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2494"] = {"file": "Nc/Tape/Loop.lean", "line": 70, "text": "/-- The body of a loop: one of finitely many words, with weights. -/\r\ndef Series.body (wd : κ → List (Z × Γ)) (c : κ → F) : Series F (Z × Γ) :=\r\n  ∑ k, c k • Series.word (wd k)"};

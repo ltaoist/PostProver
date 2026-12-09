@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c820"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 146, "text": "/-- The homomorphism G_f → GL_n(E_w) sending an element to its component at w. -/\ndef Gf.atPlace (w : FinPlace E) : Gf E n →* GL n (LocField w) :=\n  .comp (map (evalAt w)) (U 1).subtype"};

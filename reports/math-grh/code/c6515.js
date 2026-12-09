@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6515"] = {"file": "Lib/Shimura/Uniformisation/LieExponential.lean", "line": 197, "text": "lemma IsAppellHumbert.thetaShift_mem a : B.thetaShift a f ∈ B.thetaSpace fun l ↦\n  χ l * B.riemannPhase l a := by simp_all [← hB.sub_eq_riemannForm]"};

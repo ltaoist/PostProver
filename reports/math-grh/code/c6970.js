@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6970"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 199, "text": "lemma dataInner_vacElem_vacElem : V.dataInner V.vacElem V.vacElem = 1 :=\n  (modelInner_vacElem ..).trans (by simp [vacElem, vacuumFn])"};

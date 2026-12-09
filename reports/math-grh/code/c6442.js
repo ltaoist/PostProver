@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6442"] = {"file": "Lib/Shimura/Uniformisation/Frames.lean", "line": 100, "text": "lemma IsFrameFor.conj_iff : IsFrameFor (zᴴ * β * z.1) x ↔\n  IsFrameFor β (toFinGL z * x) := by simp [IsFrameFor, ↓map_conjTranspose_mul_mul, mul_assoc]"};

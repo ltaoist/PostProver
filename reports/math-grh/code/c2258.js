@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2258"] = {"file": "Lib/Cohomology/Hodge/PointClass.lean", "line": 57, "text": "@[simp] lemma HodgeH.map_zero {N} : ξ.map (N' := N) 0 = 0 := ((H.mapHom ..).flip ξ).map_zero"};

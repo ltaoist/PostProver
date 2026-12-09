@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5596"] = {"file": "Lib/PadicHodge/PeriodRings/CpIntegers.lean", "line": 84, "text": "lemma valuation_intQpBar_le_iff x y : intQpBar p x ≤ intQpBar p y ↔ ‖x‖ ≤ ‖y‖ :=\n  v.isEquiv_valuation_valuationSubring.symm .."};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1481"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 49, "text": "lemma finite_idele_val_ne_one : {v | Valued.v (a.1 v) ≠ 1}.Finite :=\n  unitsEquiv_finite_valued_eq_one _"};

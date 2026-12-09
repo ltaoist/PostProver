@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c387"] = {"file": "NS1/Machine.lean", "line": 187, "text": "theorem ofTree_code (F : Fm) : ofTree F.code = F := by\r\n  induction F with\r\n  | quote c => rw [code, ofTree]; rfl"};

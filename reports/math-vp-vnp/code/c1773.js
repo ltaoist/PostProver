@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1773"] = {"file": "Nc/Grp/GrpTime.lean", "line": 84, "text": "/-- The number of units of a base party at the beginning. -/\r\ndef inN (p : Fin (K + K)) : ℕ := ∑ b, ((n p b).1 + (n b p).1)"};

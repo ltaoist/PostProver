@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c222"] = {"file": "NS1/Diag.lean", "line": 23, "text": "/-- 1 + the value of the argument applied to itself. -/\r\ndef diagF (D : Tree) (g : Fm) : Fm := .ite .guess (.quote .nil) (app D (ZE .id g))"};

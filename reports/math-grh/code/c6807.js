@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6807"] = {"file": "Lib/Weil/Construction/FiniteHeisenberg.lean", "line": 49, "text": "lemma traceOneAdele_mem : traceOneAdele ∈ Ô E := algebraMap_mem_Ô.2 isIntegral_traceOne"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2726"] = {"file": "Nc/Tow/Flow.lean", "line": 38, "text": "/-- The outcome of a law move is good for `t` units. -/\r\ndef GoodL (l : LMv T FL) (t : ℕ) : Prop :=\r\n  r * b * ∑ ν : (FL.L l.2.2.2).Cn, (o ⟨Sum.inr l, ν⟩) ^ 2 ≤ FL.G₁ * t ^ 2"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9717"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 133, "text": "/-- The adelic character υ raised to the number r₋ of basis vectors of W with sign −1. -/\nabbrev a : AutChar E := upsilonU1 ^ negCount O.signs"};

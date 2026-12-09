@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6478"] = {"file": "Lib/Shimura/Uniformisation/LieExponential.lean", "line": 44, "text": "class abbrev IsFullRankLattice := DiscreteTopology L, IsZLattice ℝ L"};

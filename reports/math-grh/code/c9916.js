@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9916"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 297, "text": "/-- The map sending a pair (i, w), with w in the i-th family of places above g, to the\nunderlying finite place w of E. -/\ndef chosen (x : Σ i, D.ChosenPlace i) := x.2.1"};

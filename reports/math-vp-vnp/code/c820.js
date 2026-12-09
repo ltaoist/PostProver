@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c820"] = {"file": "Nc/Cross/Data.lean", "line": 37, "text": "theorem sqrt_floor_le {p : ℝ} (hp : 0 ≤ p) (n : ℕ) :\r\n    Real.sqrt (⌊p ^ 2 * n⌋₊ : ℕ) ≤ p * Real.sqrt n := by\r\n  rw [Real.sqrt_le_left (by positivity), mul_pow, Real.sq_sqrt (Nat.cast_nonneg _)]\r\n  exact floor_le' n"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c497"] = {"file": "Lib/Adelic/CuspForms/WeightParameter.lean", "line": 16, "text": "lemma hcParameter_strictAnti {w} : StrictAnti (hcParameter κ e N w) :=\n  strictAnti_nat_of_succ_lt (by grind)"};

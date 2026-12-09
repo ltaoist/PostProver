@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1984"] = {"file": "Nc/Grp/SumBase.lean", "line": 36, "text": "theorem tapeEquiv_apply (i : Fin (nT S)) : tapeEquiv S i = (tapes S).get i := rfl"};

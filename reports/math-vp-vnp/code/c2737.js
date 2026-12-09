@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2737"] = {"file": "Nc/Tow/Flow.lean", "line": 83, "text": "/-- The kind of law that is used at a vertex. -/\r\ndef Pick (L : Tg T m AA → ℕ) (l : LMv T FL) : Prop :=\r\n  Fits FL L l (tmin FL L l) ∧ ∀ d, (Fintype.equivFin FL.Di d) < (Fintype.equivFin FL.Di l.2.2.2) →\r\n    ¬ Fits FL L (withD FL l d) (tmin FL L l)"};

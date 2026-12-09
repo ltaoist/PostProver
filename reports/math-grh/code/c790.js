@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c790"] = {"file": "Lib/Adelic/Unitary/SpaceBasic.lean", "line": 81, "text": "lemma mem_move_Γ a {g} : g ∈ (V.move a).Γ ↔ a * g * a⁻¹ ∈ V.Γ := by simp [move, G.mat]"};

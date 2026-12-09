@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7318"] = {"file": "Lib/Weil/Fock/FockTensor.lean", "line": 17, "text": "/-- The Fock space: integrable functions c on ℂ^ι with c(x) = ∫ c(y)β(y,x)e(x−y) dy, e the\nGaussian exp(−|x|²/2), under the L¹ norm. -/\nabbrev fockSpace ε := Model (@realHeis ι _ ε)"};

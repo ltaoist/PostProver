@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4281"] = {"file": "Lib/General/LinearAlgebra/AdelicRingDefs.lean", "line": 48, "text": "/-- The R-module R^n of vectors in A^n with all entries in R. -/\ndef intVectors n : Submodule R' (n → A) :=\n    ⟨⟨⟨{v | ∀ i, v i ∈ R'}, by aesop⟩, by simp⟩, by simp_all [mul_mem, R'.smul_def]⟩"};

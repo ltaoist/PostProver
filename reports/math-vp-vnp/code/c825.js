@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c825"] = {"file": "Nc/Cross/Ident.lean", "line": 35, "text": "theorem word_strictMono (s : ↥(states μ e)) : StrictMono (word s).1 ∧ StrictMono (word s).2 :=\r\n  ⟨(s.1.1.orderEmbOfFin (states_prop s).1).strictMono, (s.1.2.orderEmbOfFin (states_prop s).2.1).strictMono⟩"};

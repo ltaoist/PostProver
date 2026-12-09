@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3825"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 201, "text": "/-- For an array y over R, the vector whose i-th entry is the value b_i(y) of the basis minor\nproduct at y. -/\ndef weylEval := (nablaBasis R n κ i).eval y"};

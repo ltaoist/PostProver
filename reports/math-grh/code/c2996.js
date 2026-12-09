@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2996"] = {"file": "Lib/DiscreteSeries/Haar/CompactDualMeasure.lean", "line": 37, "text": "/-- The number 2π^k r^{k−1}/(k−1)!; for k ≥ 1 the sphere of radius ρ in ℂ^k has area ρ times its\nvalue at r = ρ². -/\n@[simp] abbrev sphereDensity k (r : ℝ) := 2 * .pi ^ k / (k - 1).factorial * r ^ (k - 1)"};

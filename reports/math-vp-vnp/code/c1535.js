@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1535"] = {"file": "Nc/G/Defs.lean", "line": 79, "text": "/-- The channels of a role. -/\r\nabbrev CnAt (p : L.Ro) := {ν : L.Cn // L.c ν = p ∨ L.d ν = p}"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2764"] = {"file": "Nc/Tow/Flow.lean", "line": 287, "text": "theorem fits_congr {L L' : Tg T m AA → ℕ} {l : LMv T FL}\r\n    (hL : ∀ q, L (.seg l.1 l.2.1 l.2.2.1 q) = L' (.seg l.1 l.2.1 l.2.2.1 q)) (s : ℕ) :\r\n    Fits FL L l s ↔ Fits FL L' l s := by\r\n  unfold Fits\r\n  simp only [hL]"};

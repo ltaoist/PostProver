@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2373"] = {"file": "Nc/RunWord.lean", "line": 95, "text": "theorem wordOf_append (v v' : List (List Γ)) : wordOf (v ++ v') = wordOf v ++ wordOf v' := by\r\n  simp [wordOf]"};

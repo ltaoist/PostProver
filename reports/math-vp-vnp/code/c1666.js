@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1666"] = {"file": "Nc/Grp/BaseProg.lean", "line": 31, "text": "/-- The tape and the side of a channel. -/\r\ndef chOf : Ch S Unit → Option S × Bool\r\n  | .tp s b => (some s, b)\r\n  | .inp _ => (none, true)"};

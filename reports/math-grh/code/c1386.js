@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1386"] = {"file": "Lib/ClassField/HeckeCharacter/CharacterDefs.lean", "line": 46, "text": "lemma coe_divStar (x : Rˣ) : (divStar x).1 = x * star ↑x⁻¹ := rfl"};

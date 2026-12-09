@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1983"] = {"file": "Nc/Grp/SumBase.lean", "line": 32, "text": "/-- All tapes, as an equivalence. -/\r\nnoncomputable def tapeEquiv (S : Type) [Fintype S] [DecidableEq S] : Fin (nT S) ≃ Option S :=\r\n  List.Nodup.getEquivOfForallMemList (tapes S) (Finset.nodup_toList _) fun s => Finset.mem_toList.2 (mem_univ s)"};

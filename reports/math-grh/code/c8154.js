@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8154"] = {"file": "New/Data/Different.lean", "line": 185, "text": "@[simp] lemma Parameters.star_ζ : star (P.ζ s) = (P.ζ s)⁻¹ := (Φ 1).injective (by\n  simp [Complex.inv_eq_conj, (isPrimitiveRoot_zeta.map_of_injective (Φ _).injective).norm'_eq_one,\n    ne])"};

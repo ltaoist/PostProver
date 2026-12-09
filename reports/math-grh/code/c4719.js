@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4719"] = {"file": "Lib/General/NumberTheory/StableLattice.lean", "line": 62, "text": "lemma CoeffRing.exists_mem_of_mem_adjoin (s : Finset (PadicAlgCl ℓ)) : ∃ O : CoeffRing ℓ, ∀ x ∈\n  adjoin ℚ_[ℓ] s, ‖x‖ ≤ 1 → x ∈ O.1 := ⟨⟨_, .adjoin .., rfl⟩, fun _ a ↦ (⟨·, le_normalClosure _ a⟩)⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4234"] = {"file": "Paper/Groups.lean", "line": 22, "text": "theorem kappa_nonneg (μ : ℕ) {s : ℝ} (hs : 1 ≤ s) (n : ℕ) : 0 ≤ kappa μ s n :=\r\n  mul_nonneg (by positivity) (grow_nonneg μ hs _)"};

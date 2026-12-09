@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10161"] = {"file": "New/Selmer/FitTwists.lean", "line": 235, "text": "/-- The map θ_j^* for the twist ϑ (`Data.auxLift`), restricted to the good forms of parameter ς\nand principal level g on W_j, with values in forms on V_j. -/\nnoncomputable abbrev Data.goodLift ϑ j := D.auxLift ϑ j ∘ₗ (D.goodForms _).subtype"};

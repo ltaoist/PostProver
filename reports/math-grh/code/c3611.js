@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3611"] = {"file": "Lib/GaloisRep/WeightCongruence/WeightCongruence.lean", "line": 198, "text": "lemma inducesPlacePair_mk σ (h : inducedPrime σ = w) : InducesPlacePair w (.mk σ) :=\n  h ▸ .imp (by erw [placeOfEmb_comp_star, ·])\n  (by erw [weightEmbedding, RingHom.comp_assoc, ← isConj_complexConj]; aesop) (Φ_eq_or σ)"};

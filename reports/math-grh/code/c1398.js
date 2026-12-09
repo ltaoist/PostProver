@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1398"] = {"file": "Lib/ClassField/HeckeCharacter/LevelModulus.lean", "line": 38, "text": "@[simp] lemma reductionK₀_liftMod (g : GL n 𝔪.ResRing) : 𝔪.reductionK₀ (liftMod g) =\n  g := by grind [liftMod]"};

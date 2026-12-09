@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1753"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 125, "text": "theorem mem_dom {c : Cell M U0 U1} : c ∈ dom n o grp g ↔\r\n    grp c.1 = g ∧ c.2 ∈ G.Plan.seenAt n o E ∧ Holds (G.hold0 M.np) (G.hold1 M.np) c.1 c.2 := by\r\n  simp [dom]"};

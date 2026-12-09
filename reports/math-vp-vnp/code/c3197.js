@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3197"] = {"file": "Nc/Tower/Inst.lean", "line": 63, "text": "/-- **Paper: Proposition prop:tower.** The projections are equivariant. -/\r\ntheorem _root_.Paper.prop_tower_equivariant {j : ℕ} (g : G h n) (c : XX h n j) : pr (g • c) = g • pr c := by\r\n  induction c using QuotientGroup.induction_on with\r\n  | H a => rfl"};

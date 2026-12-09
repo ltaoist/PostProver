@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1783"] = {"file": "Lib/ClassField/Places/SelmerDefs.lean", "line": 28, "text": "/-- A complex conjugation in Gal(Ω/ℚ), chosen once and for all. -/\ndef cmConj := (exists_isComplexConj Gal(Ω/ℚ) Rat.isReal_infinitePlace).choose"};

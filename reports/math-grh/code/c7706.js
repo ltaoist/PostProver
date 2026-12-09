@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7706"] = {"file": "Lib/Weil/Periods/DegreeAndUnipotent.lean", "line": 16, "text": "/-- The block diagonal matrix with block A from X to X' and block B from string to string,\nreindexed along e and e'. -/\nabbrev gradedBlocks A B := (fromBlocks (α := R) A 0 0 B).submatrix e'.symm e.symm"};

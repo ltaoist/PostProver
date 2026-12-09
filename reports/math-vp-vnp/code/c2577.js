@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2577"] = {"file": "Nc/Tow/CapOk.lean", "line": 26, "text": "theorem bhat_nonneg (ρ : ℝ) : 0 ≤ bhat FL Uu AA lhat ρ := by\r\n  have hk0 := kbar_nonneg (FL := FL) (Uu := Uu) (AA := AA) (lhat := lhat)\r\n  have h1 : (0 : ℝ) ≤ max 1 (√D * ρ) := le_trans zero_le_one (le_max_left _ _)\r\n  unfold bhat\r\n  positivity"};

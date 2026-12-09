@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2553"] = {"file": "Lib/Cyclotomic/Kolyvagin/ComponentBound.lean", "line": 204, "text": "lemma not_cycloGalGroup_le_zeroSubgroup γ (hγ : z γ = 0) (h : ((χ γ).1 - 1) • z ≠ 0) f [NeZero f] :\n  ¬cycloGalGroup f ≤ zeroSubgroup hz :=\n  fun H ↦ h (funext (by simpa [*] using sah hz.2.1 γ · (H (by simp [mul_right_comm]))))"};

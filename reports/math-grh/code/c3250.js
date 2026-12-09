@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3250"] = {"file": "Lib/GLn/Dual/MixedCartan.lean", "line": 13, "text": "/-- The column multiplicity function sending (τ,i) to kp_τ(i) + km_τ(|n|−i), with truncated\nsubtraction of natural numbers. -/\nabbrev mixedWeight τ i := kp τ i + km τ (card n - i)"};

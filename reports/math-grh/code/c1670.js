@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1670"] = {"file": "Lib/ClassField/Places/FrobeniusOnRoots.lean", "line": 17, "text": "lemma apply_eq_pow_of_isFrob (hφ : IsFrob (intQpBar ℓ) q φ) (hM : ¬ℓ ∣ M) : z ^ M = 1 → φ z = z ^\n  q := by cases M; aesop; apply cycCharMod_eq_iff.1 (hφ.cycCharMod_eq (valuation_natCast_eq_one hM))"};

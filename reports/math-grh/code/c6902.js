@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6902"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 144, "text": "lemma modelInner_heisOp : modelInner (heisOp x v) (heisOp x w) = modelInner v w := by\n  simp [mul_mul_mul_comm, ← integral_sub_right_eq_self (_ * w ·) x]"};

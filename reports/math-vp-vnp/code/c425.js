@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c425"] = {"file": "NS1/Main.lean", "line": 129, "text": "theorem lg_mono {a b : ℕ} (h : a ≤ b) : lg a ≤ lg b := Nat.succ_le_succ (Nat.log_mono_right h)"};

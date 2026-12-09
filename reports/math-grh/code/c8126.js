@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8126"] = {"file": "New/Data/Different.lean", "line": 39, "text": "/-- The natural number 3^c 2^s with c = ⌊log₃ s⌋ + 5, so that 81s < 3^c ≤ 243s for s ≥ 1; c = 5\nfor s = 0. -/\ndef _root_.towerDeg := 3 ^ (.log 3 s + 5) * 2 ^ s deriving NeZero"};

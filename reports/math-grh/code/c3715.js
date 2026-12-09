@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3715"] = {"file": "Lib/General/Algebra/FittingDuality.lean", "line": 130, "text": "lemma addVal_prod (f : m → O) : addVal O (∏ i, f i) = ∑ i, addVal O (f i) := by\n  erw [map_prod (addVal O).1]; rfl'"};

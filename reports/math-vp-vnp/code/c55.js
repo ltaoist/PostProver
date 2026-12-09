@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c55"] = {"file": "NS1/ApproxExtract.lean", "line": 194, "text": "/-- Pair the budgets and add the counters. -/\r\ndef combF : Fm := .cons (.cons (.cons (.hd (.hd .id)) (.hd (.tl .id))) (.quote .nil))\r\n  (.run (.quote AD.code) (.cons (.quote AD.code) (.cons (.quote .nil) (.cons (.tl (.hd .id)) (.tl (.tl .id))))))"};

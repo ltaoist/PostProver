@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2313"] = {"file": "Nc/RunMn.lean", "line": 53, "text": "theorem code1_unique {u : List Γ} {p : Fin N} {y y' : Option Γ} (h : code1 N u (p, y) = true)\r\n    (h' : code1 N u (p, y') = true) : y = y' := by\r\n  have h1 := code1_le h\r\n  rw [code1_le h'] at h1\r\n  exact (Option.some.inj h1).symm"};

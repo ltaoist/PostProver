@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6756"] = {"file": "Lib/Weil/CompactLift/BranchingPeriod.lean", "line": 91, "text": "lemma dotProduct_schurJet_mulVec F : A ⬝ᵥ schurJet κ F *ᵥ ξ = jet ℂ (schurCoeffPoly A ξ) F := by\n  simp [schurCoeffPoly, schurJet, entrywise, C_mul', mul_comm]"};

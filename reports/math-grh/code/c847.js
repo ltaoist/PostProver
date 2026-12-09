@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c847"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 284, "text": "/-- For a space (J, x), the homomorphism U(J)(E) → G_f sending γ to the finite part of x^{-1} γ\nx. -/\ndef embFin := (MonoidHom.snd ..).comp V.ratEmbed"};

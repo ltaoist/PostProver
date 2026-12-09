@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c570"] = {"file": "Nc/Acc/LowDeg.lean", "line": 24, "text": "/-- The parts of positive degree along the line. -/\r\nnoncomputable def ser (u : σ → F) (q : MvPolynomial σ F) : PowerSeries F := PowerSeries.mk fun m => (line u q).coeff (m + 1)"};

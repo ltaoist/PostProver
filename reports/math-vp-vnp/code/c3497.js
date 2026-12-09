@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3497"] = {"file": "Nc/Uni/PM.lean", "line": 72, "text": "/-- The record that is allocated. -/\r\ndef al (st : P.Step) : Rec K :=\r\n  (P.ak st.1, ![st.2 8, st.2 (P.af st.1 0), st.2 (P.af st.1 1), st.2 (P.af st.1 2)])"};

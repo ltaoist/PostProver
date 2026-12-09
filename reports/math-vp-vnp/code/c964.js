@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c964"] = {"file": "Nc/Cut/Units.lean", "line": 75, "text": "theorem unitsOf_eq_none {L : List Bool} {k : ℕ} : unitsOf ub L k = none ↔ ucount ub L ≤ k := by\r\n  simp [unitsOf]"};

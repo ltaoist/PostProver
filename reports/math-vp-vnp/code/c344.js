@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c344"] = {"file": "NS1/Lists.lean", "line": 354, "text": "/-- Tries: (value, (left, right)); the empty tree is the empty trie. -/\r\ndef tget : List Bool → Tree → Tree\r\n  | [], t => t.hd\r\n  | true :: p, t => tget p t.tl.tl\r\n  | false :: p, t => tget p t.tl.hd"};

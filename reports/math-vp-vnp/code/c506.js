@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c506"] = {"file": "NS1/Step.lean", "line": 102, "text": "/-- Apply the program `D` to all trees of a list. The argument is (this program, the list). -/\r\ndef LP (D : Tree) : Fm := .ite (.tl .id)\r\n  (.cons (.run (.quote D) (.hd (.tl .id))) (.run (.hd .id) (.cons (.hd .id) (.tl (.tl .id))))) (.quote .nil)"};

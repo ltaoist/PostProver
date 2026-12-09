@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c901"] = {"file": "Nc/Cut/Defs.lean", "line": 66, "text": "/-- The last party of the row before (0 for the first row). -/\r\ndef prevHi (ρ : Fin A → RowData A) (p : Fin A) : ℕ :=\r\n  if h : p.1 = 0 then 0 else (ρ ⟨p.1 - 1, by omega⟩).2.2.1"};

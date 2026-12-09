@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7745"] = {"file": "Lib/Weil/Periods/FiniteBesselGroup.lean", "line": 76, "text": "@[simp] lemma Grading.gradeOf_stringReversal : ∀ i,\n  Y₁.gradeOf (Y₁.stringReversal i) = -Y₁.gradeOf i := by simp +arith [reindex_equiv Y₁.indexEquiv]"};

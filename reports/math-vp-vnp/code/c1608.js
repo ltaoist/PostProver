@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1608"] = {"file": "Nc/G/PlayThm.lean", "line": 32, "text": "theorem mem_seenAt {x : ℕ} {id : Uid A U0 M.N U1} : id ∈ seenAt n o x ↔\r\n    id ∈ seen0 n ∨ ∃ x' : Fin E, x'.1 < x ∧ id ∈ newUnits M x' o := by\r\n  simp [seenAt]"};

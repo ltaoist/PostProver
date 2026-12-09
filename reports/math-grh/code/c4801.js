@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4801"] = {"file": "Lib/LocalGL/Green/FrobeniusOrbits.lean", "line": 54, "text": "/-- The element ∑ χ(det h)⁻¹ h of ℂ[GL_n(k)], summed over the invertible h of the form 1 + u lᵀ,\nu a column vector. -/\ndef reflectionSum l := groupAlgElem fun h : GL n k ↦\n  ite (∃ u, h.1 = 1 + .vecMulVec u l) (χ⁻¹ h.1.det) 0"};

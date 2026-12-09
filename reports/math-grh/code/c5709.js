@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5709"] = {"file": "Lib/PadicHodge/WachGamma/KisinModuleDefs.lean", "line": 216, "text": "/-- The set of A_inf-linear maps μ: W(C^♭) ⊗ L → B_dR that are Γ'-equivariant on 1 ⊗ L, that is,\nμ(1 ⊗ gt) = g·μ(1 ⊗ t). -/\ndef forms := {μ : L.Functional | ∀ t (g : k.Γ'), μ (.mk 1 (L.ρ g t)) = toGp g.1 • μ (.mk 1 t)}"};

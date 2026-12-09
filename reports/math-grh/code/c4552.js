@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4552"] = {"file": "Lib/General/LinearAlgebra/PartialDerivComm.lean", "line": 115, "text": "lemma map_mem_levelSpace_of_commute {χ v a} : v ∈ levelSpace π K χ → (∀ k : K, Commute (π k) a) →\n  a v ∈ levelSpace π K χ := by simp_all [commute_iff_eq, DFunLike.ext_iff]"};

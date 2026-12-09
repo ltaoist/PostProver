@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9911"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 279, "text": "/-- A chosen numbering of the basis indices of Y₀: a bijection from `Data.RowIndex` to {0, …, r −\n1}. -/\ndef basisNumber := Fintype.equivFinOfCardEq D.card_rowIndex"};

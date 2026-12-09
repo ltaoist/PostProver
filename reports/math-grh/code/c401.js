@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c401"] = {"file": "Lib/Adelic/CuspForms/Definite.lean", "line": 27, "text": "@[simp] lemma height_pos g : 0 < V.height g := by grind [one_le_height]"};

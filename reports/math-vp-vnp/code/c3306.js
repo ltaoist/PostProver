@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3306"] = {"file": "Nc/Tower/Tower.lean", "line": 86, "text": "theorem length_path (h2 : 2 ≤ h) {j : ℕ} (l : List (Fin h)) (c : XX h n j) : (path h2 l c).length = l.length := by\r\n  induction l generalizing c with\r\n  | nil => rfl\r\n  | cons k l ih => rw [path, List.length_cons, ih, List.length_cons]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1975"] = {"file": "Nc/Grp/Steps.lean", "line": 45, "text": "/-- The factor of a step. -/\r\ndef phi (s : WStep F Ce W) (y : Ce → W) : F :=\r\n  ∑ ω ∈ s.Om, if ∀ c ∈ s.wr, y c = s.v ω y c then s.w ω y else 0"};

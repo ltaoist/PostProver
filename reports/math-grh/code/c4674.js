@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4674"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 24, "text": "/-- For a Dirichlet character χ mod N and a prime d, the character mod Nd that is the product of\nχ and the Legendre symbol (·/d). -/\ndef quadTwist :=\n  χ.changeLevel ⟨d, rfl⟩ * .changeLevel (by simp) ((chiK d).ringHomComp (algebraMap ..))"};

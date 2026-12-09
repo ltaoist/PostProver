@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4537"] = {"file": "Lib/General/LinearAlgebra/HuaIntegral.lean", "line": 176, "text": "lemma norm_det_le_norm_pow : ‖x.det‖ ≤ ‖x‖ ^ Fintype.card\n  n := by simpa using @norm_principalMinor_le_pow _ _ x ⊤"};

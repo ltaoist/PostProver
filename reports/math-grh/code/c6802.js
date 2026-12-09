@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6802"] = {"file": "Lib/Weil/Construction/FiniteHeisenberg.lean", "line": 32, "text": "lemma psi₀_apply z : psi₀ E z = ψf E (algebraMap E _ j * α.1 * star α.1 * z) := rfl"};

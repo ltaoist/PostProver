@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1210"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 319, "text": "theorem size_con (z : NmT S M U0 U1 pS) {t : Tree} (ht : t.size ≤ 5 * (X * Lc)) :\r\n    (C.con z t).tree.size ≤ 120 * (X * Lc) ^ 2 := by\r\n  obtain ⟨f1, f2, f3, f4, f5⟩ := H.facts\r\n  refine size_opS H _ _ _ ?_\r\n  simp only [Tree.size]\r\n  omega"};

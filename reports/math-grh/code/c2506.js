@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2506"] = {"file": "Lib/Cohomology/ProperBaseChange/ValuativeDensity.lean", "line": 258, "text": "/-- The functor C → C × Bℕ sending an object A to (A, ∗) and a morphism f to (f, identity). -/\nabbrev TimesBNat.incl : C ⥤ TimesBNat C := .mk (·, ⟨⟩) (·, 𝟙 _)"};

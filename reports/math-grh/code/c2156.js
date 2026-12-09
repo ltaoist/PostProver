@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2156"] = {"file": "Lib/Cohomology/Hodge/CupProduct.lean", "line": 94, "text": "lemma comp_assoc y (z : TotalH F G) : comp (comp x y) z = comp x (comp y z) := by\n  repeat induction ‹TotalH ..› using DirectSum.induction_on <;> try simp_all [add_assoc]"};

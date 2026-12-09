@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3322"] = {"file": "Nc/Tower/UT.lean", "line": 74, "text": "/-- The index j + 1 as a column. -/\r\ndef hi {h : ℕ} (j : Fin (h - 1)) : Fin h := ⟨j.1 + 1, by omega⟩"};

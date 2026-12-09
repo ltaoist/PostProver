@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3101"] = {"file": "Lib/DiscreteSeries/Rigidity/CasimirBound.lean", "line": 65, "text": "lemma commute_E_casimirK : ε a = ε b → Commute (ρ.E a b) (ρ.casimirK ε) := by\n  simpa [casimir, sum_filter] using (ρ.commute_E_sum_E_mul_mul_E (diagonal 1) · (.one_right _))"};

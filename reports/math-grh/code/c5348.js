@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5348"] = {"file": "Lib/PadicHodge/Crystalline/Defs.lean", "line": 95, "text": "/-- The multiplicity of the Hodge–Tate jump u at γ: the dimension over Q̄_p (zero if infinite)\nof the space `hodgeTateMaps`. -/\ndef jump := finrank (PadicAlgCl p) (hodgeTateMaps ρ γ u)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1991"] = {"file": "Lib/Cohomology/Etale/Defs.lean", "line": 78, "text": "/-- For a functor φ: C' → C and any category D, the restriction functor N ↦ N∘φ from functors C\n→ D to functors C' → D. -/\nabbrev restrictAlong : (C ⥤ D) ⥤ C' ⥤ D := (whiskeringLeft ..) φ"};

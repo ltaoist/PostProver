@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9830"] = {"file": "New/Seesaw/GradingsOfY.lean", "line": 64, "text": "/-- The number, from 0 to j, of the block containing an index: 0 on R and l on the l-th copy of\nT. -/\ndef blockNumber {R T} : ∀ j, BlockIndex R T j →\n  Fin (j + 1) | 0 => 0 | j + 1 => castSucc ∘ blockNumber j ⊕ᵥ fun _ ↦ last _"};

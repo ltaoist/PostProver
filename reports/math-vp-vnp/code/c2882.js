@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2882"] = {"file": "Nc/Tow/Net.lean", "line": 115, "text": "theorem inj3 {α : Type*} {x y z : α} (h1 : x ≠ y) (h2 : x ≠ z) (h3 : y ≠ z) : Function.Injective ![x, y, z] := by\r\n  intro i j hij\r\n  fin_cases i <;> fin_cases j <;> simp_all"};

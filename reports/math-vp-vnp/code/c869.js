@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c869"] = {"file": "Nc/Cross/Psi.lean", "line": 61, "text": "theorem map_psi {S : Type*} [CommRing S] (f : R →+* S) (x : R) (sa : Wd μ) (sb : Wd ν) (sc : Wd μ)\r\n    (sd : Wd ν) : f (psi x sa sb sc sd) = psi (f x) sa sb sc sd := by\r\n  rw [psi, psi, RingHom.map_det, map_matM]"};

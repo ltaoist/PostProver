@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2841"] = {"file": "Nc/Tow/Load3.lean", "line": 80, "text": "theorem tmin_spec (L : Tg T m AA → ℕ) (l : LMv T FL) : ∃ d, Fits FL L (withD FL l d) (tmin FL L l) := by\r\n  obtain ⟨t, ht⟩ := exists_fits L l\r\n  exact Nat.sInf_mem (s := {t | ∃ d, Fits FL L (withD FL l d) t}) ⟨t, ht⟩"};

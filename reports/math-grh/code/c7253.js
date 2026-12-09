@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7253"] = {"file": "Lib/Weil/DualPair/TwoEdgesOnePair.lean", "line": 15, "text": "lemma x_inv_mulVec_matToVec {E ι ι'} [Field E] [CMType E] [Fintype ι] [Fintype ι'] {ε ε'} {V :\n  Space E ι ε} {V' : Space E ι' ε'} w : (V.hom V').x⁻¹.1.mulVec (matToVec w) = V.homAtPoint V' w :=\n  kronecker_mulVec_eq_matToVec .."};

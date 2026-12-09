@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6974"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 220, "text": "lemma norm_apply_le : ‖f x‖ ≤ ‖V.θ‖ * ‖f‖ := by simpa using V.θ.le_opNorm (V.ϱ x f)"};

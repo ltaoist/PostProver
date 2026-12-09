@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1485"] = {"file": "Nc/Flag/Walk.lean", "line": 76, "text": "/-- The bound of Lemma lem:first for one n with the constant κ. -/\r\ndef Bd (m : ℕ) (s : ℝ) (n : ℕ) (κ : ℝ) : Prop :=\r\n  ∀ l : Len (U n), Contr l m s → l.rms ≤ κ * l.S"};

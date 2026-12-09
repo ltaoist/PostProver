@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1597"] = {"file": "Nc/G/Move.lean", "line": 308, "text": "theorem new_mem_newUnits {x : Fin E} {o : M.N → Fin U1} {ν : M.N} {k : Fin U1} :\r\n    (Uid.new ν k : Uid A U0 M.N U1) ∈ newUnits M x o ↔ ν.1 = x ∧ k ≤ o ν := by\r\n  simp [newUnits]"};

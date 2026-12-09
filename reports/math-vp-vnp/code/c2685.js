@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2685"] = {"file": "Nc/Tow/Ever2.lean", "line": 165, "text": "/-- The part of the start. -/\r\nnoncomputable def NR0 (P : Nd T) : ℕ := ∑ a, ∑ c, ∑ γ, ∑ s, ∑ q : Fin 3,\r\n  if tri T R ch (.start a c γ s) q = P then nR R ch FL lhat n o (.start a c γ s) else 0"};

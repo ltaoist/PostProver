@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c144"] = {"file": "NS1/Comp.lean", "line": 97, "text": "theorem evl (h : Does θ F x Q c) : (∀ r ∈ NS1.evl θ F x, r.bill = [] ∧ r.cost ≤ c ∧ ∃ q ∈ Q, q.2 = r.out) ∧\r\n    ∀ φ : Tree → A, ((NS1.evl θ F x).map fun r => r.th * φ r.out).sum = wsum Q φ := by\r\n  obtain ⟨l, h1, h2, h3⟩ := h\r\n  rw [h1.evl]\r\n  exact ⟨h2, h3⟩"};

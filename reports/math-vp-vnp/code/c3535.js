@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3535"] = {"file": "Nc/Uni/Prog.lean", "line": 139, "text": "/-- A column of the variables of all bits. -/\r\ndef cw (w : List (Fin 9 → Bool)) (i : Fin 9) : List Bool := w.map fun v => v i"};

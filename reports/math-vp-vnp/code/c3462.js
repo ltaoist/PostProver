@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3462"] = {"file": "Nc/Uni/EvalU.lean", "line": 20, "text": "/-- The address a represents the tree. -/\r\ndef Rep (H : List (Rec Kd)) : ℕ → Tree → Prop\r\n  | a, .nil => a = 0\r\n  | a, .cons t1 t2 => ∃ p q s, ((.C, ![a, p, q, s]) : Rec Kd) ∈ H ∧ Rep H p t1 ∧ Rep H q t2"};

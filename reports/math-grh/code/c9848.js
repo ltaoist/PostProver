@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9848"] = {"file": "New/Seesaw/GradingsOfY.lean", "line": 183, "text": "lemma LevelPlaces.card_GL_levelModulus : Fintype.card (GL N (X.levelModulus 1).ResRing) =\n  stdLevelIndex (levelOf (n := N) X.placeAt ⊥) := by\n  simp [levelOf, ← ker_reductionK₀_eq]; erw [Modulus.stdLevelIndex_levelOfSubgroup (H := ⊥)]; simp"};

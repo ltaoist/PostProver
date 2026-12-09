@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2042"] = {"file": "Nc/Grp/Trans.lean", "line": 38, "text": "theorem ofBits_tl (w : List Bool) : (ofBits w).tl = ofBits w.tail := by cases w <;> rfl"};

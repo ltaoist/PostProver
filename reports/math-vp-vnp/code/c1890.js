@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1890"] = {"file": "Nc/Grp/Script.lean", "line": 79, "text": "/-- The flag of a partner. -/\r\ndef rowFlag {A : ℕ} (d : RowData A) (b : Fin A) : ℕ :=\r\n  if d.1 then 0 else if b = d.2.1 ∨ b = d.2.2 then 1 else if d.2.1 ≤ b ∧ b ≤ d.2.2 then 2 else 0"};

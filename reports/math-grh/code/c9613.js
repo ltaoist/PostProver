@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9613"] = {"file": "New/Rows/LineCoordinates.lean", "line": 108, "text": "/-- The natural number j + ⌊(t + k − 1)/2⌋, the exponent of υ = `upsilonU1` in the character on V″\nfor the\nj-th lift. -/\nabbrev bigCharExp := j + (D.t + D.k - 1) / 2"};

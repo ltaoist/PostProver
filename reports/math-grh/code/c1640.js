@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1640"] = {"file": "Lib/ClassField/Places/CyclotomicCharacter.lean", "line": 145, "text": "/-- The subgroup of Gal(ℚ̄/ℚ) fixing all N-th roots of unity: the absolute Galois group of\nℚ(ζ_N). -/\nnoncomputable abbrev cycloGalGroup : Subgroup Gal(_root_.Ω/ℚ) := (cycCharMod _root_.Ω N).ker"};

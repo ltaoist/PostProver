@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c133"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 135, "text": "lemma finite_natCast_mem n [NeZero n] : {v : FinPlace K | Nat.cast n ∈ v.1}.Finite := by\n  simp [← dvd_span_singleton, finite_factors, NeZero.ne]"};

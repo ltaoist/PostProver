@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c770"] = {"file": "Nc/Cat/Mean.lean", "line": 321, "text": "/-! ### Cauchy and Schwarz -/\r\n\r\n/-- The root of the mean square. -/\r\nnoncomputable def nm (f : Fn) : ℝ := √(mean (f * f))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1861"] = {"file": "Nc/Grp/Role.lean", "line": 27, "text": "/-- A stream: argument (trie, keys). -/\r\ndef streamF : Fm := lett (foldF streamStep (.cons (.hd .id) (.quote .nil)) (.tl .id)) (.tl .id)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6979"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 243, "text": "/-- Turns a function y on pairs of indices into the matrix with entries y(i,j). -/\ndef vecToMat (y : m' × m → R) := of fun i j ↦ y (i, j)"};

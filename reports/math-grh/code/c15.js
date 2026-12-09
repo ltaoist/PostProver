@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c15"] = {"file": "Lib/Adelic/Adeles/AdditiveCharDefs.lean", "line": 19, "text": "/-- The number 2^{r₂}/√|disc E|: the volume of the integral finite adeles that gives the\nquotient of the adeles by E total mass one. -/\ndef volÔ := 2 ^ InfinitePlace.nrComplexPlaces E / ‖discr E‖₊.sqrt"};

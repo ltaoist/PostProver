@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1792"] = {"file": "Lib/ClassField/Places/SelmerDefs.lean", "line": 74, "text": "/-- The Selmer module: locally constant cocycles for ρ with values in B^n, unramified outside S\nand obeying the relations L. -/\ndef selmerModule := obeying (cocycleRels ρ ∪ (.single · 1) '' inertiaAbove Sᶜ ∪ L) B ⊓ locConst _"};

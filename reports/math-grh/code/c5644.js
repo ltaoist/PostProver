@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5644"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 203, "text": "/-- The prime number p is a prime element of the ring A_inf = W(O^♭). -/\nlemma Ainf.prime_p : Prime (p : Ainf) := by simp [Prime, p_nonzero]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5618"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 68, "text": "lemma untilt_frobGal_smul : (m • t).untilt =\n  (m.2 • t.untilt) ^ p ^ m.1.toAdd := by erw [map_pow]; simp"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c496"] = {"file": "Lib/Adelic/CuspForms/SmoothFormPairing.lean", "line": 58, "text": "lemma smoothPairing_formTranslation a φ φ' : smoothPairing B hB (V.formTranslation κ a φ)\n  (V.formTranslation κ a φ') = smoothPairing B hB φ φ' := map_classIntegral (.id _) a"};

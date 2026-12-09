@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7384"] = {"file": "Lib/Weil/Fock/OscillatorPair.lean", "line": 151, "text": "lemma principalMinor_kronecker_one g p [@DecidablePred (R × C) p] : principalMinor (g ⊗ₖ 1) p = ∏ c,\n  principalMinor g (p ⟨·, c⟩) := by\n  erw [kronecker_one, ← principalMinor_submatrix (.prodComm ..), principalMinor_blockDiagonal]; rfl"};

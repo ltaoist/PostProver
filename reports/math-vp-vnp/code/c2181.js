@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2181"] = {"file": "Nc/PermValiant.lean", "line": 64, "text": "theorem aeval_genPerm {S : ℕ} (M : Matrix (Fin S) (Fin S) (MvPolynomial ι F)) :\r\n    aeval (fun p : Fin S × Fin S => M p.1 p.2) (genPerm F S) = M.permanent := by\r\n  simp [genPerm, Matrix.permanent, map_sum, map_prod]"};

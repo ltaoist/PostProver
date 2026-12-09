@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8162"] = {"file": "New/Data/Different.lean", "line": 222, "text": "/-- For an automorphism σ of ℂ fixing K pointwise, the permutation of the infinite places of E given\nby multiplication by the place of the embedding σ∘Φ₁. -/\ndef Parameters.placePerm {P} s (σ : Gal(ℂ/K P)) := Equiv.mulLeft (.mk (.comp σ (Φ 1)) : P.Φ s)"};

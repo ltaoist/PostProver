@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c699"] = {"file": "Nc/CaseI/Multi.lean", "line": 138, "text": "theorem mem_bal {S A : Finset (Fin k)} :\r\n    A ∈ bal S ↔ A ⊆ S ∧ k ≤ 3 * A.card ∧ 3 * A.card ≤ 2 * k := by\r\n  rw [bal, Finset.mem_filter, Finset.mem_powerset]"};

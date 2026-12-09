@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4720"] = {"file": "Lib/General/NumberTheory/StableLattice.lean", "line": 72, "text": "lemma CoeffRing.eventually_mem {x} (a : ‖x‖ ≤ 1) : ∀ᶠ O : CoeffRing ℓ in .atTop, x ∈ O.1 :=\n  eventually_atTop.2 ((exists_mem_of_mem_adjoin {x}).imp (by bound))"};

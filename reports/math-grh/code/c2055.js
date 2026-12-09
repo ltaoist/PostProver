@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2055"] = {"file": "Lib/Cohomology/Etale/Functoriality.lean", "line": 89, "text": "lemma IsCohomEquiv.comp_iff (h' : IsCohomEquiv F α') : IsCohomEquiv F (α' ≫ α) ↔\n  IsCohomEquiv F α := by simp [IsCohomEquiv, ← (h' _).of_comp_iff', comp_def]; rfl"};

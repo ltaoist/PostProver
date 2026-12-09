@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5593"] = {"file": "Lib/PadicHodge/PeriodRings/CpIntegers.lean", "line": 76, "text": "/-- The ring of integers O_C of the field C_p of p-adic complex numbers. -/\nabbrev OC {p} [ThePrime p] := ↥𝓞_ℂ_[p]"};

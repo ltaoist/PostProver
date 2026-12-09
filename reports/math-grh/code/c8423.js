@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8423"] = {"file": "New/Exchange/DeterminantVectors.lean", "line": 53, "text": "lemma posProj_eq : posProj s =\n  (2⁻¹ : ℂ) • (1 + signMatrix s) := by rw [signMatrix_eq_posProj_sub]; module"};

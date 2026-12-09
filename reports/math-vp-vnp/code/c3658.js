@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3658"] = {"file": "Nc/Uni/SpecU2.lean", "line": 103, "text": "/-- The list in the end. -/\r\nnoncomputable def finL (l : List (Rc n (Bl K))) : List (Rk K) := (srt (bsl K) l n).map fun r => (r.1, List.ofFn r.2)"};

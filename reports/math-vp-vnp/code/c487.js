@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c487"] = {"file": "NS1/Scale.lean", "line": 27, "text": "theorem Plain.of_le {T T' : ℕ} {z : Tree} (h : Plain θ T z) (hT : T ≤ T') : Plain θ T' z :=\r\n  ⟨h.1, fun r hr => ⟨(h.2 r hr).1, (h.2 r hr).2.trans hT⟩⟩"};

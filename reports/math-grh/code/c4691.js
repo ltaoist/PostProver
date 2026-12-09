@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4691"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 113, "text": "lemma absNorm_span_eq_mul_star (y : 𝓞 (QuadField d)) : (span {y}).absNorm = y * star y := by\n  ext; simp [← coe_norm_int, ← abs_norm_eq_norm_sq, ← cast_abs, mul_conj']"};

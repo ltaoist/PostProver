@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1480"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 47, "text": "@[fun_prop] lemma continuous_ideleAt : Continuous (ideleAt v) := (continuous_evalAt v).units_map"};

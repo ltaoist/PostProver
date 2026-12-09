@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c115"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 69, "text": "@[simp] lemma FinPlace.one_lt_q : 1 < w.q := HeightOneSpectrum.one_lt_absNorm w"};

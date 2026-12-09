@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5830"] = {"file": "Lib/PadicHodge/WachKisin/HodgeFrame.lean", "line": 86, "text": "/-- The subring of O^♭ of the x with x^{p^f} = x, a field with p^f elements. -/\ndef flatFq := (iterateFrobenius OFlat p f).eqLocus (.id _)"};

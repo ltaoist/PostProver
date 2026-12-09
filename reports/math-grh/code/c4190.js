@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4190"] = {"file": "Lib/General/Groups/RatModInt.lean", "line": 45, "text": "@[simp] lemma QZ.ofZMod_injective : Injective (ofZMod n) := by simp [ofZMod, lift_injective, pos,\n  ← addOrderOf_dvd_iff_zsmul_eq_zero, addOrderOf_mk_inv, dvd_def]"};

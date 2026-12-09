@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6429"] = {"file": "Lib/Shimura/Uniformisation/Frames.lean", "line": 33, "text": "/-- x in GL_n of the finite adeles of E is a frame for the matrix β over E: xᴴβx is a scalar\nmatrix ε·1 with ε a unit of the profinite integers Ẑ. -/\ndef IsFrameFor := ∃ ε : (Ô ℚ)ˣ, xᴴ * β.map (algebraMap ..) * x.1 = finAdeleIncl ℚ E ε • 1"};

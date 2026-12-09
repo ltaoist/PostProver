@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7498"] = {"file": "Lib/Weil/MixedModel/AdelicSum.lean", "line": 97, "text": "/-- The inner product ∫ conj(Ψ) Ψ′ over the finite adelic vectors integral off S, for the Haar\nmeasure giving Ô^n mass one. -/\ndef localInner (Ψ Ψ' : _ → ℂ) := ∫ x in integralBox n Sᶜ, conj (Ψ x) * Ψ' x ∂latticeMeasure E n"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6740"] = {"file": "Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean", "line": 27, "text": "/-- For an integer e, the number Π(e): `lValueProd` at e for the character and places of 𝔠 if\ne ≥ 0, its inverse at −e if e < 0. -/\nnoncomputable def lValueProdInt := lValueProd 𝔠.S 𝔠.ν e.toNat / lValueProd 𝔠.S 𝔠.ν (-e).toNat"};

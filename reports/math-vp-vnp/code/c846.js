@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c846"] = {"file": "Nc/Cross/Near.lean", "line": 22, "text": "/-- The energy `∑ (2i+1)` of a set. -/\r\ndef en (S : Finset ℕ) : ℕ := ∑ i ∈ S, (2 * i + 1)"};

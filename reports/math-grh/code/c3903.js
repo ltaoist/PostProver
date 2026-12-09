@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3903"] = {"file": "Lib/General/Combinatorics/Average.lean", "line": 105, "text": "lemma finMean_sum s (f : ι → α → ℂ) : finMean (∑ i ∈ s, f i ·) = ∑ i ∈ s,\n  finMean (f i) := by simp [s.sum_comm]"};

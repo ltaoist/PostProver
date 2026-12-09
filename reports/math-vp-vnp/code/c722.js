@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c722"] = {"file": "Nc/Cat/Len.lean", "line": 19, "text": "/-- Even subadditive functions on `ℤ²` with the inequality (Q). -/\r\nstructure Len (N : ℤ × ℤ → ℝ)"};

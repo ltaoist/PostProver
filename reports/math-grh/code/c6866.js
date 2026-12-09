@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6866"] = {"file": "Lib/Weil/Construction/FiniteVacuum.lean", "line": 55, "text": "lemma finVac_add x : y ∈ stdLattice .. → finVac x * finVac y * (finHeis ..).β x y =\n  finVac (x + y) := by simp_all [↓← semichar.eq_1, semichar_add, psi₀_eq_one_of_mem ∘ mul_mem _,\n  dot_mem, traceOneAdele_mem]"};

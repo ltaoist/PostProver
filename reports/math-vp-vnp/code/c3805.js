@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3805"] = {"file": "Ov/Core/Equi.lean", "line": 56, "text": "/-- The product is associative. -/\r\ntheorem Equi.mul_assoc (s t u : Ten K I) : Equi (s * t * u) (s * (t * u)) :=\r\n  Equi.of_equiv (fun _ => Equiv.prodAssoc _ _ _) fun _ => _root_.mul_assoc _ _ _"};

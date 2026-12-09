@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c220"] = {"file": "Lib/Adelic/Adeles/IdeleHilbert90.lean", "line": 82, "text": "@[simp] lemma adeleMap_id : ∀ x, adeleMap (.id K) x = x := denseRange_algebraMap_finAdele.eq"};

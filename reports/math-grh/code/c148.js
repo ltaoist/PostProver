@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c148"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 199, "text": "lemma adeleMap_apply x : adeleMap f x w = locMap f h (x u) := by aesop"};

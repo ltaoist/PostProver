@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c711"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 41, "text": "lemma reduceGL_surjective : Surjective (reduceGL (n := n) (w := w)) :=\n  (GL_map_surjective (residue (LocInt _)) residue_surjective).comp (⟨⟨_, ·, rfl⟩, rfl⟩)"};

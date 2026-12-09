@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3647"] = {"file": "Nc/Uni/SpecU2.lean", "line": 49, "text": "theorem dIn_dl (j : ℕ) (hj : j < n) (l : List (Rc n (Bl K))) : dIn (dl j hj l) = recs j l := by\r\n  rw [dIn, dl, recs, List.map_map]\r\n  refine List.map_congr_left fun r _ => ?_\r\n  simp only [Function.comp, rot_cons hj]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2215"] = {"file": "Nc/Price/Cover.lean", "line": 23, "text": "/-- A product of the members of a family. -/\r\ndef mon (A : B → M) (v : B → ℕ) : M := ∏ β, A β ^ v β"};

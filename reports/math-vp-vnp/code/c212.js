@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c212"] = {"file": "NS1/Deal.lean", "line": 33, "text": "/-- Assign: the elements of the list are pairs (path, value). -/\r\ndef assignT (W : Tree) (o : Tree) : Tree := o.toList.foldl (fun W x => tset x.hd.path x.tl W) W"};

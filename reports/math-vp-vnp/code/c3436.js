@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3436"] = {"file": "Nc/Uni/EvThm.lean", "line": 139, "text": "theorem tot_append (m : Run A → A) (l l' : List (Run A)) : tot m (l ++ l') = tot m l + tot m l' := by simp [tot]"};

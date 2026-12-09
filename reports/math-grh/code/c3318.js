@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3318"] = {"file": "Lib/GLn/SchurModule/Nabla.lean", "line": 49, "text": "lemma map_jet F : φ (jet R p F) = jet S (map φ p) (.map φ F) := p.induction_on' (by simp) (by aesop)"};

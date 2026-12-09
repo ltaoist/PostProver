@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4268"] = {"file": "Lib/General/Groups/VirtualCharacters.lean", "line": 39, "text": "lemma IsChar.isClassFunction : IsClassFunction χ := h.rec (by aesop)"};

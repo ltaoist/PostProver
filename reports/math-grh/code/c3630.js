@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3630"] = {"file": "Lib/General/Algebra/AdicRingHomExt.lean", "line": 81, "text": "/-- For a prime ℓ, a choice of ring isomorphism ιℓ from ℂ to the algebraic closure of Q_ℓ. -/\nclass PadicIso (ℓ : outParam ℕ) [Fact ℓ.Prime] where ιℓ : ℂ ≃+* PadicAlgCl ℓ"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6980"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 247, "text": "@[simp] lemma stdForm_homSigns : stdForm _ (homSigns s s') = stdForm E' s' ⊗ₖ (stdForm _ s)ᵀ := by\n  aesop (add simp [stdForm, pairSign, diagonal])"};

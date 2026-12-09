@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7619"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 103, "text": "/-- The splitting of V obtained from a given one by exchanging the two isotropic frames k and l\nand keeping the embedding i. -/\ndef symm := mk _ _ _ D.gram_ll D.gram_kk D.gram_kl D.gram_ii D.gram_il D.gram_ik D.card_eq"};

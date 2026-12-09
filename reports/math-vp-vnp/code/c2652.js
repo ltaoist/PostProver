@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2652"] = {"file": "Nc/Tow/EndC.lean", "line": 126, "text": "theorem mem_AsU_init {a c : Fin AA} {kk : Fin U0} {s : Σ j : Fin (J + 1), T.X j} :\r\n    (Uid.init a c kk : Un R FL Pl U0 U1) ∉ AsU R FL Pl lhat n o s := by\r\n  classical\r\n  unfold AsU\r\n  rw [mem_filter]\r\n  rintro ⟨-, ν', k', he, -⟩\r\n  cases he"};

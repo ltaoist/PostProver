@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8774"] = {"file": "New/Filling/FillingData.lean", "line": 42, "text": "lemma Data.card_X₀ : Fintype.card (D.X 0) = D.k := by grind [card_X, n]"};

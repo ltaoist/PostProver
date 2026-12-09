@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1238"] = {"file": "Nc/Dl/SizeScript.lean", "line": 145, "text": "/-- The number of letters of an input party. -/\r\ndef plen (x : Fin K → List Γ) (p : Fin (K + K)) : ℕ :=\r\n  Fin.addCases (motive := fun _ => ℕ) (fun _ => 0) (fun κ => (x κ).length) p"};

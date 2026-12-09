@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9595"] = {"file": "New/Rows/LineCoordinates.lean", "line": 26, "text": "lemma ideal_untwistedModulus_eq_span {P : Parameters} (D : Data P) {c} : (D.untwistedModulus\n  c).ideal = span {D.piGBar ^ c} := by simp [levelModulus, ← span_singleton_pow, span_piGBar]; rfl"};

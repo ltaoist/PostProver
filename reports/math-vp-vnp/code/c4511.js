@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4511"] = {"file": "Paper/Tensors.lean", "line": 187, "text": "/-- A wire has no direction. -/\r\ntheorem lem_exponents_symm (φ : Spec K I) (u v : I) : φ.e u v = φ.e v u := by\r\n  rw [Spec.e, Spec.e, (def_spectral_congr φ).2 (Equi.wire_comm 2 u v)]"};

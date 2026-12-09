@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2537"] = {"file": "Nc/Tape/Rep.lean", "line": 31, "text": "/-- The unit: 1 at the empty word. -/\r\ndef one : Series F Ω := fun o => if o = [] then 1 else 0"};

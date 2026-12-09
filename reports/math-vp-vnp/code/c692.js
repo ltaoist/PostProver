@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c692"] = {"file": "Nc/CaseI/Multi.lean", "line": 54, "text": "/-- The coefficient of the product of the variables (a, x a), a ∈ S. -/\r\nnoncomputable def cf (S : Finset (Fin k)) (P : MvPolynomial (Fin k × T) F) (x : Fin k → T) : F :=\r\n  P.coeff (mono S x)"};

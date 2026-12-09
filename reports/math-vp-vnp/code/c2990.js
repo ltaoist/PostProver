@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2990"] = {"file": "Nc/Tow/Slp0.lean", "line": 21, "text": "/-- Computed in at most `Y ^ a` steps. -/\r\ndef CY (D : ℕ) (H : Set (Inp → ℕ)) (Y a : ℕ) (f : Inp → ℕ) : Prop := Cost D H (Y ^ a) f"};

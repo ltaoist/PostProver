@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7179"] = {"file": "Lib/Weil/DualPair/PairSplitting.lean", "line": 153, "text": "@[simp] lemma pairChar_apply : pairChar a b p = a.1 p.2.det * (b.1 p.1.det : ℂ)⁻¹ := mul_comm .."};

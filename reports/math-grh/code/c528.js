@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c528"] = {"file": "Lib/Adelic/Hecke/ClassMean.lean", "line": 176, "text": "lemma classIntegral_add {g} (h : f ∈ smoothInvariants Γ) (h' : g ∈ smoothInvariants Γ) :\n  classIntegral Γ K (f + g) = classIntegral Γ K f +\n  classIntegral Γ K g := by simp [↓classIntegral_sum univ (fun _ ↦ .id _) 1 (f := (cond · f g)), *]"};

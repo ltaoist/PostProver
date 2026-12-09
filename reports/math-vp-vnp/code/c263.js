@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c263"] = {"file": "NS1/Guess.lean", "line": 27, "text": "/-- The powers `c ^ (2 ^ b)`, `b < B`, of all constants. -/\r\ndef expand (B : ℕ) : KT R → KT R\r\n  | none => none\r\n  | leaf c => comb c B\r\n  | node l r => node (l.expand B) (r.expand B)"};

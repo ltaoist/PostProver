@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9744"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 279, "text": "/-- The modulus of E whose ideal is the whole ring of integers. -/\nabbrev unitModulus : Modulus E := ⟨⊤, top_ne_bot, (by simp [·.2.1])⟩"};

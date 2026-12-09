@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c548"] = {"file": "Nc/Acc/Line.lean", "line": 23, "text": "/-- `p` along the line through 0 and `u`. -/\r\nnoncomputable def line (u : σ → F) : MvPolynomial σ F →ₐ[F] Polynomial F :=\r\n  MvPolynomial.aeval fun l => Polynomial.C (u l) * Polynomial.X"};

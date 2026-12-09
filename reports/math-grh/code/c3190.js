@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3190"] = {"file": "Lib/DiscreteSeries/Theta/OscillatorDefs.lean", "line": 49, "text": "/-- The weight of the vacuum on a row of sign s: γ minus the number of columns c with σ s ε'_c =\n−1. -/\ndef vacuumWeight s := T.γ - #{c | T.σ * s * ε' c ≠ 1}"};

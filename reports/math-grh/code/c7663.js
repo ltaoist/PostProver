@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7663"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 419, "text": "/-- The finite adelic vector g⁻¹(l t*⁻¹a + ιw + ktb), formed with the finite parts of the\nmatrices g⁻¹l t*⁻¹, g⁻¹ι and g⁻¹kt. -/\ndef finFrameVector := (D.frameAt g t).map snd *ᵥ (a ⊕ᵥ b ⊕ᵥ w)"};

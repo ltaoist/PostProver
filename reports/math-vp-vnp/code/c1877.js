@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1877"] = {"file": "Nc/Grp/RoleProg.lean", "line": 50, "text": "theorem foldl_yard (tt ub m : ℕ) : (List.replicate tt ()).foldl (fun (k : ℕ) _ => ub + k) m = tt * ub + m := by\r\n  induction tt generalizing m with\r\n  | zero => simp\r\n  | succ tt ih =>\r\n    rw [List.replicate_succ, List.foldl_cons, ih]\r\n    ring"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6217"] = {"file": "Lib/Shimura/IntegralModel/NeatLevel.lean", "line": 229, "text": "lemma isSignedFrameFor_one (g : Gf E n) : IsSignedFrameFor g.1 1 1 :=\n  ⟨⟨1, by simpa [U] using g.2⟩, by simpa using .one⟩"};

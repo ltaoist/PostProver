@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3545"] = {"file": "Lib/GaloisRep/Main/HeckeOperatorOfFunction.lean", "line": 44, "text": "lemma indicator_subgroup_mul_left {k g} : k ∈ K → indicator K 1 (k * g) =\n  (indicator K 1 g : ℂ) := by aesop"};

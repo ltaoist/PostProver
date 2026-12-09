@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1688"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 96, "text": "lemma val_comap_lt_one {x} : (comap A' j) x < 1 ↔ A' (j x) < 1 := isEquiv_comap.lt_one_iff_lt_one"};

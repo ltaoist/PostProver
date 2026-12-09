@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5675"] = {"file": "Lib/PadicHodge/TateSen/NearOne.lean", "line": 125, "text": "lemma exists_gp_eq_algHom (γ : _ →ₐ[ℤ_[p]] ℂ_[p]) : ∃ s : Gp p, ∀ x, γ x = s x := ⟨restrictNormal'\n  (γ.extendScalarsOfIsLocalization _ _⁰) _, by simp [restrictNormal', PadicComplex.coe_eq]⟩"};

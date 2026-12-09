@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3930"] = {"file": "Ov/Duality/Minimal.lean", "line": 117, "text": "theorem keeps_onCls {P : PreSpec K I} {x y : Ten K I} {c : ℝ} (h : ∀ t, P.p (t * x) ≤ c * P.p (t * y)) :\r\n    Duality.Keeps (onCls P) (cls x) (cls y) c := by\r\n  intro m\r\n  rw [← cls_rep m, ← cls_mul, ← cls_mul, onCls_cls, onCls_cls]\r\n  exact h _"};

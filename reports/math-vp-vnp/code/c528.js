@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c528"] = {"file": "Nc/Acc/ApproxMain.lean", "line": 72, "text": "theorem ordGE_codeB (N : ℕ) (w : List Bool) (q : Fin N × Option Bool) : OrdGE 0 (codeB E[T;T⁻¹] N w q) := by\r\n  unfold codeB\r\n  split_ifs\r\n  · exact ordGE_one\r\n  · exact OrdGE.zero 0"};

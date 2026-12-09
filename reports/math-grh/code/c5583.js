@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5583"] = {"file": "Lib/PadicHodge/PeriodRings/CpIntegers.lean", "line": 22, "text": "lemma coeff_tiltMap {x : PreTilt R p} {n} {y : R} (h : y = coeff _ p n x) :\n    f y = coeff _ p n (tiltMap f x) := .symm (congrArg _ h.symm)"};

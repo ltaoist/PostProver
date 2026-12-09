@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5392"] = {"file": "Lib/PadicHodge/Crystalline/Jumps.lean", "line": 104, "text": "lemma jump_eq_zero_iff : jump ρ γ u = 0 ↔ ∀ f ∈ hodgeTateMaps ρ γ u, f = 0 :=\n  finrank_eq_zero.trans eq_bot_iff"};

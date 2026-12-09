@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3860"] = {"file": "Ov/Core/Tensor.lean", "line": 88, "text": "/-- The wire ⟨n⟩_pq of dimension n between p and q. If p = q and n > 0 it is equivalent to 1. -/\r\ndef wire (K : Type) [Field K] {I : Type} [Fintype I] [DecidableEq I] (n : ℕ) (p q : I) : Ten K I :=\r\n  push ![p, q] (unit K (Fin 2) n)"};

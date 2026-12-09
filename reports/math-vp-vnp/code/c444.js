@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c444"] = {"file": "NS1/Parts.lean", "line": 54, "text": "/-- The trie with the parts. -/\r\ndef partsT (m : ℕ) : List (List Bool) → Tree → List Tree → Tree\r\n  | [], W, _ => W\r\n  | p :: ps, W, l => partsT m ps (tset p (listT (l.take m).reverse) W) (l.drop m)"};

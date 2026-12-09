@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2219"] = {"file": "Lib/Cohomology/Hodge/HodgeSite.lean", "line": 53, "text": "/-- The multiplicative group: the functor sending a commutative ring R to its unit group R^×,\nwritten additively. -/\ndef Gm : AbFunctor CommRingCat :=\n  liftCoeff (forget₂ .. ⋙ CommMonCat.units ⋙ CommGrpCat.toAddCommGrp)"};

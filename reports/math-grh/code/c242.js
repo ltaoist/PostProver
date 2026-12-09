@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c242"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 37, "text": "/-- The set S ∪ S̄ of the finite places in S and their complex conjugates. -/\nabbrev Set.conjClosure := S ∪ star ⁻¹' S"};

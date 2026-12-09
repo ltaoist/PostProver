@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c227"] = {"file": "NS1/Eval.lean", "line": 65, "text": "/-- Choose by the length of the value of `b`. -/\r\ndef selF : List Fm → Fm → Fm\r\n  | [], _ => .fail\r\n  | c :: cs, b => .ite b (selF cs (.tl b)) c"};

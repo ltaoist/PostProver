@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7534"] = {"file": "Lib/Weil/MixedModel/HyperbolicSpace.lean", "line": 30, "text": "lemma signs_comp_refl {m} {t : m → ℤˣ} : t ∘ Equiv.refl m = t := rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2789"] = {"file": "Nc/Tow/Load.lean", "line": 42, "text": "theorem kap_sq {j : ℕ} (n : T.Ed j → ℕ) :\r\n    T.kap n ^ 2 = (r : ℝ) * Fintype.card (T.X j) / 2 * ∑ e, (n e : ℝ) ^ 2 :=\r\n  Real.sq_sqrt (mul_nonneg (by positivity) (Finset.sum_nonneg fun e _ => sq_nonneg _))"};

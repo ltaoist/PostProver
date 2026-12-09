@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1062"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 78, "text": "/-- The image in ℂ of the ring of integers of K = ℚ(i√d), as a subring of ℂ. -/\ndef quadInt := ((algebraMap (QuadField d) ℂ).comp (algebraMap (𝓞 (QuadField d)) _)).range"};

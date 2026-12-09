@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c258"] = {"file": "NS1/EvalThm.lean", "line": 132, "text": "theorem flatMap_single {α β : Type*} (l : List α) (g : α → β) : (l.flatMap fun a => [g a]) = l.map g := by\r\n  induction l with\r\n  | nil => rfl\r\n  | cons a l ih => simp [List.flatMap_cons, ih]"};

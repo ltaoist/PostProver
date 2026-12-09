@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1731"] = {"file": "Nc/Grp/GroupProg.lean", "line": 200, "text": "/-- The state of GROUP. -/\r\ndef encG (T ub : ℕ) (t : Tree) : Tree := .cons (num T) (.cons (num ub) t)"};

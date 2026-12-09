@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2940"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 100, "text": "/-- For l = 2λ, the real number c(λ) = |λ|² − |ρ|², with ρ the half sum of the roots positive\nfor λ. -/\ndef HCParam.casimirValue (l : HCParam ε) := ∑ i, (l i ^ 2 - twoRho l ⊤ i ^ 2 : ℝ) / 4"};

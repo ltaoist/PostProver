@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1519"] = {"file": "Nc/Flag/Words.lean", "line": 212, "text": "theorem refl_apply (A : U n) (i j : Fin n) : mat (refl A) i j = mat A (Fin.rev j) (Fin.rev i) := rfl"};

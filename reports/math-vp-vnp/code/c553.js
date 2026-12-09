@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c553"] = {"file": "Nc/Acc/Loop.lean", "line": 32, "text": "/-- Guess a word. -/\r\ndef gwd : ℕ → Fm\r\n  | 0 => .quote .nil\r\n  | M + 1 => .cons (.ite .guess (.quote one) (.quote .nil)) (gwd M)"};

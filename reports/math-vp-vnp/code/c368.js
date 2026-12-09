@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c368"] = {"file": "NS1/Machine.lean", "line": 56, "text": "/-- A tree as a list of trees. -/\r\ndef toList : Tree → List Tree\r\n  | nil => []\r\n  | cons a b => a :: b.toList"};

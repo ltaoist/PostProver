@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2929"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 51, "text": "/-- The subgroup U(diag ε)∩U(n) of U(diag ε), consisting of the elements that are unitary\nmatrices. -/\ndef maxCompactU (ε : n → ℤˣ) := (U 1).subgroupOf (U (signMatrix ε))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2016"] = {"file": "Nc/Grp/SumSeg.lean", "line": 41, "text": "/-- The string of a partner. -/\r\ndef joined (bits : Γ → List Bool) (sep : List Bool) {N : ℕ} (X : Fin N → List Γ) : List Bool :=\r\n  (List.ofFn fun i => (X i).flatMap bits ++ sep).flatten"};

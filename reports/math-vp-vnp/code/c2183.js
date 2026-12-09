@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2183"] = {"file": "Nc/Plus/Interface.lean", "line": 14, "text": "/-- The unit has exactly one holder in the group `g`. -/\r\ndef OneIn {A mm : ℕ} {U : Type} (h0 h1 : U → Fin A) (a : Fin A → Fin mm) (g : Fin mm) (id : U) : Prop :=\r\n  (a (h0 id) = g ∧ a (h1 id) ≠ g) ∨ (a (h0 id) ≠ g ∧ a (h1 id) = g)"};

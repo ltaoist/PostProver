@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1721"] = {"file": "Lib/ClassField/Places/LocalFrobenius.lean", "line": 23, "text": "lemma dvd_iff_valuationVia_le : x ∣ y ↔ valuationVia k A y ≤ valuationVia k A x :=\n  (integer.integers _).dvd_iff_le"};

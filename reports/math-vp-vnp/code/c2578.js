@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2578"] = {"file": "Nc/Tow/CapOk.lean", "line": 32, "text": "theorem lev_eq (L : Tg T m AA → ℕ) (j : Fin (J + 1)) : lev L j.1 = fun e => L (.edge j e) := by\r\n  funext e\r\n  unfold lev\r\n  rw [dif_pos j.2]"};

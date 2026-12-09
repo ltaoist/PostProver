@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6986"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 281, "text": "/-- For a character a of [U(1)] and a natural number k, the Hecke character x ↦ a(x/x̄)\nυ(x)^(−k) of E. -/\ndef AutChar.spaceChar (k : ℕ) := a.baseChange * SplittingChar.υ⁻¹ ^ k"};

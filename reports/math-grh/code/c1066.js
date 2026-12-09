@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1066"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 102, "text": "/-- The multiplier l ↦ ±exp(2πi E(l,t)), with sign + exactly when l/2 ∈ Λ, and E the Riemann\nform of H. -/\ndef CMLattice.multiplier l := sigmaSign C.1 l * C.hermitianForm.riemannPhase l C.t"};

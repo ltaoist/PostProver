@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1142"] = {"file": "Lib/CM/Sigma/SigmaFunction.lean", "line": 55, "text": "/-- For a period lattice Λ and complex number w, the complex number 1 if w/2 lies in Λ and −1\notherwise. -/\nnoncomputable def sigmaSign w := ite (w / 2 ∈ L.lattice) (1 : ℂ) (-1)"};

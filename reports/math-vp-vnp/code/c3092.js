@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3092"] = {"file": "Nc/Tow/Tree.lean", "line": 26, "text": "/-- The first index with the smallest value. -/\r\nnoncomputable def im {h : ℕ} (hh : 0 < h) (f : Fin h → ℕ) : Fin h := (exists_im hh f).choose"};

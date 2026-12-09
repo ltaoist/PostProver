@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3376"] = {"file": "Lib/GLn/SchurModule/WeightRepBasic.lean", "line": 50, "text": "lemma gramForm_apply (ξ η : WeylIndex n κ → ℂ) : gramForm ξ η = star ξ ⬝ᵥ weylGramOver *ᵥ η := rfl"};

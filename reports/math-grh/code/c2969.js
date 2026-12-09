@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2969"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 240, "text": "/-- For a relation r on indices, the endomorphism Σ E_ab E_ba of a gl_n-module, summed over the\npairs (a,b) with r(a,b). -/\ndef GlModule.casimir r [DecidableRel r] := ∑ a, ∑ b with r a b, ρ.E a b * ρ.E b a"};

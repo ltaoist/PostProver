@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1825"] = {"file": "Nc/Grp/Pack.lean", "line": 29, "text": "/-- Costs of writing. -/\r\ndef putCost (ub : ℕ) (kss : List (List (List Bool))) : ℕ :=\r\n  (kss.map fun ks => (ks.map fun k => ub * 90 + k.length * 60 + 330).sum + 200).sum"};

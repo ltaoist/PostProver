@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c644"] = {"file": "Nc/CaseI/Cube.lean", "line": 25, "text": "theorem half_apply (u : Fin k → SignType) (x : Fin k) : half u x = ((u x : SignType) : ℝ) / 2 := rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2721"] = {"file": "Nc/Tow/Ever7.lean", "line": 29, "text": "/-- Units of zeros and counts of a role. -/\r\nnoncomputable def padR (r' : (sys R FL Pl).R) : ℕ :=\r\n  (1 + Fintype.card (((sys R FL Pl).kind r'.1).SlAt r'.2)) * num R ch FL lhat (nn n) (oo R FL Pl o) (eE R FL r'.1)"};

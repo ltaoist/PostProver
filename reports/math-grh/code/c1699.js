@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1699"] = {"file": "Lib/ClassField/Places/LocalBasics.lean", "line": 12, "text": "/-- The action of Gal(Ω/ℚ) on the multiplicative group Ω^×, written additively, as a ℤ-linear\nrepresentation. -/\nnoncomputable abbrev galUnitsRep := @unitsRep Gal(Ω/ℚ) Ω _ _ _"};

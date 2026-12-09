@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2898"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/CasimirOnPsi.lean", "line": 13, "text": "lemma exists_equiv_fin_lt_iff (hl : l.Injective) : ∃ e : Fin (Fintype.card n) ≃ n, ∀ a b,\n  l (e a) < l (e b)\n  ↔ a < b := ⟨_, fun _ _ ↦ lt_iff_lt_of_le_iff_le (@monoEquivOfFin n _ (.lift' l hl) _ rfl).2⟩"};

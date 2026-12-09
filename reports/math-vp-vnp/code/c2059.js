@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2059"] = {"file": "Nc/Grp/Trans.lean", "line": 181, "text": "/-- One step. -/\r\ndef stepL (tab : Fin nC → (Fin nI → Bool) → List (Opt nC nO Λ)) (s : TSt nC nI nO Λ) : List (A × TSt nC nI nO Λ) :=\r\n  (tab s.1 fun i => (s.2.1 i).headD false).map fun o => (o.wt.val θ, o.app s)"};

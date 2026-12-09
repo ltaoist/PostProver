@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1973"] = {"file": "Nc/Grp/Steps.lean", "line": 24, "text": "/-- Write the cells of `wr`. -/\r\ndef ovr (wr : Finset Ce) (v σ : Ce → W) : Ce → W := fun c => if c ∈ wr then v c else σ c"};

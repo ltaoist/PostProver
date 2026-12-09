@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c869"] = {"file": "Lib/Adelic/Witt/FrameAction.lean", "line": 28, "text": "/-- The matrix X has entries in the subring O and a left inverse with entries in O. -/\ndef IsPrimitiveMatrix := IsIntMatrix O X ∧ ∃ L : Matrix k n R, IsIntMatrix O L ∧ L * X = 1"};

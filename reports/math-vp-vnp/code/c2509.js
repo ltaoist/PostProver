@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2509"] = {"file": "Nc/Tape/Rat.lean", "line": 30, "text": "theorem zero : RatLe 0 (0 : Series F Ω) :=\r\n  ⟨Empty, inferInstance, ⟨0, 0, 0⟩, by simp, by ext o; simp [Rep.series]⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c537"] = {"file": "Lib/Adelic/Hecke/HeckeBasic.lean", "line": 34, "text": "lemma levelSpace_anti : K ≤ K' → levelSpace π K' ≤ levelSpace π K := by aesop_cat"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3237"] = {"file": "Nc/Tower/Inst.lean", "line": 283, "text": "theorem sh_idx (i k : Fin h) (hk : k ≠ i) : sh i (idx i k hk) = k := (exists_sh hk).choose_spec"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3607"] = {"file": "Nc/Uni/SpecU.lean", "line": 111, "text": "/-- What it writes to the bucket b. -/\r\ndef dOut (b : Bl K) (d : List (Dr K)) : List (Bool × List (Option (Bl K))) :=\r\n  (d.filter fun d => d.2.1 = b).map fun d => (d.1, d.2.2 ++ [some d.2.1])"};

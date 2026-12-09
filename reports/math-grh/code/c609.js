@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c609"] = {"file": "Lib/Adelic/QuotientMeasure/Unimodular.lean", "line": 35, "text": "lemma integral_count_eq_tsum (f : I → ℂ) : ∫ x, f x ∂count = ∑' x, f x := by\n    simpa using! integral_sum_dirac (c := 1) nofun"};

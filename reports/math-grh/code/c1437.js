@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1437"] = {"file": "Lib/ClassField/HeckeCharacter/LineParabolic.lean", "line": 162, "text": "/-- The complex matrix of components of the adelic matrix x at the infinite place v. -/\nabbrev atRealPlace v := x.map (·.1 v)"};

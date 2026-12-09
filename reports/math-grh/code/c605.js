@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c605"] = {"file": "Lib/Adelic/QuotientMeasure/PeriodicMean.lean", "line": 54, "text": "lemma quotMean_translate a : quotMean B₀ (F <| · + a) = quotMean B₀ F :=\n  .trans (by simp [quotMean, ← h.apply_out_mk]) (integral_add_right_eq_self _ ↑a)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c468"] = {"file": "NS1/Postpone.lean", "line": 133, "text": "theorem part_cons (a c : Bool) (p : List Bool) (b : List (List Bool)) :\r\n    part a ((c :: p) :: b) = if c = a then p :: part a b else part a b := by\r\n  unfold part\r\n  by_cases h : c = a <;> simp [h]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c538"] = {"file": "Nc/Acc/CompK.lean", "line": 65, "text": "theorem fail (x : Tree) : KV θ κ S .fail x 0 0 := ⟨[], .fail x, by simp, by simp [val]⟩"};

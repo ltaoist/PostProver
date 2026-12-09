@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1477"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 40, "text": "/-- The group of finite ideles of K whose components at all places outside S are units. -/\ndef idelesUnitOff := ⨅ v ∉ S, ((map Valued.v.toMonoidHom).comp (ideleAt v)).ker"};

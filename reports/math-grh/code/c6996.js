@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6996"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 38, "text": "@[simp] lemma semichar_ne_zero : semichar (x : n → 𝔸f E) ≠ 0 := coe_ne_zero _"};

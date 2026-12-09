@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5940"] = {"file": "Lib/Shimura/AbelianScheme/KernelRing.lean", "line": 93, "text": "/-- The spectrum of an R-algebra B, as a scheme over Spec R. -/\nabbrev specOver R B [CommRing.{0} R] [CommRing B] [Algebra R B] :=\n  CategoryTheory.Over.mk (Spec.map (ofHom (algebraMap R B)))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1489"] = {"file": "Nc/Flag/Walk.lean", "line": 147, "text": "theorem tr_apply {n n' : ℕ} (h : n ≤ n') (A : U n') (i j : Fin n) :\r\n    mat (tr h A) i j = mat A (Fin.castLE h i) (Fin.castLE h j) := rfl"};

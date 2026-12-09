@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7612"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 69, "text": "/-- The orthogonal sum of hyperbolic space of rank 2p and V₀. -/\ndef hypSum := (hypSpace E p).sum V₀"};

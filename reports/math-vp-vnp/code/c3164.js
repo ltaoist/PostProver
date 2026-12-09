@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3164"] = {"file": "Nc/Tower/Grp.lean", "line": 85, "text": "/-- The value at s = 0. -/\r\nnoncomputable def evG : G h n →* SL2 h := Matrix.SpecialLinearGroup.map (ev n)"};

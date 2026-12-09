@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8090"] = {"file": "New/Data/AdmissibleData.lean", "line": 97, "text": "/-- The natural number h₂ − ⌊(t+1)/2⌋, with h₂ half the gap and truncated subtraction. -/\ndef reducedHalfGap := D.h₂ - (D.t + 1) / 2"};

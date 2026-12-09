@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4590"] = {"file": "Paper/Tree.lean", "line": 1391, "text": "/-- The exponent of the trees of a tower with the constant c. -/\r\ndef cTree (c : ℕ) : ℕ := (c + 4) * 200000 + cKap c * (2 * c + 1) + 7 + (4 + (2 * c * c + 1 + c) * c) * 8 +\r\n  (1 + 8 * (c * (2 * c + 1) ^ 7))"};

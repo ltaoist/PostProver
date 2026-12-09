@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2129"] = {"file": "Lib/Cohomology/Etale/TestEnvelope.lean", "line": 41, "text": "lemma IsSolutionClosed.map_dvd_iff (h : IsSolutionClosed g) {x y} : g x ∣ g y ↔ x ∣ y :=\n  ⟨by simpa [← h.1.eq_iff, dvd_def, IsSolution,\n  Finset.sum_range, neg_add_eq_zero] using (h.2 4 ([-y].getD · x)), map_dvd g⟩"};

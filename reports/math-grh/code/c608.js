@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c608"] = {"file": "Lib/Adelic/QuotientMeasure/Unimodular.lean", "line": 30, "text": "lemma measurePreserving_count (e : I ≃ H) : MeasurePreserving e count count :=\n    ⟨.of_discrete, .trans (map_sum .of_discrete) (by simp [count, ← Function.comp_def])⟩"};

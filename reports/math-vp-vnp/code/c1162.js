@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1162"] = {"file": "Nc/Dl/Scr.lean", "line": 142, "text": "theorem dt_inj : Function.Injective C.dt := by\r\n  intro d d' h\r\n  apply C.dc_inj\r\n  rw [← path_ofBits (C.dc d), ← path_ofBits (C.dc d')]\r\n  exact congrArg Tree.path h"};

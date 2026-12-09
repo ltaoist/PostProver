@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8087"] = {"file": "New/Data/AdmissibleData.lean", "line": 87, "text": "/-- The number N₁⌈y/N₁⌉, or 0 if y ≤ 0: the least natural multiple of N₁ that is at least y. -/\ndef roundUp := D.N₁ * ⌈y / D.N₁⌉₊"};

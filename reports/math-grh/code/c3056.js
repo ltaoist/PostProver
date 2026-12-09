@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3056"] = {"file": "Lib/DiscreteSeries/Haar/UnitaryNorm.lean", "line": 46, "text": "lemma U.norm_inv : ‖g⁻¹.1.1‖ = ‖g.1.1‖ := by simp [↓coe_inv IsHermInvolution.mul_self,\n  norm_mul_mem_unitary,\n  norm_mem_unitary_mul, IsHermInvolution.mem_unitary, Matrix.l2_opNorm_conjTranspose]"};

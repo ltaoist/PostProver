@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1566"] = {"file": "Nc/G/Defs.lean", "line": 256, "text": "/-- The units given at a slot, in the order of the enumeration of all units. -/\r\nnoncomputable def ids (z : M.Z) : List (Uid A U0 M.N U1) :=\r\n  (allIds A U0 M.N U1).filter fun id => id ∈ P.cons n o z"};

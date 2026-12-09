@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2516"] = {"file": "Nc/Tape/Rat.lean", "line": 83, "text": "/-- The series of one letter. -/\r\ndef Series.letter [DecidableEq Ω] (a : Ω) : Series F Ω := fun o => if o = [a] then 1 else 0"};

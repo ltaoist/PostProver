@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1747"] = {"file": "Lib/ClassField/Places/Places.lean", "line": 24, "text": "lemma mem_centrePrime {x} : x ∈ centrePrime K A ↔ valuationVia K A x < 1 := A.valuation_lt_one_iff _"};

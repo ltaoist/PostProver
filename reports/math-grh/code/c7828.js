@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7828"] = {"file": "Lib/Weil/Unramified/SphericalHecke.lean", "line": 37, "text": "lemma Gf.supportedOn_star : supportedOn n {star w} = supportedOn n {w} := by aesop"};

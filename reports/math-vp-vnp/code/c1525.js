@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1525"] = {"file": "Nc/Flag/Words.lean", "line": 255, "text": "theorem Len.refl_S (l : Len (U n)) : l.refl.S = l.S := by\r\n  unfold Len.S\r\n  rw [← Equiv.sum_comp Fin.revPerm]\r\n  refine sum_congr rfl fun j _ => ?_\r\n  show l.val (Nc.Flag.refl _) = _\r\n  rw [refl_x]\r\n  simp"};

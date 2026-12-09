@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6968"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 193, "text": "/-- The Weil operators preserve the inner product: ⟨ω(g)f, ω(g)f′⟩ = ⟨f, f′⟩ for g in G and f,\nf′ in 𝒮(V). -/\nlemma dataInner_omega : V.dataInner (V.ω g f) (V.ω g f') = V.dataInner f f' := modelInner_weilRep .."};

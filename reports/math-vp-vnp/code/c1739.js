@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1739"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 30, "text": "/-- Is it a unit made by the move `x`? -/\r\ndef isNewOf {M : Sys F (K + K + A') E} (x : Fin E) : G.Uid (K + K) U0 M.N U1 → Bool\r\n  | .init _ _ _ => false\r\n  | .new ν _ => decide (ν.1 = x)"};

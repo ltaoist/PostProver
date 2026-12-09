@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8050"] = {"file": "New/Curve/LiveSum.lean", "line": 87, "text": "/-- The number h₂ − ⌊(t+1)/2⌋ if h ≥ k and h ≡ k mod t+1, else 0: the columns of height h that\nkeep their height under branching to Y_m. -/\ndef keptColumns := ite (D.k ≤ h ∧ D.t + 1 ∣ h - D.k) D.reducedHalfGap 0"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1562"] = {"file": "Nc/G/Defs.lean", "line": 232, "text": "/-- The units given before move `x`. -/\r\ndef used (x : ℕ) : Finset (Uid A U0 M.N U1) :=\r\n  (univ.filter fun z : M.Z => z.1.1 < x).biUnion fun z => P.cons n o z"};

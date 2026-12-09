@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3036"] = {"file": "Lib/DiscreteSeries/Haar/RegularRepL2.lean", "line": 57, "text": "lemma measure_ball_ne_top_of_isProperMap (hj : IsProperMap j) R :\n  ν {s | ‖(j s).1.1 - 1‖ ≤ R} ≠ ⊤ := by\n  simpa [← dist_eq_norm] using! (hj.isCompact_preimage (isCompact_closedBall 1 R)).measure_ne_top"};

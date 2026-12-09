@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2887"] = {"file": "Nc/Tow/Net.lean", "line": 198, "text": "/-- The target whose units are given in a relay. -/\r\ndef inpR : RM T m AA → Tg T m AA\r\n  | .inn j _ e => .edge j.castSucc e\r\n  | .mid j e s => if s = 0 then .edge j.castSucc e else .nxt (.mid j e s)\r\n  | .fin e => .edge (Fin.last J) e\r\n  | x => .nxt x"};

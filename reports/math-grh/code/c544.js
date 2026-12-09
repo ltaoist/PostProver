@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c544"] = {"file": "Lib/Adelic/Hecke/HeckeBasic.lean", "line": 95, "text": "lemma heckeFun_mem_levelSpace : heckeFun π K f v ∈ levelSpace π _ χ' := (by\n  simp [↓← (apply_heckeFun h hf h1 _).2, heckeFun, ← hf' (_ * _) ·, fun_smul_left h])"};

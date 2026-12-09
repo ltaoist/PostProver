@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3544"] = {"file": "Nc/Uni/Prog.lean", "line": 194, "text": "theorem flatMap_nil' {α β : Type*} (l : List α) : (l.flatMap fun _ => ([] : List β)) = [] := by simp"};

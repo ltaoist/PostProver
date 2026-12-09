@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7594"] = {"file": "Lib/Weil/MixedModel/Names.lean", "line": 35, "text": "lemma name_projOn f : V.name S Ψ (V.projOn S f) = V.name S Ψ f := by simp [name, ← projOn_union]"};

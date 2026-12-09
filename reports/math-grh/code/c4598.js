@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4598"] = {"file": "Lib/General/LinearAlgebra/ValuedMatrix.lean", "line": 21, "text": "lemma twistedNorm_map_eq_prod p : ∀ z : S[X], twistedNorm (.map σ) p z = ∏ i ∈ range p, z.map (σ ^\n  i) := by induction p <;> simp_all [twistedNorm, prod_range_succ', mul_comm]; congr! 2 <;> aesop"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2588"] = {"file": "Nc/Tow/Cards.lean", "line": 66, "text": "theorem card_V_Nr {j : ℕ} (hj : j ≤ J) (i : Fin h) :\r\n    Fintype.card (T.V j i) * Fintype.card T.Nr ≤ Fintype.card (T.Ed j) := by\r\n  rw [← Fintype.card_prod, ← Fintype.card_congr (T.nr hj i)]\r\n  exact Fintype.card_subtype_le _"};

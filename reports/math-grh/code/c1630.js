@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1630"] = {"file": "Lib/ClassField/Places/CyclotomicCharacter.lean", "line": 96, "text": "lemma pow_dvd_cycChar_sub_iff r : l.cast ^ r ∣ (cycChar Ω l σ).1 - q ↔ (cycCharMod Ω (l ^ r) σ).1 =\n  q := by simp [← Ideal.mem_span_singleton, ← ker_toZModPow, cycCharMod_prime_pow_eq]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1797"] = {"file": "Lib/ClassField/Places/TameInertia.lean", "line": 18, "text": "lemma valuation_smul_div_sub_one_lt_one {w} (v : A w = 1) : A (s • w / w - 1) < 1 := by\n  simpa [*, div_sub_one, ← A.valuation.zero_iff] using hs.2 w"};

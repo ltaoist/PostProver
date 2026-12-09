@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3451"] = {"file": "Nc/Uni/EvThm2.lean", "line": 52, "text": "theorem cost_seq (r s : Run A) : ((r.seq s).cost : ℤ) = r.cost + s.cost := by\r\n  simp [Run.seq]"};

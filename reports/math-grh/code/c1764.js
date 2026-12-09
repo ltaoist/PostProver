@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1764"] = {"file": "Lib/ClassField/Places/Places.lean", "line": 136, "text": "lemma IsPlaceOver.exists_above [Algebra.IsAlgebraic L Ω] : ∃ u : FinPlace L, IsPlaceOver A u ∧\n  u.below K = v := by grind [exists_isPlaceOver_of_val_ne_one L (by simp [↓map_ne_zero])\n  ((h _).2 (absNorm_mem _)).ne, → isPlaceOver_below, unique]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1216"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 514, "text": "theorem size_gN (y : NmT S M U0 U1 pS) : (gN C y).tree.size ≤ 4 * Lc + 5 := by\r\n  have := size_bits (H.nm y)\r\n  rw [gN, size_get]\r\n  omega"};

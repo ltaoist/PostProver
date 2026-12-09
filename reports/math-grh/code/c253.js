@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c253"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 69, "text": "lemma Gf.atPlace_star_eq_one_iff : g.atPlace (star w') = 1 ↔ g.atPlace w' = 1 := by\n  aesop (add safe Units.ext, simp [(atPlace_star (star_star w')), atPlace_star])"};

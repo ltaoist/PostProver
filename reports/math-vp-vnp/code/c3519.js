@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3519"] = {"file": "Nc/Uni/Prog.lean", "line": 28, "text": "/-- A record, as it is written. -/\r\ndef rec' (f : Bool) (κ : K) (cs : List (Fin 4 → Bool)) : List (Sy M K) := rw' f ((cont κ cs).map some ++ [none])"};

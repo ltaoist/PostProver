@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4338"] = {"file": "Lib/General/LinearAlgebra/BlockMatrices.lean", "line": 62, "text": "lemma submatrix_mul_of_mem_rangeParabolic (h : x ∈ rangeParabolic u) : (x.1 * T).submatrix u f =\n  x.1.submatrix u u * T.submatrix u f :=\n  ext (by simp; grind [Fintype.sum_of_injective u u.2, mem_rangeParabolic_iff])"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1092"] = {"file": "Nc/Dl/Run.lean", "line": 75, "text": "/-- Options of phase 1. -/\r\nnoncomputable def opts1 (a : Fin (K + 1)) : List Q :=\r\n  if a = 0 then [i] else if a = Fin.last K then [e] else (univ : Finset Q).toList"};

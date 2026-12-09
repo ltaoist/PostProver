@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6607"] = {"file": "Lib/SiegelWeil/Formula/ZeroTermHeight.lean", "line": 21, "text": "/-- The Weil representation of the pair (S,T) on Hom(S,T) with characters υ^{⌊n/2⌋} and 1, where\nn is the rank of S. -/\nnoncomputable abbrev splitWeil := pairWeil S' T' (1 * WeilData.upsilonU1 ^ (card n / 2)) 1"};

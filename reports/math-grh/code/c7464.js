@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7464"] = {"file": "Lib/Weil/Lift/Staircase.lean", "line": 92, "text": "lemma star_mem_rapidOfLevel (h : F ∈ rapidOfLevel V a) :\n    star F ∈ rapidOfLevel V a := h.imp (.imp .conj (by simp [IsRapid])) (congr(star $(· ·)))"};

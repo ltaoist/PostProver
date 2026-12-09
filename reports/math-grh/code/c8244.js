@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8244"] = {"file": "New/Data/WeilDataOfE.lean", "line": 137, "text": "lemma chiK_eq_one_of_modEq_one : chiK P.d p = 1 := by simp [natCast_eq_natCast' _ _ g.of_mul_left]"};

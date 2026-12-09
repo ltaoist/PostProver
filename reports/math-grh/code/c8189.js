@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8189"] = {"file": "New/Data/Magnitudes.lean", "line": 16, "text": "/-- A bound on the size of the real F on a logarithmic scale: |F| ≤ exp(l) if u is true, and\nexp(l) ≤ F if u is false. -/\nclass HasLogBound (D : Data P) (u : Bool) F (l :\n  outParam ℝ) where out : ite u (|F| ≤ exp l) (exp l ≤ F)"};

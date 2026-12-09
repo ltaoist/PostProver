@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3758"] = {"file": "Nc/Vp/Main.lean", "line": 23, "text": "/-- One end of a near pair of U h. -/\r\nabbrev cNear {h : ℕ} [NeZero h] (ν : NN h) : U h := ν.1.2"};

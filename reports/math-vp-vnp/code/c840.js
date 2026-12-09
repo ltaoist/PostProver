@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c840"] = {"file": "Nc/Cross/Meix.lean", "line": 41, "text": "theorem mB_succ (y : R) (r n : ℕ) :\r\n    mB y (r + 1) (n + 1) = mB y r (n + 1) + mB y r n - y * mB y (r + 1) n := by rw [mB]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6501"] = {"file": "Lib/Shimura/Uniformisation/LieExponential.lean", "line": 144, "text": "/-- The Poincaré series K(x, y) = ∑_{l ∈ L} exp(B(x, y − x + l) − B(l,y) − B(l,l)/2)/χ(l) of\nAppell–Humbert data (B, χ). -/\ndef IsAppellHumbert.poincareSeries x y := tsum (hB.poincareTerm x y)"};

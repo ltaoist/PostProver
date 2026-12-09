@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4414"] = {"file": "Lib/General/LinearAlgebra/ExpSurjective.lean", "line": 184, "text": "@[simp] lemma blockDiagAlg.inv_mem : x⁻¹ ∈ blockDiagAlg ε := by grind [mem_blockDiagAlg_iff_commute,\n  x.zpow_neg_one, Matrix.Commute.zpow_right]"};

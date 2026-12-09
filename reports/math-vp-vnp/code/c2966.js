@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2966"] = {"file": "Nc/Tow/Plan.lean", "line": 31, "text": "/-- The target of a unit. -/\r\nnoncomputable def tgU : Un R FL Pl U0 U1 → Tg T m AA\r\n  | .init a c k => tgB T R ch a c k\r\n  | .new ν _ => tgM R ch FL (eN R FL Pl ν).1 (eN R FL Pl ν).2"};

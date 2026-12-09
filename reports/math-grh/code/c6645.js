@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6645"] = {"file": "Lib/SiegelWeil/RallisInner/SharpData.lean", "line": 45, "text": "/-- The coefficient ρ(g) = b(det g)⁻¹·conj(Δ_f(g⁻¹))^{−M} of a finite point g; for M = rk T it\nis the matrix coefficient of the vacuum. -/\ndef vacuumCoeff M (b : AutChar E) (g : Gf E n) := (b.1 (detFin 1 g) * finMultiplier g ^ M)⁻¹"};

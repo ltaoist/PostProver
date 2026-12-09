@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6898"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 129, "text": "@[simp] lemma heisOp_apply y : heisOp y v x = H.β y x * v (x - y) := rfl"};

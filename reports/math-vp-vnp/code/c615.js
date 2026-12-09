@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c615"] = {"file": "Nc/Acc/Prog.lean", "line": 159, "text": "/-- The one-hot code of a word, with one letter `none` at the end. -/\r\ndef codeB (R : Type) [CommRing R] (N : ℕ) (w : List Bool) : Fin N × Option Bool → R :=\r\n  fun q => if (w.map some ++ [none])[(q.1 : ℕ)]? = some q.2 then 1 else 0"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c653"] = {"file": "Nc/CaseI/Fkl.lean", "line": 62, "text": "/-- **The polynomial of the complete network** of k tables with strings of ℓ bits. -/\r\nnoncomputable def fkl : MvPolynomial (Fin k × Ix k ℓ) F :=\r\n  ∑ σ : Pr k → Fin ℓ → Bool, ∏ a, X (a, asm (fun e _ => σ e) a)"};

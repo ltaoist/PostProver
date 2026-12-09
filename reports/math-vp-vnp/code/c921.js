@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c921"] = {"file": "Nc/Cut/Play.lean", "line": 43, "text": "/-- The value of a position. -/\r\ndef posVal (h0 h1 : U → A) (e : W) (Seen Cur : Finset U) (E : (A → U → W) → F) : F :=\r\n  ∑ y ∈ Contents h0 h1 e Seen, if Agree h0 h1 Cur y then E y else 0"};

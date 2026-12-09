@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c250"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 61, "text": "@[simp] lemma Gf.atPlace_star_mem_iff : g.atPlace (star w') ∈ Kw .. ↔ g.atPlace w' ∈ Kw .. := by\n  simp_all [iff_def, ← map_inv, atPlace_star, mem_LocInt]"};

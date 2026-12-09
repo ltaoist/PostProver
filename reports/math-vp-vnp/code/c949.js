@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c949"] = {"file": "Nc/Cut/StartA.lean", "line": 80, "text": "theorem partyW_block (κ : Fin K) : partyW mu T q x (Fin.castAdd K κ) R C =\r\n    if ∀ b, R none b = [] then blockW mu T (q κ.castSucc) (q κ.succ) (vec R C) else 0 := by\r\n  rw [partyW, Fin.addCases_left]"};

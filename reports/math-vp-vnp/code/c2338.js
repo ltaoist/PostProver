@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2338"] = {"file": "Nc/RunSum.lean", "line": 31, "text": "/-- Their domains. -/\r\n@[reducible] def RE (Γ S Q : Type) (n t M : ℕ) : RD S n t M → Type\r\n  | .inl _ => Letter S (Fin n) Γ\r\n  | .inr (.inl _) => Q\r\n  | .inr (.inr (.inl _)) => Fin M\r\n  | .inr (.inr (.inr _)) => Option Γ"};

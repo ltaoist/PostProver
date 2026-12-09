@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c382"] = {"file": "NS1/Machine.lean", "line": 105, "text": "theorem bit_ne_nil {b : Bool} : bit b ≠ nil ↔ b = true := by cases b <;> simp [bit, one]"};

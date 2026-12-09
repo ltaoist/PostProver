@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4270"] = {"file": "Paper/Heavy.lean", "line": 40, "text": "/-- One step up, resting at the root. -/\r\ndef nxt (p : Fin P) : Fin P := if p = T.root then p else T.par p"};

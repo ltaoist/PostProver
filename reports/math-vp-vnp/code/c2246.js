@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2246"] = {"file": "Nc/Price/Law.lean", "line": 37, "text": "/-- Strings of k bits as numbers. -/\r\ndef enc (k : ℕ) : (Fin k → Bool) ≃ Fin (2 ^ k) :=\r\n  (Equiv.arrowCongr (Equiv.refl _) finTwoEquiv.symm).trans finFunctionFinEquiv"};

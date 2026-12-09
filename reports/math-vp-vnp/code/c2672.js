@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2672"] = {"file": "Nc/Tow/Ever1.lean", "line": 134, "text": "theorem lev_castSucc (j : Fin J) (e : T.Ed j) : load R ch FL lhat n o (.edge j.castSucc e) =\r\n    ldL R ch FL lhat n o j e := by\r\n  unfold ldL lev\r\n  rw [dif_pos (Nat.lt_succ_of_lt j.2)]\r\n  rfl"};

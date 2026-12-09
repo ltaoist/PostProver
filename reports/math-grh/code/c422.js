@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c422"] = {"file": "Lib/Adelic/CuspForms/DeltaForms.lean", "line": 134, "text": "lemma finrank_levelSpace_smoothFormRep (h : ∀ g, classAut e.range K g = ⊥) :\n  Module.finrank ℂ (levelSpace (smoothFormRep e ρ) K χ) = .card (DoubleCosets e.range K) *\n  Module.finrank ℂ W := by simp [(freeLevelEquiv _ ρ χ h).finrank_eq]"};

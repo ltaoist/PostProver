@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3936"] = {"file": "Paper/Alternative.lean", "line": 37, "text": "theorem meanSq_nonneg (w : Mt μ → Mt μ → ℝ) (r : ℕ) : 0 ≤ meanSq w r :=\r\n  div_nonneg (sum_nonneg fun _ _ => sum_nonneg fun _ _ => sq_nonneg _) (by positivity)"};

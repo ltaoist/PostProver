@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3434"] = {"file": "Nc/Uni/EvThm.lean", "line": 134, "text": "/-- The sum over the runs without named constants. -/\r\ndef tot (m : Run A → A) (l : List (Run A)) : A := (l.map fun r => if r.bill = [] then r.th * m r else 0).sum"};

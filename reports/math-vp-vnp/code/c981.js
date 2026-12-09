@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c981"] = {"file": "Nc/Dl/Bd1.lean", "line": 212, "text": "/-- The bound for the cost of a step. -/\r\ndef stepB (Lc X : ℕ) : ℕ := 60 * Lc + 20 * X + X * (4 * (60 * Lc + 80)) + 180 * Lc + 200"};

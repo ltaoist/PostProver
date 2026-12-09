@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1616"] = {"file": "Lib/ClassField/Places/CyclotomicCharacter.lean", "line": 40, "text": "lemma eq_of_val_sub_lt_one (hN : A N = 1) (hx : x ^ N = 1) (hy : y ^ N = 1) :\n    A (x - y) < 1 → x = y := hN ▸ eq_of_pow_eq_one_of_val_sub_lt hx hy"};

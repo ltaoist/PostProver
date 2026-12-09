@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2576"] = {"file": "Nc/Tow/CapOk.lean", "line": 23, "text": "/-- The bound for the units between a node and its parent, a natural number. -/\r\nnoncomputable def BhN (FL : FlagLaws F T) (Uu AA lhat : ℕ) (ρ : ℝ) : ℕ := ⌊bhat FL Uu AA lhat ρ⌋₊"};

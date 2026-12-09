@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c867"] = {"file": "Nc/Cross/Psi.lean", "line": 52, "text": "/-- The paper's `Ψ = det M`. -/\r\ndef psi (x : R) (sa : Wd μ) (sb : Wd ν) (sc : Wd μ) (sd : Wd ν) : R := (matM x sa sb sc sd).det"};

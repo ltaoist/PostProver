@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2725"] = {"file": "Nc/Tow/Flow.lean", "line": 34, "text": "/-- Initial units with target `τ`. -/\r\nnoncomputable def bt (τ : Tg T m AA) : ℕ :=\r\n  if Valid lhat n then ∑ a, ∑ c, ((range (n a c)).filter fun k => tgB T R ch a c k = τ).card else 0"};

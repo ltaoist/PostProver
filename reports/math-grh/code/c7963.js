@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7963"] = {"file": "New/Columns/SizeEstimates.lean", "line": 50, "text": "lemma norm_map_star_piG_sq : ‖σ (star (D.piG : P.K).1)‖ ^ 2 = D.gProd := by\n  simpa [-RingHom.coe_comp, gProd, sq] using! congr(‖σ.toRingHom.comp (star P.K.val.1) $D.norm_piG‖)"};

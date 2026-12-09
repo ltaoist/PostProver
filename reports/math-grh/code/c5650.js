@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5650"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 232, "text": "lemma associated_smul_tau : Associated (g • tau) tau := by\n  simp [tau_dvd_of_theta_frobEnd, ← Commute.iterate_right (smul_frobEnd _) .., -xi_mul_tau]"};

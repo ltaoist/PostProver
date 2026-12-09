@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c459"] = {"file": "NS1/Postpone.lean", "line": 61, "text": "/-- The value of a number. -/\r\ndef val : List Bool → ℕ\r\n  | [] => 0\r\n  | b :: w => (if b then 1 else 0) + 2 * val w"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4542"] = {"file": "Paper/Tree.lean", "line": 24, "text": "/-- The units of a network with n a c units from a to c. -/\r\nabbrev NetUnit {AA : ℕ} (n : Fin AA → Fin AA → ℕ) := Σ a c : Fin AA, Fin (n a c)"};

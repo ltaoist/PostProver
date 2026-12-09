@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3386"] = {"file": "Nc/Uni/CmpU.lean", "line": 52, "text": "/-- The record read on the first copy: the next one. -/\r\ndef RdG.snd : RdG κ → Bool × κ\r\n  | .inl (_, x) => (false, x)\r\n  | .inr r => (true, r.2)"};

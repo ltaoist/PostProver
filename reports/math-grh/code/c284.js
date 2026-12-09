@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c284"] = {"file": "Lib/Adelic/Adeles/RationalPoints.lean", "line": 16, "text": "lemma Φ_eq_or (φ : E →+* ℂ) : Φ (.mk φ) = φ ∨ star (Φ (.mk φ)) = φ := mk_eq_iff.1 (mk_Φ _)"};

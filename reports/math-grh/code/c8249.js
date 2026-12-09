@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8249"] = {"file": "New/Data/WeilDataOfE.lean", "line": 157, "text": "/-- If p is a prime ≡ 1 mod N₁d, every finite place w of E above p has absolute norm p. -/\nlemma q_eq_of_modEq_one : w.q = p := by simp [q_eq_pow hw, ↓frobElem_eq_one, *]"};

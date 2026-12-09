@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3172"] = {"file": "Nc/Tower/Grp.lean", "line": 123, "text": "theorem evG_th_eq_one {i : Fin h} {u : U h} (e : evG (th i u : G h n) = 1) : u = 1 := by\r\n  refine Subtype.ext (evG_th0_injective (n := n) i ?_)\r\n  simp only\r\n  have h1 : (th i u : G h n) = th0 i u.1 := rfl\r\n  rw [← h1, e]\r\n  simp"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4675"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 29, "text": "/-- The entire function equal to L(s, χ) if χ is not principal, and to the continuation of (s −\n1)L(s, χ) if χ is principal. -/\ndef entireL := ite (χ = 1) (DirichletCharacter.LFunctionTrivChar₁ N) χ.LFunction"};

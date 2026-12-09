@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8021"] = {"file": "New/Curve/IntegralVacuum.lean", "line": 48, "text": "/-- The scaled vacuum θ° = κ₀^n·vac of V, with n the rank of V. -/\nnoncomputable def Parameters.intVacuum := P.vacuumScale s ^ card n • V.vacElem"};

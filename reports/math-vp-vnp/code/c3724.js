@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3724"] = {"file": "Nc/Uni/Vals.lean", "line": 22, "text": "/-- Words of bits, one after the other. -/\r\ndef bws (ws : List (List Bool)) : List (Sy M K) := ws.flatMap bw"};

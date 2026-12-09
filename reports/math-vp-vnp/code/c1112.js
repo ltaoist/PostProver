@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1112"] = {"file": "Nc/Dl/Run.lean", "line": 292, "text": "/-- Phase 5: checks of the rows. -/\r\nnoncomputable def steps5 : List DStep := (univ : Finset (Option S × Fin (K + K))).toList.map (rowStep C)"};

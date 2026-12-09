@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2763"] = {"file": "Nc/Tow/Flow.lean", "line": 282, "text": "theorem isMin_congr {L L' : Tg T m AA → ℕ} {j : Fin (J + 1)} (hL : ∀ e, L (.edge j e) = L' (.edge j e)) (i : Fin h) :\r\n    IsMin L j i ↔ IsMin L' j i := by\r\n  unfold IsMin\r\n  simp only [sqs_congr hL]"};

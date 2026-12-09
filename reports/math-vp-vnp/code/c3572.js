@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3572"] = {"file": "Nc/Uni/Rules.lean", "line": 139, "text": "/-- The register that is loaded depends on the mode only. -/\r\ndef laM {N : Type} : Md N → Fin 5\r\n  | .S0 => 0\r\n  | .S1 => 0\r\n  | .P => 0\r\n  | .PR => 2\r\n  | .R => 2\r\n  | _ => 1"};

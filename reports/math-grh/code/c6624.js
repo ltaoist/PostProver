@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6624"] = {"file": "Lib/SiegelWeil/Formula/ZeroTermHeight.lean", "line": 121, "text": "@[simp] lemma normalisedTorus_zero : normalisedTorus T P 0 = 1 := by simp [normalisedTorus,\n  dyadicDiag, ← Pi.one_def]"};

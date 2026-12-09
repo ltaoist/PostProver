@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6755"] = {"file": "Lib/Weil/CompactLift/BranchingPeriod.lean", "line": 87, "text": "lemma coe_map_conj_inv_eq_transpose (u : @USign n _ 1) : (u.1⁻¹.map (starRingEnd ℂ)).1 = uᵀ :=\n  by erw [val_map_apply, U.coe_inv] <;> aesop"};

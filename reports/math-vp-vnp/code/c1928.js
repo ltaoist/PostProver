@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1928"] = {"file": "Nc/Grp/Seg.lean", "line": 256, "text": "/-- All ways to cut the letters of a tape. -/\r\ndef segRow (sep : List Bool) (fl : List ℕ) (accs l : List (List Bool)) : List (List (List Bool)) :=\r\n  match fl with\r\n  | [] => []\r\n  | f :: fs => segL sep f false (sep ++ accs.headD []) fs accs.tail l []"};

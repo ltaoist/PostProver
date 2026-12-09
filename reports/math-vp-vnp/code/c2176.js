@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2176"] = {"file": "Nc/PermValiant.lean", "line": 28, "text": "/-- The constants and, for `some i`, the span of the constants and `X i`. -/\r\nnoncomputable def affIn (o : Option ι) : Submodule F (MvPolynomial ι F) :=\r\n  match o with\r\n  | none => Submodule.span F {1}\r\n  | some i => Submodule.span F {X i, 1}"};

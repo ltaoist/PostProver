@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4492"] = {"file": "Lib/General/LinearAlgebra/HaarUnique.lean", "line": 23, "text": "lemma Matrix.IsAccretive.det_ne_zero (h : A.IsAccretive) : A.det ≠ 0 := fun e ↦ by\n  simpa [e, h.det_pos.ne'] using ostrowski_taussky h.posSemidef (le_iff.1 le_rfl)"};

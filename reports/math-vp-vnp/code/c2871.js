@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2871"] = {"file": "Nc/Tow/Net.lean", "line": 24, "text": "/-- Nodes of the tree: the chambers of all levels, and the root. -/\r\nabbrev Nd (T : Tower h b D J r) := Option (Σ j : Fin (J + 1), T.X j)"};

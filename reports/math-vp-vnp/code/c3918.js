@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3918"] = {"file": "Ov/Duality/Minimal.lean", "line": 44, "text": "@[simp] theorem cls_rep (m : Cls K I) : cls (rep m) = m := Quotient.out_eq _"};

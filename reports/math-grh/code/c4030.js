@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4030"] = {"file": "Lib/General/Geometry/ProjectiveSpace.lean", "line": 22, "text": "lemma LineBundle.isUnit_transition {t} : LandsIn t (K.opens i) → LandsIn t (K.opens j) →\n  IsUnit (K.transition i j A t) := by grind [K.5, → K.6]"};

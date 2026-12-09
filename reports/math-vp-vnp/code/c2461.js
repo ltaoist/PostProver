@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2461"] = {"file": "Nc/Sort/Runs.lean", "line": 319, "text": "/-- Fixed words. -/\r\ntheorem const (w : Z → List Γ) :\r\n    Runs (2 * ∑ z, (w z).length + 1) (fun (_ : Unit) => w) (fun _ => (1 : F)) := by\r\n  have := pick (F := F) (fun _ : Unit => w) (fun _ => 1)\r\n  simpa using this"};

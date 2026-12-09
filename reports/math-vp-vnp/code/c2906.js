@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2906"] = {"file": "Nc/Tow/Net.lean", "line": 305, "text": "/-- Channels by their moves. -/\r\nabbrev NM := Σ mv : Mv T R ch FL, (kindM R ch FL mv).Cn"};

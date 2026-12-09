@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2521"] = {"file": "Nc/Tape/Refine.lean", "line": 26, "text": "theorem cat_eq_nil {A : Fin K → List Γ} : cat A = [] ↔ ∀ i, A i = [] := by\r\n  induction K with\r\n  | zero => simp [cat]\r\n  | succ K ih =>\r\n    rw [cat_succ, List.append_eq_nil_iff, ih, Fin.forall_fin_succ]"};

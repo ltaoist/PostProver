@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1767"] = {"file": "Lib/ClassField/Places/ProfiniteGalois.lean", "line": 43, "text": "lemma isLocallyConstant_smul x : IsLocallyConstant (· • x : Γ → Ω) :=\n  @.of_discrete _ _ _ (QuotientGroup.discreteTopology (G.6 x)) (ofQuotientStabilizer Γ x)"};

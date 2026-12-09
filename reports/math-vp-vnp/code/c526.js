@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c526"] = {"file": "Nc/Acc/ApproxMain.lean", "line": 44, "text": "theorem ordGE_one : OrdGE 0 (1 : E[T;T⁻¹]) := by\r\n  simpa using OrdGE.of_algebraMap (E := E) (1 : E)"};

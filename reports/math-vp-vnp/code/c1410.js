@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1410"] = {"file": "Nc/Flag/Para.lean", "line": 22, "text": "/-- Square matrices over F₂. -/\r\nabbrev Mt (m : ℕ) := Matrix (Fin m) (Fin m) F2"};

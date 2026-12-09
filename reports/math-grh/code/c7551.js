@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7551"] = {"file": "Lib/Weil/MixedModel/NameModulus.lean", "line": 69, "text": "/-- The theta kernel θ^{S,T}_{a,b}[Ψ, P](g, h) = θ(ω_{a,b}(g,h)(v_P ⊗ Ψ ⊗ vac)) of a function Ψ\non matrices modulo 𝔪 and a polynomial P. -/\ndef _root_.modKernel a b 𝔪 Ψ P := (pairTheta S T a b (modDatum S T 𝔪 Ψ (polyVector _ P)) ⟨·, ·⟩)"};

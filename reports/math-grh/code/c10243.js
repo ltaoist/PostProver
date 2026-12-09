@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10243"] = {"file": "New/Selmer/TiltingLemma.lean", "line": 17, "text": "/-- The linear map sending z: Gal(Ω/E) → B^n to the pair z(g), z(g^{−c}) (`idOrConjInv`). -/\nnoncomputable def evalConjPair (g : Gal(Ω/E)) :=\n  (LinearEquiv.curry O B _ n).symm.1 ∘ₗ .funLeft O _ (idOrConjInv · g)"};

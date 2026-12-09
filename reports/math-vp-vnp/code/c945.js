@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c945"] = {"file": "Nc/Cut/StartA.lean", "line": 37, "text": "theorem cat_nil_of {K : ℕ} {X : Fin K → List Γ} (h : ∀ b, X b = []) : cat X = [] := cat_eq_nil.2 h"};

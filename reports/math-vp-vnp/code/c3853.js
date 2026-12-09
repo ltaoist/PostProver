@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3853"] = {"file": "Ov/Core/Tensor.lean", "line": 50, "text": "/-- s and t are restrictions of one another. (The paper identifies such tensors.) -/\r\ndef Equi (s t : Ten K I) : Prop := Restr s t ∧ Restr t s"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2384"] = {"file": "Nc/SlpCalc.lean", "line": 21, "text": "/-- Functions with values in `ℕ` that are computed in `p` steps. -/\r\ndef SlpN (inp : ι → Inp → Fin D) (p : ℕ) (H : Set (Inp → ℕ)) : Prop :=\r\n  ∃ fn : ℕ → Inp → Fin D, (∀ k < p, IsSlpStep inp fn k) ∧ ∀ h ∈ H, ∃ k < p, ∀ x, (fn k x : ℕ) = h x"};

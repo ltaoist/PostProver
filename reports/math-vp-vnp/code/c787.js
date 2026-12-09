@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c787"] = {"file": "Nc/Cat/Window.lean", "line": 44, "text": "theorem cl_cast {N : ℕ} {i : ℤ} (h0 : 0 ≤ i) (h1 : i ≤ N) : ((cl N i : ℕ) : ℝ) = i := by\r\n  have : ((cl N i : ℕ) : ℤ) = i := by\r\n    unfold cl\r\n    omega\r\n  exact_mod_cast this"};

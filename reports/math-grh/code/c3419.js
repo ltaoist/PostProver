@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3419"] = {"file": "Lib/GaloisRep/BaseChange/BaseChangePlaces.lean", "line": 109, "text": "/-- The set of finite places of E' lying above a place of S or above the complex conjugate of a\nplace of S. -/\ndef placesAbove := .below (L := E') E ⁻¹' S.conjClosure"};

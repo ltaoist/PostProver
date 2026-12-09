@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c812"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 107, "text": "/-- The subgroup K_0 = G_f ∩ GL_n(Ô) of the finite adelic unitary group, the stabiliser of the\nstandard lattice Ô^n. -/\ndef Kf : Subgroup (Gf E n) := (intGL n (Ô E)).subgroupOf _"};

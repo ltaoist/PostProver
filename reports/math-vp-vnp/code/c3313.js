@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3313"] = {"file": "Nc/Tower/Tower.lean", "line": 175, "text": "theorem rte_length (h2 : 2 ≤ h) (w : G h n → List (Fin h)) {m : ℕ} (hw : ∀ g, (w g).length ≤ m) (c c' : XX h n 0) :\r\n    (rte h2 w c c').length ≤ m := by\r\n  rw [rte, length_path, List.length_reverse]\r\n  exact hw _"};

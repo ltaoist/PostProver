@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4357"] = {"file": "Paper/Means.lean", "line": 34, "text": "/-- The paper's N(g) = inf ν(Sg)/S over integers S ≥ 1. -/\r\nnoncomputable def meanNorm (W : ℕ → (Bool × ℤ × ℤ) → (Bool × ℤ × ℤ) → ℝ) (g : ℤ × ℤ) : ℝ :=\r\n  sInf {r : ℝ | ∃ S : ℕ, 0 < S ∧ r = meanLength W (S • g) / S}"};

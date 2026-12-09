@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4870"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 189, "text": "lemma Hall.one_sub_constOne_pow_eq_zero m : ∀ c, c.dim < m → ((1 - constOne : Hall k) ^ m) c = 0 :=\n  m.recAux nofun fun _ ↦ (mul_apply_eq_zero_of_dim_lt · (by simp_all [sub_eq_add_neg]))"};

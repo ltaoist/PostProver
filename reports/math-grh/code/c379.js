@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c379"] = {"file": "Lib/Adelic/CuspForms/ClassReps.lean", "line": 52, "text": "/-- The bound c for the form φ read at d: the gauge of φ(g) at gd and ι is at most c for every\ng. -/\ndef GaugeLe := ∀ g, weylGauge κ e (g * d) (φ.1 g) ≤ c"};

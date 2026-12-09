@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1750"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 105, "text": "/-- All roles, in the order of the moves. -/\r\nnoncomputable def allRoles (M : Sys F (K + K + A') E) : List M.R := (List.finRange E).flatMap fun x =>\r\n  (univ : Finset (M.kind x).Ro).toList.map (Sigma.mk x)"};

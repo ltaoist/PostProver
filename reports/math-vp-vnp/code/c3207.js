@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3207"] = {"file": "Nc/Tower/Inst.lean", "line": 94, "text": "theorem th_vert {j : ℕ} (i : Fin h) (c : XX h n j) : (th i (cor i c) : G h n) • (vert i c).1 = c := by\r\n  rw [vert_val, ← mul_smul, ← map_mul, mul_inv_cancel, map_one, one_smul]"};

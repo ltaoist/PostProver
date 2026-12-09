@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5634"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 137, "text": "lemma untilt_constantCoeff_xi_dvd_p : xi.constantCoeff.untilt ∣ p := by simpa using\n  (associated_p_xi_sub_teichmuller.map theta).dvd'"};

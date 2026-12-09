@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8149"] = {"file": "New/Data/Different.lean", "line": 162, "text": "lemma Parameters.expand_towerDeg_cyclotomic : expand ℂ (towerDeg s) (cyclotomic P.N₀ ℂ) =\n  cyclotomic (P.N₁ s) ℂ := by erw [expand_mul, expand_pow_cyclotomic,\n  expand_pow_cyclotomic] <;> norm_num <;> grind [Parameters, towerDeg]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8334"] = {"file": "New/Exchange/AlgebraicPartDefs.lean", "line": 84, "text": "/-- For a non-empty index set n, an embedding of the one-point set into n, chosen once: a choice\nof one basis index. -/\nnoncomputable def chosenIndexEmb [h : Nonempty n] : Unit ↪ n := (h.map .punit).some"};

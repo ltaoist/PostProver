@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1114"] = {"file": "Nc/Dl/Run.lean", "line": 329, "text": "/-- The name of an input of the straight-line program. -/\r\ndef coord : (Fin (K + K) × Fin (K + K)) ⊕ M.N → NmT S M U0 U1 pS\r\n  | .inl a => .dn a.1 a.2\r\n  | .inr ν => .dO ν"};

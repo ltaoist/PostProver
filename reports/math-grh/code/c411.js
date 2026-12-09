@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c411"] = {"file": "Lib/Adelic/CuspForms/DeltaForms.lean", "line": 24, "text": "/-- Smooth forms: functions φ : G → W with φ(e(γ)g) = ρ(γ)φ(g) whose stabiliser under right\ntranslation is open. -/\ndef SmoothForm (e : Γ →* G) (ρ : Representation ℂ Γ W) := (smoothFunctions ℂ).1 ⊓ ρ.coindV e"};

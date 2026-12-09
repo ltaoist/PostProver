@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2043"] = {"file": "Nc/Grp/Trans.lean", "line": 40, "text": "theorem num_eq_listT (k : ℕ) : num k = listT (List.replicate k .nil) := by\r\n  induction k with\r\n  | zero => rfl\r\n  | succ k ih => rw [num, ih, List.replicate_succ, listT]"};

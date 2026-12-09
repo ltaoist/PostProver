@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c694"] = {"file": "Nc/CaseI/Multi.lean", "line": 62, "text": "theorem cf_add (S : Finset (Fin k)) (P Q : MvPolynomial (Fin k × T) F) (x : Fin k → T) :\r\n    cf S (P + Q) x = cf S P x + cf S Q x := coeff_add _ _ _"};

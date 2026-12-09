@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c0"] = {"file": "Lib/Adelic/Adeles/AdditiveCharBasic.lean", "line": 15, "text": "lemma isOfFinOrder_ψf x : IsOfFinOrder (ψf E x : ℂ) := (fun ⟨_, n, _⟩ ↦ .of_pow\n  (mod_cast by simp_all [← map_nsmul_eq_pow]) n) (exists_forall_mul_mem_Ô ![x])"};

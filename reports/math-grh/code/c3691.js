@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3691"] = {"file": "Lib/General/Algebra/FittingDuality.lean", "line": 41, "text": "/-- The submodule of functions c: Γ → B^n obeying every relation f in R, that is Σ_γ f(γ)c(γ) = 0 in\nB^n. -/\ndef obeying := ⨅ f ∈ R, (relEval B f).ker"};

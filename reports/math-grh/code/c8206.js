@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8206"] = {"file": "New/Data/Magnitudes.lean", "line": 119, "text": "/-- If |F| ≤ exp l, exp l' ≤ G and l < l', then F ≤ G. The exponents are found by instance search,\nand l < l' is by default proved from the scale conditions of the data. -/\nprotected lemma le_of_hasLogBound : F ≤ G := (D.lt_of_hasLogBound e).le"};

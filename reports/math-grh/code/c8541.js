@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8541"] = {"file": "New/Exchange/LValueRatio.lean", "line": 30, "text": "/-- For a tame character ϑ and a natural number j, the character μ_j⁰ϑ^j of U(1)(𝔸), used for\nlift j of a chain; μ_j⁰ = `Data.μ₀` j. -/\nnoncomputable abbrev Data.chainChar (D : Data P) ϑ j := D.liftChar (.pow ϑ j) j"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4877"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 225, "text": "/-- The function sending a class a to the mean over b in GL_n(k) of conj F(b) times the block\naverage `Hall.blockAverage` of H at (a, b). -/\ndef Hall.skew : Hall k := (F.rankInner n <| H.blockAverage ·)"};

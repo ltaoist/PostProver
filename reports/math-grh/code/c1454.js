@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1454"] = {"file": "Lib/ClassField/HeckeCharacter/SplittingCharOnU1.lean", "line": 49, "text": "instance hasWeight_upsilonU1_pow (n : ℕ) : (upsilonU1 ^ n : AutChar E).HasWeight (fun _ ↦ n) 1 :=\n  hasWeight_upsilonU1_zpow n"};

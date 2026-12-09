@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2163"] = {"file": "Nc/PermGrid.lean", "line": 136, "text": "/-- The weight of a choice. -/\r\ndef wt (ρ : Equiv.Perm N) (W : N → Bool → Bool → R) (n : N) (a : Bool × Bool × Bool) : R :=\r\n  if a.2.1 then W n a.2.2 true else W (ρ n) a.2.2 false"};

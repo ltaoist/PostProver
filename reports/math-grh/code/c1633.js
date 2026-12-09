@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1633"] = {"file": "Lib/ClassField/Places/CyclotomicCharacter.lean", "line": 113, "text": "lemma cycChar_of_mem_inertiaGroup : σ ∈ inertiaGroup Γ A → A l = 1 → cycChar Ω l σ = 1 :=\n  (Units.ext ∘ ·.cycChar_eq _)"};

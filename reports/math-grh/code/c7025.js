@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7025"] = {"file": "Lib/Weil/Construction/Projections.lean", "line": 164, "text": "lemma projOn_union {S'} f : V.projOn (S ∪ S') f = V.projOn S (V.projOn S' f) :=\n  IsVacuum.ext (by simp [projOn_val]; grind)"};

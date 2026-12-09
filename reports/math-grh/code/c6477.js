@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6477"] = {"file": "Lib/Shimura/Uniformisation/LieExponential.lean", "line": 37, "text": "abbrev RealComplexForm V [FinComplexSpace V] := V →L[ℝ] V →L[ℂ] ℂ"};

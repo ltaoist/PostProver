@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2452"] = {"file": "Nc/Sort/Runs.lean", "line": 248, "text": "theorem length_chanWord (w : Z → List Γ) : (chanWord w).length = ∑ z, (w z).length := by\r\n  rw [← sum_length_proj, proj_chanWord]"};

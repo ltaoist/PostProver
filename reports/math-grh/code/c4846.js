@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4846"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 67, "text": "/-- For a complex function F on similarity classes and an invertible matrix g in GL_n(k), the\nvalue of F at the class of the endomorphism g. -/\ndef Hall.evalGL (F : Hall k) {n} [Fintype n] (g : GL n k) := F (simClassOf g.1.toLin')"};

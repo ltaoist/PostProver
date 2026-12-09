@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c637"] = {"file": "Nc/Acc/Trie.lean", "line": 170, "text": "theorem look_append (p q : List Bool) (t : Tree) : look (p ++ q) t = look q (look p t) := by\r\n  induction p generalizing t with\r\n  | nil => rfl\r\n  | cons b p ih => cases b <;> exact ih _"};

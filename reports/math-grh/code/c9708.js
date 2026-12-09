@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9708"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 86, "text": "/-- For an infinite place τ, the integer minus the sum of k⁻(τ, i) over 1 ≤ i < n, completing\nthe weight of forms on V. -/\nabbrev detExp τ := -((∑ i ∈ .Ico 1 (card n), O.colsMinus τ i :) : ℤ)"};

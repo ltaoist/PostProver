@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2782"] = {"file": "Nc/Tow/FromPriceK.lean", "line": 51, "text": "/-- The entries of a law. -/\r\ndef entries (L : Law K) : Set K := {y | ∃ p i x g, L.tab p i x g = y}"};

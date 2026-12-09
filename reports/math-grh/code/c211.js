@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c211"] = {"file": "Lib/Adelic/Adeles/IdeleHilbert90.lean", "line": 20, "text": "/-- The minor det(x_{τ,i(a),j(b)})_{a,b∈l} of the variable matrix at τ, in rows i and columns j. -/\nnoncomputable def letterMinor := (Matrix.of fun a b ↦ @MvPolynomial.X ℂ _ _ (τ, i a, j b)).det"};

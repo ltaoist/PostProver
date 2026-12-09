@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4323"] = {"file": "Lib/General/LinearAlgebra/Base.lean", "line": 153, "text": "lemma det_vandermonde_ne_zero_iff' [IsDomain R] {v : Fin k → R} : (vandermonde v).det ≠ 0 ↔\n  v.Injective := by convert Matrix.det_vandermonde_ne_zero_iff (v := v)"};

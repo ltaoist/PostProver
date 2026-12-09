@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c300"] = {"file": "Lib/Adelic/Adeles/RationalPoints.lean", "line": 111, "text": "instance isCovolOneLattice_ratVectors : IsCovolOneLattice (ratVectors E n) :=\n  exists_hasFundDomain_toAdele.choose_spec.2.pi.isCovolOneLattice"};

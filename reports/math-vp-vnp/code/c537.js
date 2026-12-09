@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c537"] = {"file": "Nc/Acc/CompK.lean", "line": 63, "text": "theorem of_gives {o : Tree} (h : Gives θ F x o c) : KV θ κ S F x 1 c := (of_does h).congr (by simp)"};

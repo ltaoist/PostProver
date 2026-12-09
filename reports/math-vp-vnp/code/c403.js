@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c403"] = {"file": "NS1/Machine.lean", "line": 310, "text": "theorem Dt.hd {a : Fm} {x o : Tree} {k : ℕ} (h : Dt θ a x o k) : Dt θ (.hd a) x o.hd (k + 1) := Ev.hd h"};

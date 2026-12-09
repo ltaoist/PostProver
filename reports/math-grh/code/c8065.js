@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8065"] = {"file": "New/Curve/TightFrameExists.lean", "line": 12, "text": "lemma Parameters.coe_trace_eq_sum z : Algebra.trace P.K (P.E s) z = ∑ τ, Φ τ z := P.phi_algebraMap\n  s 1 _ ▸ by simp [← phi_mul, trace_eq_sum_automorphisms, reindex_equiv (P.galOfPlace s)]"};

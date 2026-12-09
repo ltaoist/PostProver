@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c239"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 27, "text": "lemma mem_intGL_Ô {g} : g ∈ intGL n (Ô E) ↔ ∀ w, g.map (evalAt w) ∈ Kw .. := by\n  simp_all [Ô, ← map_inv, iff_def]"};

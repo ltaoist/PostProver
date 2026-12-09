@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3689"] = {"file": "Nc/Uni/Trace.lean", "line": 47, "text": "theorem bin_zero (L : ℕ) : bin L 0 = List.replicate L false := by\r\n  have := bin_bv (List.replicate L false)\r\n  rwa [List.length_replicate, bv_false] at this"};

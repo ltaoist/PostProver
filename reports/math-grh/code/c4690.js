@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4690"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 110, "text": "lemma abs_norm_eq_norm_sq (x : QuadField d) : |(norm ℚ x : ℝ)| = ‖x.1‖ ^ 2 := by simpa using!\n  (prod_eq_abs_norm x).symm"};

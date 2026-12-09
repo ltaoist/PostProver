@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1242"] = {"file": "Nc/Dl/SizeScript.lean", "line": 259, "text": "theorem length_uwBits_le (w : UW ub) : (uwBits w).length ≤ ub := by\r\n  cases w with\r\n  | none => exact Nat.zero_le _\r\n  | some v => simp [uwBits]"};

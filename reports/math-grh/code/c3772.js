@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3772"] = {"file": "Lib/General/Algebra/SuccessiveApprox.lean", "line": 33, "text": "lemma exists_eq_pow_mul_of_not_forall_dvd (π x : R) (h : ¬∀ n, π ^ n ∣ x) : ∃ n c, x = π ^ n * c ∧\n  ¬π ∣ c := ⟨_, (FiniteMultiplicity.not_iff_forall.not_right.2 h).exists_eq_pow_mul_and_not_dvd⟩"};

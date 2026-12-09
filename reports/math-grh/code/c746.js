@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c746"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 220, "text": "/-- The monoid of dominant elements of the torus: families t of units of F with |t_i| ≤ |t_j|\nfor i ≤ j. -/\ndef dominantTorus : Submonoid (n → Fˣ) :=\n  ⟨⟨{t | Monotone (v <| t · |>.1)}, by simpa using .mul'⟩, by tauto⟩"};

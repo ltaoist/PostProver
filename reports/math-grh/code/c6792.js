@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6792"] = {"file": "Lib/Weil/Construction/DataProduct.lean", "line": 85, "text": "lemma Space.rho_boxProd x f₁ f₂ : V.ϱ x (boxProd hs f₁ f₂) =\n  boxProd hs (V₁.ϱ (x ∘ e ∘ inl) f₁) (V₂.ϱ (x ∘ e ∘ inr) f₂) := heisOp_tmul .."};

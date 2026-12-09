@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6814"] = {"file": "Lib/Weil/Construction/FiniteHeisenberg.lean", "line": 72, "text": "/-- The finite vacuum: the function on finite adelic vectors equal to ψ_f(½c₀ȷαᾱ x*x) for x in\nÔ^ι and to 0 otherwise. -/\ndef finVac x := ite (x ∈ stdLattice E ι) (delta% semichar x) 0"};

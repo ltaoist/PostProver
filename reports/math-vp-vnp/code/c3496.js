@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3496"] = {"file": "Nc/Uni/PM.lean", "line": 69, "text": "/-- The record that is loaded. -/\r\ndef ld (st : P.Step) : Rec K := (P.lk st.1, ![st.2 (rv (P.la st.1)), st.2 5, st.2 6, st.2 7])"};

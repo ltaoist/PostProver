@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1683"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 78, "text": "/-- The valuation subring A of Ω lies over the prime v of K: an integer of K is in the maximal\nideal of A exactly when it lies in v. -/\ndef IsPlaceOver := ∀ x : 𝓞 K, A.valuation (algebraMap K Ω x) < 1 ↔ x ∈ v.asIdeal"};

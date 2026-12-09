@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4738"] = {"file": "Lib/General/NumberTheory/Valuation.lean", "line": 29, "text": "lemma dvd_iff_ellVal_le {x y : intQpBar ℓ} : x ∣ y ↔ ellVal x.1 ≤ ellVal y.1 :=\n  (Valuation.integer.integers\n  _).dvd_iff_le.trans (by simpa [-ellVal] using! (ellVal_le_add_iff (c := 0) y.2).symm)"};

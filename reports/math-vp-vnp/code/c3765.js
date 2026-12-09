@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3765"] = {"file": "Ov/Core/Basic.lean", "line": 35, "text": "theorem prod_val {κ : Type} [Fintype κ] [DecidableEq κ] (b : κ → Ten K I)\r\n    (x : ∀ p, (prod b).ι p) : (prod b).val x = ∏ k, (b k).val (fun p => x p k) := rfl"};

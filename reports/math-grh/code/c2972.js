@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2972"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean", "line": 24, "text": "lemma SmoothMat.differentiable (f : SmoothMat n E) : Differentiable ℝ f.1 :=\n  ContDiff.differentiable (n := ∞) f.2 nofun"};

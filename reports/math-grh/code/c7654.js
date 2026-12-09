@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7654"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 308, "text": "lemma kAdelic_mulVec_mem_ratVectors {b} : b ∈ _root_.ratVectors E p →\n  D.kAdelic *ᵥ b ∈ V.ratVectors := .imp' D.k.mulVec (by aesop)"};

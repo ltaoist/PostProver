@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c868"] = {"file": "Lib/Adelic/Witt/FrameAction.lean", "line": 25, "text": "/-- The submodule of R^n spanned by the columns of the matrix X. -/\nabbrev colSpan [Fintype k] := X.mulVecLin.range"};

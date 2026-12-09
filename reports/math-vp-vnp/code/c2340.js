@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2340"] = {"file": "Nc/RunSum.lean", "line": 53, "text": "/-- The bit \"the letter at step `τ` is `a`\". -/\r\ndef vEm (τ : Fin t) (a : Letter S (Fin n) Γ) : RV Γ S Q n t M N := .inr ⟨.inl τ, a⟩"};

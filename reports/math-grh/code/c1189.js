@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1189"] = {"file": "Lib/ClassField/GaloisCohomology/CyclicClass.lean", "line": 27, "text": "/-- For a, b in ℚ/ℤ, the integer part of the sum of their representatives in [0,1), an integer\nequal to 0 or 1. -/\ndef QZ.carry b := ⌊fracRep a + fracRep b⌋\n\n@[simp]"};

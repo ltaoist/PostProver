@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1794"] = {"file": "Lib/ClassField/Places/SelmerDefs.lean", "line": 85, "text": "/-- The rank-one representation Λ(−e): the character cyc^{−e} with values in Λ, as 1 × 1\nmatrices. -/\ndef tateTwist := (Matrix.scalar Unit).1.comp (cycInv ℓ E Λ ^ e)"};

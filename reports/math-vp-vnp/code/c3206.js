@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3206"] = {"file": "Nc/Tower/Inst.lean", "line": 92, "text": "theorem vert_val {j : ℕ} (i : Fin h) (c : XX h n j) : (vert i c).1 = (th i (cor i c)⁻¹ : G h n) • c := rfl"};

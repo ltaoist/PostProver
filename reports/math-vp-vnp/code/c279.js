@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c279"] = {"file": "NS1/Guess.lean", "line": 160, "text": "theorem ht_comb (c : R) (n : ℕ) : (comb c n).ht ≤ n := by\r\n  induction n generalizing c with\r\n  | zero => exact le_rfl\r\n  | succ n ih =>\r\n    have := ih (c ^ 2)\r\n    simp only [comb, ht]\r\n    omega"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7118"] = {"file": "Lib/Weil/DualPair/Lift.lean", "line": 20, "text": "/-- The theta lift from S with datum φ: the function h ↦ ∫_{[S]} θ(ω(g, h)φ) y(g) dg on the\ngroup of the second space. -/\ndef Space.lift φ (y : _ → ℂ) h := ∫ g, K.θ (K.ω (g, h) φ) * y g ∂S.quotMeasure"};

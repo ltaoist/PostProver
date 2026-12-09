@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c933"] = {"file": "Lib/Analytic/DirichletTheta/MellinTheta.lean", "line": 21, "text": "/-- The integral ∫_r^∞ |θ(t)| dt/√t, where θ(t) = ∑_{n ≥ 1} c(n) g(nt), g(x) = x^j e^{−πx²}, is\nthe theta series `gaussianTheta` j c. -/\nnoncomputable abbrev thetaTailIntegral j c r := ∫ t in Ioi r, ‖gaussianTheta j c t‖ / √t"};

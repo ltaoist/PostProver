@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1612"] = {"file": "Lib/ClassField/Places/CyclotomicCharacter.lean", "line": 17, "text": "instance isClosed_decompGroup : IsClosed (decompGroup Γ A : Set Γ) := Eq.subst (by aesop)\n    (isClosed_iInter (isClosed_setOf_smul · (· ∈ A ↔ _)))"};

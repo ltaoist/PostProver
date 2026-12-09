@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4275"] = {"file": "Paper/Heavy.lean", "line": 59, "text": "/-- Heads of pieces: heavy nodes, and light nodes with a heavy parent. -/\r\ndef Head (p : Fin P) : Prop := p = T.root ∨ T.Heavy giv u M Y k (T.par p)"};

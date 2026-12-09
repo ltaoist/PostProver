@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7419"] = {"file": "Lib/Weil/GaussSum/ShearInvariance.lean", "line": 44, "text": "/-- The standard datum of s: y ↦ χ⁻¹(det sy) if y is integral and det sy is a unit of O, and 0\notherwise. -/\ndef stdColDatum (y : Matrix n b F) := ite (IsIntMatrix O y) (invOnUnits χ (s * y).det) 0"};

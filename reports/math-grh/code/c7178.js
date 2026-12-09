@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7178"] = {"file": "Lib/Weil/DualPair/PairSplitting.lean", "line": 149, "text": "lemma G.onHom_mem_Gamma {h} : g ∈ S.Γ → h ∈ T.Γ → onHom (g, h) ∈ (S.hom T).Γ := by\n  rw [← inv_mem_iff]\n  simp_all [↓mem_Γ_iff_range, Space.hom, mul_assoc, mul_mem]"};

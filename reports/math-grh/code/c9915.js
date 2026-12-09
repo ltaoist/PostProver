@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9915"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 293, "text": "/-- Signs ±1 for W_j on the indices i of Y₀: −1 when `Data.basisNumber` i + 1 ≥ k + j, and +1\notherwise. -/\ndef signsW i := ite (D.posRank j ≤ D.basisNumber i) (-1 : ℤˣ) 1"};

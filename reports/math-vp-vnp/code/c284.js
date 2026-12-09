@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c284"] = {"file": "NS1/Guess.lean", "line": 227, "text": "/-- Guess a bit; if it is 1, multiply by the constant with the name `p`. -/\r\ndef gbit (p : List Bool) : Fm := .ite .guess (.cons (.mul (.quote (ofBits p))) (.quote .nil)) (.quote .nil)"};

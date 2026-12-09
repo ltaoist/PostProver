@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6887"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 65, "text": "lemma norm_eq : ‖v‖ = ∫ x, ‖v x‖ ∂μ := L1.norm_of_fun_eq_integral_norm v.2.1"};

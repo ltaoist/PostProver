@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c927"] = {"file": "Nc/Cut/Rows.lean", "line": 25, "text": "/-- The row data on one tape are those of a staircase, row `p`. -/\r\ndef ValidRow (ρ : Fin A → RowData A) (p : Fin A) : Prop :=\r\n  if (ρ p).1 then (ρ p).2.1.1 = prevHi ρ p ∧ (ρ p).2.2.1 = prevHi ρ p\r\n  else prevHi ρ p ≤ (ρ p).2.1.1 ∧ (ρ p).2.1 ≤ (ρ p).2.2"};

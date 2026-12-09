@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8286"] = {"file": "New/DiscreteSeries/TwoFactorSetup.lean", "line": 35, "text": "/-- For parameters l = 2λ, k = 2λ', j(s) = (g, g') and any function φ on S, the function θ(s) =\nψ_λ(g) conj(ψ_λ'(g')) e^{−φ(s)}. -/\ndef HCParam.laplaceIntegrand s := l.dsCoeff (j s).1 * conj (k.dsCoeff (j s).2) * cexp (-φ s)"};

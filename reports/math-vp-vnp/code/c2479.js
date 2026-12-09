@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2479"] = {"file": "Nc/Tape/Hat.lean", "line": 57, "text": "/-- The sum of a series over the words with given projections. -/\r\nnoncomputable def hat (f : Series F (Z × Γ)) (v : Z → List Γ) : F := ∑ o ∈ fib v, f o"};

@@ -118,8 +118,10 @@ if(POSTPROVER_BUILD_TESTS)
   add_test(NAME postprover.unit COMMAND postprover_tests)
   add_test(NAME postprover.integration
     COMMAND postprover
-      --config ${CMAKE_SOURCE_DIR}/config/postprover.xml
+      --config ${CMAKE_SOURCE_DIR}/config/math.xml
       --output-dir ${CMAKE_BINARY_DIR}/test-output
+      --task primes
+      --task pythagoras
       --quiet
   )
 endif()

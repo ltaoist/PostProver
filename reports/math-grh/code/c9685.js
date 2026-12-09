@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9685"] = {"file": "New/Rows/Separation.lean", "line": 46, "text": "/-- The natural number 𝖾 = ⌊(k + 7m)/2⌋, the point z of the pair `Data.linePair` j none. -/\ndef Data.heckeCount {P} (D : Data P) := 7 * (D.m / 2) + D.k / 2"};

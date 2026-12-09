@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6723"] = {"file": "Lib/SiegelWeil/SingularForms/SingularForms.lean", "line": 208, "text": "/-- The idele ȷκκ̄, with κ = `WeilData.scaleIdele`; its finite part is ȷαᾱ. -/\ndef invDifferentIdele :=\n  .map (toAdele (E := E)) (.mk0 (j : E) j_ne_zero) * scaleIdele E * star (scaleIdele E)"};

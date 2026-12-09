@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3685"] = {"file": "Nc/Uni/Trace.lean", "line": 30, "text": "/-- The columns of numbers of L bits. -/\r\ndef unb (L : ℕ) {q : ℕ} (a : Fin q → ℕ) : List (Fin q → Bool) :=\r\n  List.ofFn fun t : Fin L => fun j => (bin L (a j)).get (t.cast (length_bin L (a j)).symm)"};

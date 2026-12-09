@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c330"] = {"file": "Lib/Adelic/CuspForms/AlgebraicForms.lean", "line": 21, "text": "lemma algFormCoeff_algFormRep L a g : algFormCoeff s L (algFormRep κ e a φ) g =\n  algFormCoeff s L φ (g * (1, a)) := by aesop"};

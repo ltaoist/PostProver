@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c262"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 100, "text": "@[simp] lemma Gf.atPlace_componentOn : (componentOn n S g).atPlace w' =\n  ite (w' ∈ S.conjClosure) (g.atPlace w') 1 := map_evalAt_cutGL .."};

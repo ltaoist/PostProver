@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9738"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 238, "text": "/-- For an auxiliary pair O, the idele `AuxPair.genIdele` generating the modulus M, regarded as an\nelement of the ring Ô of integral finite adeles of E. -/\nabbrev AuxPair.genIntAdele : Ô E := ⟨O.genIdele, (generator_spec _).1⟩"};

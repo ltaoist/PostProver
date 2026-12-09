@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3804"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 113, "text": "/-- The product over places τ of the determinant of the variables in all rows of block τ (fixed\nenumeration) and first |n_τ| columns, raised to e_τ. -/\ndef detPow := ∏ τ, minor (m := Σ τ, n τ) R (⟨τ, (equivFin (n τ)).symm ·⟩) ^ e τ"};

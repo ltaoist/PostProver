@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c965"] = {"file": "Nc/Cut/Units.lean", "line": 82, "text": "/-- The bits of a word. -/\r\ndef bitsOf (cb : Γ → Fin c → Bool) (X : List Γ) : List Bool := X.flatMap fun a => List.ofFn (cb a)"};

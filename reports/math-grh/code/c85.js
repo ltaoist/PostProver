@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c85"] = {"file": "Lib/Adelic/Adeles/AdelicAbs.lean", "line": 20, "text": "@[simp] lemma ideleAbs_nonneg_and_ne_zero : 0 ≤ ideleAbs x ∧ ideleAbs x ≠ 0 :=\n    ⟨mul_nonneg (by positivity) (finprod_nonneg (by simp)), (toHomUnits _ x).ne_zero⟩"};

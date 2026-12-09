@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7122"] = {"file": "Lib/Weil/DualPair/Lift.lean", "line": 45, "text": "lemma theta_rat_mul {h} : ∀ γ ∈ S.Γ, ∀ g, K.θ (K.ω (γ * g, h) φ) = K.θ (K.ω (g, h) φ) := by\n  grind [K.4, one_mul h, one_mem]"};

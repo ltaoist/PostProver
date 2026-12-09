@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c32"] = {"file": "Lib/Adelic/Adeles/AdeleIdempotent.lean", "line": 30, "text": "/-- The finite adele with component 1 at the places in S and 0 at the other places. -/\nnoncomputable def idem : 𝔸f E := ⟨(if · ∈ S then 1 else 0), by simp [ite_mem]⟩"};

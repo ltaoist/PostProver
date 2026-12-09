@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c333"] = {"file": "Lib/Adelic/CuspForms/AlgebraicForms.lean", "line": 49, "text": "lemma star_ofAlgForm (h : s = 1) x g : star (ofAlgForm l s φ (x, g)) = gramForm (φ.1 g)\n    (conjWeylRep κ e x (highestVector κ l)) := by cases h; simp [← gramForm_conjWeylRep (e :=\n  e) x⁻¹ (φ.1 _), conj_gramForm]"};

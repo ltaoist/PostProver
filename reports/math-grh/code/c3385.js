@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3385"] = {"file": "Lib/GLn/SchurModule/WeightRepBasic.lean", "line": 99, "text": "lemma weylRep_entry_mem A {g : T → GL n R} (h : ∀ τ, g τ ∈ intGL n A) i j :\n    weylRep κ e g i j ∈ A := funext (h · |>.choose_spec) ▸ by simp [weylRep_map]"};

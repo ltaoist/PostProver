@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1440"] = {"file": "Lib/ClassField/HeckeCharacter/LineParabolic.lean", "line": 177, "text": "/-- The element n(x⁻¹c, b + b*) of the radical of the stabiliser of the line, for q = (c,b) and\nx the adelic frame of V. -/\nabbrev lineRadical (q : Matrix n _ (𝔸 E) × _) :=\n  D.radicalElt (V.x⁻¹.1 * q.1) (toAdele (2 : E) • q.2)"};

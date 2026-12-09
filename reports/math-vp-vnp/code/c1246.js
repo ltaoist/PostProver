@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1246"] = {"file": "Nc/Dl/Tab.lean", "line": 63, "text": "/-- Numbers of units at the beginning. -/\r\nabbrev NN (K U0 : ℕ) := Fin (K + K) → Fin (K + K) → Fin (U0 + 1)"};

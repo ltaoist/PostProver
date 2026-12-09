@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3095"] = {"file": "Nc/Tow/Tree.lean", "line": 44, "text": "/-- The type that is chosen at a level. -/\r\nnoncomputable def imin (j : ℕ) : Fin h := im hh fun i => ∑ e : T.Ed j, if T.ty e = i then Lf j e ^ 2 else 0"};

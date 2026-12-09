@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2905"] = {"file": "Nc/Tow/Net.lean", "line": 299, "text": "/-- The system of moves. -/\r\nnoncomputable def sys : Sys F (AA + A') (Fintype.card (Mv T R ch FL)) where\r\n  kind x := kindM R ch FL (eE R FL x)\r\n  part x p := Pl.pt (partM R ch FL (eE R FL x) p)\r\n  inj x := Pl.pt.injective.comp (partM_inj R ch FL _)"};

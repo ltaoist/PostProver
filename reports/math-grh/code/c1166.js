@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1166"] = {"file": "Lib/ClassField/Chebotarev/FrobeniusFilter.lean", "line": 67, "text": "lemma eventually_mostFrobenii {p q : _ → _} (h : cofinite.Eventually p) (H : ∀ x : FrobeniusDatum E,\n  p x.w → q x := by exact fun _ ↦ id) : ∀ᶠ x in mostFrobenii E, q x := fun _ ↦ by grind [h.mono]"};

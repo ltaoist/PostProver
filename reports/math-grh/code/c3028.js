@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3028"] = {"file": "Lib/DiscreteSeries/Haar/LogDerivative.lean", "line": 66, "text": "/-- For real t, the scalar matrix e^{it}·1 as an element of U(J). -/\nnoncomputable def circleScalar (t : ℝ) : U J :=\n  U.of isUnit ((t * I).exp • 1) (by simp [smul_smul, mul_conj'])"};

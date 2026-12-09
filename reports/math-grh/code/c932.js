@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c932"] = {"file": "Lib/Analytic/DirichletTheta/MellinTheta.lean", "line": 18, "text": "/-- The theta series ∑_{n ≥ 1} c(n) g(nt) with coefficients c, where g(x) = x^j e^{−πx²}. -/\nnoncomputable def gaussianTheta j (c : ℕ → ℂ) t := ∑' n : ℕ+, c n * gaussianMonomial j (n * t)"};

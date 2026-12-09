@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1471"] = {"file": "Nc/Flag/Uni.lean", "line": 149, "text": "/-- The place of a type of a window. -/\r\ndef wt (j : Fin (n - 1)) : Fin (h - 1) := ⟨p + j.1, by omega⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3362"] = {"file": "Lib/GLn/SchurModule/SchurOrthogonality.lean", "line": 49, "text": "lemma conj_gramForm (ξ η : WeylIndex n κ → ℂ) : conj (gramForm ξ η) = gramForm η ξ :=\n  star_form weylGram_posDef.1 .."};

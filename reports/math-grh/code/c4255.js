@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4255"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 372, "text": "lemma map_twistedNorm {M Γ} [Monoid M] [Monoid Γ] {σ τ} (e : Γ →* M) (h : ∀ δ, e (τ δ) =\n  σ (e δ)) p : ∀ δ, e (twistedNorm τ p δ) = twistedNorm σ p (e δ) := by induction p with simp_all"};

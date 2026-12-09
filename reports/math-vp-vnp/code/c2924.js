@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2924"] = {"file": "Nc/Tow/Ok.lean", "line": 159, "text": "theorem inpZ_ne_done (z : ZM R FL (ch := ch)) : inpZ z ≠ .done := by\r\n  rcases z with ⟨x | l, e⟩\r\n  · exact inpR_ne_done\r\n  · simp [inpZ]"};

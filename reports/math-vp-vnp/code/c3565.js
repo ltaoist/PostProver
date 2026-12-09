@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3565"] = {"file": "Nc/Uni/Rules.lean", "line": 48, "text": "/-- Rules. -/\r\nabbrev Ru (supp : Finset (List Bool)) := Ra ⊕ ({_u : Unit // [] ∈ pre supp} ⊕ (Nm supp ⊕ (Nm supp ⊕\r\n  {x : Nm supp × Nm supp × Bool // x.2.1.1 = x.1.1 ++ [x.2.2]})))"};

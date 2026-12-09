@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c322"] = {"file": "NS1/Lists.lean", "line": 94, "text": "/-- Fold: `s` gives the state at the beginning, `l` the list. -/\r\ndef foldF (step s l : Fm) : Fm := app (foldB step).code (.cons (.quote (foldB step).code) (.cons s l))"};

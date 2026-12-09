@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9876"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 110, "text": "/-- The character χ = `Data.χ` of U(1)(𝔸) has weight 0 and tame part ω = `Data.ω`. -/\nlemma chi_hasWeight : D.χ.HasWeight 0 D.ω := by rw [Pi.zero_def]; grind [χ, pow_one]"};

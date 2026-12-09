@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c135"] = {"file": "NS1/Comp.lean", "line": 40, "text": "/-- First `Q`, then `R` at the value. -/\r\ndef bindW (Q : List (A × Tree)) (R : Tree → List (A × Tree)) : List (A × Tree) :=\r\n  Q.flatMap fun q => (R q.2).map fun p => (q.1 * p.1, p.2)"};

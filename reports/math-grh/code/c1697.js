@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1697"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 131, "text": "/-- The ℓ-adic cyclotomic character Γ → ℤ_ℓ^× of a group Γ acting on the field Ω by ring\nautomorphisms. -/\ndef cycChar : Γ →* ℤ_[l]ˣ := (cyclotomicCharacter Ω l).comp (toRingAut ..)"};

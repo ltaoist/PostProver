@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5470"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 38, "text": "/-- The ring W(C^♭) of p-typical Witt vectors over the fraction field C^♭ of O^♭. -/\n@[instance_reducible] def WittCFlat := WittVector p CFlat deriving CommRing, IsDomain"};

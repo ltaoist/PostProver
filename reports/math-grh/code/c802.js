@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c802"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 71, "text": "/-- For a finite place w of E, the subgroup GL_n(O_w) of GL_n(E_w) of matrices that, with their\ninverses, have entries in the local integers. -/\nabbrev Kw : Subgroup (GL n (LocField w)) := intGL n (LocInt w).1"};

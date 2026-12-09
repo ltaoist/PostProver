@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c943"] = {"file": "Nc/Cut/StartA.lean", "line": 25, "text": "theorem cat_add {K K' : ℕ} (X : Fin (K + K') → List Γ) :\r\n    cat X = (cat fun κ : Fin K => X (Fin.castAdd K' κ)) ++ cat fun κ : Fin K' => X (Fin.natAdd K κ) := by\r\n  simp only [cat]\r\n  rw [List.ofFn_add, List.flatten_append]\r\n  rfl"};

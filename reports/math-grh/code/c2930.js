@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2930"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 58, "text": "/-- The Haar measure of total mass one on the compact group K=U(diag ε)∩U(n). -/\ndef haarK (ε : n → ℤˣ) : MeasureTheory.Measure (maxCompactU ε) := .haarMeasure ⊤"};

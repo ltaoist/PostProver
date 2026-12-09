@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7622"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 117, "text": "/-- For a splitting, the adjoint ε₀ ι* ε of the adelic embedding ι for the standard forms, which\nsends la + ιw + kb to w. -/\ndef iCoord := stdForm E s₀ * D.iAdelicᴴ * stdForm E s"};

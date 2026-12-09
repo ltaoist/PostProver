@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8170"] = {"file": "New/Data/Different.lean", "line": 270, "text": "/-- The element 2c₀ − 1 = √−d of the ring of integers of E. -/\ndef sqrtNegDInE P s := algebraMap _ (𝓞 (E P s)) (sqrtNegDInt P.d)"};

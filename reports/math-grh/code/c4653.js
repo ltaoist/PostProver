@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4653"] = {"file": "Lib/General/Measure/SubgroupIntegral.lean", "line": 27, "text": "/-- The property that β: X → [0, ∞] is measurable and ∫_H β(hx) dν(h) = 1 for every x in X. -/\n@[to_additive IsAddCutoff] def IsCutoff β := Measurable β ∧ ∀ x : X, ∫⁻ h, β (h • x) ∂ν = 1"};

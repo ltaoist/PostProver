@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5351"] = {"file": "Lib/PadicHodge/Crystalline/Defs.lean", "line": 111, "text": "/-- The polynomial P over R kills (s, m): T is potentially crystalline and P(β_{s,m}) = 0 on\nB⊗T, the coefficients acting through T. -/\ndef IsKilledBy P := IsPotCrys ρ ∧ Polynomial.eval₂ (coefEnd R T) (linearFrob ρ s m) P = 0"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6826"] = {"file": "Lib/Weil/Construction/FiniteMultiplier.lean", "line": 74, "text": "/-- The character x ↦ υ(x)|x|^(−1/2) of the finite ideles of E, x being extended by 1 at\ninfinity. -/\ndef chiFin := chiAdelic (E := E).comp finIdeleIncl"};

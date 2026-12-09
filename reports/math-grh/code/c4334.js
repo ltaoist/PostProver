@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4334"] = {"file": "Lib/General/LinearAlgebra/BlockMatrices.lean", "line": 45, "text": "lemma mem_stabilizer_col_iff : x ∈ MulAction.stabilizer _ T.col ↔ x.1 * T = T := transpose_inj"};

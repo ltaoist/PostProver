@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1784"] = {"file": "Lib/ClassField/Places/SelmerDefs.lean", "line": 31, "text": "/-- The chosen element c = `cmConj` of Gal(Ω/ℚ) is a complex conjugation: for some embedding j :\nΩ → ℂ, j(cx) is the complex conjugate of j(x) for all x. -/\nlemma isComplexConj_cmConj : IsComplexConj cmConj := .choose_spec _"};

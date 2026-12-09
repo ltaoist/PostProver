@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8355"] = {"file": "New/Exchange/AlgebraicPartDefs.lean", "line": 226, "text": "/-- The index set n has 2z elements and z ≥ 2, for the pair p = (ν, z). -/\nabbrev HasLiftRank {D} (p : @Pair P D) n [Fintype.{0} n] := Fintype.card n = 2 * p.z ∧ 2 ≤ p.z"};

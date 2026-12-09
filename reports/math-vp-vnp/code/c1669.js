@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1669"] = {"file": "Nc/Grp/BaseProg.lean", "line": 43, "text": "/-- What a letter of a run pushes. -/\r\nnoncomputable def pushOf (z : Letter S Unit Γ) (j : Fin (nT S + nT S)) : List (List Bool) :=\r\n  match z with\r\n  | none => []\r\n  | some (ch, a) => if chOf ch = outOf j then [code cb a] else []"};

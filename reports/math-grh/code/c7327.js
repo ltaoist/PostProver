@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7327"] = {"file": "Lib/Weil/Fock/FockTensor.lean", "line": 93, "text": "/-- The Fock vector v_1 of the constant polynomial 1 is the Gaussian vacuum exp(−|x|²/2). -/\n@[simp] lemma polyVector_one : polyVector ε 1 = vacVector := by aesop"};

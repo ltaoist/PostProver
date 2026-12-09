@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2199"] = {"file": "Nc/Price/Basic.lean", "line": 110, "text": "/-- 0 is a price. -/\r\ntheorem isPrice_zero : IsPrice K fun _ _ : Y => 0 := fun n _ =>\r\n  subset_closure ⟨Paper.trivialPoint K (Fin n), 0, le_rfl, by simp⟩"};

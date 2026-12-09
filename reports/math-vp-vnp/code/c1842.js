@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1842"] = {"file": "Nc/Grp/Put.lean", "line": 92, "text": "theorem len_ofBits (w : List Bool) : (ofBits w).len = w.length := by\r\n  induction w with\r\n  | nil => rfl\r\n  | cons b w ih => simp [ofBits, len, ih]"};

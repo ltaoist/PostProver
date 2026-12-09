@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10263"] = {"file": "New/SiegelWeil/AuxPairVanishing.lean", "line": 51, "text": "lemma AuxPair.isAutomorphic_star_algFormCoeff u (y : O.FormV) :\n  (stdSpace ..).IsAutomorphic (star (algFormCoeff 1 u y.1)) := (isAutomorphic_algFormCoeff y.1).conj"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1429"] = {"file": "Lib/ClassField/HeckeCharacter/LineParabolic.lean", "line": 100, "text": "lemma isIntegralUnit_iff_v_eq_one {t : LocProd P} : IsIntegralUnit t ↔ ∀ i, Valued.v (t i) = 1 := by\n  simpa [le_antisymm_iff, ← isIntegralUnit_iff_isUnit] using\n    exists_congr (isUnit_iff_residueAt_ne_zero (u := ⟨t, ·⟩))"};

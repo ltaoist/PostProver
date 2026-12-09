@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1579"] = {"file": "Nc/G/Move.lean", "line": 29, "text": "theorem uwBits_inj {w w' : UW ub} (h : w ≠ none) (h' : w' ≠ none) (e : uwBits w = uwBits w') : w = w' := by\r\n  obtain ⟨v, rfl⟩ := Option.ne_none_iff_exists'.1 h\r\n  obtain ⟨v', rfl⟩ := Option.ne_none_iff_exists'.1 h'\r\n  rw [List.ofFn_injective e]"};

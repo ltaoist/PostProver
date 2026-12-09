@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8180"] = {"file": "New/Data/Different.lean", "line": 321, "text": "@[simp↓] lemma relDifferentGen_ne_zero P s :\n  (relDifferentGen P s).val ≠ 0 := mod_cast ne_zero_of_dvd_ne_zero out relDifferentGen_dvd_N₁"};

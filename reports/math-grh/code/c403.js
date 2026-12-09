@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c403"] = {"file": "Lib/Adelic/CuspForms/Definite.lean", "line": 41, "text": "lemma exists_mul_height_pow_le (h : IsCompact K) C : ∃ D, ∀ᵉ (g) (γ ∈ V.Γ), γ * g ∈ K →\n  C * V.height g ^ B ≤ D :=\n  ⟨_, fun _ _ ⟨γ, _⟩ ↦ by grw [le_abs_self C, (exists_height_le_mul h).choose_spec.2 γ 1] <;> aesop⟩"};

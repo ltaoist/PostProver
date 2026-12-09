@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3380"] = {"file": "Nc/Uni/Bounds.lean", "line": 62, "text": "theorem size_le_lg (n : ℕ) : Nat.size n ≤ lg n := by\r\n  rw [Nat.size_le, lg]\r\n  exact Nat.lt_pow_succ_log_self (by norm_num) n"};

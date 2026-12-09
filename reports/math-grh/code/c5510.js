@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5510"] = {"file": "Lib/PadicHodge/PeriodRings/AmaxStructure.lean", "line": 141, "text": "/-- The period ring A (Colmez's A_max): the p-adic completion of A_inf[X]/(pX − ξ). -/\ndef Amax := let A := AdjoinRoot (C p.cast * X - C xi); AdicCompletion (span {(p : A)}) A\nderiving CommRing, Algebra Ainf, Algebra ℤ_"};

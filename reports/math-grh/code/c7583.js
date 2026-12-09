@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7583"] = {"file": "Lib/Weil/MixedModel/NameWeilAction.lean", "line": 112, "text": "@[simp] lemma finVec_zero : finVec (0 : n → 𝔸f E) = 0 := by simp"};

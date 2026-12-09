@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1023"] = {"file": "Nc/Dl/Does.lean", "line": 25, "text": "/-- The bound for the cost of a template. -/\r\ndef tmB' (Lc X : ℕ) : ℕ := X * (3 * (X * (30 * Lc + 150)) + 360 * Lc + 62 * X + 2000) +\r\n  X * (X * (X * (270 * Lc + 700) + 120) + X * (30 * Lc + 150) + 300 * Lc + 1500) + X * (2000 * Lc + 5000) + 1000"};

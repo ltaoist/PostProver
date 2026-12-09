@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1534"] = {"file": "Nc/G/Defs.lean", "line": 76, "text": "/-- The slots of a role. -/\r\nabbrev SlAt (p : L.Ro) := {e : L.Sl // L.a e = p ∨ L.b e = p}"};

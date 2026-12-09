@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4495"] = {"file": "Paper/Tensors.lean", "line": 41, "text": "/-- \"Every t is covered by finitely many copies of 1.\" -/\r\ntheorem tensor_covered_by_ones [Nonempty I] (t : Ten K I) : ∃ r : ℕ, SumRestr t fun _ : Fin r => (1 : Ten K I) :=\r\n  ⟨_, (rankLE_card t).sumRestr⟩"};

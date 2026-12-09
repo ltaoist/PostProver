@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2993"] = {"file": "Lib/DiscreteSeries/Haar/CompactDualMeasure.lean", "line": 19, "text": "/-- The matrix 1 − ½J⁻¹Y, where Y is the skew-hermitian matrix `skewOfReal` y attached to the real\nmatrix y; the denominator in Cayley's chart. -/\ndef cayleyDenom := 1 - (2⁻¹ : ℂ) • (J⁻¹ * skewOfReal y)"};

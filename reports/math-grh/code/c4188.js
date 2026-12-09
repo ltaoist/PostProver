@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4188"] = {"file": "Lib/General/Groups/RatModInt.lean", "line": 38, "text": "/-- For n nonzero, the additive homomorphism Z/n → Q/Z sending the class of k to the class of\nk/n. -/\nnoncomputable def QZ.ofZMod (n : ℕ) [NeZero n] := ZMod.lift n\n    ⟨zmultiplesHom _ (mk _), CharacterModule.int.divByNat_self n⟩"};

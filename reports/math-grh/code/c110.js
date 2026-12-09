@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c110"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 44, "text": "/-- The diagonal embedding of E in its adeles, given at the infinite places by the chosen embeddings\nΦ w. -/\n@[simps! apply_fst apply_snd] def toAdele [PlaceEmbedding E] : E →+* 𝔸 E :=\n  .prod (.pi Φ) (algebraMap ..)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3606"] = {"file": "Nc/Uni/SpecU.lean", "line": 108, "text": "/-- What a pass of the distribution reads. -/\r\ndef dIn (d : List (Dr K)) : List (Bool × List (Option (Bl K))) := d.map fun d => (d.1, some d.2.1 :: d.2.2)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8176"] = {"file": "New/Data/Different.lean", "line": 291, "text": "lemma star_c₀InE P s :\n  star (c₀InE P s) = 1 - P.c₀InE s := by grind [by simpa using @star_sqrtNegDInE P s]"};

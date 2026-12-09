@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9503"] = {"file": "New/RealPlace/Size.lean", "line": 75, "text": "lemma dotProduct_mem_ofSize (h : ∀ a, v a ≠ 0 → w a ∈ S.ofSize i) (k : v ∈ S.vecsOfSize j) :\n  w ⬝ᵥ v ∈ S.ofSize (i + j + 1) :=\n  S.sum_mem_ofSize le_self_add (by grind [mul_mem_ofSize, zero_one_mem_ofSize, vecsOfSize])"};

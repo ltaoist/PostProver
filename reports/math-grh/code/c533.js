@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c533"] = {"file": "Lib/Adelic/Hecke/HeckeBasic.lean", "line": 14, "text": "/-- The function f on G is nonzero at the chosen representatives of only finitely many cosets\ngK. -/\nabbrev HasFiniteCosets := (@support (G ⧸ K) A _ (f ·.out)).Finite"};

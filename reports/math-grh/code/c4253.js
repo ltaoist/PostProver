@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4253"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 365, "text": "lemma twistedNorm_conj (τ : G →* G) p {y} (h : τ^[p] y = y) δ : twistedNorm τ p (y⁻¹ * δ * τ y) =\n  y⁻¹ * twistedNorm τ p δ *\n  y := congr(_ * $h) ▸ p.rec (by simp) (by simp_all [List.range_add, mul_assoc])"};

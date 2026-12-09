@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c747"] = {"file": "Nc/Cat/Mean.lean", "line": 54, "text": "theorem avg_add (n : ℕ) (f g : Bool → ℤ → ℤ → ℝ) : avg n (f + g) = avg n f + avg n g := by\r\n  simp only [avg, Pi.add_apply, Finset.sum_add_distrib, add_div]"};

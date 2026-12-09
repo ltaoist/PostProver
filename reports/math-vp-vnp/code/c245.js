@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c245"] = {"file": "NS1/Eval.lean", "line": 182, "text": "/-- The runs that stay within the budgets, with what is left. -/\r\ndef simS (t : Bt) (l : List (Run A)) : List (Run A × Bt) :=\r\n  l.filterMap fun r => (Bt.decAll r.bill t).map fun t' => (r, t')"};

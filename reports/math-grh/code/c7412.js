@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7412"] = {"file": "Lib/Weil/GaussSum/LocalHomUnit.lean", "line": 147, "text": "@[congr] lemma TensorChain.pure_congr {m} : (∀ j < m, g j = h j) → pure g m = pure h m := by\n  simpa using pure_smul h 1 m"};

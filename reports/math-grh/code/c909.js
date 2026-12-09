@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c909"] = {"file": "Lib/Adelic/Witt/SpaceOperations.lean", "line": 120, "text": "/-- For a bijection e of index sets, the isomorphism GL_m(R) ≅ GL_n(R) relabelling rows and\ncolumns along e. -/\n@[simps! apply_val] def reindexGL (e : m ≃ n) :\n    GL m R ≃* GL n R := Units.mapEquiv (reindexRingEquiv R e).toMulEquiv"};

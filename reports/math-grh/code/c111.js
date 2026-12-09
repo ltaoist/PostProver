@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c111"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 53, "text": "/-- The completion E_w of E at the finite place w. -/\nabbrev LocField := w.adicCompletion E"};

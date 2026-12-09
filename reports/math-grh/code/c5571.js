@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5571"] = {"file": "Lib/PadicHodge/PeriodRings/BdRPlus.lean", "line": 92, "text": "/-- The map θ: B_dR^+ → C_p extends θ on B^+: for a in B^+, θ of the image of a in B_dR^+ equals\nθ(a). -/\n@[simp] lemma thetaBdR_algebraMap_BPlus : thetaBdR y = thetaBPlus y := (rfl)"};

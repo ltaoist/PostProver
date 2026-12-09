@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1070"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 117, "text": "/-- The function φ(z)=½(℘′(z+t)−a₁ξ(z)), where ξ(z)=℘(z+t)−℘(t). -/\ndef CMLattice.translatedWpDeriv := (℘'[C.1] (z + C.t) - C.a₁ * C.translatedWp z) / 2"};

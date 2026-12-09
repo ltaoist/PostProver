@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c206"] = {"file": "NS1/DSteps.lean", "line": 453, "text": "/-- Fill in a template: `t` gives the template, `w` the trie. -/\r\ndef tmF (t w : Fm) : Fm := app tmB.code (.cons (.quote tmB.code) (.cons t w))"};

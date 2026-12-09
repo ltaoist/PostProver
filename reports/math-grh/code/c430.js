@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c430"] = {"file": "Lib/Adelic/CuspForms/LevelForms.lean", "line": 46, "text": "/-- The class sum `classSum` for the rational points of the standard definite space I_n, as\na function of the level K and the summand. -/\nabbrev stdClassSum {X} [AddCommMonoid X] [Module ℚ X] := classSum (W := X) (stdSpace E n).Γf"};

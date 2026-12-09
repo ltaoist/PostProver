@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c812"] = {"file": "Nc/Cross/Count.lean", "line": 113, "text": "/-- The sets of energy at most `E`. -/\r\ndef sets (E : ℕ) : Finset (Finset ℕ) := (range E).powerset.filter fun S => en S ≤ E"};

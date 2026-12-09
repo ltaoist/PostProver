@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3804"] = {"file": "Ov/Core/Equi.lean", "line": 50, "text": "/-! ### Products -/\r\n\r\n/-- The product is commutative. -/\r\ntheorem Equi.mul_comm (s t : Ten K I) : Equi (s * t) (t * s) :=\r\n  Equi.of_equiv (fun _ => Equiv.prodComm _ _) fun _ => _root_.mul_comm _ _"};

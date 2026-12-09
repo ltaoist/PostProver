@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2524"] = {"file": "Nc/Tape/Refine.lean", "line": 74, "text": "/-- Staircase support. -/\r\ndef Stair (X : Fin K → Fin K → List Γ) : Prop :=\r\n  ∀ a a' b b', X a b ≠ [] → X a' b' ≠ [] → a < a' → b ≤ b'"};

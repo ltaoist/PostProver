@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6937"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 48, "text": "@[simp] lemma adelicSum_real_eq_realVec s y : (adelicSum E (n := n) s).equiv (y, 0) =\n  realVec y := by bound"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1482"] = {"file": "Lib/ClassField/HeckeL/EulerProduct.lean", "line": 52, "text": "lemma coe_idelesUnitOff_empty : idelesUnitOff ∅ = (Ô K).units := by ext; simp [idelesUnitOff, mem_Ô,\n                    forall_and, (Ô K).mem_units_iff, ← mabs_le_one, mabs_le', ← map_inv]; rfl"};

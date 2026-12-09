@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7326"] = {"file": "Lib/Weil/Fock/FockTensor.lean", "line": 90, "text": "@[simp] lemma polyVector_apply P x : polyVector ε P x =\n  MvPolynomial.eval (holCoord ε x) P * realVac x := rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3878"] = {"file": "Lib/General/Analysis/OstrowskiTaussky.lean", "line": 88, "text": "lemma l2_opNorm_le_of_apply {M} (h : ∀ i j, ‖A i j‖ ≤ M) : ‖A‖ ≤\n  Fintype.card m * Fintype.card n * M := by\n  grw [A.matrix_eq_sum_single, norm_sum_le, norm_sum_le, l2_opNorm_single.le, h]; simp [field]"};

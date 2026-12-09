@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7490"] = {"file": "Lib/Weil/MixedModel/AdelicSum.lean", "line": 48, "text": "/-- The indicator function of the finite adelic vectors x such that t⁻¹(x − z) is integral at\nevery place of S. -/\nabbrev cosetIndicator (t : (𝔸f E)ˣ) z x := boxIndicator n S (t⁻¹.1 • (x - z))"};

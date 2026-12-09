@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4695"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 124, "text": "lemma c₀_mul_one_sub : c₀ d * (1 - c₀ d) = ↑((d + 1) / 4) := by simp; grind [sqrtNegD_sq]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1817"] = {"file": "Lib/ClassField/Places/UnramifiedCharacters.lean", "line": 81, "text": "@[simp] lemma adeleExtension_algebraMap (x : E) : adeleExtension σ x = σ x :=\n  (exists_placeOfEmb_extension σ).choose_spec.2.1 x"};

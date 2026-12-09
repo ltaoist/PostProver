@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3258"] = {"file": "Lib/GLn/SchurModule/Bordering.lean", "line": 34, "text": "lemma HasLeadingTerm.of_monomial : HasLeadingTerm (monomial γ a) γ a :=\n  ⟨degree_monomial_le _, by simp⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7832"] = {"file": "Lib/Weil/Unramified/SphericalHecke.lean", "line": 51, "text": "@[local simp] lemma heckeSplit_comm_of_trivialOn {g} (hg : g ∈ trivialOn n {w}) :\n  π g (heckeSplit π hw j v) = heckeSplit π hw j (π g v)\n  := map_heckeSplit _ _ _ fun _ h ↦ congr($((commute_supportedOn_trivialOn h hg).map π) v).symm"};

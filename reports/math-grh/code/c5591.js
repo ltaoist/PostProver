@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5591"] = {"file": "Lib/PadicHodge/PeriodRings/CpIntegers.lean", "line": 62, "text": "lemma fontaineTheta_surjective_of_isAIC [IsAIC R] : (⇑(WittVector.fontaineTheta R p)).Surjective :=\n  untilt_surjective_of_isAIC.forall.2 (⟨_, WittVector.fontaineTheta_teichmuller ·⟩)"};

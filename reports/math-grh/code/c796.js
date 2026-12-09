@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c796"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 37, "text": "@[simp] lemma evalAt_locGL_of_ne {u w : FinPlace E} (h : u ≠ w) (g : GL n _) :\n  (locGL w g).map (evalAt u) = 1 := by ext; simp [locGL, -evalAt_apply]; aesop"};

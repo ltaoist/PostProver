@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3163"] = {"file": "Nc/Tower/Grp.lean", "line": 83, "text": "theorem th0_val (i : Fin h) (A : SL2 h) : (th0 i A : G h n).1 = shMat i A.1 := rfl"};

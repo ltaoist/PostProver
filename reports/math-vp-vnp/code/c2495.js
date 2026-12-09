@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2495"] = {"file": "Nc/Tape/Loop.lean", "line": 74, "text": "theorem RatLe.body (wd : κ → List (Z × Γ)) (c : κ → F) :\r\n    RatLe (∑ k, (2 * (wd k).length + 1)) (Series.body wd c) :=\r\n  RatLe.sum _ _ _ fun k _ => (RatLe.word (wd k)).smul (c k)"};

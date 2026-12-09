@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7215"] = {"file": "Lib/Weil/DualPair/PairSumNegation.lean", "line": 48, "text": "lemma commute_scalarFin {ν} : Commute (scalarFin n ν) g :=\n  Subtype.ext (GeneralLinearGroup.scalar_commute ..)"};

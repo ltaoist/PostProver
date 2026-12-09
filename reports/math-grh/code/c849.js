@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c849"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 292, "text": "/-- For a space (J, x), the subgroup of G_f formed by the finite parts of the elements x^{-1} γ\nx, γ in U(J)(E). -/\nabbrev Γf := V.embFin.range"};

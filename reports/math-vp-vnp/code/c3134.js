@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3134"] = {"file": "Nc/Tower/Coord.lean", "line": 125, "text": "theorem FU_iff (l : Fin (h - 1)) (u : U h) : FU l (x h l * u) ↔ ¬ FU l u := (exists_firstU l).choose_spec u"};

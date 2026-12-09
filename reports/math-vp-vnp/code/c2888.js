@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2888"] = {"file": "Nc/Tow/Net.lean", "line": 205, "text": "/-- Times of relays. -/\r\ndef timeR : RM T m AA → ℕ\r\n  | .start _ _ _ s => s\r\n  | .inn j _ _ => 2 * m + 6 * j\r\n  | .mid j _ s => 2 * m + 6 * j + s\r\n  | .fin _ => 2 * m + 6 * J"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2449"] = {"file": "Nc/Sort/Runs.lean", "line": 213, "text": "theorem proj_map_mk (z z' : Z) (w : List Γ) :\r\n    proj (w.map fun a => (z, a)) z' = if z = z' then w else [] := by\r\n  induction w with\r\n  | nil => simp\r\n  | cons a w ih =>\r\n    rw [List.map_cons, proj_cons, ih]\r\n    split_ifs <;> rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3047"] = {"file": "Lib/DiscreteSeries/Haar/SkewCoordinates.lean", "line": 37, "text": "@[simp] lemma skewOfReal_skewCoords : xᴴ = -x → skewOfReal (skewCoords x) =\n  x := by simp [skewCoords, skewOfReal, Complex.ext_iff, ← ext_iff]; grind"};

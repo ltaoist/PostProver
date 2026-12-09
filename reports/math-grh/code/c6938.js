@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6938"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 51, "text": "lemma adelicHeis_beta_eq_prod : (adelicHeis E s).β x y = ∏ i, (adelicHeis E fun _ : Unit ↦\n  s i).β (fun _ ↦ x i) fun _ ↦ y i := by simp [adelicHeis, stdForm]; erw\n  [← map_prod (coeHom.comp (stdAddChar E).toMonoidHom)]; rfl'"};

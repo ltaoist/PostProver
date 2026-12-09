@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c848"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 288, "text": "/-- For a space (J, x), the subgroup x^{-1} U(J)(E) x of G, the image of the rational unitary\ngroup. -/\ndef Γ := V.ratEmbed.range"};

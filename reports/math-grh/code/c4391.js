@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4391"] = {"file": "Lib/General/LinearAlgebra/ExpSurjective.lean", "line": 82, "text": "lemma det_eq_prod_diag_of_blockTriangular : b.BlockTriangular o → b.det = ∏ i,\n  b i i := let := LinearOrder.lift' o ho\n  det_of_isUpperTriangular"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1191"] = {"file": "Lib/ClassField/GaloisCohomology/CyclicClass.lean", "line": 33, "text": "lemma QZ.fracRep_mk r : fracRep (mk r) = Int.fract r := toIcoMod_zero_one r"};

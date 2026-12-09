@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3129"] = {"file": "Nc/Tower/Coord.lean", "line": 105, "text": "/-- The first chambers of the pairs of type k. -/\r\ndef FQ (h2 : 2 ≤ h) (k : Fin h) : SL2 h → Prop := (exists_firstQ h2 k).choose"};

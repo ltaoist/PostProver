@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3610"] = {"file": "Nc/Uni/SpecU.lean", "line": 121, "text": "/-- What a collection writes. -/\r\nnoncomputable def cOut (m : Bl K → List (NB M K)) : List (Sy M K) := ((bsl K).flatMap m).map Subtype.val"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1561"] = {"file": "Nc/G/Defs.lean", "line": 228, "text": "/-- The units seen before move `x` (for `x = E`: in the end). -/\r\ndef seenAt (n : Fin A → Fin A → Fin (U0 + 1)) (o : M.N → Fin U1) (x : ℕ) : Finset (Uid A U0 M.N U1) :=\r\n  seen0 n ∪ (univ.filter fun x' : Fin E => x'.1 < x).biUnion fun x' => newUnits M x' o"};

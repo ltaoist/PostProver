@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c630"] = {"file": "Nc/Acc/Trie.lean", "line": 73, "text": "/-- All words of a given length. -/\r\ndef wd : ℕ → List (List Bool)\r\n  | 0 => [[]]\r\n  | m + 1 => (wd m).map (true :: ·) ++ (wd m).map (false :: ·)"};

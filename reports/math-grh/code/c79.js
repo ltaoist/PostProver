@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c79"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 138, "text": "lemma exists_sub_mem_Ô : ∃ a : E, x - a ∈ Ô E :=\n  denseRange_algebraMap_finAdele.exists_mem_open (isOpen_Ô.preimage (by fun_prop)) ⟨x, by simp⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1859"] = {"file": "Lib/Cohomology/Duality/Contraction.lean", "line": 289, "text": "/-- The functor from tests over A to test rings that forgets the A-algebra structure. -/\ndef TestOver.toTest : TestOver A ⥤ TestRing := lift _ (ι _ ⋙ forget₂ ..) (·.2)"};

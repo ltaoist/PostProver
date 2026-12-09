@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1676"] = {"file": "Nc/Grp/BaseProg.lean", "line": 73, "text": "theorem size_num (k : ℕ) : (num k).size = 2 * k + 1 := by\r\n  induction k with\r\n  | zero => rfl\r\n  | succ k ih =>\r\n    simp only [num, size, ih]\r\n    omega"};

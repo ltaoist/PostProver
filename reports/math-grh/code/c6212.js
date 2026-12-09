@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6212"] = {"file": "Lib/Shimura/IntegralModel/NeatLevel.lean", "line": 179, "text": "/-- The roots r of σP, as rX or r: rX for r = μ if σ = Φ v₀, for r ≠ μ̄ if σ is its conjugate,\nfor all r if σ = Φ v, v ≠ v₀. -/\ndef lieRoots σ := (P.map σ).roots.map fun r ↦ (if IsLieRoot σ μ r then X else 1) * C r"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8135"] = {"file": "New/Data/Different.lean", "line": 74, "text": "lemma coprime_N₁_d : (P.N₁ s).Coprime P.d :=\n  (P.4.coprime_iff_not_dvd.2 ((P.chiK_eq_one_of_dvd P.4).mt (by simp [chiK]))).symm"};

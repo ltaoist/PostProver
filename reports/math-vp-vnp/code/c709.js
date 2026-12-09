@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c709"] = {"file": "Nc/Cat/Core.lean", "line": 34, "text": "theorem cn (x v z : X) :\r\n    dist z (mid x v) ^ 2 ≤ (dist z x ^ 2 + dist z v ^ 2) / 2 - dist x v ^ 2 / 4 :=\r\n  Classical.choose_spec (CN.exists_mid x v) z"};

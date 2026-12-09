@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2733"] = {"file": "Nc/Tow/Flow.lean", "line": 70, "text": "/-- The number of slots on a pair. -/\r\ndef slo (d : FL.Di) (q : Sym2 T.Fl) : ℕ := (univ.filter fun e : (FL.L d).Sl => pr FL d e = q).card"};

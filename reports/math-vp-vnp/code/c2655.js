@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2655"] = {"file": "Nc/Tow/Ends.lean", "line": 21, "text": "/-- The nodes that hold the units of a channel. -/\r\nnoncomputable def hN (ν : NM R FL (ch := ch)) : Sym2 (Nd T) :=\r\n  s(partM R ch FL ν.1 ((kindM R ch FL ν.1).c ν.2), partM R ch FL ν.1 ((kindM R ch FL ν.1).d ν.2))"};

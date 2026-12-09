@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1549"] = {"file": "Nc/G/Defs.lean", "line": 145, "text": "/-- First holder of a unit. -/\r\ndef hold0 (np : N → Bool → Fin (A + A')) (id : Uid A U0 N U1) : Fin (A + A') := cparty np id false"};

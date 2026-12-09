@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2400"] = {"file": "Nc/SlpCalc.lean", "line": 214, "text": "lemma ind_le (P : Inp → Prop) (x : Inp) : ind P x ≤ 1 := by\r\n  by_cases h : P x\r\n  · rw [ind_true h]\r\n  · rw [ind_false h]; omega"};

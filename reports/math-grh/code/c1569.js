@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1569"] = {"file": "Lib/ClassField/LocalDuality/RealPlaceSymbols.lean", "line": 261, "text": "lemma isReal_comp_algebraMap {j} (h : ∀ x, j (c • x) = star (j x)) :\n    ComplexEmbedding.IsReal (.comp j (algebraMap K Ω)) := by ext; simp [← h, ← star_def]"};

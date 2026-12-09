@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7852"] = {"file": "Lib/Weil/Unramified/SphericalHecke.lean", "line": 191, "text": "lemma liftResidue_mem_supportedOn : (liftResidue s).1 ∈ Gf.supportedOn n (.range w) := by grind"};

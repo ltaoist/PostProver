@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7213"] = {"file": "Lib/Weil/DualPair/PairSumNegation.lean", "line": 40, "text": "@[simp] lemma G.onHom_atPlace_mem : p.1.2.atPlace w ∈ Kw .. → p.2.2.atPlace w ∈ Kw .. →\n  (onHom p).2.atPlace w ∈ Kw .. := by simp_all [mem_intGL, ← map_inv, ← Prod.snd_inv, mul_mem]"};

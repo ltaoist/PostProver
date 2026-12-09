@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7052"] = {"file": "Lib/Weil/Construction/ThetaFunctional.lean", "line": 148, "text": "@[simp] lemma smul_eq_mat_mulVec x : g • x = g.mat *ᵥ x := rfl"};

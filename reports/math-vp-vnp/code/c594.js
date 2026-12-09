@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c594"] = {"file": "Nc/Acc/Prog.lean", "line": 20, "text": "/-- Pair the neighbours of a list. The argument is (this program, list). -/\r\ndef pairB : Fm := .ite (.tl .id) (.cons (.cons (.hd (.tl .id)) (.hd (.tl (.tl .id))))\r\n  (.run (.hd .id) (.cons (.hd .id) (.tl (.tl (.tl .id)))))) (.quote .nil)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4252"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 361, "text": "/-- The endomorphism of the unitary group {g : gᴴg = 1} over R given by applying entrywise a\nring endomorphism σ commuting with the involution. -/\nabbrev U.mapEnd {σ} hσ := (map σ hσ : Monoid.End (U (1 : Matrix n n R)))"};

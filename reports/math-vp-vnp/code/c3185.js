@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3185"] = {"file": "Nc/Tower/Inst.lean", "line": 21, "text": "/-- The chain of subgroups. -/\r\nnoncomputable def Gam : ℕ → Subgroup (G h n) := (exists_chain h n).choose"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1772"] = {"file": "Nc/Grp/GrpTime.lean", "line": 80, "text": "/-- The number of units of zeros and of counts. -/\r\ndef pdG : ℕ := ∑ r ∈ univ.filter (fun r : M.R => grp (M.rp r) = g),\r\n  (1 + Fintype.card ((M.kind r.1).SlAt r.2)) * P.num n o r.1"};

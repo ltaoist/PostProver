@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3122"] = {"file": "Nc/Tower/Coord.lean", "line": 63, "text": "/-- The coordinate of an element of SL_h(F₂) at its vertex of type i. -/\r\nnoncomputable def coQ (i : Fin h) : SL2 h → U h := (exists_coord (thQ i) (thQ_injective i)).choose"};

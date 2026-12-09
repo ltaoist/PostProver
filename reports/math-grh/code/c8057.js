@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8057"] = {"file": "New/Curve/PeriodDefs.lean", "line": 40, "text": "/-- The number (2π/√d)^{1/2}, as a unit of ℂ. -/\nnoncomputable def Parameters.areaScale (P : Parameters) : ℂˣ :=\n  .mk0 √(2 * π / √P.d) (by simp [pi_nonneg, NeZero.ne])"};

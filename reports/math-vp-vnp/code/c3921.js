@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3921"] = {"file": "Ov/Duality/Minimal.lean", "line": 66, "text": "theorem cls_mul (s t : Ten K I) : cls (s * t) = cls s * cls t :=\r\n  cls_eq.2 ((rep_cls s).symm.mul (rep_cls t).symm)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c173"] = {"file": "NS1/Compose.lean", "line": 20, "text": "/-- The product of the plain sums of a list of instances. -/\r\nnoncomputable def pvs (θ : List Bool → A) (o : Tree) : A := (o.toList.map (pv θ)).prod"};

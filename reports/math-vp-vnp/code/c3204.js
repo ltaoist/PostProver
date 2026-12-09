@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3204"] = {"file": "Nc/Tower/Inst.lean", "line": 86, "text": "noncomputable instance instDecVV (j : ℕ) (i : Fin h) : DecidableEq (VV h n j i) := Classical.decEq _"};

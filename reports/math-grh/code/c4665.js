@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4665"] = {"file": "Lib/General/NumberTheory/Embeddings.lean", "line": 19, "text": "lemma roots_map_conjugate (P : E[X]) σ : (P.map (conjugate σ)).roots = (P.map σ).roots.map star :=\n  (P.map_map ..).rec ((IsAlgClosed.splits _).roots_map _)"};

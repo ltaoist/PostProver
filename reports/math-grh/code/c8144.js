@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8144"] = {"file": "New/Data/Different.lean", "line": 133, "text": "/-- The infinite place of E named by the class of the integer ν modulo N₁ if ν is prime to N₁,\nand the identity place otherwise. -/\ndef placeOfInt ν := if h : IsUnit (Int.cast ν) then (P.placeMulEquiv s).symm h.unit else 1"};

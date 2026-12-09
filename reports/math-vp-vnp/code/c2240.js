@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2240"] = {"file": "Nc/Price/Hyper.lean", "line": 49, "text": "/-- For two legs the exponent of the unit tensor is the distance. -/\r\ntheorem hexp_pair (F : Spec K I) (p q : I) : hexp F ![p, q] = F.e p q := rfl"};

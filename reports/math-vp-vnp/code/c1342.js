@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1342"] = {"file": "Nc/Flag/Blow.lean", "line": 56, "text": "theorem blow_add (e : μ × κ ↪ ι) (M N : Matrix μ μ F2) :\r\n    blow e (M + N) = blow e M + blow e N := by\r\n  unfold blow\r\n  rw [Matrix.add_kronecker, Matrix.mul_add, Matrix.add_mul]"};

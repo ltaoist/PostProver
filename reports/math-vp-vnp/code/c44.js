@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c44"] = {"file": "NS1/ApproxExtract.lean", "line": 95, "text": "theorem cast_val_expBits (W : ℕ) (e : ℤ) : ((KT.val (expBits W e) : ℕ) : ZMod (2 ^ W)) = e := by\r\n  rw [expBits, (exists_word (ZMod.val_lt (e : ZMod (2 ^ W)))).choose_spec.2, ZMod.natCast_zmod_val]"};

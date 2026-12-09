@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2097"] = {"file": "Nc/Hc/Segments.lean", "line": 94, "text": "/-- The edges. -/\r\ndef Edge : Vtx I G → Vtx I G → Prop\r\n  | .head i, q => ∃ o : O i, q = T.place ⟨i, o⟩ 0\r\n  | .tip g s, q => q = .mid g ∨ q = T.after (g, !s)\r\n  | .mid g, q => ∃ s, q = .tip g s"};

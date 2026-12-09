@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2652"] = {"file": "Lib/DiscreteSeries/Bruhat/BigCell.lean", "line": 99, "text": "lemma simpleRootSum_inv : u ∈ besselS → simpleRootSum u⁻¹ = -simpleRootSum u := by simp_all\n  [eq_neg_iff_add_eq_zero, ← simpleRootSum_mul, simpleRootSum_eq_zero_of_mem_besselH]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c447"] = {"file": "NS1/Picks.lean", "line": 24, "text": "/-- All functions on a list of indices, with values from lists. -/\r\ndef funs {α : Type} (opts : ι → List α) (f0 : ι → α) : List ι → List (ι → α)\r\n  | [] => [f0]\r\n  | i :: s => (opts i).flatMap fun a => (funs opts (Function.update f0 i a) s)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4521"] = {"file": "Lib/General/LinearAlgebra/HuaIntegral.lean", "line": 110, "text": "/-- The principal minor of the complex matrix y on the set of indices satisfying the condition p. -/\ndef principalMinor p [@DecidablePred n p] : ℂ := (toSquareBlockProp y p).det"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3891"] = {"file": "Ov/Core/Wire.lean", "line": 56, "text": "/-- Distances are symmetric. -/\r\ntheorem e_comm (p q : I) : F.e p q = F.e q p := Paper.lem_exponents_symm F p q"};

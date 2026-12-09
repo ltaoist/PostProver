@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7689"] = {"file": "Lib/Weil/MixedModel/ZeroTermLaw.lean", "line": 47, "text": "lemma integrable_dataInner_mixedTerm f f' : Integrable fun x ↦\n  V₀.dataInner (D.mixedTerm x f) (D.mixedTerm x f') := .mono'\n  (by simp; fun_prop) (by fun_prop) (.of_forall fun _ ↦ (V₀.dataInner ∘SL D.zeroTerm).le_opNorm₂ ..)"};

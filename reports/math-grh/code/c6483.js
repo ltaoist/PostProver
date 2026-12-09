@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6483"] = {"file": "Lib/Shimura/Uniformisation/LieExponential.lean", "line": 68, "text": "/-- The complex number exp(2πi E(u, v)) of modulus one, where E is the Riemann form\n`RealComplexForm.riemannForm` of B. -/\nabbrev RealComplexForm.riemannPhase : ℂ := 𝐞 (B.riemannForm u v)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6933"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 31, "text": "/-- The archimedean part of an adelic vector y in Fock coordinates: the complex numbers (2π Im\nτ(ȷ))^{1/2}·y_{i,τ}, indexed by infinite places τ and coordinates i. -/\ndef realCoord (p : _ × _) := (y p.2).1 p.1 / (scaleIdele E).1.1 p.1"};

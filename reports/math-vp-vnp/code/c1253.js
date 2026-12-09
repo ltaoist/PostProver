@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1253"] = {"file": "Nc/Dl/Tab.lean", "line": 134, "text": "/-- Constant. -/\r\ndef con (dst : NmT S M U0 U1 pS) (t : Tree) : DStep :=\r\n  .op (C.nm .zero) (C.nm .zero) (C.nm dst) (.cons (.cons t .nil) .nil)"};

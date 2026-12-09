@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1933"] = {"file": "Nc/Grp/SegSum.lean", "line": 138, "text": "theorem drop_rev (bits : Γ → List Bool) (l : List Γ) (j : ℕ) :\r\n    (l.map bits).reverse.drop j = ((l.take (l.length - j)).map bits).reverse := by\r\n  rw [List.drop_reverse, List.length_map, List.map_take]"};

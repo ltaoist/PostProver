@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c377"] = {"file": "NS1/Machine.lean", "line": 81, "text": "@[simp] theorem len_num (k : ℕ) : (num k).len = k := by\r\n  induction k with\r\n  | zero => rfl\r\n  | succ k ih => simp [num, len, ih]"};

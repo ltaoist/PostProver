@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c248"] = {"file": "NS1/Eval.lean", "line": 206, "text": "theorem simS_append {t : Bt} {l l' : List (Run A)} : simS t (l ++ l') = simS t l ++ simS t l' := by\r\n  simp [simS]"};

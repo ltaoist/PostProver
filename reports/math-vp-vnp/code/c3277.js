@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3277"] = {"file": "Nc/Tower/Ring.lean", "line": 36, "text": "theorem mkR_eq_zero {m : ℕ} {p : (ZMod 2)[X]} : mkR m p = 0 ↔ X ^ m ∣ p := by\r\n  rw [← Ideal.mem_span_singleton]\r\n  exact Ideal.Quotient.eq_zero_iff_mem"};

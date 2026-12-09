@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6904"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 153, "text": "lemma modelInner_self : modelInner v v = ∫ x, ‖v x‖ ^ 2 ∂μ := by simp [RCLike.conj_mul]; norm_cast"};

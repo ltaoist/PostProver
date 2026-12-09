@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4545"] = {"file": "Lib/General/LinearAlgebra/PartialDerivComm.lean", "line": 86, "text": "/-- The right regular representation of G on functions G → W: (g·F)(x) = F(xg). -/\n@[simps! apply_apply] def rightRegular : Representation A G (G → W) := by\n  use! fun g ↦ .funLeft A W (· * g) <;> aesop (add simp mul_assoc)"};

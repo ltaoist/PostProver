@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c792"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 23, "text": "/-- The ring homomorphism 𝔸 → ℂ taking an adele of E to its component at the infinite place v. -/\n@[simps!] def evalInf (v : InfinitePlace E) : 𝔸 E →+* ℂ := (Pi.evalRingHom _ v).comp (.fst ..)"};

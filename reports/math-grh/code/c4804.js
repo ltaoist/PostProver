@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4804"] = {"file": "Lib/LocalGL/Green/FrobeniusOrbits.lean", "line": 71, "text": "@[simp] lemma algebraMap_pow_card_pred_eq_one (a : kˣ) : algebraMap k K a ^ (.card k - 1) = 1 :=\n  card_units k ▸ mod_cast by simp"};

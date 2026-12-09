@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c712"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 44, "text": "lemma isUnit_algebraMap_finAdele (h : a ≠ 0) : IsUnit (a : 𝔸f E) :=\n  .map (algebraMap E _) (.mk0 (a : E) (by simpa))"};

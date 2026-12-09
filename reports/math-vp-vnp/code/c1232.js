@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1232"] = {"file": "Nc/Dl/SizeScript.lean", "line": 44, "text": "theorem size_listT_le' {l : List Tree} {s X : ℕ} (hl : l.length ≤ X) (h : ∀ t ∈ l, t.size ≤ s) :\r\n    (listT l).size ≤ X * (s + 1) + 1 := by\r\n  refine (size_listT_le h).trans ?_\r\n  have := Nat.mul_le_mul_right (s + 1) hl\r\n  omega"};

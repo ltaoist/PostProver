@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c676"] = {"file": "Nc/CaseI/Hub.lean", "line": 35, "text": "/-- The pair is separated by A. -/\r\ndef Sep (A : Finset (Fin k)) (e : Pr k) : Prop := ¬ (e.1.1 ∈ A ↔ e.1.2 ∈ A)"};

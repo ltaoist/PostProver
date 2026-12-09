@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4860"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 116, "text": "instance fintypeStableSubspace [Finite k] :\n  Fintype (StableSubspace g) := have := @finite_of_finite k V; .ofFinite _"};

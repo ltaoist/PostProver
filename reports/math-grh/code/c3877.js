@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3877"] = {"file": "Lib/General/Analysis/OstrowskiTaussky.lean", "line": 84, "text": "lemma l2_opNorm_single {i : m} {j : n} {c : ℂ} : ‖single i j c‖ = ‖c‖ := by\n  simp [← _root_.mul_self_inj, ← l2_opNorm_conjTranspose_mul_self, ← diagonal_single,\n    Pi.norm_single]"};

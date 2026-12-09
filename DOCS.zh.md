@@ -41,7 +41,7 @@ PostProver 面向 Lean 4 证明的生成后、复核前审计。它最核心的�
 | `tools/ppb_reader/` | FLTK 工作区查看器 |
 | `res/` | Sigma 与 Graphology 脚本，以及 `locale/` 语言包 |
 | `config/` | 任务配置 |
-| `samples/` | 示例 Lean 输入 |
+| `math/` | Lean 项目输入（vp-vnp、grh-compact、primes、pythagoras） |
 | `tests/` | 单元测试与测试框架 |
 
 ## 流水线
@@ -127,7 +127,7 @@ Lean 源码 -> 解析器 -> 评估器插件 -> 报告树 -> JSON / Markdown / HT
   </plugins>
 
   <task id="sample" parser="lean" format="html" output="out/sample" langs="en-US,zh-CN">
-    <input path="../samples/basic.lean"/>
+    <input path="../math/primes-5000-5020/Solution.lean"/>
     <evaluators strategy="sequence">
       <evaluator ref="file_overview"/>
       <parallel policy="all">

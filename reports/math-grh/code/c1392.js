@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1392"] = {"file": "Lib/ClassField/HeckeCharacter/CharacterLevels.lean", "line": 34, "text": "lemma mem_integralU1_of_snd_eq_one (u : unitary (𝔸 E)) {S} : u.1.2 = 1 → u ∈ integralU1 S :=\n  (⟨by simp [·], by aesop⟩)"};

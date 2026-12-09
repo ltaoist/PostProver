@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7630"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 166, "text": "lemma ActsOnFrame.isUnit (hk : D.ActsOnFrame g a) : IsUnit a :=\n  .of_mul_eq_one_right (D.kCoord * g.mat⁻¹ * D.kAdelic) (by simp [← hk, mat])"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1724"] = {"file": "Nc/Grp/GroupProg.lean", "line": 112, "text": "theorem tOk_nil (ub : ℕ) : TOk ub .nil := fun k => ⟨[], by rw [tget_nil]; rfl, Nat.zero_le _⟩"};

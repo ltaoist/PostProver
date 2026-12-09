@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c819"] = {"file": "Nc/Cross/Data.lean", "line": 35, "text": "theorem floor_le' {p : ℝ} (n : ℕ) : ((⌊p ^ 2 * n⌋₊ : ℕ) : ℝ) ≤ p ^ 2 * n := Nat.floor_le (by positivity)"};

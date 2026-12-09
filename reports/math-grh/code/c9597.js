@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9597"] = {"file": "New/Rows/LineCoordinates.lean", "line": 35, "text": "/-- The index set, with 6m + 1 elements, of the definite space I♭ = I_{6m+1}. -/\nabbrev FlatIndex {P : Parameters} (D : Data P) := Fin (6 * D.m + 1)"};

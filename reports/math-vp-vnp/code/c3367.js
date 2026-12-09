@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3367"] = {"file": "Nc/Uni/Bin.lean", "line": 43, "text": "/-- The word of L bits of a number. -/\r\ndef bin : ℕ → ℕ → List Bool\r\n  | 0, _ => []\r\n  | L + 1, n => decide (2 ^ L ≤ n) :: bin L (if 2 ^ L ≤ n then n - 2 ^ L else n)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4911"] = {"file": "Lib/LocalGL/Iwahori/IwahoriInjective.lean", "line": 24, "text": "lemma mem_proIwahori_iff_blockParahoric : g ∈ proIwahori ↔ g ∈ blockParahoric id ∧ ∀ i,\n  g i i ∈ {x | v (x - 1) < 1} := and_assoc.symm"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3242"] = {"file": "Lib/GLn/Dual/ClassSum.lean", "line": 95, "text": "lemma map_classSum {F} [FunLike F W _] [AddMonoidHomClass F W W'] (L : F) f :\n    L (classSum Γ K f) = classSum Γ K (L <| f ·) := by simp [map_rat_smul]"};

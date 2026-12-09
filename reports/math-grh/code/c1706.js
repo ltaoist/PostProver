@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1706"] = {"file": "Lib/ClassField/Places/LocalDefs.lean", "line": 41, "text": "/-- A continuous character χ : Γ → ℚ/ℤ as a group homomorphism to ℚ/ℤ written multiplicatively. -/\ndef QZChar.toHom := MonoidHom.mk' (Multiplicative.ofAdd <| χ.1 ·) χ.2.2"};

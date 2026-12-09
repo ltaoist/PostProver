@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c64"] = {"file": "NS1/ApproxMain.lean", "line": 45, "text": "theorem le_lg_four {u : ℕ} (hu : 8 ≤ u) : 4 * lg u ≤ lg (u ^ 5) := by\r\n  have h1 : 4 ≤ lg u := le_lg_of_two_pow_le (k := 3) (by omega)\r\n  have := le_lg_pow (n := u) (k := 5) (by omega)\r\n  omega"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4256"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 375, "text": "lemma twistedNorm_succ' (τ : M →* M) p δ : twistedNorm τ (p + 1) δ =\n  δ * τ (twistedNorm τ p δ) := by simp [↓map_twistedNorm τ]"};

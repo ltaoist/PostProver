@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1427"] = {"file": "Lib/ClassField/HeckeCharacter/LineParabolic.lean", "line": 94, "text": "@[simp] lemma isUnit_iff_residueAt_ne_zero {u} : IsUnit u ↔ ∀ i : P, residueAt i u ≠ 0 := by\n  simp [residueAt, ResField, Subtype.ext_iff, isUnit_iff_exists_inv, skolem]; rfl"};

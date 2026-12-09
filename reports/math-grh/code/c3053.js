@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3053"] = {"file": "Lib/DiscreteSeries/Haar/UnitaryNorm.lean", "line": 36, "text": "lemma IsHermInvolution.isUnit : IsUnit J := .of_mul_eq_one _ mul_self"};

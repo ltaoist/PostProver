@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3549"] = {"file": "Lib/GaloisRep/Main/LocalEmbedding.lean", "line": 25, "text": "/-- The restriction of r to the decomposition group of A, acting on column vectors over ℚ̄_ℓ. -/\nnoncomputable abbrev decompRep := matrixRep (r.comp (decompGroup _ A).subtype)"};

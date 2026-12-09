@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c952"] = {"file": "Nc/Cut/StartA.lean", "line": 124, "text": "/-- The product of the weights of the parties. -/\r\nnoncomputable def segW (q : Fin (K + 1) → Q) (x : Fin K → List Γ)\r\n    (X : Option S → Fin (K + K) → Fin (K + K) → List Γ) : F :=\r\n  ∏ p, partyW mu T q x p (fun s b => X s p b) (fun s b => X s b p)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9705"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 74, "text": "/-- The subgroup of K₀ of elements fixing the basis vectors indexed by `O.incl` modulo places of M\nand preserving the span of the others modulo places of Q. -/\nabbrev levelGroup := levelOf _ (auxLevel O.1 O.incl)"};

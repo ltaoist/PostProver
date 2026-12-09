@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1220"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 568, "text": "theorem length_allIds : (G.allIds (K + K) U0 M.N U1).length ≤ X := by\r\n  rw [G.allIds, Finset.length_toList, Finset.card_univ]\r\n  exact H.hId"};

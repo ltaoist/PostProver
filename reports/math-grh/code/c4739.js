@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4739"] = {"file": "Lib/General/NumberTheory/Valuation.lean", "line": 33, "text": "lemma ellVal_le_ellVal (h : ‖y‖ ≤ ‖x‖) : ellVal x ≤ ellVal y := by aesop (add simp Fact.out)"};

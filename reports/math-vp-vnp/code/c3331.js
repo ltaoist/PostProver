@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3331"] = {"file": "Nc/Tower/Words.lean", "line": 25, "text": "/-- The element is a product of at most N generators. -/\r\ndef WL (g : G h n) (N : ℕ) : Prop := ∃ l : List (Fin h), l.length ≤ N ∧ (l.map (gen h2)).prod = g"};

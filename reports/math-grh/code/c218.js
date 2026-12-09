@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c218"] = {"file": "Lib/Adelic/Adeles/IdeleHilbert90.lean", "line": 76, "text": "@[simp] lemma FinPlace.mem_comap {w x} : x ∈ (comap f w).1 ↔ .mapRingHom f x ∈ w.1 := .rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2875"] = {"file": "Nc/Tow/Net.lean", "line": 43, "text": "theorem nd_ne_none {T : Tower h b D J r} {j : ℕ} {hj : j ≤ J} {c : T.X j} : nd T j hj c ≠ none := by\r\n  unfold nd; exact Option.some_ne_none _"};

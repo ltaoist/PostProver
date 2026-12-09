@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2946"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 129, "text": "lemma negCount_neg_add : negCount (-a) + negCount a =\n  card α := by simp [← units_ne_iff_eq_neg, card_subtype_le]"};

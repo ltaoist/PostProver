@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8077"] = {"file": "New/Data/AdmissibleData.lean", "line": 54, "text": "/-- The scale x₁ = exp(logX₁) of the data, which store its logarithm logX₁. -/\nabbrev x₁ := D.logX₁.exp"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c132"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 132, "text": "@[local fun_prop] lemma continuous_v : Continuous (v : LocField w → _) :=\n    continuous_valuation_of_surjective (w.valuedAdicCompletion_surjective K)"};

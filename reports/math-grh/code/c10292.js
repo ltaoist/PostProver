@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10292"] = {"file": "New/Trace/GoodIdempotent.lean", "line": 93, "text": "/-- The hermitian space Y_j with its adelic frame, hence its lattice 𝖬_j, chosen as in\n`Data.exists_spaceY`. -/\ndef spaceY := (D.exists_spaceY j).choose"};

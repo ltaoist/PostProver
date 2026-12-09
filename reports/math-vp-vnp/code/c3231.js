@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3231"] = {"file": "Nc/Tower/Inst.lean", "line": 243, "text": "theorem npair_type (l : Fin (h - 1)) (u : U h) : (npair l u).1.1 = l := by\r\n  unfold npair\r\n  split_ifs <;> rfl"};

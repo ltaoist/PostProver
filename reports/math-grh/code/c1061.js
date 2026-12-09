@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1061"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 75, "text": "/-- The complex number ω = (1 + i√d)/2. -/\ndef quadGen := (1 + Complex.I * √d) / 2"};

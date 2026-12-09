@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7554"] = {"file": "Lib/Weil/MixedModel/NameModulus.lean", "line": 86, "text": "/-- For a in O_E, the reduction map Ô → O_E/𝔪 sends the image of a in Ô to the class of a modulo\n𝔪. -/\n@[simp] lemma reduction_algebraMap a : 𝔪.reduction (algebraMap (𝓞 E) _ a) = a := by grind"};

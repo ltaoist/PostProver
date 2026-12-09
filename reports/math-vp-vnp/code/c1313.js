@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1313"] = {"file": "Nc/Flag/Act.lean", "line": 39, "text": "theorem surj (g : G) : Function.Surjective (A.act g) := fun z =>\r\n  ⟨A.act g⁻¹ z, by rw [← A.mul', mul_inv_cancel, A.one']⟩"};

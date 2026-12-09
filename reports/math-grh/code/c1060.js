@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1060"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 71, "text": "/-- The linear form ∑ c_i z_i, as a power series in the variables z_i. -/\ndef linearSeries {ι R} [Fintype ι] [CommSemiring R] (c : ι → R) : MvPowerSeries ι R := ∑ i,\n  c i • .X i"};

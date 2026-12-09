@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8545"] = {"file": "New/Exchange/LValueRatio.lean", "line": 42, "text": "lemma Data.twist_one_spec : ((1 : D.Twist).toAutChar = 1 ∧ (1 : D.MFoldTwist).1 = 1) ∧\n  (1 : D.Twist).Q = ∅ := by tauto"};

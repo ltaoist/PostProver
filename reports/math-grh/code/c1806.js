@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1806"] = {"file": "Lib/ClassField/Places/UnramifiedCharacters.lean", "line": 20, "text": "lemma norm_le_one_of_isIntegral {R} [CommRing R] (ι : R →+* F) {x} : IsIntegral ℤ x → ‖ι x‖ ≤ 1 :=\n    ((integer.integers (valuation.comap ι)).mem_of_integral ·.tower_top)"};

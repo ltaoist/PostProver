@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4281"] = {"file": "Paper/Heavy.lean", "line": 82, "text": "theorem stage_lt {p : Fin P} (hp : p ≠ T.root) : T.stage p < T.depth :=\r\n  lt_of_le_of_ne (T.stage_le p) fun e => hp ((T.stage_root p).1 e)"};

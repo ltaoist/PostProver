@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1040"] = {"file": "Nc/Dl/Inst.lean", "line": 22, "text": "/-- The time of GROUP at a script. -/\r\ndef grpT (bT bub : List Bool) (l : List Grp.Ins) : ℕ :=\r\n  (bT.length + 1) * (Grp.bval bT + 1) + (bub.length + 1) * (Grp.bval bub + 1) +\r\n    (l.map (Grp.insCost (Grp.bval bT) (Grp.bval bub))).sum + l.length"};

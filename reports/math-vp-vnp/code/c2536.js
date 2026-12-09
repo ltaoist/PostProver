@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2536"] = {"file": "Nc/Tape/Rep.lean", "line": 27, "text": "/-- The Cauchy product. -/\r\ndef mul (f g : Series F Ω) : Series F Ω := fun o =>\r\n  ∑ k ∈ range (o.length + 1), f (o.take k) * g (o.drop k)"};

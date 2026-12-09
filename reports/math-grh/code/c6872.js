@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6872"] = {"file": "Lib/Weil/Construction/FockThetaFunctions.lean", "line": 25, "text": "lemma denseRange_finiteImage : @DenseRange _ _ (n → E) finiteImage := .piMap fun _ ↦\n    α⁻¹.mulLeft_bijective.2.denseRange.comp denseRange_algebraMap_finAdele (by fun_prop)"};

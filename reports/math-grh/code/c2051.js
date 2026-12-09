@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2051"] = {"file": "Lib/Cohomology/Etale/Functoriality.lean", "line": 74, "text": "lemma IsCohomEquiv.of_isIso [IsIso α] : IsCohomEquiv F α :=\n  (bijective_iff_has_inverse.2 ⟨map F (inv α) ·, by cat_disch⟩)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c210"] = {"file": "NS1/Deal.lean", "line": 25, "text": "/-- The trie `W` has the values `σ`. -/\r\ndef RepW (W : Tree) (σ : List Bool → Tree) : Prop := ∀ p, tget p W = σ p"};

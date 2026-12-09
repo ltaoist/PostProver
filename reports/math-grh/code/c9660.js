@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9660"] = {"file": "New/Rows/PartnerCut.lean", "line": 15, "text": "/-- The columns of the square matrix z outside the image of e are those of the identity matrix. -/\nabbrev FixesColsOff z :=\n  z * (1 - inclMatrix R e * (inclMatrix R e)ᵀ) = 1 - inclMatrix R e * (inclMatrix R e)ᵀ"};

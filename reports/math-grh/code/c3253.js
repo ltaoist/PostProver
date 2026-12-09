@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3253"] = {"file": "Lib/GLn/Dual/MixedCartan.lean", "line": 45, "text": "/-- A chosen element of `PolyRep.MixedCartanEmbedding` for l = `mixedWeight` n kp km: an integral\nmap Δ_l → Δ_kp ⊗ Δ_km together with its laws. -/\nnoncomputable def mixedCartan := (nonempty_mixedCartanEmbedding n kp km).some"};

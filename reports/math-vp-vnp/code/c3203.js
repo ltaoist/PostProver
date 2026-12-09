@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3203"] = {"file": "Nc/Tower/Inst.lean", "line": 84, "text": "noncomputable instance instFintypeVV (j : ℕ) (i : Fin h) : Fintype (VV h n j i) := Fintype.ofFinite _"};

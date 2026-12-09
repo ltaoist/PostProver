@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1603"] = {"file": "Lib/ClassField/Places/Conjugation.lean", "line": 42, "text": "/-- The conjugate place: the preimage of the valuation subring A of Ω under the chosen complex\nconjugation. -/\nnoncomputable def conjPlace (A : ClosurePlace) := A.comap cmConj.toRingHom"};

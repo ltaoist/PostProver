@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2680"] = {"file": "Nc/Tow/Ever2.lean", "line": 52, "text": "theorem ok_mid2 (j : Fin J) (e : T.Ed j) : okR T R ch (.mid j e 2) :=\r\n  ⟨fun hh => absurd hh (by decide), fun hh => absurd hh (by decide)⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1073"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 129, "text": "lemma conj_quadGen : starRingEnd ℂ (quadGen d) = 1 - quadGen d := by simp [quadGen, map_ofNat]; ring"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2824"] = {"file": "Lib/DiscreteSeries/Character/LaurentAlternants.lean", "line": 64, "text": "lemma torusEval_rootProd_ne_zero {x} : Injective x →\n  torusEval x (l.rootProd r) ≠ 0 := by simp [prod_eq_zero_iff]; grind [Circle.ext]"};

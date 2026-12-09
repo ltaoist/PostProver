@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c61"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 47, "text": "instance compactSpace_LocInt : CompactSpace (LocInt w) :=\n  properSpace_iff_compactSpace_integer.1 inferInstance"};

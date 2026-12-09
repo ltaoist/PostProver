@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c304"] = {"file": "NS1/Interp.lean", "line": 40, "text": "theorem Ev.cons_nil_left {a b : Fm} {x : Tree} {l : List (Run A)} (ha : Ev θ a x []) (hb : Ev θ b x l) :\r\n    Ev θ (.cons a b) x [] := Ev.cons ha hb"};

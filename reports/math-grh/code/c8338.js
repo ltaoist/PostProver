@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8338"] = {"file": "New/Exchange/AlgebraicPartDefs.lean", "line": 117, "text": "lemma LValueData.isLiftWeight : IsLiftWeight Unit n X.auxPair.κ\n  (-X.jetDeg ·) 0 := by simp_all [IsLiftWeight, FitsRanks, X.one_lt_card, le_of_lt, ne_of_gt]; rfl"};

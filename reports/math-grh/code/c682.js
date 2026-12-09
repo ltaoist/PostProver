@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c682"] = {"file": "Lib/Adelic/Reduction/MinkowskiSecond.lean", "line": 126, "text": "lemma sum_norm_sq_mulVec_of_isometry {m} [Fintype m] {Q : Matrix m n ℂ} (h : Qᴴ * Q = 1) v :\n    ∑ i, ‖(Q *ᵥ v) i‖ ^ 2 = ∑ i, ‖v i‖ ^ 2 := by\n  simpa [← ofReal_inj, ← conj_mul', star_mulVec, h] using Q.dotProduct_mulVec (star (Q *ᵥ v)) v"};

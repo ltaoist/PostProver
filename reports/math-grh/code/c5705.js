@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5705"] = {"file": "Lib/PadicHodge/WachGamma/KisinModuleDefs.lean", "line": 202, "text": "/-- The module W(C^♭)⊗L for the lattice underlying L. -/\nabbrev Ambient := DiagTensor (.of (overZp L.ρ))"};

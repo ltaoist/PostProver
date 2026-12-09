@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c718"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 72, "text": "lemma isOpen_congruenceGL_span (h : a ≠ 0) : (congruenceGL (Ô E ∙ ↑a) (@id n)).IsOpen\n  := isOpen_congruenceGL isOpen_Ô\n  (Eq.subst (by aesop) ((isUnit_algebraMap_finAdele h).isOpenMap_smul _ isOpen_Ô))"};

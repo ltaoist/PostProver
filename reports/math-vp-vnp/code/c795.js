@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c795"] = {"file": "Nc/Cat/Window.lean", "line": 80, "text": "/-- The relative place in the window. -/\r\nnoncomputable def place : Fn := fun n _ i _ => (cl (n ^ 2) i : ℕ) / (n : ℝ) ^ 2"};

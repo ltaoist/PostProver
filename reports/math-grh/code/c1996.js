@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1996"] = {"file": "Lib/Cohomology/Etale/Defs.lean", "line": 100, "text": "/-- α: N' → N is an equivalence for F: the pull-back Ext^n(N,F) → Ext^n(N',F) is bijective for\nevery n. -/\ndef IsCohomEquiv {N N'} α := ∀ n, Bijective (@H.map C _ N N' F α n)"};

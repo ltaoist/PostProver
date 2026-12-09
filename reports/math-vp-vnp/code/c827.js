@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c827"] = {"file": "Nc/Cross/Ident.lean", "line": 48, "text": "theorem sum_orderEmb (S : Finset ℕ) {k : ℕ} (h : S.card = k) :\r\n    ∑ i, (2 * S.orderEmbOfFin h i + 1) = en S := by\r\n  conv_rhs => rw [en, ← Finset.map_orderEmbOfFin_univ S h, Finset.sum_map]\r\n  rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1087"] = {"file": "Nc/Dl/Run.lean", "line": 45, "text": "/-- Instructions for the diagonal. -/\r\ndef dgT (a : Fin (K + K)) (n : Fin (U0 + 1)) : Tree :=\r\n  listT (((List.finRange U0).filter fun k => k.1 < n.1).map fun k =>\r\n    (Grp.Ins.both (C.key (Fin.castAdd A' a, .init a a k)) (C.dkey (a, k))).tree)"};

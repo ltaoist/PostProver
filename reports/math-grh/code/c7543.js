@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7543"] = {"file": "Lib/Weil/MixedModel/MixedModelIntegrable.lean", "line": 15, "text": "@[fun_prop] lemma continuous_mixedTerm f :\n  Continuous (D.mixedTerm · f) := by simp [mixedTerm]; fun_prop"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1132"] = {"file": "Lib/CM/Sigma/PadicSeriesDefs.lean", "line": 120, "text": "/-- The valuation ring 𝔬 of ℂ_p. -/\nnoncomputable abbrev valRingCp (p : ℕ) [Fact p.Prime] := NormedField.valuation (K := ℂ_[p]).integer"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3555"] = {"file": "Lib/GaloisRep/Main/LocalEmbedding.lean", "line": 54, "text": "/-- Occurrence, as a relation between multiplicities: if m is nonzero, so is n. -/\nabbrev OccursIn m n := m ≠ 0 → n ≠ 0"};

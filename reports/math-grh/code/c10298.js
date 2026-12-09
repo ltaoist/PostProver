@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10298"] = {"file": "New/Trace/GoodIdempotent.lean", "line": 117, "text": "/-- The rows: the good forms (`Data.goodForms`) on the space Y_0. -/\nabbrev rows := D.goodForms (D.spaceY 0)"};

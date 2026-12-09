@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9594"] = {"file": "New/Rows/LineCoordinates.lean", "line": 23, "text": "/-- The modulus ϖ^c, the c-th power of the product ϖ = `piGBar` of the chosen places. -/\nabbrev untwistedModulus {P : Parameters} (D : Data P) := (D.𝔪 .one · false)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1328"] = {"file": "Nc/Flag/Block.lean", "line": 61, "text": "theorem mat_up (M : Matrix (Fin a) (Fin b) F2) : mat (up M) = 1 + wl a b * M * (wr a b)ᵀ := rfl"};

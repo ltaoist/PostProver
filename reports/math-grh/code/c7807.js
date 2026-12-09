@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7807"] = {"file": "Lib/Weil/Unramified/HeckeGL.lean", "line": 157, "text": "lemma transposeGL_mem_basicDoubleCoset : transposeGL g ∈ basicDoubleCoset n w j ↔\n  g ∈ basicDoubleCoset n w j := forall_comm.and (forall_comm.and (by simp))"};

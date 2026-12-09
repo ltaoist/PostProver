@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8089"] = {"file": "New/Data/AdmissibleData.lean", "line": 94, "text": "/-- The gap h = 2h₂, twice the half-gap h₂ = r⁸ of the data. -/\ndef h := 2 * D.h₂"};

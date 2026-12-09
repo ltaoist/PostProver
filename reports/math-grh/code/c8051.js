@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8051"] = {"file": "New/Curve/LiveSum.lean", "line": 91, "text": "/-- Columns of height h at τ of the weight on Y_m: c(h) + (κ_τ(h+1) − c(h+1)), c = `keptColumns`. -/\ndef columnsY := D.keptColumns h + (D.κ τ (h + 1) - D.keptColumns (h + 1))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2995"] = {"file": "Lib/DiscreteSeries/Haar/CompactDualMeasure.lean", "line": 33, "text": "/-- For J and a real matrix y, the real number (|det J|·|det(1−½J⁻¹S)|²)^(−n), S the\nskew-hermitian matrix with coordinates y. -/\nabbrev cayleyDensity := ((‖J.det‖ * ‖(cayleyDenom J y).det‖ ^ 2) ^ card n)⁻¹"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2928"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 46, "text": "/-- For l = 2λ, the product of λ_i − λ_j over all pairs of indices with λ_j < λ_i, divided by\n∏_{i<n} i!. -/\ndef weylDimensionPoly := (∏ i, ∏ j with l j < l i, (l i - l j : ℝ) / 2) / ∏ i ∈ range (card n),\n  ↑i.factorial"};

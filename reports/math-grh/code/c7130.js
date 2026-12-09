@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7130"] = {"file": "Lib/Weil/DualPair/Lift.lean", "line": 88, "text": "lemma integrable_theta_mul φ h : Integrable (fun g ↦ K.θ (K.ω (g, h) φ) * y g) S.quotMeasure :=\n  (hr.2.mul (isModerate ..)).integrable (hr.1.rec (by fun_prop))"};

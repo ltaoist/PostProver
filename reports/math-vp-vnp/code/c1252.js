@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1252"] = {"file": "Nc/Dl/Tab.lean", "line": 130, "text": "/-- Binary operation on digits. -/\r\nnoncomputable def bin (x y dst : NmT S M U0 U1 pS) (f : Fin D → Fin D → Fin D) : DStep :=\r\n  .op (C.nm x) (C.nm y) (C.nm dst) (trieOf C.dc fun d => trieOf C.dc fun d' => C.dt (f d d'))"};

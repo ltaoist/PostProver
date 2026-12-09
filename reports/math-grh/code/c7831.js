@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7831"] = {"file": "Lib/Weil/Unramified/SphericalHecke.lean", "line": 47, "text": "lemma map_heckeSplit (L : W →ₛₗ[σ] W') (hL : ∀ g ∈ supportedOn n {w}, L (π g v) =\n  π' g (L v) := by tauto) : L (heckeSplit π hw j v) = heckeSplit (A :=\n  A) π' hw j (L v) := by simp [heckeSplit, heckeGL, heckeFun_sum, map_indicator, *]"};

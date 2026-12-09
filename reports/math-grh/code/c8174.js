@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8174"] = {"file": "New/Data/Different.lean", "line": 285, "text": "lemma sqrtNegDInE_dvd :\n  P.sqrtNegDInE s ∣ P.d := by simpa using congr(P.sqrtNegDInE s ∣ $(sqrtNegDInt_sq P.d))"};

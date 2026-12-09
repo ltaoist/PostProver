@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6936"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 45, "text": "lemma realVec_realCoord_add : realVec (realCoord y) + (0, y · |>.2) =\n  y := by ext <;> simp; grind [conj_scaleIdele_mul]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c281"] = {"file": "Lib/Adelic/Adeles/NormAbsValue.lean", "line": 23, "text": "@[simp] lemma norm_localNorm y : ‖(localNorm K w y).1‖ = ‖y.1‖ := by\n  simp [← finIdeleAbs_locIdele, ← adeleNorm_locIdele, finIdeleAbs_adeleNorm]"};

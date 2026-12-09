@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c707"] = {"file": "Nc/Cat/Core.lean", "line": 20, "text": "/-- Complete CAT(0) spaces: complete, and every two points have a midpoint with the\r\ninequality of Bruhat and Tits. -/\r\nclass CN (X : Type*) [MetricSpace X]"};

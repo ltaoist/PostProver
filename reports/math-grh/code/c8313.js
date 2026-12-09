@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8313"] = {"file": "New/Endgame/ShortAndEnough.lean", "line": 39, "text": "/-- The remainder rem: the sum over the tops τ of the differences Ask(a, τ) − `Data.mainAsk`, with\nAsk =\n`Data.primeSum`. -/\nnoncomputable def Data.remainder := ∑ τ ∈ D.tops, (D.primeSum D.a τ - D.mainAsk)"};

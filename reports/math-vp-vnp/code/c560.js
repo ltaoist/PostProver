@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c560"] = {"file": "Nc/Acc/Loop.lean", "line": 104, "text": "/-- The name of the weight of an input. -/\r\ndef nameL : Fm := .cons (.quote .nil) (.cons (.quote one) (appF topF (appF (.tl (.tl .id))\r\n  (appF (.ite (.hd (.tl .id)) (.hd (.tl .id)) (.quote (ofBits [false, false]))) (.quote (ofBits [false]))))))"};

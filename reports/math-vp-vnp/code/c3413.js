@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3413"] = {"file": "Nc/Uni/Det.lean", "line": 129, "text": "/-- The values of the variables. -/\r\ndef envOf (σ : St supp) (p q s : ℕ) : Fin 9 → ℕ :=\r\n  ![σ.regs 0, σ.regs 1, σ.regs 2, σ.regs 3, σ.regs 4, p, q, s, σ.n + 1]"};

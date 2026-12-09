@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c225"] = {"file": "Lib/Adelic/Adeles/IdeleHilbert90.lean", "line": 101, "text": "lemma below_star [IsCMField K] [IsCMField L] (u : FinPlace L) : (star u).below K =\n  star (u.below K) := by ext; simp; congr!; ext; simp [map_star_CM]"};

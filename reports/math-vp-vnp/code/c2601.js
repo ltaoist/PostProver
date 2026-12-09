@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2601"] = {"file": "Nc/Tow/Cards.lean", "line": 210, "text": "/-- Parties. -/\r\ntheorem card_party {ch : Fin AA ↪ T.X 0} (Pl : Place T ch A') : AA + A' = Fintype.card (Nd T) := by\r\n  rw [Fintype.card_congr Pl.pt, Fintype.card_fin]"};

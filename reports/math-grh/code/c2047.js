@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2047"] = {"file": "Lib/Cohomology/Etale/Functoriality.lean", "line": 59, "text": "/-- The additive map sending a morphism α: M → N to the pull-back Ext^n(N,F) → Ext^n(M,F). -/\ndef mapHom F M N n := AddMonoidHom.mk' (@map C _ N M F · n) (by simp)"};

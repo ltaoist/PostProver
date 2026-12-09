@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1332"] = {"file": "Nc/Flag/Block.lean", "line": 83, "text": "/-- The element with given blocks. -/\r\ndef blk (t : U a × Matrix (Fin a) (Fin b) F2 × U b) : U (a + b) :=\r\n  win (hr (a := a) (b := b)) t.2.2 * up t.2.1 * win (hl (a := a) (b := b)) t.1"};

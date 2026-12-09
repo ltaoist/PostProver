@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2468"] = {"file": "Nc/Sort/Words.lean", "line": 68, "text": "theorem flatMap_on {κ : Type*} (zs : Finset Z) (f : κ → List Γ) (l : List κ) (z : Z) :\r\n    (l.flatMap fun k => on zs (f k) z) = on zs (l.flatMap f) z := by\r\n  unfold on\r\n  split_ifs\r\n  · rfl\r\n  · simp"};

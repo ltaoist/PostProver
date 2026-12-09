@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3311"] = {"file": "Nc/Tower/Tower.lean", "line": 162, "text": "/-- The route. -/\r\nnoncomputable def rte (h2 : 2 ≤ h) (w : G h n → List (Fin h)) (c c' : XX h n 0) : List (EE h n h2 0) :=\r\n  path h2 (w ((Equiv.ofBijective _ (smul_bijective c)).symm c')).reverse c"};

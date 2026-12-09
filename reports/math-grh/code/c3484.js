@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3484"] = {"file": "Lib/GaloisRep/Hilbert90/TameDescent.lean", "line": 25, "text": "lemma iterate_mul_apply : ∀ x, (m * σ ·)^[p] x = (range p).prod (σ ^ · <| m) * (σ ^ p) x := by\n  induction p <;> simp [*, prod_range_add]"};

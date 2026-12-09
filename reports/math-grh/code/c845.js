@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c845"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 277, "text": "/-- For a space (J, x), the isomorphism g ↦ x g x⁻¹ from G to the adelic unitary group U(J)(𝔸). -/\ndef toRatCoords := G.toUnitary.trans (U.conj _ V.gram_point)"};

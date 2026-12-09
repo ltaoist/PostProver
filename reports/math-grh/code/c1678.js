@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1678"] = {"file": "Lib/ClassField/Places/GaloisDefs.lean", "line": 52, "text": "/-- For a valuation subring A of Ω and x in K, the value of the image of x in Ω under the\nmultiplicative valuation attached to A. -/\nabbrev valuationVia x := A (algebraMap K Ω x)"};

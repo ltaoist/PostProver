@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3562"] = {"file": "Nc/Uni/Rules.lean", "line": 33, "text": "/-- Prefixes of names. -/\r\nabbrev Nm (supp : Finset (List Bool)) := {p : List Bool // p ∈ pre supp}"};

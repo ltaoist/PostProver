@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c467"] = {"file": "NS1/Postpone.lean", "line": 128, "text": "/-- The names that begin with a given bit. -/\r\ndef part (a : Bool) (b : List (List Bool)) : List (List Bool) := b.filterMap fun p => match p with\r\n  | [] => none\r\n  | c :: p => if c = a then some p else none"};

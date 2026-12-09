@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4072"] = {"file": "Lib/General/Geometry/ProjectiveSpace.lean", "line": 219, "text": "lemma LineBundle.IsHomogCoords.ne_zero (l : L.IsHomogCoords t v) [IsLocalRing A] :\n    ∃ i, v i ≠ 0 := (L.exists_landsIn t).imp (by aesop)"};

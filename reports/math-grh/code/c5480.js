@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5480"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 86, "text": "/-- The element τ = [ε^{1/p}] − 1 of A_inf, where the brackets denote the Teichmüller lift. -/\ndef tau : Ainf := teichmuller p epsRoot - 1"};

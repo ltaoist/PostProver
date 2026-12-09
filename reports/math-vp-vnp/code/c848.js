@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c848"] = {"file": "Nc/Cross/Near.lean", "line": 30, "text": "theorem lt_of_mem_en {S : Finset ℕ} {E i : ℕ} (h : en S ≤ E) (hi : i ∈ S) : i < E := by\r\n  have : 2 * i + 1 ≤ en S := Finset.single_le_sum (f := fun i => 2 * i + 1) (fun _ _ => Nat.zero_le _) hi\r\n  omega"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6930"] = {"file": "Lib/Weil/Construction/OrthogonalSum.lean", "line": 120, "text": "lemma OrthogonalSum.heisOp_tmul : heisOp x (S.tmul v w) = S.tmul (heisOp (S.equiv.symm x).1 v)\n  (heisOp (S.equiv.symm x).2 w) := by simp [map_sub, mul_mul_mul_comm, ← S.2]"};

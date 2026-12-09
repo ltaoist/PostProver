@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4849"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 87, "text": "lemma exists_equiv_simClassOf_out : ∃ e : _ ≃ₗ[k] V, ∀ x, e ((simClassOf g₁).out.2 x) = g₁ (e x) :=\n  simClassOf_eq_iff.1 (simClassOf_out _)"};

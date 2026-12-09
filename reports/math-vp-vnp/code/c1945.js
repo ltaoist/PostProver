@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1945"] = {"file": "Nc/Grp/StepBase.lean", "line": 76, "text": "theorem key_ne_dkey (a : Cell M U0 U1) (b : Fin (K + K) × Fin U0) : key a ≠ dkey b := fun h => by\r\n  have := hkey (a₁ := Sum.inl a) (a₂ := Sum.inr b) h\r\n  simp at this"};

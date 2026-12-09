@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2742"] = {"file": "Nc/Tow/Flow.lean", "line": 105, "text": "/-- The number of alive units of a channel. -/\r\nnoncomputable def alv (ν : NM R FL (ch := ch)) : ℕ := alvN R ch FL o ν (num R ch FL lhat n o ν.1)"};

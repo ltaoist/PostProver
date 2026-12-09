@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1551"] = {"file": "Nc/G/Defs.lean", "line": 151, "text": "/-- All units, in the order of the enumeration. -/\r\nnoncomputable def allIds (A U0 : ℕ) (N : Type) [Fintype N] [DecidableEq N] (U1 : ℕ) : List (Uid A U0 N U1) :=\r\n  (univ : Finset (Uid A U0 N U1)).toList"};

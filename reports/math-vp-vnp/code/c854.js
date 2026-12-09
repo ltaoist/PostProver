@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c854"] = {"file": "Nc/Cross/Near.lean", "line": 66, "text": "/-- Columns of the first group. -/\r\ndef cgrp : (p ⊕ q) ⊕ (ρ ⊕ ρ) → Prop\r\n  | Sum.inl (Sum.inl _) => True\r\n  | Sum.inl (Sum.inr _) => False\r\n  | Sum.inr (Sum.inl _) => True\r\n  | Sum.inr (Sum.inr _) => False"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4147"] = {"file": "Paper/Fan.lean", "line": 786, "text": "theorem fanL_sq_bd (hd : ∀ n, IsFan K w x m z D T (max n 1) (d n)) :\r\n    Bd fun n b i _ => (n : ℝ) ^ 2 * (fanL d z n b (i + 1) ^ 2 - fanL d z n b i ^ 2) :=\r\n  ⟨2 * (D + w z m) * ((1 : ℕ) * D), fun n b i _ => by simpa using thm_cn_iv_bound hd n b i 1⟩"};

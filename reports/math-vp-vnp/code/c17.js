@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c17"] = {"file": "NS1/ApproxAdd.lean", "line": 25, "text": "/-- The digits of a sum, with a carry; the last carry is dropped. -/\r\ndef addc : Bool → List Bool → List Bool → List Bool\r\n  | c, a :: x, b :: y => xor a (xor b c) :: addc (maj a b c) x y\r\n  | _, _, _ => []"};

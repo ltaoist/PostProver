@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3243"] = {"file": "Lib/GLn/Dual/ClassSum.lean", "line": 98, "text": "lemma classSum_sum {ι} s (f : ι → _ → W) :\n    classSum Γ K (∑ i ∈ s, f i ·) = ∑ i ∈ s, classSum Γ K (f i) := by simpa using Finset.sum_comm"};

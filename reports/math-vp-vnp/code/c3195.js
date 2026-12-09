@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3195"] = {"file": "Nc/Tower/Inst.lean", "line": 53, "text": "theorem evX_smul {j : ℕ} (g : G h n) (c : XX h n j) : evX (g • c) = evG g * evX c := by\r\n  induction c using QuotientGroup.induction_on with\r\n  | H a =>\r\n    change evX (QuotientGroup.mk (g * a) : XX h n j) = _\r\n    rw [evX_mk, map_mul]\r\n    rfl"};

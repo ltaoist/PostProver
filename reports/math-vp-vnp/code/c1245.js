@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1245"] = {"file": "Nc/Dl/Tab.lean", "line": 22, "text": "/-- Names of values. -/\r\ninductive Nm (K E pS : ℕ) (S N Id : Type) where\r\n  /-- empty -/\r\n  | zero"};

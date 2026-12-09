@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8101"] = {"file": "New/Data/AdmissibleData.lean", "line": 136, "text": "/-- For real y and a place σ, the sum over 1 ≤ ν ≤ a of Λ(ν)(1 − (ν/d))·max(y/ν − w(−ν·σ), 0), with\nw = `Data.nominalWeight`. -/\ndef primeSum σ := ∑ ν ∈ .Icc 1 D.a,\n  lambdaClass P.d 1 ν * (y / ν - D.nominalWeight (D.placeOfInt (-ν) * σ))"};

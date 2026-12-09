@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4513"] = {"file": "Lib/General/LinearAlgebra/HuaIntegral.lean", "line": 47, "text": "/-- For signs ε and index a, the linear operator on complex polynomials: ∂/∂X_a if ε_a = 1,\notherwise multiplication by X_a. -/\ndef lowerOp := ite (ε a = 1) (pderiv a).1 (.mulLeft ℂ (X a))"};

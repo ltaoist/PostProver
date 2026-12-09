@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3797"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 85, "text": "/-- The number of elements of the finite row type n_τ at the place τ. -/\nabbrev rankAt := card (n τ)"};

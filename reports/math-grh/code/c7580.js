@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7580"] = {"file": "Lib/Weil/MixedModel/NameWeilAction.lean", "line": 87, "text": "/-- For a change of coordinates with archimedean part A and twist σ, the continuous σ-semilinear\nmap of Fock spaces sending v to σ∘v∘A. -/\nnoncomputable def Std.realMap := transport D.beta_realEquiv D.vac_realEquiv"};

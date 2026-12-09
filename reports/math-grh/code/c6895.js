@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6895"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 118, "text": "/-- The bounded sesquilinear form on the reproducing space sending (v, w) to ∫ conj(v) w dμ,\nconjugate-linear in the first argument. -/\ndef modelInner : Model H →L⋆[ℂ] Model H →L[ℂ] ℂ :=\n  kernelIntegral _ modelEval continuous norm_apply_le"};

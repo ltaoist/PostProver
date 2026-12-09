@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6962"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 169, "text": "@[ext] lemma data_ext {f f' : 𝒮 V} : (∀ x, f x = f' x) → f = f' := DFunLike.ext _ _"};

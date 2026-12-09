@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6850"] = {"file": "Lib/Weil/Construction/FinitePart.lean", "line": 28, "text": "lemma rho_finVec_mem_finitePart : f ∈ V.finitePart → V.ϱ (finVec x) f ∈ V.finitePart :=\n  (smul_mem_iff _ (semichar_ne_zero _)).1 ∘ finHeisOp_mem_finitePart x"};

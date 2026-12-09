@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2195"] = {"file": "Nc/Price/Basic.lean", "line": 84, "text": "theorem isPrice_of_mem {V : Type} [Fintype V] [DecidableEq V] {d : V → V → ℝ}\r\n    (h : d ∈ Prices K V) : IsPrice K d := fun _ f => prices_comp f h"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9825"] = {"file": "New/Seesaw/GradingsOfY.lean", "line": 32, "text": "lemma Data.levelY_le_chosenLevel : levelY ϑ j ≤ chosenLevel :=\n  Subgroup.map_mono fun _ e ↦ congr(($e <| .inl ·))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6562"] = {"file": "Lib/Shimura/Uniformisation/PeriodLattice.lean", "line": 42, "text": "@[simp] lemma toRealVectors_smul (c : 𝓞 E) : toRealVectors (c • y) =\n  cmEmbedding c.val • toRealVectors y := funext (cmEmbedding.map_mul _ <| y ·)"};

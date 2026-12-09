@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3194"] = {"file": "Nc/Tower/Inst.lean", "line": 51, "text": "theorem evX_mk {j : ℕ} (g : G h n) : evX (QuotientGroup.mk g : XX h n j) = evG g := rfl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3762"] = {"file": "Nc/WidePerm.lean", "line": 31, "text": "/-- The extension with weights `X i` (bit 1) and `1 - c * X i` (bit 0). -/\r\nnoncomputable def mlExtC (c : F) (f : (ι → Bool) → F) : MvPolynomial ι F :=\r\n  ∑ u : ι → Bool, C (f u) * ∏ i, if u i then X i else 1 - C c * X i"};

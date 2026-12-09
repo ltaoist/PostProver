@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1460"] = {"file": "Nc/Flag/Uni.lean", "line": 60, "text": "/-- The inclusion matrix of a window. -/\r\ndef wi : Matrix (Fin h) (Fin n) F2 := Matrix.of fun i a => if i = we hp a then 1 else 0"};

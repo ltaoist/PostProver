@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3486"] = {"file": "Lib/GaloisRep/Hilbert90/TameDescent.lean", "line": 35, "text": "lemma isTameAtLevel_one : IsTameAtLevel 1 1 m := ⟨rfl, ⟨1, by simp⟩, by aesop⟩"};

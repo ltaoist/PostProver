@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4403"] = {"file": "Lib/General/LinearAlgebra/ExpSurjective.lean", "line": 140, "text": "@[local simp] lemma mem_blockDiagAlg : x ∈ blockDiagAlg ε ↔ ∀ i j, ε i ≠ ε j → x i j = 0 :=\n  forall_eq.trans (by simp [← ext_iff, signMatrix, mul_comm, Units.val_inj, imp_iff_not_or])"};

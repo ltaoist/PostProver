@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2571"] = {"file": "Nc/Tow/Cap.lean", "line": 154, "text": "theorem le_YhN (ρ : ℝ) : 2 * √h * kbar FL Uu AA lhat / (1 - ρ) ≤ YhN FL Uu AA lhat ρ := Nat.le_ceil _"};

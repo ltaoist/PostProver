@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3382"] = {"file": "Nc/Uni/CmpU.lean", "line": 24, "text": "/-- The check of neighbours. -/\r\ndef chkG : Option κ → List (Bool × κ) → Prop\r\n  | _, [] => True\r\n  | p, r :: l => (r.1 = false ∨ p = some r.2) ∧ chkG (some r.2) l"};

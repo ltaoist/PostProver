@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7056"] = {"file": "Lib/Weil/Construction/ThetaFunctional.lean", "line": 189, "text": "lemma beta_vecAtPoint_eq_one x y : (adelicHeis E s).β (V.vecAtPoint x)\n  (V.vecAtPoint y) = 1 := by simp [adelicHeis, stdForm_vecAtPoint, ← map_mul]"};

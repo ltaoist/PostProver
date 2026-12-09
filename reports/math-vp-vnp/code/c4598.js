@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4598"] = {"file": "Solution.lean", "line": 19, "text": "/-- The classes of the statement are those of the proof. -/\r\ndef toNc {F : Type u} [CommSemiring F] (f : Family F) : Nc.Family F := { X := f.vars, fin := f.fin, poly := f.poly }"};

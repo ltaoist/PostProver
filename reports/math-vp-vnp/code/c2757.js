@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2757"] = {"file": "Nc/Tow/Flow.lean", "line": 203, "text": "/-- The time until which all channels with this target have been made. -/\r\ndef tgTime : Tg T m AA → ℕ\r\n  | .done => tend J m\r\n  | .edge j _ => 2 * m + 6 * j\r\n  | .nxt x => timeR T x\r\n  | .seg j _ _ _ => 2 * m + 6 * j + 4"};

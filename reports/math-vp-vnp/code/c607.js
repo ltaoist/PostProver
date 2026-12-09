@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c607"] = {"file": "Nc/Acc/Prog.lean", "line": 114, "text": "theorem length_tbits (z : Tree) : (tbits z).length = z.size := by\r\n  induction z with\r\n  | nil => rfl\r\n  | cons a b iha ihb =>\r\n    simp only [tbits, List.length_cons, List.length_append, iha, ihb, Tree.size]"};

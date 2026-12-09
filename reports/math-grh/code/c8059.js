@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8059"] = {"file": "New/Curve/PeriodDefs.lean", "line": 49, "text": "/-- The number per = s₁(2π/√d)^{1/2}/Ω₀, the scale at which Taylor series of theta functions are\ntaken. -/\nnoncomputable def Parameters.jetScale (P : Parameters) s := P.periodFactor s * P.areaScale / P.Ω₀"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2039"] = {"file": "Nc/Grp/Trans.lean", "line": 32, "text": "theorem listT_hd (l : List Tree) : (listT l).hd = l.getD 0 .nil := by cases l <;> rfl"};

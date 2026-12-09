@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9711"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 100, "text": "/-- Algebraic forms on V = I_n of weight (κ, e), with level fixing the `O.incl`-basis vectors mod M\nand the span of the others mod Q, and character `AuxPair.auxLevelChar`. -/\nabbrev FormV := O.LevelForm _ O.auxLevelChar O.κ O.detExp"};

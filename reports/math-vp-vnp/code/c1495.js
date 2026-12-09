@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1495"] = {"file": "Nc/Flag/Window.lean", "line": 81, "text": "/-- The homomorphism of a window (trivial if it doesn't fit). -/\r\ndef wh (h p n : ℕ) : U n →* U h := if hp : p + n ≤ h then win hp else 1"};

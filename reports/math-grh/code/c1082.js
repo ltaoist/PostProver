@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1082"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 191, "text": "lemma QuadField.mem_scaledIdeal {z} : z ∈ scaledIdeal d x ↔ ∃ y ∈ x.2.1, ↑x.1 * y =\n  z := by simp [scaledIdeal, mem_span_singleton_mul]"};

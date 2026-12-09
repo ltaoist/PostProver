@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1194"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 130, "text": "theorem size_bit (b : Bool) : (bit b).size ≤ 3 := by cases b <;> simp [bit, one, Tree.size]"};

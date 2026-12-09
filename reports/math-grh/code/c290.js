@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c290"] = {"file": "Lib/Adelic/Adeles/RationalPoints.lean", "line": 43, "text": "lemma mem_ratVectors {x} : x ∈ ratVectors E n ↔ ∀ i,\n  x i ∈ ratAdeles E := by simp [ratVectors, ratAdeles, funext_iff, skolem]"};

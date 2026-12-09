@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2868"] = {"file": "Nc/Tow/Load4.lean", "line": 224, "text": "/-- The bound for the units between a node and its parent. -/\r\nnoncomputable def bhat (FL : FlagLaws F T) (Uu AA lhat : ℕ) (ρ : ℝ) : ℝ :=\r\n  √(2 * h / Fintype.card (T.X 0)) * (max 1 (√D * ρ)) ^ J * kbar FL Uu AA lhat"};

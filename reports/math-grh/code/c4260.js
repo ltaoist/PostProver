@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4260"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 392, "text": "/-- For an idempotent e of the commutative ring A, the endomorphism g ↦ e·g + (1−e)·1 of GL_n(A). -/\ndef cutGL : GL n A →* GL n A := Units.map ⟨⟨(e • · + (1 - e) • 1), by simp⟩, by simp [he.eq]⟩"};

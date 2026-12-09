@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c123"] = {"file": "NS1/Budget.lean", "line": 79, "text": "/-- Budgets as trees. -/\r\ndef enc : Bt → Tree\r\n  | none => .nil\r\n  | leaf w => .cons .nil (.ofBits w)\r\n  | node l r => .cons (.cons l.enc r.enc) .nil"};

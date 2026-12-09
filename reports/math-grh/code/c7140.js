@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7140"] = {"file": "Lib/Weil/DualPair/ModularDataDecay.lean", "line": 49, "text": "lemma Space.height_sum_le g h : (S.sum T).height (.sum (g, h)) ≤ S.height g * T.height h := by\n  simp [height, field, firstMinimum_pos, inf_le_firstMinimum_sum.trans']"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c842"] = {"file": "Nc/Cross/Meix.lean", "line": 46, "text": "theorem mC_zero_right (y : R) (r : ℕ) : mC y r 0 = 1 := by\r\n  cases r with\r\n  | zero => rw [mC, pow_zero]\r\n  | succ r => rw [mC]"};

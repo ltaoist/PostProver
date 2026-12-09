@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8231"] = {"file": "New/Data/WeilDataOfE.lean", "line": 34, "text": "/-- The pair (place named by (p/d)·p, Legendre symbol (p/d)) in Φ × ℤ; for primes p ∤ N₁d it is\nthe Frobenius element at p in Gal(E/ℚ) = Φ × {±1}. -/\n@[simp] noncomputable def frobElem (p : ℕ) := (P.placeOfInt n (chiK P.d p * p), chiK P.d p)"};

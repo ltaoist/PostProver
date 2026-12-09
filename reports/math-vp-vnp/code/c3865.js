@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3865"] = {"file": "Ov/Core/Unit.lean", "line": 98, "text": "/-! ### Unit tensors -/\r\n\r\n/-- The entry of a unit tensor at equal indices is 1. -/\r\ntheorem unit_val_of {r : ℕ} {x : J → Fin r} (h : ∀ i j, x i = x j) : (unit K J r).val x = 1 :=\r\n  if_pos h"};

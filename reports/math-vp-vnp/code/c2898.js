@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2898"] = {"file": "Nc/Tow/Net.lean", "line": 254, "text": "/-- The parties of a move. -/\r\nnoncomputable def partM (FL : FlagLaws F T) : (mv : Mv T R ch FL) → (kindM R ch FL mv).Ro → Nd T\r\n  | .inl x => fun p => tri T R ch x.1 p\r\n  | .inr l => fun p => nd T (l.1 + 1) l.1.2 (atv l.1.2 l.2.1 l.2.2.1 (FL.ro l.2.2.2 p))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4959"] = {"file": "Lib/LocalGL/Shintani/LabelCharacters.lean", "line": 295, "text": "lemma Lift.sub (h : Lift R F F') (h' : Lift R G G') : Lift R (F - G) (F' - G') := fun n ↦\n  (h' n).rec fun Ψ _ ↦ (h n).imp' (· - Ψ) (by simp_all [sub_eq_add_neg, add_mem]; grind)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4317"] = {"file": "Lib/General/LinearAlgebra/Base.lean", "line": 140, "text": "@[simp] lemma isUnit_fromBlocks_zero₁₂' {C} : IsUnit (fromBlocks A 0 C D) ↔ IsUnit A ∧ IsUnit D :=\n  by convert Matrix.isUnit_fromBlocks_zero₁₂"};

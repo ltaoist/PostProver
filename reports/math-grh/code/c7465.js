@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7465"] = {"file": "Lib/Weil/Lift/Staircase.lean", "line": 95, "text": "lemma mul_sum_mem_rapidOfLevel (h : ∀ i, F * f i ∈ rapidOfLevel V a) :\n  F * (∑ i, c i * f i ·) ∈ rapidOfLevel V a := by\n  simpa [Pi.mul_def, mul_sum, mul_left_comm, sum_fn] using Submodule.sum_smul_mem _ c fun i _ ↦ h i"};

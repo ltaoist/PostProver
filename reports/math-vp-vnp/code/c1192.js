@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1192"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 121, "text": "theorem size_catTm_le {ts : List Tm} {n b : ℕ} (hl : ts.length ≤ n) (hb : ∀ t ∈ ts, t.tree.size ≤ b) :\r\n    (catTm ts).tree.size ≤ n * (b + 11) + 3 := by\r\n  have h := sum_le hl hb\r\n  rw [size_catTm, mul_add]\r\n  omega"};

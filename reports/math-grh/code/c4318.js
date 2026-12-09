@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4318"] = {"file": "Lib/General/LinearAlgebra/Base.lean", "line": 143, "text": "lemma det_succ_row' i : A.det = ∑ j, (-1) ^ (i.1 + j.1) * A i j *\n  (A.submatrix i.succAbove j.succAbove).det := by convert A.det_succ_row i"};

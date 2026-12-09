@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2006"] = {"file": "Nc/Grp/SumPut.lean", "line": 122, "text": "theorem sumL_script_nil (T ub : ℕ) (t : Tree) (Ψ : Tree → A) :\r\n    sumL (scriptSem (S := S) θ mu cb kinds T ub [] t) Ψ = Ψ t := by\r\n  rw [scriptSem, foldL, sumL_single]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1140"] = {"file": "Nc/Dl/Run2.lean", "line": 184, "text": "/-- Write a content. -/\r\ndef ov9 (id : G.Uid (K + K) U0 M.N U1) (w : UW ub) (st : NmT S M U0 U1 pS → Tree) : NmT S M U0 U1 pS → Tree :=\r\n  match w with\r\n  | none => st\r\n  | some v => Function.update st (.cont id) (ofBits (List.ofFn v))"};

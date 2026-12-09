@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2025"] = {"file": "Nc/Grp/SumSim.lean", "line": 82, "text": "/-- The output lists of a run. -/\r\nnoncomputable def outsOf (w : List (Letter S Unit Γ)) : Outs S := fun j => w.reverse.flatMap fun z => pushOf cb z j"};

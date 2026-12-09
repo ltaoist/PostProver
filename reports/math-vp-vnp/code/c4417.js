@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4417"] = {"file": "Paper/Pieces.lean", "line": 407, "text": "theorem ind_ite {X : Type} {P : X → Prop} {x : X} {i : Decidable (P x)} : ind P x = @ite ℕ (P x) i 1 0 := by\r\n  by_cases hp : P x\r\n  · rw [ind_true hp, if_pos hp]\r\n  · rw [ind_false hp, if_neg hp]"};

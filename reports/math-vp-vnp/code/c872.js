@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c872"] = {"file": "Nc/Cross/Psi.lean", "line": 74, "text": "theorem sum_ite_val (K n : ℕ) (f : ℕ → R) :\r\n    ∑ r : Fin K, (if n = (r : ℕ) then f r else 0) = if n < K then f n else 0 := by\r\n  rw [Fin.sum_univ_eq_sum_range (fun r => if n = r then f r else 0) K, Finset.sum_ite_eq]\r\n  simp"};

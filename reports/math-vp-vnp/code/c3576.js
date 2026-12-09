@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3576"] = {"file": "Nc/Uni/SortU.lean", "line": 26, "text": "/-- A record on the list: flag, letters and mark, end. -/\r\ndef rw' (f : Bool) (w : List (Option (Bl K))) : List (Sy M K) := .flag f :: (w.map ol ++ [.dot])"};

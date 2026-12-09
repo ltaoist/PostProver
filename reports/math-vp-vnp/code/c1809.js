@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1809"] = {"file": "Nc/Grp/Lang.lean", "line": 87, "text": "theorem bindL_pure (l : List α) (g : α → β) (f : β → List (A × γ)) :\r\n    bindL (l.map fun t => ((1 : A), g t)) f = l.flatMap fun t => f (g t) := by\r\n  simp only [bindL, List.flatMap_map, one_mul, List.map_id']"};

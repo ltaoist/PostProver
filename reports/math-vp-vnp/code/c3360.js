@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3360"] = {"file": "Nc/Uni/Alpha.lean", "line": 73, "text": "theorem ol_ne_dot (o : Option (Bl K)) : (ol o : Sy M K) ≠ .dot := by\r\n  rcases o with _ | (a | a) <;> simp [ol, be]"};

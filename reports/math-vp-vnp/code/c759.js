@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c759"] = {"file": "Nc/Cat/Mean.lean", "line": 125, "text": "theorem mean_nonneg {f : Fn} (hf : Bd f) (h : ∀ n b i k, 0 ≤ f n b i k) : 0 ≤ mean f := by\r\n  rw [← mean_const 0]\r\n  exact mean_mono (Bd.const 0) hf (Eventually.of_forall fun _ _ _ _ _ _ => h _ _ _ _)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c160"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 252, "text": "@[simp] lemma v_conjLoc x : v (conjLoc h x) = v x :=\n  v_locMap_eq_of_surjective _ _ starRingAut.surjective x"};

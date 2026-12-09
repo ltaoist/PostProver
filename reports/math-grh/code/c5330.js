@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5330"] = {"file": "Lib/PadicHodge/Comparison/CrystallineLimit.lean", "line": 209, "text": "/-- For a matrix representation σ: G→GL_m(Q̄_p), the Z_p-algebra homomorphism from the group\nring Z_p[G] to m×m matrices over Q̄_p extending σ. -/\nnoncomputable abbrev groupRingHom := lift ℤ_[p] _ _ ((Units.coeHom _).comp σ.rep)"};

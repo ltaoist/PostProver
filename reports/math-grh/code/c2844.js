@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2844"] = {"file": "Lib/DiscreteSeries/Character/SectorBound.lean", "line": 136, "text": "/-- The matrix u*·diag(2^{f_i})·u, for u in GL_n(ℂ) and an integer vector f. -/\n@[simp] noncomputable abbrev twoPowDiagConj := u.1ᴴ * diagonal ((2 : ℂ) ^ f ·) * u"};

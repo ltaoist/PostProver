@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2903"] = {"file": "Nc/Tow/Net.lean", "line": 292, "text": "/-- The order of the moves. -/\r\nnoncomputable def eE : Fin (Fintype.card (Mv T R ch FL)) ≃ Mv T R ch FL :=\r\n  (exists_mono_equiv (timeM R ch FL)).choose"};

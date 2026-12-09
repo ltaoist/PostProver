@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2579"] = {"file": "Nc/Tow/CapOk.lean", "line": 44, "text": "/-- **The plan obeys the rules.** -/\r\ntheorem plan_ok_cap : (plan R FL Pl lhat U0 U1).Ok (capN FL U0 Uu AA lhat) :=\r\n  plan_ok hr hb fun n _ mv => num_le_cap hr hb hh hbD hρ hρ'.le hρ1 hρD\r\n    (fun a c => Nat.le_of_lt_succ (n a c).2) mv"};

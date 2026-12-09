@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3330"] = {"file": "Nc/Tower/Words.lean", "line": 20, "text": "/-- The last index. -/\r\ndef last (h : ℕ) [NeZero h] : Fin h := ⟨h - 1, Nat.sub_lt (NeZero.pos h) Nat.one_pos⟩"};

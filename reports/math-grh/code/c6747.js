@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6747"] = {"file": "Lib/Weil/CompactLift/BranchingPeriod.lean", "line": 28, "text": "/-- The bilinear map (A, ξ) ↦ Aᵀ S_κ(z) ξ, with values polynomials in the entries of the n′ × n\nmatrices z_τ. -/\ndef schurCoeffPoly := C ∘ A ⬝ᵥ schur κ (fun τ ↦ of fun b c ↦ X (τ, b, c)) *ᵥ C ∘ ξ"};

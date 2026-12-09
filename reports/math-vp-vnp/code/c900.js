@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c900"] = {"file": "Nc/Cut/Defs.lean", "line": 62, "text": "/-- The segments written by a party on a tape are as the row data say. -/\r\ndef RowOk (d : RowData A) (X : Fin A → List Γ) : Prop :=\r\n  if d.1 then ∀ b, X b = [] else X d.2.1 ≠ [] ∧ X d.2.2 ≠ [] ∧ ∀ b, X b ≠ [] → d.2.1 ≤ b ∧ b ≤ d.2.2"};

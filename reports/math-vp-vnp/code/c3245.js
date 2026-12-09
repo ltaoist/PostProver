@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3245"] = {"file": "Nc/Tower/Inst.lean", "line": 356, "text": "theorem card_XX {j : ℕ} (hj : j ≤ JJ h n) : Fintype.card (XX h n j) * (2 ^ ee h) ^ j = Nat.card (G h n) := by\r\n  rw [Subgroup.card_eq_card_quotient_mul_card_subgroup (Gam h n j), card_Gam h n hj, Nat.card_eq_fintype_card]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3814"] = {"file": "Ov/Core/Equi.lean", "line": 110, "text": "/-! ### Powers -/\r\n\r\n/-- The power with exponent 0. -/\r\ntheorem Equi.kpow_zero (t : Ten K I) : Equi (Ten.kpow t 0) 1 :=\r\n  Equi.prod_empty (fun _ : Fin 0 => t)"};

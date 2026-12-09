@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c760"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 290, "text": "lemma v_diag_eq_one_of_mem_proIwahori (h : g ∈ proIwahori) j :\n  v (g j j) = 1 := by simpa using v.map_one_add_of_lt (h.2.2 j)"};

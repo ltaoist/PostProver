@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4944"] = {"file": "Lib/LocalGL/Shintani/LabelCharacters.lean", "line": 215, "text": "/-- The semidirect product GL_n(k') ⋊ Gal(k'/k), the Galois group acting on matrix entries. -/\nabbrev GalSemidirect := _ ⋊[galActionGL k k' n] _"};

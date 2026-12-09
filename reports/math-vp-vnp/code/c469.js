@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c469"] = {"file": "NS1/Postpone.lean", "line": 138, "text": "theorem length_part_le (a : Bool) (b : List (List Bool)) : (part a b).length ≤ b.length :=\r\n  List.length_filterMap_le _ _"};

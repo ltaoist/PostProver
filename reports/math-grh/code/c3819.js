@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3819"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 174, "text": "lemma fockPairing_mul_X : fockPairing R (f * X i) g =\n  fockPairing R f (pderiv i g) := by simp [MvPowerSeries.pderiv_coe]"};

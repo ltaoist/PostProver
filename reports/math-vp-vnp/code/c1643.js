@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1643"] = {"file": "Nc/G/RouteFacts.lean", "line": 71, "text": "/-- The units seen in the end. -/\r\ntheorem mem_seen_iff {id : Uid A U0 M.N U1} : id ∈ Plan.seenAt n o E ↔ unum id < ucnt n o id := by\r\n  cases id with\r\n  | init a b k => rw [mem_seenAt_init]; rfl"};

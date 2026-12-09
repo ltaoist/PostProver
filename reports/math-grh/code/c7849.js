@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7849"] = {"file": "Lib/Weil/Unramified/SphericalHecke.lean", "line": 172, "text": "/-- The vector y is fixed by the part of K₀ above w and w̄, and the Hecke polynomial\n`heckePolyOp` at each X ∈ ℂ acts on it by p(X). -/\ndef IsSphericalWith (p : _ → ℂ) y := y ∈ sphericalAt π w ∧ ∀ T, heckePolyOp π hw T y = p T • y"};

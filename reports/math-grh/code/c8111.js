@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8111"] = {"file": "New/Data/ChosenPlaceLevels.lean", "line": 41, "text": "/-- The principal congruence subgroup of level `Data.piGBar` (1 at the chosen places) in the\nfinite adelic unitary group of rank\nn. -/\nabbrev chosenLevel := levelOf (n := n) D.chosen ⊥"};

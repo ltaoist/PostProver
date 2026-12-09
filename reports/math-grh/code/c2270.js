@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2270"] = {"file": "Lib/Cohomology/Hodge/WitnessCocycles.lean", "line": 25, "text": "@[simp] lemma freeAb.map_of {E} (u : E ⟶ Y) A y : freeAb.map u A (of y) = of (u A y) := rfl"};

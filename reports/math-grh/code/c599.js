@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c599"] = {"file": "Lib/Adelic/QuotientMeasure/PeriodicMean.lean", "line": 31, "text": "lemma norm_quotMean_le {F C} (h : ∀ x, ‖F x‖ ≤ C) : ‖quotMean B₀ F‖ ≤ C := by\n  grw [quotMean, norm_integral_le_of_norm_le_const] <;> aesop"};

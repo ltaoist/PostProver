@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c49"] = {"file": "Lib/Adelic/Adeles/AdeleIdempotent.lean", "line": 76, "text": "lemma star_singleAdele {u w : FinPlace E} h x : star (singleAdele u x) =\n  singleAdele w (conjLoc h x) := by cases h ▸ star_star u; ext v; by_cases v = w <;> aesop"};

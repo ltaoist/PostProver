@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3266"] = {"file": "Nc/Tower/Layer.lean", "line": 156, "text": "/-- The trace-zero matrices. -/\r\ndef tr0 (h : ℕ) : AddSubgroup (Matrix (Fin h) (Fin h) (ZMod 2)) := (Matrix.traceAddMonoidHom (Fin h) (ZMod 2)).ker"};

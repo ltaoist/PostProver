@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c369"] = {"file": "NS1/Machine.lean", "line": 61, "text": "/-- The number `k` as a tree. -/\r\ndef num : ℕ → Tree\r\n  | 0 => nil\r\n  | k + 1 => cons nil (num k)"};

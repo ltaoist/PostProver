@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c941"] = {"file": "Nc/Cut/Rows.lean", "line": 265, "text": "theorem length_strOf (X : Option S → List Γ) :\r\n    (strOf cb X).length = (∑ s, (X s).length + (Fintype.card S + 1)) * c := by\r\n  rw [strOf, length_bitsOf, length_joinSeg]"};

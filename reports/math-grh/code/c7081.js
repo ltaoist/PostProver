@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7081"] = {"file": "Lib/Weil/Construction/WeilOperators.lean", "line": 78, "text": "lemma weilRep_eq_integral : weilRep A g v = A.Δ g • ∫ y, v (g⁻¹ • y) • heisOp y vacElem ∂μ := by\n  rw [← (A.2 g).integral_comp' (f := .smul g)]; aesop"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1213"] = {"file": "Nc/Dl/SizeDeal.lean", "line": 353, "text": "theorem length_filter_finRange {n : ℕ} (hn : n ≤ X) (p : Fin n → Bool) : ((List.finRange n).filter p).length ≤ X := by\r\n  have := List.length_filter_le p (List.finRange n)\r\n  rw [List.length_finRange] at this\r\n  omega"};

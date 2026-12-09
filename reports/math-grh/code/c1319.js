@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1319"] = {"file": "Lib/ClassField/GreenbergWiles/ExtendCharacter.lean", "line": 22, "text": "/-- For a linear map f : A → B, the rational number #coker f / #ker f; it is 0 if either group\nis infinite. -/\nnoncomputable def cokerKerIndex : ℚ := Nat.card (B ⧸ f.range) / Nat.card f.ker"};

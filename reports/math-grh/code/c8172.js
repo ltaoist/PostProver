@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8172"] = {"file": "New/Data/Different.lean", "line": 279, "text": "lemma star_sqrtNegDInE : star (P.sqrtNegDInE s) = -P.sqrtNegDInE s :=\n  ext (by simp [← map_star_CM, -sqrtNegDInE])"};

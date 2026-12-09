@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c586"] = {"file": "Nc/Acc/Main.lean", "line": 42, "text": "theorem size_guess : Fm.guess.code.size = 17 := by\r\n  simp only [Fm.code, Tree.size, size_num]"};

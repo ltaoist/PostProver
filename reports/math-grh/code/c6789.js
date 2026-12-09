@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6789"] = {"file": "Lib/Weil/Construction/DataProduct.lean", "line": 66, "text": "@[fun_prop] lemma G.isClosedEmbedding_blockEmb :\n    Topology.IsClosedEmbedding (blockEmb (E := E) hs) := ((reindex _ hs).1.4.isClosedEmbedding\n    (continuous_reindex ..) (continuous_reindex e (hs ▸ by grind))).comp (by fun_prop)"};

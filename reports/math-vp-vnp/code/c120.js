@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c120"] = {"file": "NS1/Budget.lean", "line": 61, "text": "/-- All numbers are 0. -/\r\ndef zero : Bt → Bool\r\n  | none => true\r\n  | leaf w => w.all (! ·)\r\n  | node l r => l.zero && r.zero"};

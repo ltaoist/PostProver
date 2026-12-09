@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2459"] = {"file": "Nc/Sort/Runs.lean", "line": 301, "text": "theorem one : Runs 1 (fun (_ : Unit) (_ : Z) => ([] : List Γ)) (fun _ => (1 : F)) :=\r\n  ⟨_, RatLe.one, IsRuns.one⟩"};

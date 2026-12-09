@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4487"] = {"file": "Paper/States.lean", "line": 16, "text": "/-- The number P(E) of states of energy at most E. -/\r\ndef stateCount (E : ℕ) : ℕ := (pairs E).card"};

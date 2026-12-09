@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1280"] = {"file": "Nc/FinDom.lean", "line": 24, "text": "theorem hot_injective : Function.Injective (hot (E := E)) := by\r\n  intro g g' e\r\n  funext d\r\n  have := congrFun e ⟨d, g d⟩\r\n  simp only [hot, decide_true] at this\r\n  exact (of_decide_eq_true this.symm).symm"};

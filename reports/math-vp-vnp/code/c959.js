@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c959"] = {"file": "Nc/Cut/Units.lean", "line": 21, "text": "/-- The content of a unit: absent, or `ub` bits. -/\r\nabbrev UW := Option (Fin ub → Bool)"};

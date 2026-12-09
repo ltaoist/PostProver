@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c439"] = {"file": "Lib/Adelic/CuspForms/LevelForms.lean", "line": 94, "text": "/-- An algebraic form φ on I_n of level H, viewed as a smooth form: it is fixed by a subgroup of\nfinite index in K₀. -/\ndef LevelForm.toSmoothForm : S.LevelForm H χ κ e →ₗ[ℂ] (stdSpace E n).forms (κ, e) :=\n  Submodule.subtype _"};

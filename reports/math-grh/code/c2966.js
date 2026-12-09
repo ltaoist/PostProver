@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2966"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 227, "text": "/-- The vector x is K-highest of weight ν: E_aa x = ν_a x for all a, and E_ab x = 0 whenever ε_a\n= ε_b and l_b < l_a. -/\ndef HCParam.IsKHighest (ν : n → ℤ) x := (∀ a, ρ.E a a x = (ν a : ℂ) • x) ∧ ρ.IsCompactPrimitive l x"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4254"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 369, "text": "lemma twistedNorm_mem τ p (h : ∀ k ∈ K, τ k ∈ K) : ∀ {δ}, δ ∈ K →\n  twistedNorm τ p δ ∈ K := by induction p with aesop"};

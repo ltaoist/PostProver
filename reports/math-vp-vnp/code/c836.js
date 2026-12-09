@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c836"] = {"file": "Nc/Cross/Meix.lean", "line": 20, "text": "/-- `[tⁿ] (1+t)^r/(1+yt)^(r+1)`. -/\r\ndef mB (y : R) : ℕ → ℕ → R\r\n  | 0, n => (-y) ^ n\r\n  | _ + 1, 0 => 1\r\n  | r + 1, n + 1 => mB y r (n + 1) + mB y r n - y * mB y (r + 1) n\r\ntermination_by r n => (r, n)"};

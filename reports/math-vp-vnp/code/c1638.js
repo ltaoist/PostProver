@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1638"] = {"file": "Nc/G/RouteFacts.lean", "line": 35, "text": "theorem init_not_mem_newUnitsR {x : Fin E} {a b : Fin A} {k : Fin U0} :\r\n    (Uid.init a b k : Uid A U0 M.N U1) ∉ newUnits M x o := by\r\n  simp [newUnits]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c65"] = {"file": "Lib/Adelic/Adeles/AdeleTopology.lean", "line": 72, "text": "@[fun_prop] lemma continuous_evalAt : Continuous (evalAt w) := continuous_eval w"};

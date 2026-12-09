@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3695"] = {"file": "Lib/General/Algebra/FittingDuality.lean", "line": 56, "text": "lemma relLength_ker : relLength S f.ker = length A (S.map f) :=\n  f.range_domRestrict S ▸ (f.domRestrict S).quotKerEquivRange.length_eq"};

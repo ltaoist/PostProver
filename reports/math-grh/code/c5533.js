@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5533"] = {"file": "Lib/PadicHodge/PeriodRings/AmaxStructure.lean", "line": 271, "text": "/-- The map θ: B^+ → C_p extends θ on A: for a in the period ring A, θ of the image of a in B^+\nequals θ(a), viewed in C_p. -/\n@[simp] lemma thetaBPlus_algebraMap_Amax (a : Amax) : thetaBPlus a = (thetaAmax a).1 := lift_eq _ a"};

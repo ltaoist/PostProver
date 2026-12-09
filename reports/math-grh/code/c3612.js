@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3612"] = {"file": "Lib/GaloisRep/WeightCongruence/WeightCongruence.lean", "line": 202, "text": "lemma padicComponents_atSplit {τ} (h : ↑l ∈ w.1 → ¬InducesPlacePair w τ) :\n  padicComponents (atSplit hw g) τ = 1 := by\n  rw [padicComponents_toFun, atPlace_atSplit_of_ne] <;> aesop (add simp InducesPlacePair)"};

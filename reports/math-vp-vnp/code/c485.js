@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c485"] = {"file": "NS1/Scale.lean", "line": 20, "text": "/-- The cut at the scale `v ^ H`, for times up to `v ^ (H * α)`. -/\r\ndef CutAt (θ : List Bool → A) (H v α : ℕ) : Prop :=\r\n  ∀ τ s, v ^ H ≤ τ → τ ≤ v ^ (H * α) → s * v ^ 48 ≤ τ → ∃ G, CutProg θ H v τ s G"};

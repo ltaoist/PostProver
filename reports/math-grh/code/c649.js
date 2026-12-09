@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c649"] = {"file": "Lib/Adelic/Reduction/FirstMinimum.lean", "line": 18, "text": "lemma stdForm_dotProduct_fst a b w : (star a ⬝ᵥ stdForm E s *ᵥ b).1 w =\n    star (a · |>.1 w) ⬝ᵥ signMatrix s *ᵥ (b · |>.1 w) := by simp"};

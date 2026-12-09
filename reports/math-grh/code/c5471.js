@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5471"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 41, "text": "/-- Fontaine's ring homomorphism θ from A_inf to the ring of integers of C_p, sending the\nTeichmüller lift [x] to x^♯. -/\nabbrev theta : Ainf →+* OC := fontaineTheta .."};

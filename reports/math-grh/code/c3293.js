@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3293"] = {"file": "Lib/GLn/SchurModule/Gram.lean", "line": 173, "text": "lemma toPoly_injective : Injective (toPoly (R := R) n κ) :=\n  .of_comp (f := (fockPairing R · ∘ nablaBasis R n κ)) fun _ ↦ by simp [funext_iff]"};

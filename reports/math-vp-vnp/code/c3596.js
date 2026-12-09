@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3596"] = {"file": "Nc/Uni/SpecU.lean", "line": 40, "text": "/-- Words, each followed by the letter a. -/\r\ndef blocks (a : Γ) (ws : List (List Γ)) : List Γ := ws.flatMap fun w => w ++ [a]"};

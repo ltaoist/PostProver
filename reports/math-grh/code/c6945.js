@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6945"] = {"file": "Lib/Weil/Construction/PairDefs.lean", "line": 98, "text": "/-- The Weil representation: the homomorphism from the adelic unitary group G to bounded\noperators on 𝒮(V) given by ω(g)c = Δ(g) ∫ c(y) ϱ(gy)vac dy. -/\ndef ω : G E s →* 𝒮 V →L[ℂ] 𝒮 V := weilRep adelicAction"};

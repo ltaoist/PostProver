@@ -131,9 +131,12 @@ class Parser {
 };
 
 // One committed source file handed to an evaluator.  The AST itself lives in
-// the parse store; `root` is the only handle needed to reach it.
+// the parse store; `root` is the only handle needed to reach it.  `path` is the
+// display path relative to the task input root; `sourcePath` is the absolute
+// path used to read the file when a report needs source evidence.
 struct EvalDocument {
   std::string path;
+  std::string sourcePath;
   ObjectId root;
   std::uint64_t tokenCount = 0;
   std::uint32_t errorCount = 0;

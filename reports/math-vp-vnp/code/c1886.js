@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1886"] = {"file": "Nc/Grp/Script.lean", "line": 53, "text": "/-- As a tree. -/\r\ndef tree (B : Body) : Tree :=\r\n  .cons (listT (B.flags.map fun l => listT (l.map num))) (.cons (keysT B.kR) (keysT B.kC))"};

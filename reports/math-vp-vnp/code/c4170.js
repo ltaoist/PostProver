@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4170"] = {"file": "Paper/Flat.lean", "line": 40, "text": "theorem asm_self {k ℓ : ℕ} (σ : Pr k → Fin ℓ → Bool) (a : Fin k) :\r\n    asm (fun e _ => σ e) a a = fun _ => false := by\r\n  simp [asm]"};

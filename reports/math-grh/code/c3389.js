@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3389"] = {"file": "Lib/GLn/SchurModule/WeightRepBasic.lean", "line": 117, "text": "lemma map_weightRep (σ : ℂ →+* R) γ v : σ ∘ (stdSpace E n).weightRep κ e γ v =\n  weylRep κ e (fun τ ↦ .map ((σ.comp (PlaceEmbedding.Φ τ)).comp conj) γ) *ᵥ σ ∘\n  v := by ext; simp [stdSpace_weightRep_apply, σ.map_mulVec, weylRep_map]"};

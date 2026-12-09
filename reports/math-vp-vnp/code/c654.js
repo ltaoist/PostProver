@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c654"] = {"file": "Nc/CaseI/Fkl.lean", "line": 68, "text": "theorem prod_X (y : Fin k → Ix k ℓ) :\r\n    ∏ a, (X (a, y a) : MvPolynomial (Fin k × Ix k ℓ) F) = monomial (mono univ y) 1 := by\r\n  rw [mono, monomial_sum_one]\r\n  rfl"};

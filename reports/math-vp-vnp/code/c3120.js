@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3120"] = {"file": "Nc/Tower/Coord.lean", "line": 52, "text": "theorem evG_th (i : Fin h) (u : U h) : evG (th i u : G h n) = thQ i u := by\r\n  refine Subtype.ext ?_\r\n  ext a b\r\n  rw [thQ]\r\n  change (evG (th0 i u.1 : G h n)).1 a b = (evG (th0 i u.1 : G h 0)).1 a b\r\n  rw [evG_th0, evG_th0]"};

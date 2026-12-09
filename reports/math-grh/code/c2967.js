@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2967"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 231, "text": "/-- The set of integer vectors β with ⟨o, β⟩ ≤ 0 for every integer vector o such that o_i < o_j\nwhenever l_i > l_j. -/\ndef HCParam.rootCone := {β | ∀ o, (∀ i j, l j < l i → o i < o j) → o ⬝ᵥ β ≤ (0 : ℤ)}"};

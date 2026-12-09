@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4258"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 384, "text": "lemma isValuationPair_valuationSubring {F} [Field F] (O : ValuationSubring F) :\n  IsValuationPair O.1 := (by simp; grind [O.mem_or_inv_mem <| · / ·, O.zero_mem, O.one_mem])"};

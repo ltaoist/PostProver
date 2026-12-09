@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c784"] = {"file": "Nc/Cat/Window.lean", "line": 29, "text": "/-- Clamping an integer to `0, …, N`. -/\r\ndef cl (N : ℕ) (i : ℤ) : ℕ := min i.toNat N"};

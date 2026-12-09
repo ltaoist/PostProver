@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3632"] = {"file": "Lib/General/Algebra/AdicRingHomExt.lean", "line": 98, "text": "lemma norm_p_eq_inv : ‖(p : F)‖ = (↑p)⁻¹ := mod_cast (norm_algebraMap' ..).trans norm_p"};

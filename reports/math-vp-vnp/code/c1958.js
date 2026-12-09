@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1958"] = {"file": "Nc/Grp/StepBase.lean", "line": 295, "text": "theorem length_rdr (w : List (Letter S Unit Γ)) (s : Option S) : (rdr w s).length ≤ w.length := by\r\n  cases s with\r\n  | none => exact length_emit_le w _\r\n  | some s => exact length_emit_le w _"};

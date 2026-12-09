@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3218"] = {"file": "Nc/Tower/Inst.lean", "line": 150, "text": "theorem gen_smul_ne {j : ℕ} (h2 : 2 ≤ h) (k : Fin h) (c : XX h n j) : (gen h2 k : G h n) • c ≠ c := fun e =>\r\n  Paper.prop_tower_cosets h2 k c 1 (by rw [map_one, one_smul, e])"};

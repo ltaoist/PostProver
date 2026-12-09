@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4859"] = {"file": "Lib/LocalGL/Green/MackeyFormula.lean", "line": 112, "text": "/-- For endomorphisms a of V and b of W and a linear map x : W → V, the block triangular\nendomorphism (w, v) ↦ (bw, xw + av) of W × V. -/\nabbrev blockTriangularEnd (a : End k V) (b : End k V') x := (b.prod x).coprod (.prod 0 a)"};

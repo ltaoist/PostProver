@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3697"] = {"file": "Nc/Uni/Trace.lean", "line": 108, "text": "theorem ofFn_kyN (L : ℕ) (ρ : Rec K) : List.ofFn (kyN L ρ) = cN L ρ := by\r\n  refine List.ext_getElem (by rw [List.length_ofFn, length_cN]) fun i h1 h2 => ?_\r\n  rw [List.getElem_ofFn]\r\n  rfl"};

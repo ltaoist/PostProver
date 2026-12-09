@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c519"] = {"file": "NS1/Util.lean", "line": 78, "text": "/-- Is a number not 0? The argument is (this program, number). -/\r\ndef nzB : Fm := .ite (.tl .id) (.ite (.hd (.tl .id)) (.quote one) (.run (.hd .id) (.cons (.hd .id) (.tl (.tl .id)))))\r\n  (.quote .nil)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3646"] = {"file": "Nc/Uni/SpecU2.lean", "line": 46, "text": "/-- The rounds of the distribution in pass j. -/\r\ndef dl (j : ℕ) (hj : j < n) (l : List (Rc n (Bl K))) : List (Dr K) := l.map fun r => (r.1, r.2 ⟨j, hj⟩, rst j r.2)"};

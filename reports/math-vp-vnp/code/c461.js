@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c461"] = {"file": "NS1/Postpone.lean", "line": 74, "text": "/-- The bill uses up the budgets. -/\r\ndef ok (t : Bt) (b : List (List Bool)) : Bool := ((Bt.decAll b t).map Bt.zero).getD false"};

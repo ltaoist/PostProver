@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3731"] = {"file": "Nc/Uni/Vals.lean", "line": 53, "text": "/-- The records that are defined. -/\r\ndef dfs (x : XP P) : List (List (Bl K)) :=\r\n  cont P.kN (List.replicate (x.1.length + 1) fun _ => false) :: x.2.2.1.map fun s => cont (P.ak s.1) (alc P s.1 s.2)"};

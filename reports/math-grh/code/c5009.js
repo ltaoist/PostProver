@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5009"] = {"file": "Lib/LocalGL/TraceFormula/ChangingSigns.lean", "line": 57, "text": "lemma isRoot_numberedRoots (h : y.1.charpoly.Separable) t (i : n) : (y.map t).1.charpoly.IsRoot\n  (numberedRoots t y.1.charpoly i) := isRoot_of_mem_roots (by simp [roots_eq_map_numberedRoots h])"};

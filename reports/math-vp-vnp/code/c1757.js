@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1757"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 139, "text": "theorem nodup_baseList : (baseList (A' := A') (K := K) grp g).Nodup := (List.nodup_finRange _).filter _"};

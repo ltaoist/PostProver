@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6528"] = {"file": "Lib/Shimura/Uniformisation/ModelAlongArc.lean", "line": 96, "text": "/-- The map π of a model m, from (E ⊗ ℝ)ⁿ to the sections of A over O: the period map Q followed\nby the uniformisation. -/\nnoncomputable def π w := m.uniformisation.expMap (Y.Q w)"};

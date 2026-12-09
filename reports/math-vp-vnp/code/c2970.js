@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2970"] = {"file": "Nc/Tow/Plan.lean", "line": 50, "text": "/-- The rank of an alive unit among those with the same target. -/\r\nnoncomputable def rkU (u : Un R FL Pl U0 U1) : ℕ := rk (ix R FL Pl) (tgU R FL Pl) (Al R FL Pl lhat n o) u"};

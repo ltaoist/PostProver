@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2320"] = {"file": "Nc/RunMn.lean", "line": 135, "text": "/-- Their weights. -/\r\ndef cRWt : RC Γ N → F\r\n  | .inl (_, y, y') => if y = y' then 1 else 0\r\n  | .inr _ => 0"};

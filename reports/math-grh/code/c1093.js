@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1093"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 276, "text": "/-- The theta function θ of C vanishes at z if and only if z − t lies in Λ, with t the point of\norder two of C. -/\n@[simp] lemma θ_eq_zero_iff : C'.θ z = 0 ↔ z + C'.t ∈ C'.Λ := by simp"};

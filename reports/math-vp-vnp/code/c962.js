@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c962"] = {"file": "Nc/Cut/Units.lean", "line": 30, "text": "/-- All units of a string. -/\r\ndef unitsOf (L : List Bool) (k : ℕ) : UW ub := if k < ucount ub L then some (uword ub L k) else none"};

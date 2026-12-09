@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4701"] = {"file": "Lib/General/NumberTheory/QuadFieldSplitting.lean", "line": 24, "text": "protected lemma FinPlace.natCast_mem_iff_dvd (h : ↑p ∈ w.1) {n} :\n    ↑n ∈ w.1 ↔ p ∣ n := by erw [← (w.charP_quotient h).1, eq_zero_iff_mem]"};

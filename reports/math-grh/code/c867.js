@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c867"] = {"file": "Lib/Adelic/Witt/FrameAction.lean", "line": 22, "text": "/-- The n × k matrix X over R has a left inverse over R. -/\nabbrev HasLeftInv := ∃ L : Matrix k n R, L * X = 1"};

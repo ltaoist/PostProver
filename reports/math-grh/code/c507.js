@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c507"] = {"file": "Lib/Adelic/Hecke/ClassMean.lean", "line": 21, "text": "/-- The subgroup of k in G with f(gk) = f(g) for all g. -/\ndef rightStab (f : G → W) : Subgroup G := ⟨⟨⟨{k | ∀ g, f (g * k) = f g}, by grind⟩, by simp⟩,\n  by grind [inv_mul_cancel_right]⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8327"] = {"file": "New/Exchange/AlgebraicPartDefs.lean", "line": 40, "text": "lemma Data.card_V : Fintype.card (D.RowIndex ⊕ Fin D.t) = D.r + D.t := by simp [↓card_rowIndex]"};

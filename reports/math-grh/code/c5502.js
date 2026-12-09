@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5502"] = {"file": "Lib/PadicHodge/PeriodRings/AmaxStructure.lean", "line": 80, "text": "/-- The subgroup nX of an abelian group X, for a natural number n. -/\nabbrev nsmulRange n X [AddCommGroup X] := (@nsmulAddMonoidHom X _ n).range"};

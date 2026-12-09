@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4453"] = {"file": "Paper/Rate.lean", "line": 108, "text": "/-- The hubs of the sets as parties. -/\r\ndef hubPt {k : ℕ} (S : Finset (Fin k)) (b : Bool) : RPt k := Sum.inr (S, b)"};

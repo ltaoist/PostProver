@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4956"] = {"file": "Lib/LocalGL/Shintani/LabelCharacters.lean", "line": 287, "text": "lemma Lift.lift_constOne : Lift Z (@constOne k _) (@constOne k' _) := fun _ ↦ by aesop"};

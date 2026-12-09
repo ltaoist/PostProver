@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1870"] = {"file": "Nc/Grp/RoleProg.lean", "line": 22, "text": "/-- A formula for an element of the ring. -/\r\nnoncomputable def we (a : A) : WE := if h : ∃ e : WE, e.val θ = a then h.choose else .zero"};

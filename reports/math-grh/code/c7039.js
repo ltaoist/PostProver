@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7039"] = {"file": "Lib/Weil/Construction/SubmoduleNormedSpace.lean", "line": 34, "text": "@[simp] lemma Rep.rho_zero_apply : R.ρ 0 w = w := eq_of_norm_sub_eq_zero (by simp [← R.3 0])"};

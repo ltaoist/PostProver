@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2021"] = {"file": "Nc/Grp/SumSim.lean", "line": 20, "text": "theorem sumL_toList {X β : Type} [Fintype X] (f : X → A × β) (G : β → A) :\r\n    sumL ((univ : Finset X).toList.map f) G = ∑ x, (f x).1 * G (f x).2 := by\r\n  rw [sumL, List.map_map, Finset.sum_map_toList]\r\n  rfl"};

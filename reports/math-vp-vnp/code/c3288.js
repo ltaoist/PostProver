@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3288"] = {"file": "Nc/Tower/Ring.lean", "line": 79, "text": "theorem add_self (m : ℕ) (x : R m) : x + x = 0 := by rw [← two_mul, two_eq_zero, zero_mul]"};

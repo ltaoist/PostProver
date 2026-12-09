@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2935"] = {"file": "Lib/DiscreteSeries/FlenstedJensen/RepresentationDefs.lean", "line": 77, "text": "/-- The same integer vector l, regarded for the signs all equal to 1, that is for the compact\ngroup U(n). -/\nabbrev HCParam.compactForm (l : HCParam ε) := toHCParam 1 l"};

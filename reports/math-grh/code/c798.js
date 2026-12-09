@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c798"] = {"file": "Lib/Adelic/Unitary/SpaceDefs.lean", "line": 45, "text": "lemma isOpen_intGL (h : @IsOpen R _ O) : (intGL n O).IsOpen :=\n  Eq.subst (by ext; exact mem_intGL.symm) (O.matrix.isOpen_units h.matrix)"};

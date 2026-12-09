@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3799"] = {"file": "Ov/Core/Equi.lean", "line": 28, "text": "/-- Equivalence is symmetric. -/\r\ntheorem Equi.symm {s t : Ten K I} (h : Equi s t) : Equi t s := ⟨h.2, h.1⟩"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c236"] = {"file": "NS1/Eval.lean", "line": 118, "text": "/-- Second call, with everything kept. -/\r\ndef call2 : Fm := .cons .id (rec' (.hd .id) (.tl (fA (.hd .id))) (fX (.hd .id)) (.tl (.tl .id)))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c865"] = {"file": "Lib/Adelic/Unitary/SpaceGram.lean", "line": 45, "text": "/-- The matrix J over E of a space (J, x) is hermitian: Jᴴ = J. -/\nlemma Space.isHermitian_J : V.J.IsHermitian := map_injective toAdele.injective (by\n  simp [← conjTranspose_map_toAdele, map_J, mul_assoc])"};

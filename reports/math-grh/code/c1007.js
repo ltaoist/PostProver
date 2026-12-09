@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1007"] = {"file": "Lib/CM/LocalHeight/IntegralParameter.lean", "line": 139, "text": "lemma norm_lt_one_of_eq_mul_add_mul : ‖x‖ ≤ 1 → ‖y‖ ≤ 1 → ∀ {u v z}, z =\n  x * u + y * v → ‖u‖ < 1 → ‖v‖ < 1 → ‖z‖ < 1 := by\n    simp_all [(norm_add_le_max ..).trans_lt, mul_lt_one_of_nonneg_of_lt_one_right]"};

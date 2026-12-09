@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4788"] = {"file": "Lib/LocalGL/Green/CuspidalInnerProduct.lean", "line": 71, "text": "lemma charName_pow_eq_one {T} [IsFaithfulMulChar K T] {χ M} (h : χ ^ M = 1) :\n    (charName T χ).1 ^ M = (1 : k) := mod_cast by simp [← map_pow, h]"};

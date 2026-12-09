@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1449"] = {"file": "Nc/Flag/Uni.lean", "line": 22, "text": "theorem mat_inj {h : ℕ} {A B : U h} (hAB : mat A = mat B) : A = B := Subtype.ext (Subtype.ext hAB)"};

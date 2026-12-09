@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3586"] = {"file": "Lib/GaloisRep/Pseudocharacter/SemisimpleReps.lean", "line": 38, "text": "lemma trace_of_idempotent (e : IsIdempotentElem p) : p.trace = p.rank ∧ (p = 0 ↔ p.trace = 0) := by\n  simp [p.trace_toLin'_eq ▸ (e.map toLinAlgEquiv').isProj_range.trace, range_eq_bot]; rfl"};

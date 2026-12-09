@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4800"] = {"file": "Lib/LocalGL/Green/FrobeniusOrbits.lean", "line": 50, "text": "/-- The class function χ∘det on endomorphisms of every dimension, written through the constant\nterm of the characteristic polynomial. -/\ndef detChar : Hall k := fun c ↦ χ ((-1) ^ c.dim * c.charpoly.coeff 0)"};

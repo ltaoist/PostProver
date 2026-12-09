@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2859"] = {"file": "Nc/Tow/Load4.lean", "line": 130, "text": "/-- Loads of a stage. -/\r\nnoncomputable def lds (R : Routes T m Uu) (ch : Fin AA ↪ T.X 0) (FL : FlagLaws F T) (lhat : ℕ) (n : Fin AA → Fin AA → ℕ)\r\n    (o : NM R FL (ch := ch) → ℕ) (j : Fin (J + 1)) : T.Ed j → ℕ := fun e => load R ch FL lhat n o (.edge j e)"};

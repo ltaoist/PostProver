@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1463"] = {"file": "Lib/ClassField/HeckeL/AutCharLFunction.lean", "line": 46, "text": "lemma WeilData.charUnramifiedAt_upsilon [SplittingChar E] (v : FinPlace E) : CharUnramifiedAt\n  υ.finPart v := by simp_all [CharUnramifiedAt, HeckeChar.finPart, upsilon_eq_atUnif_zpow v]"};

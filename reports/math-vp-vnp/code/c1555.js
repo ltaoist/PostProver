@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1555"] = {"file": "Nc/G/Defs.lean", "line": 175, "text": "/-- The new units of move `x` for the outcome `o`. -/\r\ndef newUnits (x : Fin E) (o : M.N → Fin U1) : Finset (Uid A U0 M.N U1) :=\r\n  univ.filter fun id => (match id with\r\n    | .init _ _ _ => false\r\n    | .new ν k => decide (ν.1 = x ∧ k ≤ o ν)) = true"};

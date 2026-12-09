@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5552"] = {"file": "Lib/PadicHodge/PeriodRings/BdR.lean", "line": 155, "text": "/-- The de Rham period field B_dR, defined as the fraction field of the ring B_dR^+. -/\n@[instance_reducible] def BdR := FractionRing BdRPlus deriving Field"};

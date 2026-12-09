@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c477"] = {"file": "Lib/Adelic/CuspForms/RealConvolution.lean", "line": 96, "text": "lemma Space.mem_levelSpace_formRep_iff {J y} : y ∈ levelSpace (V.formRep α) J ↔ HasLevel y J := by\n  simp [(show · = y ↔ _ from Subtype.ext_iff), funext_iff]"};

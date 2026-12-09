@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c464"] = {"file": "Lib/Adelic/CuspForms/Petersson.lean", "line": 153, "text": "lemma inner_formRep k y y' : ⟪V.formRep e k y, V.formRep e k y'⟫_ℂ = ⟪y, y'⟫_ℂ :=\n  by simpa [-Prod.inv_mk] using! y.2.petersson_comp_mul_right (y'.2.comp_mul_right k).1 k"};

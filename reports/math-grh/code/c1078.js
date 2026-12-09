@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1078"] = {"file": "Lib/CM/Sigma/CurveTheta.lean", "line": 153, "text": "lemma weierstrass_disc_ne_zero :\n  g₂ L ^ 3 - 27 * g₃ L ^ 2 ≠ 0 := have ⟨_, _, _, h⟩ := exists_lattice_eq_mul_tau L\n  by simp_all [↓g₂_g₃_eq_eisenstein h.1, discriminant_ne_zero]"};

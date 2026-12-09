@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2186"] = {"file": "Nc/Price/Basic.lean", "line": 30, "text": "/-- The prices of a finite set of parties. -/\r\ndef Prices (V : Type) [Fintype V] [DecidableEq V] : Set (V → V → ℝ) := closure (specCone K V)"};

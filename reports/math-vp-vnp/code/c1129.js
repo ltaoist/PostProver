@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1129"] = {"file": "Nc/Dl/Run2.lean", "line": 102, "text": "/-- A content from a bit list. -/\r\ndef wOf (ub : ℕ) (u : List Bool) : UW ub := some fun j => u.reverse.getD j false"};

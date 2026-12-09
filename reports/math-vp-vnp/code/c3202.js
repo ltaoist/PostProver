@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3202"] = {"file": "Nc/Tower/Inst.lean", "line": 81, "text": "/-- The vertices of type i: the chambers with coordinate 1. -/\r\nabbrev VV (j : ℕ) (i : Fin h) : Type := {c : XX h n j // cor i c = 1}"};

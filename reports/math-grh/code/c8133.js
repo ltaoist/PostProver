@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8133"] = {"file": "New/Data/Different.lean", "line": 66, "text": "/-- The natural number M_ω = (N₀d)^(s+6); it is the order of the residue characters ω_w at the\nchosen places. -/\ndef Mω := (P.N₀ * P.d) ^ (s + 6) deriving NeZero"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7636"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 198, "text": "lemma gram_eq_hypSum : let M := (D.l.fromCols D.k).fromCols D.i; Mᴴ * V.J * M =\n    (hypSum p V₀).J := by aesop"};

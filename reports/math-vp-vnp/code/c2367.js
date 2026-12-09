@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2367"] = {"file": "Nc/RunWord.lean", "line": 28, "text": "theorem emit_some (z z' : Ch S J) (γ : Γ) :\r\n    emit ([some (z', γ)] : List (Letter S J Γ)) z = if z' = z then [γ] else [] := by\r\n  unfold emit\r\n  rw [List.reduceOption_cons_of_some, List.reduceOption_nil, proj_cons, proj_nil]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4343"] = {"file": "Lib/General/LinearAlgebra/ColumnLattices.lean", "line": 57, "text": "lemma mulVec_mem_intVectors_iff (h : k ∈ intGL n R) {w} : k *ᵥ w ∈ intVectors R n ↔\n  w ∈ intVectors R n := ⟨(by simpa using h.isIntMatrix_inv.mulVec ·), h.isIntMatrix.mulVec⟩"};

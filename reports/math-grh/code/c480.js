@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c480"] = {"file": "Lib/Adelic/CuspForms/RealConvolution.lean", "line": 124, "text": "lemma realConv_realConv {p} (hp : Integrable p) a : realConv α (realConv p F <| · * (a, 1)) =\n  realConv (fun y ↦ ∫ x, α x * p ((x * a)⁻¹ * y)) F := by ext; simpa using\n  (_root_.integral_conv (· * a) o hp (b.comp (_ * ·, _))).2"};

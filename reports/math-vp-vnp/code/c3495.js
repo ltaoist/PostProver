@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3495"] = {"file": "Nc/Uni/PM.lean", "line": 64, "text": "/-- A step: a rule and the values of the variables. -/\r\nabbrev Step := P.Rl × (Fin 9 → ℕ)"};

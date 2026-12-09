@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2058"] = {"file": "Nc/Grp/Trans.lean", "line": 176, "text": "/-- An option is carried out. -/\r\ndef Opt.app (o : Opt nC nO Λ) (s : TSt nC nI nO Λ) : TSt nC nI nO Λ :=\r\n  (o.nxt, fun i => (s.2.1 i).tail, fun j => o.push j ++ s.2.2 j)"};

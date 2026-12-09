@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1755"] = {"file": "Lib/ClassField/Places/Places.lean", "line": 73, "text": "lemma valuation_natCast_lt_one_iff {n : ℕ} : A n < 1 ↔ ↑n ∈ v.1 := mod_cast h n"};

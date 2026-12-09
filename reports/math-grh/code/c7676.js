@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7676"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 554, "text": "/-- The zero term along k: the bounded map 𝒮(V) → 𝒮(V₀) with (ev f)(y) the mean of f(ιy + kb)\nover b in 𝔸^p modulo E^p. -/\ndef zeroTerm := D.exists_zeroTerm.choose"};

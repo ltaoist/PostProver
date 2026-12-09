@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1364"] = {"file": "Lib/ClassField/HeckeCharacter/CharacterConjugates.lean", "line": 42, "text": "lemma exists_unitary_of_mem_rationalU1 {u} : u ∈ rationalU1 → ∃ y : unitary E, toAdele (y : E) =\n  u.1 := fun ⟨_, e⟩ ↦\n  ⟨⟨_, mem_iff_star_mul_self.2 (toAdele.injective (by simp_all [← star_toAdele, u.2.1]))⟩, e⟩"};

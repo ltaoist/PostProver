@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c40"] = {"file": "NS1/ApproxExtract.lean", "line": 82, "text": "/-- The exponent of the term with the number `k`. -/\r\nnoncomputable def termExp (P : E[T;T⁻¹]) (k : ℕ) : ℤ := P.coeff.support.toList.getD k 0"};

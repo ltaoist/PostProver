@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1728"] = {"file": "Nc/Grp/GroupProg.lean", "line": 152, "text": "theorem mem_encT {l : List Tree} {q : A × Tree} (h : q ∈ encT (A := A) l) : q.2 ∈ l := by\r\n  obtain ⟨t, ht, rfl⟩ := List.mem_map.1 h\r\n  exact ht"};

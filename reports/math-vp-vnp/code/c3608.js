@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3608"] = {"file": "Nc/Uni/SpecU.lean", "line": 115, "text": "/-- What the last reading reads. -/\r\ndef fIn (l : List (Rk K)) : List (Bool × List (Option (Bl K))) := l.map fun r => (r.1, none :: r.2.map some)"};

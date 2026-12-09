@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4523"] = {"file": "Lib/General/LinearAlgebra/HuaIntegral.lean", "line": 125, "text": "@[local simp low] lemma principalMinor_eq_det : principalMinor x p =\n  (1 - diagonal (if p · then 1 else 0) * (1 - x)).det := by rw [twoBlockTriangular_det₀ _ p,\n  principalMinor, (_ : toSquareBlockProp _ (¬p ·) = 1)] <;> aesop"};

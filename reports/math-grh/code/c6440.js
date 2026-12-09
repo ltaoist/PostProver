@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6440"] = {"file": "Lib/Shimura/Uniformisation/Frames.lean", "line": 92, "text": "/-- The conjugate Φ_{v₀}(z)·J·Φ_{v₀}(z)⁻¹ of the complex matrix J by z in GL_n(E), taken through the\nembedding Φ v₀. -/\ndef ratConj := toConjAct (z.map (Φ v₀)) • J"};

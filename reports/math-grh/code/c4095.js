@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4095"] = {"file": "Lib/General/Geometry/ReducedClosure.lean", "line": 36, "text": "/-- For a point t: Spec A → X landing in U, the ring map Γ(X, U) → A evaluating sections at t. -/\nnoncomputable def PointFn.evalSection {A} t (h : LandsIn t U') :=\n  t.appLE U' ⊤ h ≫ (Scheme.ΓSpecIso A).1"};

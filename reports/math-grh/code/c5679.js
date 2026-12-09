@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5679"] = {"file": "Lib/PadicHodge/WachGamma/KisinModuleDefs.lean", "line": 28, "text": "/-- For a ℤ_p-representation ρ of Γ on T, the module W(C^♭) ⊗ T; ℤ × Γ acts by (n, g)(w ⊗ t) =\nφ^n j(g)w ⊗ ρ(g)t. -/\ndef Lift.DiagTensor (T : Rep ℤ_[p] Γ) := WittCFlat ⊗[ℤ_[p]] T deriving AddCommGroup"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3657"] = {"file": "Nc/Uni/SpecU2.lean", "line": 98, "text": "/-- All passes from j on. -/\r\nnoncomputable def canon (l : List (Rc n (Bl K))) : ℕ → ℕ → List (Ps M K)\r\n  | 0, _ => []\r\n  | k + 1, j => if hj : j < n then cps j hj (srt (bsl K) l j) :: canon l k (j + 1) else []"};

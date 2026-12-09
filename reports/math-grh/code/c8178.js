@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8178"] = {"file": "New/Data/Different.lean", "line": 315, "text": "/-- The integer P'(ζ) of E, P the N₁-th cyclotomic polynomial and ζ the chosen root; it\ngenerates the different of E/K. -/\nabbrev relDifferentGen P s := (cyclotomic (N₁ P s) _).derivative.eval (P.zetaInt s)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4561"] = {"file": "Paper/Tree.lean", "line": 457, "text": "theorem ndStage_eq_top {ν : Nd T} : ndStage ν = J + 1 ↔ ν = none := by\r\n  rcases ν with _ | ⟨j, c⟩\r\n  · simp [ndStage]\r\n  · have := j.2\r\n    simp [ndStage]\r\n    omega"};

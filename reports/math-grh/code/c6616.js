@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6616"] = {"file": "Lib/SiegelWeil/Formula/ZeroTermHeight.lean", "line": 73, "text": "/-- The zero term ev_L along a Lagrangian L: the value at 0 in the Schrödinger model of a chosen\ncomplete splitting with kE^r = L. -/\nnoncomputable def Lagrangian.zeroTerm := mixedValue T L.completeSplitting.1.2 0"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9128"] = {"file": "New/Heights/Heights.lean", "line": 15, "text": "/-- The pairs of a prime l and a field isomorphism ι from ℂ to the algebraic closure of ℚ_l;\nfamilies of complex numbers are indexed by them. -/\nabbrev PrimePadicIso := Σ l : Nat.Primes, ℂ ≃+* PadicAlgCl l"};

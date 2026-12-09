@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3913"] = {"file": "Ov/Duality/Minimal.lean", "line": 26, "text": "/-- Tensors up to equivalence. -/\r\ndef tenSetoid (K : Type) [Field K] (I : Type) [Fintype I] [DecidableEq I] : Setoid (Ten K I) where\r\n  r := Ten.Equi\r\n  iseqv := ⟨Ten.Equi.refl, Ten.Equi.symm, Ten.Equi.trans⟩"};

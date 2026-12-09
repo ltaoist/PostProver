@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2185"] = {"file": "Nc/Price/Basic.lean", "line": 26, "text": "/-- The multiples of the metrics of spectral points. -/\r\ndef specCone (V : Type) [Fintype V] [DecidableEq V] : Set (V → V → ℝ) :=\r\n  {d | ∃ (F : Spec K V) (c : ℝ), 0 ≤ c ∧ d = fun u v => c * F.e u v}"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1546"] = {"file": "Nc/G/Defs.lean", "line": 123, "text": "/-- The party at an end of a channel. -/\r\ndef np (ν : M.N) (d : Bool) : Fin A := M.rp (M.nr ν d)"};

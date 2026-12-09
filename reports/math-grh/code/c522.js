@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c522"] = {"file": "Lib/Adelic/Hecke/ClassMean.lean", "line": 138, "text": "lemma classSum_pos [PartialOrder W] [IsOrderedAddMonoid W] [PosSMulStrictMono ℚ W] (h : ∀ g, 0 ≤ f\n  g) {c : DoubleCosets Γ K} (hc : 0 < f c.out) : 0 < classSum Γ K f := by\n  simp_all [sum_pos_iff_of_nonneg, smul_nonneg]; use c; positivity"};

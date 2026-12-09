@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5362"] = {"file": "Lib/PadicHodge/Crystalline/HodgeTateFrame.lean", "line": 48, "text": "lemma baseChange_eq_periodTensorMap : f.baseChange B = periodTensorMap B B f := rfl"};

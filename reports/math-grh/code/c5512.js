@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5512"] = {"file": "Lib/PadicHodge/PeriodRings/AmaxStructure.lean", "line": 149, "text": "/-- The period ring B = B^+[1/μ] (Colmez's B_max), over which crystalline representations are\ndefined. -/\ndef Bcris := Away (algebraMap _ BPlus mu)"};

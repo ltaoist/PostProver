@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3347"] = {"file": "Nc/Tower/Words.lean", "line": 156, "text": "theorem zero_ne_last (h2 : 2 ≤ h) : last h ≠ 0 := by\r\n  intro e\r\n  have := congrArg Fin.val e\r\n  simp [last] at this\r\n  omega"};

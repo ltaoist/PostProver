@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1392"] = {"file": "Nc/Flag/Len.lean", "line": 16, "text": "/-- A length function: `dist z (g • z)` for an isometric action. -/\r\nstructure Len (G : Type*) [Group G] where\r\n  /-- the value -/\r\n  val : G → ℝ\r\n  one' : val 1 = 0\r\n  inv' : ∀ g, val g⁻¹ = val g\r\n  mul' : ∀ g h, val (g * h) ≤ val g + val h"};

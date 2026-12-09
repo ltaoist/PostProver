@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4439"] = {"file": "Lib/General/LinearAlgebra/ExtendColumns.lean", "line": 71, "text": "/-- The rank r of the whole space: the number of elements of the basis index set\n`Shape.BesselIndex`. -/\nabbrev Shape.r := Fintype.card 𝔰.BesselIndex"};

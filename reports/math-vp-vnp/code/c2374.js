@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2374"] = {"file": "Nc/RunWord.lean", "line": 98, "text": "theorem length_wordOf (v : List (List Γ)) : (wordOf v).length = (v.map List.length).sum + v.length := by\r\n  induction v with\r\n  | nil => rfl\r\n  | cons l v ih =>\r\n    rw [wordOf_cons]\r\n    simp [ih]\r\n    omega"};

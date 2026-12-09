@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4011"] = {"file": "Lib/General/Geometry/PointFunctions.lean", "line": 33, "text": "lemma hom_ext_of_cover {f g : Y ⟶ X} (h : ∀ i A t, @LandsIn Y (Spec A) t (M.opens i) → t ≫ f =\n  t ≫ g) : f = g := (Y.openCoverOfIsOpenCover _ M.3).affineRefinement.openCover.hom_ext _ _ fun _ ↦\n  h _ _ _ landsIn_comp_incl"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7629"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 163, "text": "lemma lCoord_mul_mat {a : GL p _} (hk : D.ActsOnFrame g a.1) : D.lCoord * g.mat =\n  a⁻¹.1ᴴ * D.lCoord := by simpa [*] using! congr(($g.mat_preserves_stdForm * D.kAdelic * a⁻¹.1)ᴴ)"};

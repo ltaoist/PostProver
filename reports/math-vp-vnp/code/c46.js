@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c46"] = {"file": "NS1/ApproxExtract.lean", "line": 103, "text": "/-- A coefficient with the exponent on the counter. -/\r\nnoncomputable def mark (W : ℕ) (o : List Bool) (a : E) : AddMonoidAlgebra E (ZMod (2 ^ W)) :=\r\n  AddMonoidAlgebra.single ((KT.val o : ℕ) : ZMod (2 ^ W)) a"};

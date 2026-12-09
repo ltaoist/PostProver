@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c220"] = {"file": "NS1/Deal.lean", "line": 142, "text": "/-- Guess a bit list whose length is a fixed binary number. -/\r\ndef bitsF (n : List Bool) : Fm := app bitsB.code (.quote (.cons bitsB.code (.cons (ofBits n) .nil)))"};

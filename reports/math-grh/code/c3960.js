@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3960"] = {"file": "Lib/General/Geometry/LocalTerms.lean", "line": 41, "text": "/-- For an R-algebra k, the functor sending a scheme X over Spec R to its functor of points A ↦\nX(A) on commutative k-algebras A. -/\nnoncomputable def algPoints := uliftYoneda.{1} ⋙ restrictAlong (specAlg k R)"};

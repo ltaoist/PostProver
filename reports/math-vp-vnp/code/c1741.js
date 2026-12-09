@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1741"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 45, "text": "/-- The cells of the group. -/\r\ndef dom : Finset (Cell M U0 U1) := univ.filter fun c =>\r\n  grp c.1 = g ∧ c.2 ∈ G.Plan.seenAt n o E ∧ Holds (G.hold0 M.np) (G.hold1 M.np) c.1 c.2"};

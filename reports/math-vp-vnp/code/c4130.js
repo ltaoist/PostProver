@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4130"] = {"file": "Paper/Fan.lean", "line": 529, "text": "/-- The distances from x, respectively v. -/\r\ndef fanP (d : ℕ → FanPts Y → FanPts Y → ℝ) (x : Bool → Y) (T n : ℕ) (b : Bool) (P : ℤ × ℤ) : ℝ :=\r\n  fanPot (d n) x T (max n 1) b P"};

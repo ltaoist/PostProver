@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c534"] = {"file": "Lib/Adelic/Hecke/HeckeBasic.lean", "line": 18, "text": "/-- The function f on G is left and right K-invariant and supported on finitely many cosets gK. -/\nabbrev IsBiInvariant := HasFiniteCosets K f ∧ ∀ᵉ (g) (k ∈ K), f (g * k) = f g ∧ f (k * g) = f g"};

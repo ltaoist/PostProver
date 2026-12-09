@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3840"] = {"file": "Ov/Core/Spec.lean", "line": 108, "text": "/-- F is at least 1 at a tensor with an entry that is not 0. -/\r\ntheorem one_le [Nonempty I] {t : Ten K I} {y : ∀ p, t.ι p} (h : t.val y ≠ 0) : 1 ≤ F.F t := by\r\n  rw [← F.one]\r\n  exact F.mono (Restr.one_le h)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c260"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 91, "text": "@[simp] lemma star_idem_conjClosure : star (idem S.conjClosure) =\n  idem S.conjClosure := by simp [star_idem, S.union_comm]"};

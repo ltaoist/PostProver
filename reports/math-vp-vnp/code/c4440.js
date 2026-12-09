@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4440"] = {"file": "Paper/Prices.lean", "line": 138, "text": "theorem isPrice_of_tendsto {ι : Type*} {l : Filter ι} [l.NeBot] {d : ι → Y → Y → ℝ}\r\n    (h : ∀ a b, Filter.Tendsto (fun i => d i a b) l (nhds (w a b))) (hd : ∀ᶠ i in l, IsPrice K (d i)) : IsPrice K w :=\r\n  Paper.def_price_limit h hd"};

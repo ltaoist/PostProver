@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c899"] = {"file": "Lib/Adelic/Witt/SpaceOperations.lean", "line": 28, "text": "lemma isPrimitiveMatrix_iff {g} : IsPrimitiveMatrix O g ↔ ∃ x ∈ intGL n O, x.1 = g :=\n  ⟨fun ⟨a, _, b, e⟩ ↦ ⟨(.mkOfMulEqOne _ _\n  e)⁻¹, mem_intGL.2 ⟨a, b⟩, rfl⟩, fun ⟨x, h, e⟩ ↦ e ▸ (mem_intGL.1 h).imp_right (⟨_, ·, x.4⟩)⟩"};

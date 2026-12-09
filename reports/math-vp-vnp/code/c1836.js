@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1836"] = {"file": "Nc/Grp/Put.lean", "line": 34, "text": "theorem replicate_append_cons (n : ℕ) (acc : List Bool) :\r\n    List.replicate n false ++ false :: acc = false :: (List.replicate n false ++ acc) := by\r\n  induction n with\r\n  | zero => rfl\r\n  | succ n ih => simp [List.replicate_succ, ih]"};

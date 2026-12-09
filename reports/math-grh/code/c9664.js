@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9664"] = {"file": "New/Rows/RealMatching.lean", "line": 18, "text": "/-- For a bijection f : p ⊕ l ≃ b, the sign function on b equal to +1 on the image of p and −1\non the image of l. -/\nabbrev blockSigns : b → ℤˣ := (1 ⊕ᵥ -1) ∘ f.symm"};

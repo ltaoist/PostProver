@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4696"] = {"file": "Lib/General/NumberTheory/QuadField.lean", "line": 126, "text": "/-- For d ≡ 3 mod 4, the element √−d = i√d of the ring of integers of K = ℚ(√−d), defined as\n2·(1 + √−d)/2 − 1. -/\nabbrev sqrtNegDInt := 2 * c₀ d - 1"};

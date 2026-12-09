@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10205"] = {"file": "New/Selmer/RankOneDenominator.lean", "line": 34, "text": "lemma LValueData.twistedCentralOp_trivialLift : Y.twistedCentralOp z Y.trivialLift =\n  Y.trivialLift := (map_classSum ..).trans (by simp [Y.trivialLift_eq_stdClassSum_translate z⁻¹,\n  ← twistedCentralOp_kernelForm])"};

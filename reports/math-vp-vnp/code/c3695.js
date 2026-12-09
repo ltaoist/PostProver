@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3695"] = {"file": "Nc/Uni/Trace.lean", "line": 103, "text": "theorem length_cN (L : ℕ) (ρ : Rec K) : (cN L ρ).length = L + 1 := by simp [cN, cont, length_unb]"};

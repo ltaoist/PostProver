@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8100"] = {"file": "New/Data/AdmissibleData.lean", "line": 133, "text": "/-- The real weight w(σ), equal to a/x if the infinite place σ is thick and to a/x₁ otherwise. -/\ndef nominalWeight (σ : D.Φ) := D.a / ite (σ ∈ D.thick) D.x D.x₁"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1675"] = {"file": "Nc/Grp/BaseProg.lean", "line": 69, "text": "theorem num_injective : Function.Injective num := by\r\n  intro a b h\r\n  rw [← len_num a, h, len_num]"};

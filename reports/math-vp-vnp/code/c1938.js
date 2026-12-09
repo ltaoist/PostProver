@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1938"] = {"file": "Nc/Grp/StepBase.lean", "line": 27, "text": "theorem ofBits_injective : Function.Injective ofBits := by\r\n  intro v w h\r\n  rw [← path_ofBits v, h, path_ofBits]"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3429"] = {"file": "Lib/GaloisRep/BaseChange/BaseChangePlaces.lean", "line": 144, "text": "lemma idem_smul_eq_iff_mem_trivialOn : idem S • g.1.1 = idem S • 1 ↔\n  g ∈ trivialOn n S := by simp +contextual [Units.ext_iff,\n  atPlace, ← Matrix.ext_iff, DFunLike.ext_iff, idem_apply, apply_ite, ite_prop_iff_and]; grind"};

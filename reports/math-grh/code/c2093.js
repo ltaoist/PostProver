@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2093"] = {"file": "Lib/Cohomology/Etale/RelativeChains.lean", "line": 27, "text": "lemma relFreeAb.mk_eq_zero {A x} : x ∈ U A → mk U x = 0 := ((eq_zero_iff _).2 ⟨of ⟨x, ·⟩, rfl⟩)"};

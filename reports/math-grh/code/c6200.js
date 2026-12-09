@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6200"] = {"file": "Lib/Shimura/IntegralModel/NeatLevel.lean", "line": 98, "text": "/-- The norm from E to K₀ = ℚ(√−d₀) of the finite idele that is the chosen uniformiser at v and 1\nelsewhere. -/\nabbrev unifNorm := (locIdele _ (uniformizer v)).map (adeleNorm (QuadField d₀) E)"};

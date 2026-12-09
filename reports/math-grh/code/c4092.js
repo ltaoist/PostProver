@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4092"] = {"file": "Lib/General/Geometry/ReducedClosure.lean", "line": 27, "text": "@[simp] lemma landsIn_preimage {s} : @LandsIn _ Z s (t ⁻¹ᵁ U') ↔ LandsIn (s ≫ t) U' := .rfl"};

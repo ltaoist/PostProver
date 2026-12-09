@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c246"] = {"file": "Lib/Adelic/Adeles/LocalComponents.lean", "line": 49, "text": "@[ext] lemma Gf.ext : (∀ w, g.atPlace w = k.atPlace w) → g = k := Subtype.ext ∘ GL_ext_evalAt"};

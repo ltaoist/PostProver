@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2739"] = {"file": "Nc/Tow/Flow.lean", "line": 94, "text": "/-- The numbers of units of the moves with times less than `τ`. -/\r\nnoncomputable def numS : ℕ → Mv T R ch FL → ℕ\r\n  | 0, _ => 0\r\n  | τ + 1, mv => if timeM R ch FL mv = τ then numF R ch FL (ld R ch FL lhat n o (numS τ)) mv else numS τ mv"};

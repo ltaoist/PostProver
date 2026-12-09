@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3945"] = {"file": "Lib/General/Geometry/Lefschetz.lean", "line": 37, "text": "/-- The morphism from the closed subscheme W to the factor Z_j: the inclusion into the product\nfollowed by the j-th projection. -/\ndef ReducedClosure.proj j := C.incl ≫ Pi.π Z j"};

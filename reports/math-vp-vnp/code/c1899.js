@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1899"] = {"file": "Nc/Grp/Seg.lean", "line": 49, "text": "/-- Parts of the state, in the argument (this program, state). -/\r\ndef sgF : Fm := .hd (.tl .id)"};

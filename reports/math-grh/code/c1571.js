@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1571"] = {"file": "Lib/ClassField/LocalDuality/RealPlaceSymbols.lean", "line": 270, "text": "lemma IsComplexConj.mul_self (h : IsComplexConj c) :\n    c * c = 1 := h.rec (G.faithful.1 <| by simp [mul_smul, ← ·.injective.eq_iff, ·])"};

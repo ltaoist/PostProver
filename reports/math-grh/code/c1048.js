@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1048"] = {"file": "Lib/CM/Reciprocity/SemilinearWeilLaw.lean", "line": 17, "text": "/-- The ratio σ(Δ(g))/Δ(g) for a finite unitary point g, with Δ = `finMultiplier`. -/\nnoncomputable def multiplierRatio := σ (finMultiplier g) / finMultiplier g"};

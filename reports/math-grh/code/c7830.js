@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7830"] = {"file": "Lib/Weil/Unramified/SphericalHecke.lean", "line": 44, "text": "lemma mem_sphericalAt_iff : v ∈ sphericalAt π w ↔ v ∈ levelSpace (π.comp (atSplit hw)) (Kw ..) := by\n  simp [inf_comm (Kf ..), ← range_atSplit hw]"};

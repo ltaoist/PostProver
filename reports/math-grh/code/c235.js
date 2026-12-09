@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c235"] = {"file": "Lib/Adelic/Adeles/IdeleHilbert90.lean", "line": 161, "text": "lemma adeleMap_gal_pow i : adeleMap (σ : L →+* L) ^ i = adeleMap ↑(σ ^ i) := by\n  induction i with aesop (add simp [pow_add, AlgEquiv.aut_one])"};

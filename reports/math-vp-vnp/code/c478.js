@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c478"] = {"file": "NS1/Postpone.lean", "line": 308, "text": "/-- The value of a list of runs without named constants. -/\r\ndef pval (l : List (Run A)) : A := (l.map Run.th).sum"};

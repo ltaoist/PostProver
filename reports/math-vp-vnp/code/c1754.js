@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1754"] = {"file": "Nc/Grp/GrpSteps.lean", "line": 129, "text": "theorem mem_baseList {p : Fin (K + K)} : p ∈ baseList (A' := A') grp g ↔ grp (Fin.castAdd A' p) = g := by\r\n  simp [baseList]"};

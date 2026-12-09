@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6827"] = {"file": "Lib/Weil/Construction/FiniteMultiplier.lean", "line": 78, "text": "lemma chiFin_congr {x y : (𝔸f E)ˣ} (h : ∀ w, v (x.1 w) = v (y.1 w)) : chiFin x = chiFin y := by\n  simp_all [chiFin, upsilon_eq_prod_mul_of_v_eq y, ideleAbs, FinitePlace.norm_def]"};

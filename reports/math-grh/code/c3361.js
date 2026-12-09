@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3361"] = {"file": "Lib/GLn/SchurModule/SchurOrthogonality.lean", "line": 42, "text": "/-- The vector v⁺ = `highestVector` κ l equals its complex conjugate. -/\nlemma star_highestVector : star (highestVector κ l) = highestVector κ l :=\n  (star_weylEval _).trans (by rcongr; simp [permArray])"};

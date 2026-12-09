@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3074"] = {"file": "Nc/Tow/Slp4.lean", "line": 107, "text": "/-- More bounds. -/\r\nstructure Bnd2 (R : Routes T m Uu) (FL : FlagLaws F T) (Pl : Place T ch A') (U0 U1 Y TM : ℕ)"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2018"] = {"file": "Lib/Cohomology/Etale/Defs.lean", "line": 192, "text": "lemma Cancels.mono {m v v'} (h : @Cancels I V _ m v) (H : FactorsThrough v' v) : @Cancels I V' _\n    m v' := by simpa [(H.comp_left _).extend_apply] using! congr(lift (extend v (of ∘ v') 0) $h)"};

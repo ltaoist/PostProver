@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2423"] = {"file": "Nc/Sort/Radix.lean", "line": 98, "text": "/-- The first record of the list is an entry of the table. -/\r\ndef headOk : List (Rc n B) → Prop\r\n  | [] => True\r\n  | r :: _ => r.1 = false"};

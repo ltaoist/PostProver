@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c28"] = {"file": "NS1/ApproxBack.lean", "line": 119, "text": "theorem ht_coefK (J m : ℕ) (K : KT E[T;T⁻¹]) : (coefK J m K).ht ≤ K.ht + J + m := by\r\n  induction K with\r\n  | none => simp [coefK, KT.ht]\r\n  | leaf c => simp [coefK, KT.ht, KT.ht_full]\r\n  | node l r ihl ihr =>\r\n    simp only [coefK, KT.ht]\r\n    omega"};

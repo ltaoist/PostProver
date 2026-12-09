@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c10103"] = {"file": "New/Selmer/Corepresentable.lean", "line": 213, "text": "/-- For e: O' → O, ρ over O' and y in O^σ, the matrix function g ↦ ∏_j y_j^{h_j(g)}·e(ρ(g)) over\nO, exponents taken in [0, q). -/\ndef twistAtPoint (e : O' →+* O) (ρ : G → Matrix n n _) g :=\n  (∏ j, y j ^ (h j g).toAdd.val) • (ρ g).map e"};

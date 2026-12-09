@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6888"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 70, "text": "@[local simp] lemma norm_apply_le : ‖v x‖ ≤ ‖v‖ :=\n  v.2.2 x ▸ by simp [norm_eq, v.2.1, he.norm_le_one]"};

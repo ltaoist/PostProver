@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3177"] = {"file": "Nc/Tower/Grp.lean", "line": 149, "text": "theorem gen_mul_self (h2 : 2 ≤ h) (k : Fin h) : (gen h2 k : G h n) * gen h2 k = 1 := by\r\n  refine Subtype.ext ((transvection_mul_transvection_same _ _ (sub_one_ne h2 k) (tt n k) (tt n k)).trans ?_)\r\n  rw [add_self, transvection_zero]\r\n  rfl"};

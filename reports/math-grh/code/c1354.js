@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1354"] = {"file": "Lib/ClassField/Grunwald/Grunwald.lean", "line": 54, "text": "/-- For a character χ of the absolute Galois group of a CM field, the character g ↦ χ(g) +\nχ(g^c), g^c the conjugate of g by complex conjugation (`conjGal`). -/\nnoncomputable abbrev QZChar.symmetrise := χ + comap ⟨_, continuous_conjGal⟩ χ"};

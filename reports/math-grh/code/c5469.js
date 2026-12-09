@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5469"] = {"file": "Lib/PadicHodge/PeriodRings/Ainf.lean", "line": 34, "text": "/-- The fraction field C^♭ of the tilt O^♭ of the ring of integers of C_p. -/\n@[instance_reducible] def CFlat := FractionRing OFlat\nderiving Field, Algebra OFlat, IsFractionRing OFlat, FaithfulSMul OFlat, CharP _ p"};

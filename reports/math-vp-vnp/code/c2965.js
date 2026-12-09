@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2965"] = {"file": "Nc/Tow/Plan.lean", "line": 28, "text": "/-- Outcomes. -/\r\nnoncomputable def oo (o : (sys R FL Pl).N → Fin U1) : NM R FL (ch := ch) → ℕ := fun ν => (o ((eN R FL Pl).symm ν)).1"};

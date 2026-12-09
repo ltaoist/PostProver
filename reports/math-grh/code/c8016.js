@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c8016"] = {"file": "New/Curve/FrameSections.lean", "line": 75, "text": "/-- The period Ω₀ lies in the lattice of the CM datum 𝓔 (`Parameters.cmCurve`). -/\nlemma Parameters.omega₀_mem_cmCurve_lattice : ↑P.Ω₀ ∈ P.cmCurve.Λ :=\n  (latticeModule_cmCurve ▸ QuadField.mem_scaledIdeal).2 (by simp)"};

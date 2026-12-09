@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1652"] = {"file": "Lib/ClassField/Places/DecompositionLocal.lean", "line": 66, "text": "lemma IsPadicAt.isUniformiser_iff {π : LocField v} (H : IsPadicAt v p A j) :\n  IsUniformiser (intQpBar p) π ↔ Valued.v π = .exp (-1) :=\n  isUniformiser_iff_of_isEquiv ((isEquiv_iff_valuationSubring ..).2 H.2) ⟨_, v_uniformizer _⟩"};

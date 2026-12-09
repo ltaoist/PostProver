@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6554"] = {"file": "Lib/Shimura/Uniformisation/ModuliPoint.lean", "line": 85, "text": "/-- The lattice Λ_g = Eⁿ ∩ gÔⁿ, as an additive subgroup of (E ⊗ ℝ)ⁿ through the CM embedding. -/\nnoncomputable def frameLattice := (classLattice g ⊥ (.refl ..)).toAddSubgroup"};

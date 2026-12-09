@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3530"] = {"file": "Lib/GaloisRep/Main/AttachedDeterminant.lean", "line": 27, "text": "/-- The extension of the CM field E inside Ω cut out by the character g ↦ χ(g) + χ(g^c), that\nis, the fixed field of its kernel. -/\nnoncomputable abbrev QZChar.stepField := fixedFieldOf (ker (symmetrise χ))"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3791"] = {"file": "Lib/General/Algebra/ZerosCostDegree.lean", "line": 51, "text": "/-- For an h-tuple I of rows, the polynomial determinant of the h×h matrix of variables in rows\nI and the first h columns. -/\ndef minor (I : Fin h → m) : MatrixPoly m R := det (of (X ⟨I ·, ·⟩))"};

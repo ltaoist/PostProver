@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6908"] = {"file": "Lib/Weil/Construction/Model.lean", "line": 182, "text": "lemma Rep.map_integrated_eq_integral : T (R.integrated v f) = ∫ y, v y • T (R.ρ y f) ∂μ := by\n  erw [← T.integral_comp_comm (v.2.1.smul_bdd ‖f‖ (by fun_prop) _)] <;> simp"};

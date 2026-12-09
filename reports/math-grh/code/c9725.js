@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9725"] = {"file": "New/Rows/StackedDeterminants.lean", "line": 173, "text": "lemma heckePolyOnForms_eq_smul {y p} (h : IsSphericalWith (rightRegular ..) hw p y.1.1) X :\n  O.heckePolyOnForms hw hS X y = p X • y := Subtype.ext\n  (Subtype.ext ((map_heckePolyOp (Submodule.subtype _) _).trans (h.2 X)))"};

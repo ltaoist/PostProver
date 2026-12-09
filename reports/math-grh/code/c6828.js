@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6828"] = {"file": "Lib/Weil/Construction/FiniteMultiplier.lean", "line": 81, "text": "/-- For g in GL_n(𝔸_f), Δ_f(g) = υ(det λ)|det λ|^(−1/2), λ a chosen invertible matrix with λ, gλ\nintegral and lλ + m·gλ = 1, l, m integral. -/\ndef glMultiplier := chiFin (det (saturatingElem g).1)"};

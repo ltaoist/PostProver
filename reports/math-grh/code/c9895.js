@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c9895"] = {"file": "New/Seesaw/IndexTypes.lean", "line": 217, "text": "/-- For a tame character ϑ and a natural number j, the character μ_j⁰ϑ of U(1)(𝔸). -/\ndef liftChar ϑ j := D.μ₀ j * TameChar.toAutChar ϑ"};

@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1599"] = {"file": "Lib/ClassField/Places/Conjugation.lean", "line": 25, "text": "lemma cmConj_conjGal_smul x : cmConj.toRingHom (conjGal g • x) = g • cmConj.toRingHom x :=\n  cmConj_cmConj _"};

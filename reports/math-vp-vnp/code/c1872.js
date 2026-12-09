@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1872"] = {"file": "Nc/Grp/RoleProg.lean", "line": 29, "text": "/-- Slots of a role, as a list. -/\r\nnoncomputable def slList (L : G.Law A) (p : L.Ro) : List (L.SlAt p) := (univ : Finset (L.SlAt p)).toList"};

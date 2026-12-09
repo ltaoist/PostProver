@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c5613"] = {"file": "Lib/PadicHodge/PeriodRings/ThetaKernel.lean", "line": 47, "text": "lemma Witt.mem_span_pair_iff : a ∈ span {↑p, c} ↔ constantCoeff c ∣ constantCoeff a := by\n  simp [span_insert, ← ker_constantCoeff, sup_comm, mem_span_singleton,\n  ← comap_map_of_surjective', constantCoeff_surjective]"};

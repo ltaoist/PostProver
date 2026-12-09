@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c1143"] = {"file": "Lib/CM/Sigma/SigmaFunction.lean", "line": 59, "text": "@[simp] lemma hermitianForm_apply l z : L.hermitianForm l z =\n  Real.pi / L.area * (z * conj l) := by simp [hermitianForm, field]"};

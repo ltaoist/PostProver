@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c6857"] = {"file": "Lib/Weil/Construction/FiniteVacuum.lean", "line": 15, "text": "lemma isOpen_stdLattice [Fintype ι] : (stdLattice E ι).IsOpen := isOpen_intVectors isOpen_Ô"};

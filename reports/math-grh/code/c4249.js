@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4249"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 348, "text": "/-- The twisted norm δ · τ(δ) ⋯ τ^{p−1}(δ) of δ in the monoid M, for a map τ : M → M. -/\n@[local simp] def twistedNorm (τ : M → M) p δ := ((List.range p).map (τ^[·] δ)).prod"};

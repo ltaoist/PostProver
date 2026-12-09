@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3563"] = {"file": "Lib/GaloisRep/Main/SplitPlaceCount.lean", "line": 16, "text": "lemma eventually_notMem_star_notMem (ℓ : ℕ) [NeZero ℓ] (S : Finset (FinPlace E)) : ∀ᶠ w in cofinite,\n  w ∉ S ∧ star w ∉ S ∧\n  ↑ℓ ∉ w.1 := by simpa [↓eventually_and, finite_natCast_mem] using! S.finite_toSet.star"};

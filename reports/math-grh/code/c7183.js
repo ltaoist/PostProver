@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7183"] = {"file": "Lib/Weil/DualPair/PairSplitting.lean", "line": 168, "text": "@[simp] lemma dataInner_pairWeil f f' : dataInner _ (pairWeil S T a b p f) (pairWeil S T a b p f') =\n  dataInner _ f f' := by simp [field, RCLike.mul_conj]"};

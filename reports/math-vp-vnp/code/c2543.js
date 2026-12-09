@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c2543"] = {"file": "Nc/Tape/Rep.lean", "line": 64, "text": "/-- The weights from a state to acceptance along a word. -/\r\ndef tail (r : Rep F Ω Q) : List Ω → Q → F\r\n  | [] => r.gam\r\n  | a :: o => r.mu a *ᵥ tail r o"};

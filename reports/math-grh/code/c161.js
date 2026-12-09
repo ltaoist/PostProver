@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c161"] = {"file": "Lib/Adelic/Adeles/CoprimeValuation.lean", "line": 255, "text": "@[simp] lemma valuation_star (w : FinPlace E) x : (star w).valuation E (star x) = w.valuation E\n  x := by erw [← v_algebraMap_eq_valuation x, ← v_conjLoc rfl, locMap_algebraMap]; aesop"};

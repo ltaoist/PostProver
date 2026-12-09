@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c7639"] = {"file": "Lib/Weil/MixedModel/ZeroTerm.lean", "line": 211, "text": "/-- The radical element n(c, b) of a splitting, for c an adelic n₀×p matrix and b a hermitian\nadelic p×p matrix, fixes the adelic isotropic frame k. -/\nlemma radicalElt_mul_kAdelic : D.ActsOnFrame (D.radicalElt c b) 1 := by simp"};

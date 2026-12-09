@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c4232"] = {"file": "Lib/General/Groups/ValuationPair.lean", "line": 215, "text": "lemma form_mulVec_mulVec x y : star (g *ᵥ x) ⬝ᵥ J *ᵥ g *ᵥ y = star x ⬝ᵥ J *ᵥ y := by\n  simp [star_mulVec, ↓dotProduct_mulVec, mem_U.1]"};

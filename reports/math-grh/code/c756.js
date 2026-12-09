@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c756"] = {"file": "Lib/Adelic/Unitary/CongruenceLevel.lean", "line": 273, "text": "@[local simp] lemma mem_proIwahori : g ∈ proIwahori ↔ (∀ i j, v (g i j) ≤ 1) ∧ (∀ i, ∀ j < i,\n  v (g i j) < 1) ∧ ∀ i, v (g i i - 1) < 1 :=\n  ⟨.imp_left (mem_intGL.1 · |>.1), by simpa using exists_proIwahori_coe_eq g.1⟩"};

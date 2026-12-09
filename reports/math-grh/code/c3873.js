@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c3873"] = {"file": "Lib/General/Analysis/OstrowskiTaussky.lean", "line": 61, "text": "/-- The strong integral of a family F of bounded operators: the bounded operator x ↦ ∫ F(y)x\ndμ(y) if this map is one, an unspecified operator otherwise. -/\nnoncomputable def strongIntegral : X →L[ℂ] Z := invFun (⇑) (∫ y, F y · ∂μ)"};

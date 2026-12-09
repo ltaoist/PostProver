@@ -1,0 +1,1 @@
+(window.PostProverCode = window.PostProverCode || {})["c86"] = {"file": "Lib/Adelic/Adeles/AdelicAbs.lean", "line": 23, "text": "@[simp] lemma ideleAbs_pos : 0 < ideleAbs x := by simp [lt_of_le_of_ne']"};
